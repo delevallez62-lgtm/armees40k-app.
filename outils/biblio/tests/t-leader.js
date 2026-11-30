@@ -1,0 +1,35 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.addInitScript(()=>{window.__dr=1});
+await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForTimeout(3500);
+const ok=(n,c,x)=>console.log((c?'✅ ':'❌ ')+n,c?'':JSON.stringify(x));const ev=(f,a)=>p.evaluate(f,a),wait=t=>p.waitForTimeout(t);
+await ev(async()=>{await BIB.init();window.__majPop=1;document.querySelectorAll('#encov,.bib-ov,.ov').forEach(e=>e.remove());S.lists=[];const D=BLDSHARE.D;const I=D.units.find(u=>u.n==='Intercessor Squad'),C=D.units.find(u=>u.n==='Captain');
+ await BLDSHARE.importShared({name:'Test meneur',fac:'space-marines',fmt:'',limit:2000,dets:[],units:[{lib:I.id,size:5,ch:[],qs:[],ex:{},subs:[{k:0,lib:C.id}]}],miss:0});BLDSTATE.scr='edit';BLDSTATE.step='3';tab='bld';draw()});
+await wait(500);
+const before=await ev(()=>{const u=S.lists[0].units[0];return{hostPts:u.pts,subPts:u.subs[0].pts,txt:document.querySelector('.bld-u:not(.bld-ld)').innerText}});
+ok('une fiche de meneur apparaît à côté de l\'unité menée',await ev(()=>document.querySelectorAll('.bld-ld').length===1&&/Meneur de/.test(document.querySelector('.bld-ld').innerText)),0);
+await ev(()=>document.querySelector('[data-bld="edsub"]').click());await wait(500);
+ok('la fiche du meneur s\'ouvre comme une fiche d\'unité (équipement par figurine)',await ev(()=>!!document.querySelector('[data-bld="fig"]')&&/Meneur de/.test(document.body.innerText)),0);
+await ev(()=>document.querySelector('[data-bld="fig"]').click());await wait(500);
+// ouvrir le premier tiroir et choisir une option autorisée
+await ev(()=>{document.querySelectorAll('details.bld-dr').forEach(d=>d.open=true)});await wait(200);
+const picked=await ev(()=>{const x=[...document.querySelectorAll('[data-bld="figo"]')].find(e=>!e.disabled&&!e.classList.contains('on'));if(!x)return null;const t=x.innerText.slice(0,40);x.click();return t});await wait(500);
+console.log('option choisie :',picked);
+await ev(()=>document.querySelector('[data-bld="figback"]').click());await wait(400);
+await ev(()=>document.querySelector('[data-bld="ok"]').click());await wait(800);
+const after=await ev(()=>{const L=S.lists[0],u=L.units[0],s=u.subs[0],ch=(s.cfg.figs||[]).reduce((a,f)=>a+Object.keys(f.c||{}).length,0);return{ch,scr:document.querySelector('.bld-ld')?1:0,hostPts:u.pts,subPts:s.pts,eq:s.equip,hostTxt:document.querySelector('.bld-u:not(.bld-ld)').innerText,ldTxt:document.querySelector('.bld-ld').innerText,hostCfgUntouched:!u.cfg.figs||u.cfg.figs.length===5}});
+ok('le choix d\'équipement est enregistré sur le meneur',after.ch>=1,after);
+ok('l\'unité menée garde son équipement et ses points',after.hostPts===before.hostPts&&after.hostCfgUntouched,after);
+ok('la carte du meneur et celle de l\'unité se mettent à jour',after.scr===1&&/Meneur : /.test(after.hostTxt)&&after.ldTxt.length>20,after);
+await ev(()=>document.querySelector('[data-bld="delsub"]').click());await wait(400);
+await ev(()=>{const x=[...document.querySelectorAll('button')].find(e=>/^Retirer$/.test(e.innerText)&&e.closest('.ov,.bib-ov,[class*=ask],#ask'));if(x)x.click()});await wait(500);
+ok('le meneur peut être retiré',await ev(()=>S.lists[0].units[0].subs.length===0&&document.querySelectorAll('.bld-ld').length===0),await ev(()=>S.lists[0].units[0].subs.length));
+// amélioration (optimisation) sur la fiche du meneur
+await ev(async()=>{S.lists=[];const D=BLDSHARE.D;const I=D.units.find(u=>u.n==='Intercessor Squad'),C=D.units.find(u=>u.n==='Captain');const det=D.dets.find(d=>d.pts!=null&&D.enh.some(e=>(e.det||'').toLowerCase()===(d.n||'').toLowerCase()&&e.pts!=null&&/space marines|gladius|firestorm|1st|anvil|ironstorm|vanguard|stormlance|emperor/i.test((d.n||'')+(d.f||''))))||D.dets.find(d=>d.pts!=null&&D.enh.some(e=>(e.det||'').toLowerCase()===(d.n||'').toLowerCase()&&e.pts!=null));
+ await BLDSHARE.importShared({name:'Enh',fac:'space-marines',fmt:'',limit:2000,dets:det?[det.id]:[],units:[{lib:I.id,size:5,ch:[],qs:[],ex:{},subs:[{k:0,lib:C.id}]}],miss:0});BLDSTATE.scr='edit';BLDSTATE.step='3';tab='bld';draw()});await wait(500);
+await ev(()=>document.querySelector('[data-bld="edsub"]').click());await wait(500);
+const en=await ev(()=>{const x=[...document.querySelectorAll('[data-bld="enh"]')].find(e=>e.dataset.v);if(!x)return null;x.click();return x.dataset.v});await wait(400);
+await ev(()=>document.querySelector('[data-bld="ok"]').click());await wait(800);
+const r2=await ev(()=>{const u=S.lists[0].units[0],s=u.subs[0];return{enh:s.cfg.enh&&s.cfg.enh.id,subPts:s.pts,hostTxt:document.querySelector('.bld-ld').innerText}});
+ok('une amélioration choisie sur le meneur est enregistrée et comptée',en&&r2.enh===en&&r2.subPts>90&&/Optimisation/.test(r2.hostTxt),{en,r2});
+await b.close()})();
