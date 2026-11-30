@@ -32,4 +32,18 @@ const en=await ev(()=>{const x=[...document.querySelectorAll('[data-bld="enh"]')
 await ev(()=>document.querySelector('[data-bld="ok"]').click());await wait(800);
 const r2=await ev(()=>{const u=S.lists[0].units[0],s=u.subs[0];return{enh:s.cfg.enh&&s.cfg.enh.id,subPts:s.pts,hostTxt:document.querySelector('.bld-ld').innerText}});
 ok('une amélioration choisie sur le meneur est enregistrée et comptée',en&&r2.enh===en&&r2.subPts>90&&/Optimisation/.test(r2.hostTxt),{en,r2});
+// depuis l'onglet « Unités » : bouton d'équipement de la carte du meneur, puis fiche du meneur
+const mk=async()=>{await ev(async()=>{S.lists=[];const D=BLDSHARE.D;const I=D.units.find(u=>u.n==='Intercessor Squad'),C=D.units.find(u=>u.n==='Captain');await BLDSHARE.importShared({name:'Unités',fac:'space-marines',fmt:'',limit:2000,dets:[],units:[{lib:I.id,size:5,ch:[],qs:[],ex:{},subs:[{k:0,lib:C.id}]}],miss:0});S.cur=S.lists[0].id;BLDSTATE.cfg=null;BLDSTATE.scr='edit';tab='units';draw()});await wait(500)};
+const pickOpt=async()=>{await ev(()=>document.querySelector('[data-bld="fig"]').click());await wait(400);await ev(()=>{document.querySelectorAll('details.bld-dr').forEach(d=>d.open=true)});await wait(150);const t=await ev(()=>{const x=[...document.querySelectorAll('[data-bld="figo"]')].find(e=>!e.disabled&&!e.classList.contains('on'));if(!x)return null;x.click();return x.innerText.slice(0,30)});await wait(400);await ev(()=>document.querySelector('[data-bld="figback"]').click());await wait(300);await ev(()=>document.querySelector('[data-bld="ok"]').click());await wait(700);return t};
+await mk();
+ok('la carte du meneur (onglet Unités) a un bouton d\'équipement',await ev(()=>!!document.querySelector('.ldc [data-eqc][data-eqj]')),0);
+await ev(()=>document.querySelector('.ldc [data-eqc][data-eqj]').click());await wait(600);
+ok('le bouton ouvre le configurateur du meneur (règles d\'armement)',await ev(()=>!!BLDSTATE.cfg&&!!BLDSTATE.cfg.sub&&/Meneur de/.test(document.body.innerText)&&!!document.querySelector('[data-bld="fig"]')),0);
+const o3=await pickOpt();
+ok('une option d\'armement du meneur est enregistrée depuis l\'onglet Unités',await ev(()=>S.lists[0].units[0].subs[0].cfg.figs.some(f=>Object.keys(f.c||{}).length)),o3);
+await mk();
+await ev(()=>document.querySelector('.ldc').click());await wait(500);
+ok('la fiche du meneur propose « Équipement »',await ev(()=>!!document.querySelector('#md [data-eqf]')),0);
+await ev(()=>document.querySelector('#md [data-eqf]').click());await wait(700);
+ok('« Équipement » de la fiche ouvre le configurateur du meneur',await ev(()=>!!BLDSTATE.cfg&&!!BLDSTATE.cfg.sub),await ev(()=>({cfg:!!BLDSTATE.cfg,sub:BLDSTATE.cfg&&BLDSTATE.cfg.sub})));
 await b.close()})();

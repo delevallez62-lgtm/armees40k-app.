@@ -586,12 +586,12 @@ document.addEventListener("change",async e=>{const t=e.target;if(!t)return;const
 window.BLDSYNC=()=>{try{(S.lists||[]).forEach(l=>{if(l.bld)syncPts(l)});save()}catch(_){}};
 window.BLDCALC=calc;window.BLDCOST=costOf;
 /* ouvre le configurateur d'équipement (＋/−, règles de la fiche) sur une unité d'une liste existante */
-window.BLDEDIT=async(id,idx)=>{try{await init()}catch(_){}const L=(S.lists||[]).find(l=>l.id===id),u=L&&L.units[idx];if(!u)return;if(!L.bld){L.bld={};BLD.tmp=L.id}else BLD.tmp=null;BLD.id=id;
+window.BLDEDIT=async(id,idx,sj)=>{try{await init()}catch(_){}const L=(S.lists||[]).find(l=>l.id===id),hu=L&&L.units[idx],u=sj!=null?(hu&&(hu.subs||[])[sj]):hu;if(!u)return;if(!L.bld){L.bld={};BLD.tmp=L.id}else BLD.tmp=null;BLD.id=id;
  let key=u.cfg&&u.cfg.lib?"u:"+u.cfg.lib:null;if(!key){const en=catEntries().find(x=>(x.colls||[]).some(m=>m.ref===u.ref));key=en?en.key:"c:"+u.ref}
- openCfg(key,idx)};
+ openCfg(key,idx,sj)};
 document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-eqc],[data-eqf]");if(!t)return;e.preventDefault();e.stopPropagation();
- if(t.dataset.eqc!==undefined){window.BLDEDIT(S.cur,+t.dataset.eqc);return}
- try{const x=window.__EDX&&window.__EDX.get(),L0=(S.lists||[]).find(l=>l.id===S.cur),idx=x&&L0?L0.units.indexOf(x.ed):-1;if(idx<0)return;const id=S.cur;window.__EDX.close();try{draw()}catch(_){}window.BLDEDIT(id,idx)}catch(_){}},true);
+ if(t.dataset.eqc!==undefined){window.BLDEDIT(S.cur,+t.dataset.eqc,t.dataset.eqj!==undefined?+t.dataset.eqj:null);return}
+ try{const x=window.__EDX&&window.__EDX.get(),L0=(S.lists||[]).find(l=>l.id===S.cur);let idx=x&&L0?L0.units.indexOf(x.ed):-1,sj=null;if(idx<0&&x&&L0)L0.units.forEach((u,i)=>{const j=(u.subs||[]).indexOf(x.ed);if(j>=0){idx=i;sj=j}});if(idx<0)return;const id=S.cur;window.__EDX.close();try{draw()}catch(_){}window.BLDEDIT(id,idx,sj)}catch(_){}},true);
 /* après l'import d'une unité (ou depuis « Choisir les armes ») : configurateur ＋/− si la fiche est liée à la bibliothèque */
 window.BLDEQASK=(ref,lead)=>{const L=(S.lists||[]).find(l=>l.id===S.cur);if(!L)return false;let idx=-1;(L.units||[]).forEach((u,i)=>{if(u.ref===ref)idx=i});if(idx<0)return false;const u=L.units[idx];const lib=BIBLCK.lib(u);if(!lib)return false;const M=EQE.model(lib);if(!M||!M.usable)return false;window.BLDEDIT(L.id,idx);return true};
 /* fiche d'une unité de liste : l'équipement se règle avec le configurateur (pas d'ajout/suppression d'arme à la main) */
@@ -611,6 +611,7 @@ const lpN=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,"\u202f");
 window.BIBLP={fig:lpFg,pts:lpTot,
  txt:l=>lpFg(l)+" figurine"+(lpFg(l)>1?"s":"")+" · "+lpN(lpTot(l))+" pts",
  badges:l=>`<div class="blp-b"><span>🧍 <b>${lpFg(l)}</b> figurine${lpFg(l)>1?"s":""}</span><span>⭐ <b>${lpN(lpTot(l))}</b> pts</span></div>`,
+ sub:(s,i,j)=>{let st={s:"na",t:""};try{st=BIBLCK.unitStatus(s)}catch(_){}const ic={ok:"✅",bad:"❌",warn:"⚠️",na:"🔗"}[st.s];return`<div class="ldq" style="margin-top:8px"><button type="button" class="b blp-eq ${st.s}" data-eqc="${i}" data-eqj="${j}" title="${E(st.t)}" style="width:100%;min-height:40px">${ic} Équipement ＋/−</button></div>`},
  card:(u,i)=>{const sub=(u.subs||[]).reduce((a,s)=>a+lpS(s),0);return`<span class="blp-s"><label>Fig.<input type="number" inputmode="numeric" min="1" step="1" data-blp="size" data-i="${i}" value="${lpm(u)}" aria-label="Nombre de figurines"></label><label>Pts<input type="number" inputmode="numeric" min="0" step="5" data-blp="pts" data-i="${i}" value="${lpU(u)}" aria-label="Points de l'unité"></label>${sub?`<small>+${sub} pts meneur/appui</small>`:""}${(()=>{let st={s:"na",t:""};try{st=BIBLCK.unitStatus(u)}catch(_){}const ic={ok:"✅",bad:"❌",warn:"⚠️",na:"🔗"}[st.s];return`<button type="button" class="b blp-eq ${st.s}" data-eqc="${i}" title="${E(st.t)}">${ic} Équipement ＋/−</button>`})()}</span>`}};
 (function(){const c=document.createElement("style");c.id="blpcss";c.textContent=`.blp-b{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.blp-b span{background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:4px 12px;font-size:15px}.blp-b b{font-size:17px}
 .blp-s{margin-left:auto;margin-top:22px;display:flex;flex-direction:column;gap:4px;align-items:flex-end;flex:none;padding-right:34px}.blp-s label{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--mu,#9a9a9a)}.blp-s input{width:68px;min-height:36px;text-align:center;font-size:16px;padding:2px 4px}.blp-s small{font-size:11px;color:var(--mu,#9a9a9a)}.blp-eq{font-size:12px;min-height:34px;padding:4px 8px;margin-top:2px}.blp-eq.bad{border-color:#d1503b}.blp-eq.warn{border-color:#d9a93a}`;document.head.appendChild(c)})();
