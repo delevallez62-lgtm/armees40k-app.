@@ -81,6 +81,7 @@ window.BLDSMOKE=()=>{const E=new Map(catEntries().map(x=>[x.key,x])),bad=[];let 
   const c={key:e.key,size:sz,figs:f0,wq:{},wn:{},wg:{}};
   [0,f0.length-1].forEach(i=>{BLD.fig=i;try{const h=figSheetHtml(c,e,M);const t=h.replace(/<[^>]+>/g," ");if(/undefined|NaN|\[object/.test(t))bad.push({u:u.n,i,err:"valeur cassée : "+((t.match(/.{0,40}(?:undefined|NaN|\[object).{0,40}/)||[""])[0])});if(!/Enregistrer/.test(h))bad.push({u:u.n,i,err:"bouton absent"})}catch(x){bad.push({u:u.n,i,err:String(x)})}})});
  BLD.fig=save;return{units:n,bad}};
+window.BLDSHARE={shareCode,readCode,importShared,detsOf,get D(){return D},get EQE(){return EQE}};
 window.BLDAUDIT=()=>{const E=new Map(catEntries().map(x=>[x.key,x])),out=[];let n=0;
  D.units.forEach(u=>{const e=E.get("u:"+u.id);if(!e)return;let M;try{M=EQE.model(u)}catch(_){return}if(!M||!M.usable)return;n++;
   const items=new Set();Object.values(M.base||{}).forEach(l=>(l||[]).forEach(x=>items.add(x.n)));M.rules.forEach(r=>{(r.from||[]).forEach(x=>items.add(typeof x==="string"?x:x&&x.n));(r.alts||[]).forEach(a=>a.forEach(x=>items.add(x.n)))});
@@ -303,7 +304,7 @@ function homeHtml(){const lists=S.lists||[];
  <div class="row" style="gap:6px;margin:6px 0">${[500,1000,2000].map(n=>`<button type="button" class="b" data-bld="lim" data-v="${n}">${n} pts</button>`).join("")}</div>
  <label>Format de partie <span class="bib-meta">(facultatif)</span><input id="bldfmt" placeholder="ex. Partie standard" list="bldfl"><datalist id="bldfl"><option value="Combat Patrol"><option value="Incursion"><option value="Strike Force"><option value="Onslaught"></datalist></label>
  <button class="b p" data-bld="create" style="width:100%;margin-top:8px;min-height:46px;font-size:16px">Créer l'armée →</button></div>
- <div class="card"><b>Mes armées</b>${lists.length?lists.map(l=>{let p=0;try{p=l.bld?calc(l).total:lpts(l)}catch(_){}return`<div class="row" style="justify-content:space-between;gap:6px;margin:6px 0"><span><b>${E(l.name)}</b><div class="bib-meta">${(l.units||[]).length} unité(s) · ${p} pts${l.bld&&l.bld.limit?" / "+l.bld.limit:""}</div></span><button class="b" data-bld="open" data-id="${E(l.id)}">Ouvrir</button></div>`}).join(""):''}
+ <div class="card"><div class="row" style="justify-content:space-between;gap:6px"><b>Mes armées</b><button class="b" data-bld="recv">📥 Recevoir une armée</button></div>${lists.length?lists.map(l=>{let p=0;try{p=l.bld?calc(l).total:lpts(l)}catch(_){}return`<div class="row" style="justify-content:space-between;gap:6px;margin:6px 0"><span><b>${E(l.name)}</b><div class="bib-meta">${(l.units||[]).length} unité(s) · ${p} pts${l.bld&&l.bld.limit?" / "+l.bld.limit:""}</div></span><span class="row" style="gap:6px;flex:none"><button class="b" data-bld="share" data-id="${E(l.id)}" aria-label="Partager">📤</button><button class="b" data-bld="open" data-id="${E(l.id)}">Ouvrir</button></span></div>`}).join(""):''}
  <label class="b" style="cursor:pointer;display:inline-block;margin-top:6px">📂 Importer une armée enregistrée<input type="file" id="bldimp" accept=".json,application/json" hidden></label></div>`}
 function stepsHtml(L,R){const b=L.bld||{},ds=detsOf(L),n=(L.units||[]).length;let t;
  if(!b.fac||!b.limit)t=["1","Choisis ta faction et la limite de points","onglet 1 « Armée »"];
@@ -396,6 +397,59 @@ function postRule(){const m=document.getElementById("m"),o=document.getElementBy
  const L=(S.lists||[]).find(l=>l.id===S.cur);if(!L){if(o&&o.dataset.auto)o.remove();return}if(o&&o.dataset.auto==="1"&&o.dataset.l===L.id+"|"+t)return;
  const h=ruleBlock(L);if(o&&o.dataset.auto)o.remove();if(!h)return;m.insertAdjacentHTML("afterbegin",h.replace('id="bldfr"','id="bldfr" data-auto="1" data-l="'+L.id+"|"+t+'"'))}
 document.addEventListener("toggle",e=>{const d=e.target;if(d&&d.id==="bldfr")BLD.fro=d.open},true);
+/* ----- partage d'une armée par un petit code (sans serveur, sans compte) -----
+   Le code contient la liste elle-même (identifiants de fiches raccourcis, taille, choix d'équipement par figurine, détachements, meneurs).
+   Il est lisible sans casse, avec contrôle d'erreur ; la taille dépend de l'armée (≈ 10 caractères par unité). */
+const SHB="0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+const crc16=a=>{let c=0xFFFF;for(const x of a){c^=x<<8;for(let i=0;i<8;i++)c=(c&0x8000)?((c<<1)^0x1021)&0xFFFF:(c<<1)&0xFFFF}return c};
+function b32e(a){let o="",bits=0,v=0;for(const x of a){v=(v<<8)|x;bits+=8;while(bits>=5){o+=SHB[(v>>(bits-5))&31];bits-=5}v&=(1<<bits)-1}if(bits)o+=SHB[(v<<(5-bits))&31];return o}
+function b32d(s){s=String(s||"").toUpperCase().replace(/[^0-9A-Z]/g,"").replace(/O/g,"0").replace(/[IL]/g,"1").replace(/U/g,"V");const o=[];let bits=0,v=0;for(const ch of s){const k=SHB.indexOf(ch);if(k<0)return null;v=(v<<5)|k;bits+=5;if(bits>=8){o.push((v>>(bits-8))&255);bits-=8}v&=(1<<bits)-1}return o}
+const shNz=t=>nk(String(t||"").replace(/^➤\s*/,"")),shH8=t=>{let h=0;for(const ch of shNz(t))h=(h*31+ch.charCodeAt(0))&255;return h};
+const shLibW=id=>{const u=D.units.find(x=>x.id===id);if(!u)return[];return[...(u.rw||[]),...(u.mw||[])].map(w=>({name:frName(String(w.n).replace(/^➤\s*/,"")),en:w.n}))};
+const shHx=id=>String(id||"").replace(/-/g,"");
+const shList=k=>k==="u"?D.units:k==="d"?D.dets:D.enh;
+function shMk(){const W=[],t=new TextEncoder();return{W,u8:x=>W.push(x&255),u16(x){W.push((x>>8)&255,x&255)},
+ str(s){const bb=t.encode(String(s||""));W.push(bb.length&255);bb.slice(0,255).forEach(x=>W.push(x))},
+ id(id,k){const h=shHx(id);if(/^[0-9a-f]{16}$/.test(h)&&shList(k).filter(x=>shHx(x.id).startsWith(h.slice(0,8))).length===1){W.push(0);for(let i=0;i<4;i++)W.push(parseInt(h.substr(i*2,2),16))}else{W.push(1);const bb=t.encode(String(id));W.push(bb.length&255);bb.slice(0,255).forEach(x=>W.push(x))}}}}
+function shareCode(L){const w=shMk(),b=L.bld||{},sk=[];w.u8(1);w.str((L.name||"").slice(0,40));w.str(b.fac||"");w.str((b.fmt||"").slice(0,40));w.u16(Math.min(65535,+b.limit||0));
+ const ds=detsOf(L);w.u8(ds.length);ds.forEach(d=>w.id(d.id,"d"));
+ const us=[];(L.units||[]).forEach(u=>{const cf=u.cfg;if(!cf||!cf.lib||!D.units.some(x=>x.id===cf.lib)){sk.push(u.name||u.ref||"?");return}us.push(u)});w.u8(us.length);
+ us.forEach(u=>{const cf=u.cfg;w.id(cf.lib,"u");w.u8(cf.size||u.size||1);const ch=[];(cf.figs||[]).forEach((f,i)=>Object.keys(f.c||{}).forEach(r=>(f.c[r]||[]).forEach(a=>ch.push([i,+r,+a]))));
+  w.u8(Math.min(255,ch.length));ch.slice(0,255).forEach(x=>{w.u8(x[0]);w.u8(x[1]);w.u8(x[2])});
+  const ex={},has=o=>o&&Object.keys(o).length;if(has(cf.wg))ex.g=cf.wg;if(has(cf.wn))ex.n=cf.wn;if(cf.enh&&cf.enh.id)ex.e=cf.enh.id;if(+cf.manual)ex.m=+cf.manual;
+  const qs=[];if(!(cf.figs&&cf.figs.length)&&has(cf.wq)){const W=shLibW(cf.lib),seen={};Object.keys(cf.wq).forEach(k=>{const q=+cf.wq[k];if(!q)return;const kk=shNz(k),ix=W.findIndex(x=>shNz(x.name)===kk||shNz(x.en||"")===kk);if(ix<0||ix>254){ex.q=ex.q||{};ex.q[k]=q}else seen[ix]=Math.max(seen[ix]||0,q)});Object.keys(seen).forEach(ix=>qs.push([+ix,shH8(W[ix].name),Math.min(255,seen[ix])]))}
+  w.u8(Math.min(255,qs.length));qs.slice(0,255).forEach(x=>{w.u8(x[0]);w.u8(x[1]);w.u8(x[2])});
+  if(has(ex)){const bb=new TextEncoder().encode(JSON.stringify(ex));w.u8(1);w.u16(bb.length);bb.forEach(x=>w.W.push(x))}else w.u8(0);
+  const sb=(u.subs||[]).filter(s=>s.cfg&&s.cfg.lib);w.u8(sb.length);sb.forEach(s=>{w.u8((s.label||"Meneur")==="Appui"?1:0);w.id(s.cfg.lib,"u")})});
+ w.u16(crc16(w.W));return{code:b32e(w.W),skipped:sk}}
+function readCode(s){const a=b32d(s);if(!a||a.length<10)throw new Error("Code incomplet ou illisible");const crc=(a[a.length-2]<<8)|a[a.length-1];if(crc16(a.slice(0,-2))!==crc)throw new Error("Code incorrect : une lettre est fausse ou manquante");
+ let i=0;const u8=()=>{if(i>=a.length-2)throw new Error("Code tronqué");return a[i++]},u16=()=>(u8()<<8)|u8(),str=()=>{const n=u8(),bb=a.slice(i,i+n);i+=n;return new TextDecoder().decode(new Uint8Array(bb))};
+ const rid=k=>{if(u8()===0){const h=[0,1,2,3].map(()=>u8().toString(16).padStart(2,"0")).join("");const m=shList(k).filter(x=>shHx(x.id).startsWith(h));return m.length===1?m[0].id:null}const n=u8(),bb=a.slice(i,i+n);i+=n;const id=new TextDecoder().decode(new Uint8Array(bb));return shList(k).some(x=>x.id===id)?id:null};
+ if(u8()!==1)throw new Error("Version de code inconnue : mets l'application à jour");
+ const p={name:str(),fac:str(),fmt:str(),limit:u16(),dets:[],units:[],miss:0};const nd=u8();for(let k=0;k<nd;k++){const d=rid("d");if(d)p.dets.push(d);else p.miss++}
+ const nu=u8();for(let k=0;k<nu;k++){const lib=rid("u"),size=u8(),nc=u8(),ch=[];for(let j=0;j<nc;j++)ch.push([u8(),u8(),u8()]);const nq=u8(),qs=[];for(let j=0;j<nq;j++)qs.push([u8(),u8(),u8()]);let ex={};if(u8()===1){const n=u16(),bb=a.slice(i,i+n);i+=n;try{ex=JSON.parse(new TextDecoder().decode(new Uint8Array(bb)))}catch(_){}}
+  const ns=u8(),subs=[];for(let j=0;j<ns;j++){const kd=u8(),sl=rid("u");if(sl)subs.push({k:kd,lib:sl});else p.miss++}
+  if(lib)p.units.push({lib,size,ch,qs,ex,subs});else p.miss++}
+ return p}
+async function importShared(p){await init();const fl=facList().find(x=>x[0]===p.fac),nm=(S.lists||[]).map(x=>x.name);let n=p.name||"Armée reçue";if(nm.includes(n))n+=" (reçue)";
+ const l={id:"l"+Date.now(),name:n,units:[],dets:[],strats:[],total:"",bld:{fac:p.fac,facN:fl?fl[1]:p.fac,fmt:p.fmt||"",limit:p.limit||0,pv:ptsVer(),tot:0}};
+ S.lists.push(l);S.cur=l.id;BLD.id=l.id;l.bld.dets=p.dets.map(id=>{const d=D.dets.find(x=>x.id===id);return d?{id:d.id,name:tName(d.n).t,en:d.n}:null}).filter(Boolean);try{detSync(l)}catch(_){}
+ let miss=p.miss;
+ p.units.forEach(u=>{const key="u:"+u.lib,e=entryOf(key);if(!e){miss++;return}
+  const c={key,idx:null,wq:u.ex.q||{},wn:u.ex.n||{},wg:u.ex.g||{},enh:null,subs:[],manual:u.ex.m||0,size:u.size};
+  if(u.ex.e){const x=D.enh.find(z=>z.id===u.ex.e);if(x)c.enh={id:x.id,name:x.n}}
+  if(u.qs&&u.qs.length){const W=shLibW(u.lib);u.qs.forEach(([ix,h,q])=>{if(W[ix]&&shH8(W[ix].name)===h)c.wq[W[ix].name]=q})}
+  if(!Object.keys(c.wq).length)defaultWeapons(e,c);
+  try{const M=e.lib&&EQE.model(e.lib);if(M&&M.usable&&EQE.counts(M,u.size)){const f=EQE.newFigs(M,u.size);if(f){u.ch.forEach(([fi,r,al])=>{if(f[fi]){f[fi].c=f[fi].c||{};(f[fi].c[r]=f[fi].c[r]||[]).push(al)}});c.figs=f;figSync(c,e)}}}catch(_){}
+  u.subs.forEach(s=>{const le=entryOf("u:"+s.lib);if(!le)return;const m=ensureSheet(le),o={label:s.k?"Appui":"Meneur",ref:m.ref};SH.forEach(f=>{o[f]=clone(m[f])});o.weapons=clone(m.weapons||[]);o.cfg={lib:le.lib?le.lib.id:null,size:1,enh:null};o.pts=le.lib?(costOf(le.lib,1,1).pts||0):(+m.pts||0);c.subs.push(o)});
+  BLD.cfg=c;commitCfg()});
+ BLD.cfg=null;BLD.scr="edit";BLD.step="3";try{frItems(l)}catch(_){}save();rd();return{name:n,units:l.units.length,miss}}
+function shDlg(html){let o=document.getElementById("bldsh");if(!o){o=document.createElement("div");o.id="bldsh";o.className="ov";document.body.appendChild(o)}o.innerHTML=`<div class="pn" style="max-width:460px"><div class="top"><h2 style="font-size:19px">${html.t}</h2><button type="button" class="b cx" data-bld="shx" aria-label="Fermer">✕</button></div>${html.b}</div>`}
+const shClose=()=>{const o=document.getElementById("bldsh");if(o)o.remove()};
+function shareOpen(id){const L=(S.lists||[]).find(x=>x.id===id);if(!L)return;let r;try{r=shareCode(L)}catch(e){shDlg({t:"Partager",b:`<p>Impossible de créer le code : ${E(e.message)}</p>`});return}
+ const pretty=r.code.replace(/(.{5})/g,"$1 ").trim();
+ shDlg({t:"Partager « "+E(L.name)+" »",b:`<textarea id="bldshc" readonly rows="9" style="width:100%;font:600 15px/1.5 ui-monospace,monospace;letter-spacing:.5px">${E(pretty)}</textarea><div class="row" style="gap:8px;margin-top:8px"><button type="button" class="b p" data-bld="shcopy" style="flex:1">Copier le code</button>${navigator.share?`<button type="button" class="b" data-bld="shsend" style="flex:1">Envoyer…</button>`:""}</div><p class="bib-meta">${r.code.length} caractères · ${(L.units||[]).length-r.skipped.length} unité(s)</p>${r.skipped.length?`<p class="bib-meta" style="color:#ffd37a">⚠ Non incluses (hors bibliothèque) : ${E(r.skipped.join(", "))}</p>`:""}`})}
+function shareRecv(){shDlg({t:"Recevoir une armée",b:`<textarea id="bldshi" rows="9" placeholder="Colle ici le code reçu" style="width:100%;font:600 15px/1.5 ui-monospace,monospace" autocomplete="off" autocapitalize="characters"></textarea><div id="bldshm" class="bib-meta" style="min-height:20px;margin-top:6px"></div><button type="button" class="b p" data-bld="shgo" style="width:100%;min-height:46px;margin-top:6px">Ajouter à mes armées</button>`})}
 /* ----- événements ----- */
 window.XV=window.XV||{};XV.bld=function(){try{if(!D.ready&&!D.err)init();const L=curL();return L&&BLD.scr!=="home"?editHtml(L):homeHtml()}catch(e){return`<div class="card"><b>Erreur</b><p class="mu">${E(e&&e.message)}</p></div>`}};
 const rd=()=>{try{draw()}catch(_){}render()};
@@ -405,6 +459,12 @@ document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.c
  if(a==="bg"){if(e.target===b){BLD.scr="edit";BLD.cfg=null;render()}return}
  e.preventDefault();e.stopPropagation();
  if(a==="lim"){const i=document.getElementById("bldlim");if(i)i.value=b.dataset.v;return}
+ if(a==="share"){shareOpen(b.dataset.id);return}
+ if(a==="recv"){shareRecv();return}
+ if(a==="shx"){shClose();return}
+ if(a==="shcopy"){const t=(document.getElementById("bldshc")||{}).value||"";try{await navigator.clipboard.writeText(t);toast("Code copié")}catch(_){const x=document.getElementById("bldshc");if(x){x.select();try{document.execCommand("copy");toast("Code copié")}catch(__){}}}return}
+ if(a==="shsend"){const t=(document.getElementById("bldshc")||{}).value||"";try{await navigator.share({title:"Mon armée",text:t})}catch(_){}return}
+ if(a==="shgo"){const m=document.getElementById("bldshm"),v=(document.getElementById("bldshi")||{}).value||"";try{const p=readCode(v);const r=await importShared(p);shClose();toast("Armée « "+r.name+" » ajoutée"+(r.miss?" · "+r.miss+" élément(s) introuvable(s)":""))}catch(er){if(m){m.style.color="#ff9c9c";m.textContent=er.message||"Code invalide"}}return}
  if(a==="create"){const g=id=>(document.getElementById(id)||{}).value||"",fac=g("bldfac");if(!fac){try{toast("Choisis d'abord une faction")}catch(_){}return}
   await init();const n=g("bldn").trim()||"Armée "+((S.lists||[]).length+1),fl=facList().find(x=>x[0]===fac),l={id:"l"+Date.now(),name:n,units:[],dets:[],strats:[],total:"",bld:{fac,facN:fl?fl[1]:fac,fmt:g("bldfmt").trim(),limit:parseInt(g("bldlim"),10)||0,pv:ptsVer(),tot:0}};
   S.lists.push(l);S.cur=l.id;BLD.id=l.id;BLD.scr="edit";BLD.step="1";try{frItems(l)}catch(_){}save();rd();return}

@@ -1,0 +1,32 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:900}});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForTimeout(3500);
+const ok=(n,c,x)=>console.log((c?'✅ ':'❌ ')+n,c?'':JSON.stringify(x));
+const r=await p.evaluate(async()=>{await BIB.init();window.__majPop=1;S.lists=[];
+ const D=BLDSHARE.D,EQE=BLDSHARE.EQE;const U=D.units.find(u=>/^Intercessor Squad$/.test(u.n)&&(u.f||'').length||/^Intercessor Squad$/.test(u.n));const M=EQE.model(U);
+ // un choix valide par règle (jusqu'à 3 règles)
+ const ch=[];const fg=EQE.newFigs(M,10);let tries=0;M.rules.forEach((r,ri)=>{if(ch.length>=3)return;r.alts.forEach((a,ai)=>{if(ch.some(x=>x[1]===ri))return;for(let fi=0;fi<10;fi++){const t=JSON.parse(JSON.stringify(fg));t.forEach((f,i)=>{ch.filter(x=>true).forEach(x=>{if(x[0]===i){f.c=f.c||{};(f.c[x[1]]=f.c[x[1]]||[]).push(x[2])}})});const f=t[fi];if(!r.types.includes(f.t))continue;f.c=f.c||{};f.c[ri]=[ai];if(EQE.validate(M,10,t).errors.length===0){ch.push([fi,ri,ai]);return}}})});
+ const det=D.dets.find(d=>(d.f||d.fac||'')&&true)||D.dets[0];
+ const fac='space-marines';
+ const A=await BLDSHARE.importShared({name:'Source',fac:fac,fmt:'test',limit:2000,dets:[],units:[{lib:U.id,size:10,ch,ex:{},subs:[]}],miss:0});
+ const L1=S.lists.find(l=>l.name==='Source');const s1=JSON.stringify(L1.units[0].cfg.figs),pts1=L1.units[0].pts,sz1=L1.units[0].size;
+ const {code,skipped}=BLDSHARE.shareCode(L1);
+ S.lists=S.lists.filter(l=>l!==L1);
+ const messy=code.toLowerCase().replace(/(.{5})/g,'$1 - ').replace(/0/g,'o');
+ const B=await BLDSHARE.importShared(BLDSHARE.readCode(messy));
+ const L2=S.lists.find(l=>l.name==='Source');
+ let bad='';try{BLDSHARE.readCode(code.slice(0,20)+(code[20]==='A'?'B':'A')+code.slice(21))}catch(e){bad=e.message}
+ return{len:code.length,n:ch.length,same:JSON.stringify(L2.units[0].cfg.figs)===s1,pts:[pts1,L2.units[0].pts],sz:[sz1,L2.units[0].size],miss:B.miss,bad,skipped:skipped.length,name:L2.name,fmt:L2.bld.fmt,lim:L2.bld.limit,fac:[L1.bld.fac,L2.bld.fac]}});
+const big=await p.evaluate(async()=>{const D=BLDSHARE.D;const us=D.units.filter(u=>(u.f===undefined||true)&&u.wp&&u.wp.pc&&/Space Marines|Adeptus Astartes/.test((u.kw||[]).join())).slice(0,15);const A=await BLDSHARE.importShared({name:'Grande armée',fac:'space-marines',fmt:'',limit:2000,dets:[],units:us.map(u=>({lib:u.id,size:(u.wp.pc.tiers&&u.wp.pc.tiers[0]&&u.wp.pc.tiers[0].sz[0]&&u.wp.pc.tiers[0].sz[0].n)||1,ch:[],ex:{},subs:[]})),miss:0});const L=S.lists.find(l=>l.name==='Grande armée');const code=BLDSHARE.shareCode(L).code;const sig=l=>JSON.stringify(l.units.map(u=>[u.cfg.lib,u.size,u.pts,(u.weapons||[]).length>0]));const a=sig(L);S.lists=S.lists.filter(x=>x!==L);await BLDSHARE.importShared(BLDSHARE.readCode(code));const L2=S.lists.find(l=>l.name==='Grande armée');return{units:L.units.length,len:code.length,same:a===sig(L2),diff:a===sig(L2)?'':(()=>{const A=JSON.parse(a),B=JSON.parse(sig(L2));const i=A.findIndex((x,k)=>JSON.stringify(x)!==JSON.stringify(B[k]));return[A[i]&&A[i].slice(0,3),String(A[i]&&A[i][3]).slice(0,400),String(B[i]&&B[i][3]).slice(0,400)]})()}});
+const dl=await p.evaluate(async()=>{const D=BLDSHARE.D;const det=D.dets.find(d=>/space-marines|Space Marines/i.test(d.f||d.fac||'')&&d.pts!=null)||D.dets.find(d=>d.pts!=null);const I=D.units.find(u=>u.n==='Intercessor Squad'),C=D.units.find(u=>u.n==='Captain');
+ await BLDSHARE.importShared({name:'Det',fac:'space-marines',fmt:'',limit:2000,dets:[det.id],units:[{lib:I.id,size:5,ch:[],qs:[],ex:{},subs:[{k:0,lib:C.id}]}],miss:0});
+ const L=S.lists.find(l=>l.name==='Det');const a=[BLDSHARE.detsOf(L).length,L.units[0].subs.length,L.units[0].pts];const code=BLDSHARE.shareCode(L).code;S.lists=S.lists.filter(x=>x!==L);await BLDSHARE.importShared(BLDSHARE.readCode(code));const L2=S.lists.find(l=>l.name==='Det');return{a,b:[BLDSHARE.detsOf(L2).length,L2.units[0].subs.length,L2.units[0].pts]}});
+ok('détachement et meneur conservés',JSON.stringify(dl.a)===JSON.stringify(dl.b)&&dl.a[0]===1&&dl.a[1]===1,dl);
+console.log('grande armée',JSON.stringify(big).slice(0,700));ok('grande armée : unités, tailles, points identiques et armes présentes après transfert',big.same,big.diff);
+console.log(JSON.stringify(r));
+ok('le code recréé la liste à l\'identique (choix par figurine)',r.same&&r.n>0,r);
+ok('taille et points identiques',r.sz[0]===r.sz[1]&&r.pts[0]===r.pts[1],r);
+ok('nom, format, limite, faction conservés',r.name==='Source'&&r.fmt==='test'&&r.lim===2000&&r.fac[0]===r.fac[1],r);
+ok('code tolérant (minuscules, espaces, tirets, o/0)',r.miss===0,r);
+ok('un caractère faux est détecté',/incorrect/.test(r.bad),r);
+await b.close()})();
