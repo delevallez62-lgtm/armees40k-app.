@@ -2,8 +2,8 @@
  "schema": 1,
  "game": "wh40k-11e",
  "rules": "V11",
- "version": "11e-2026-11-12-7cb6104+pa6ab33d+wp2026-11-23+fr14616.53c151",
- "generated": "2026-11-26",
+ "version": "11e-2026-11-12-7cb6104+pa6ab33d+wp2026-11-30+fr14616.53c151",
+ "generated": "2026-11-30",
  "source": {
   "units": "BSData/wh40k-11e (communauté), via gregario/warhammer-oracle (MIT)",
   "detachments": "BSData/wh40k-11e via warhammer-oracle",
@@ -15,12 +15,12 @@
   },
   "wahapedia": {
    "site": "wahapedia.ru (export de données, 11e édition)",
-   "last_update": "2026-11-23 01:43:36"
+   "last_update": "2026-11-30 03:38:54"
   },
   "points": {
    "source": "Wahapedia, export de données 11e (barème de points par unité)",
-   "published": "2026-11-23 01:43:36",
-   "synchronised": "2026-11-23"
+   "published": "2026-11-30 03:38:54",
+   "synchronised": "2026-11-30"
   },
   "paints": {
    "source": "WarHub/warhub-catalog (MIT)",
@@ -68,9 +68,29 @@
    }
   },
   {
+   "id": "fr",
+   "file": "fr.json",
+   "sha1": "53c1517a501f9bef63969ce55e66faa8b3cd42ca",
+   "bytes": 2541810,
+   "counts": {
+    "translations": 14616
+   }
+  },
+  {
+   "id": "paints",
+   "file": "paints.json",
+   "sha1": "6ab33db678ee085070daea314a7e825f10417aa3",
+   "bytes": 923994,
+   "counts": {
+    "paints": 8409,
+    "barcodes": 5118,
+    "brands": 21
+   }
+  },
+  {
    "id": "wp-adepta-sororitas",
    "file": "wp-adepta-sororitas.json",
-   "sha1": "107e6dce3c408838b58f52ace9a220cea011db14",
+   "sha1": "8a092c182823e51679e175b091dfd8e9466b2ea9",
    "bytes": 223955,
    "counts": {
     "units": 38,
@@ -84,7 +104,7 @@
   {
    "id": "wp-adeptus-custodes",
    "file": "wp-adeptus-custodes.json",
-   "sha1": "b7ef90ee8d1ee7cae973b97ee44bc90b883b2ae9",
+   "sha1": "ce887d68fdafc8b77587c562d1c174422eb50f6d",
    "bytes": 202222,
    "counts": {
     "units": 36,
@@ -98,7 +118,7 @@
   {
    "id": "wp-adeptus-mechanicus",
    "file": "wp-adeptus-mechanicus.json",
-   "sha1": "f37f544beee7152befe95655ca18e6bc63af3e52",
+   "sha1": "f0b816829a221335cfbd56c58f1fd88510603571",
    "bytes": 186678,
    "counts": {
     "units": 38,
@@ -112,7 +132,7 @@
   {
    "id": "wp-adeptus-titanicus",
    "file": "wp-adeptus-titanicus.json",
-   "sha1": "f49c608ae88b955b2baf11e0145e9a05b0be7e00",
+   "sha1": "88a78e95678fc1a7e6895f49d6a4ecd40f00780a",
    "bytes": 15714,
    "counts": {
     "units": 4,
@@ -126,7 +146,7 @@
   {
    "id": "wp-aeldari",
    "file": "wp-aeldari.json",
-   "sha1": "ff7077b227111a21095379ba268d1561f9cf8ca0",
+   "sha1": "b1136b0b363b883216cc5728aba3d98960060d72",
    "bytes": 546370,
    "counts": {
     "units": 99,
@@ -140,7 +160,7 @@
   {
    "id": "wp-astra-militarum",
    "file": "wp-astra-militarum.json",
-   "sha1": "79cc84e2ac8821e2817e8e2c8a35176dbc4958a2",
+   "sha1": "bce6508a2c13b9aa72c1b4ae59b5eb89285d7275",
    "bytes": 471999,
    "counts": {
     "units": 135,
@@ -154,7 +174,7 @@
   {
    "id": "wp-chaos-daemons",
    "file": "wp-chaos-daemons.json",
-   "sha1": "06ab71dcbb9f847bb0638f17c7874cf946117c8f",
+   "sha1": "74cb5db59319ab9a7ad048775a8e36bc9b8a2c85",
    "bytes": 445862,
    "counts": {
     "units": 101,
@@ -168,7 +188,7 @@
   {
    "id": "wp-chaos-knights",
    "file": "wp-chaos-knights.json",
-   "sha1": "652340d144545f475525535727139ed561ec09af",
+   "sha1": "d058564b2bae0d1bf3a6478fe70a12184ef6d802",
    "bytes": 177354,
    "counts": {
     "units": 37,
@@ -182,8 +202,8 @@
   {
    "id": "wp-chaos-space-marines",
    "file": "wp-chaos-space-marines.json",
-   "sha1": "954fcc35649bd0ac43e2c506788685842c5be088",
-   "bytes": 379387,
+   "sha1": "830b85d85f3759531d0736e0f1743b32619a2c70",
+   "bytes": 379388,
    "counts": {
     "units": 89,
     "ext": 0,
@@ -196,7 +216,7 @@
   {
    "id": "wp-death-guard",
    "file": "wp-death-guard.json",
-   "sha1": "7f5dfb4affa8df2900ee17081ded344179af55a7",
+   "sha1": "68a3299acb57040c3a8df21c50bb8a37121ea793",
    "bytes": 232702,
    "counts": {
     "units": 49,
@@ -210,7 +230,7 @@
   {
    "id": "wp-drukhari",
    "file": "wp-drukhari.json",
-   "sha1": "0f16283e52c3810d75d82c441b2c95f5a5599dee",
+   "sha1": "75cfcbc4b30a0be3f2dd9695672afc788bed11e5",
    "bytes": 276477,
    "counts": {
     "units": 46,
@@ -224,7 +244,7 @@
   {
    "id": "wp-emperor-s-children",
    "file": "wp-emperor-s-children.json",
-   "sha1": "1ae6ba8ecff5cb9018dea3eaaef664f98604f73e",
+   "sha1": "059b966cd6a712c7bd2e9b4e4121b8e4f50b1c4a",
    "bytes": 116003,
    "counts": {
     "units": 23,
@@ -238,7 +258,7 @@
   {
    "id": "wp-genestealer-cults",
    "file": "wp-genestealer-cults.json",
-   "sha1": "e20fb544b7ce41882da6076cab58fd3150fd56ab",
+   "sha1": "f2b7be43a19a983a4c2c8b29f20739075867e2e2",
    "bytes": 494623,
    "counts": {
     "units": 146,
@@ -252,7 +272,7 @@
   {
    "id": "wp-grey-knights",
    "file": "wp-grey-knights.json",
-   "sha1": "c6821a409db339c115bd18147db4383fa99dac8a",
+   "sha1": "20a35de69e593fcc2f65d3bc828e7d26c7808a3d",
    "bytes": 140777,
    "counts": {
     "units": 31,
@@ -266,7 +286,7 @@
   {
    "id": "wp-imperial-agents",
    "file": "wp-imperial-agents.json",
-   "sha1": "8307f8faa1f7a9fe320877a3b4634e75a5f9ae1a",
+   "sha1": "415611d095095fecbf1736b6c332f51720c95510",
    "bytes": 240405,
    "counts": {
     "units": 46,
@@ -280,7 +300,7 @@
   {
    "id": "wp-imperial-knights",
    "file": "wp-imperial-knights.json",
-   "sha1": "b2c94c3bb03754ffa7b82db73bde5d3202e1879a",
+   "sha1": "a350c50013fd4e46ae748cfc74eb58741553d5c8",
    "bytes": 185994,
    "counts": {
     "units": 28,
@@ -294,7 +314,7 @@
   {
    "id": "wp-leagues-of-votann",
    "file": "wp-leagues-of-votann.json",
-   "sha1": "90a692ae18a6be83dd4b510f1f910a894ce31d4f",
+   "sha1": "300bcca58ed0768a31c8756ed64bb000968413a6",
    "bytes": 182796,
    "counts": {
     "units": 22,
@@ -308,7 +328,7 @@
   {
    "id": "wp-necrons",
    "file": "wp-necrons.json",
-   "sha1": "8cf8754ddd5e27720743b038be7208329a14b692",
+   "sha1": "14f16235877c03e5123f5e5d2f3ffad2edeab43c",
    "bytes": 265244,
    "counts": {
     "units": 64,
@@ -322,7 +342,7 @@
   {
    "id": "wp-orks",
    "file": "wp-orks.json",
-   "sha1": "743ec52793e7e6030ffe2ac53681796806743f94",
+   "sha1": "ac523a16d079ec488c241d0d6c05281d29b79750",
    "bytes": 54476,
    "counts": {
     "units": 0,
@@ -336,7 +356,7 @@
   {
    "id": "wp-space-marines",
    "file": "wp-space-marines.json",
-   "sha1": "33683e15d0c1c1d2c216988f2068fc377ace1dd5",
+   "sha1": "e14a37e745c985a994bae24ba74af4aef3e27738",
    "bytes": 187880,
    "counts": {
     "units": 1,
@@ -350,8 +370,8 @@
   {
    "id": "wp-t-au-empire",
    "file": "wp-t-au-empire.json",
-   "sha1": "ed710172d0d25c322dc274997426fc90d72585e7",
-   "bytes": 256245,
+   "sha1": "cbddcf3c7cabc673e0ad6783035bad2604816d25",
+   "bytes": 256246,
    "counts": {
     "units": 62,
     "ext": 0,
@@ -364,7 +384,7 @@
   {
    "id": "wp-thousand-sons",
    "file": "wp-thousand-sons.json",
-   "sha1": "a28c69245bfab22eb60aaa1a8d97b8c08b3ac9f0",
+   "sha1": "cdfaf69fd31ef0962184f767203d241b92d34858",
    "bytes": 178549,
    "counts": {
     "units": 38,
@@ -378,7 +398,7 @@
   {
    "id": "wp-tyranids",
    "file": "wp-tyranids.json",
-   "sha1": "a13e6743aeb035f046e91e2eb6508e250c8fda10",
+   "sha1": "094b0ab61c9a7f29432fb9c654dff1fa141096fe",
    "bytes": 202652,
    "counts": {
     "units": 57,
@@ -392,7 +412,7 @@
   {
    "id": "wp-world-eaters",
    "file": "wp-world-eaters.json",
-   "sha1": "0c7db13a65498045310b0124bc6a79b4cfd8abf5",
+   "sha1": "6bf5c5acb37bb0966d2e9a3d304ddde09dcf60d1",
    "bytes": 191884,
    "counts": {
     "units": 36,
@@ -404,32 +424,12 @@
    }
   },
   {
-   "id": "fr",
-   "file": "fr.json",
-   "sha1": "53c1517a501f9bef63969ce55e66faa8b3cd42ca",
-   "bytes": 2541810,
-   "counts": {
-    "translations": 14616
-   }
-  },
-  {
    "id": "lex",
    "file": "lex.json",
-   "sha1": "861d2a13194f122bc23d8aa89dd5235fffd99037",
-   "bytes": 95716,
+   "sha1": "cf3852c6bf9fac8d6c773f8e550a223dbe92b417",
+   "bytes": 95715,
    "counts": {
     "words": 3226
-   }
-  },
-  {
-   "id": "paints",
-   "file": "paints.json",
-   "sha1": "6ab33db678ee085070daea314a7e825f10417aa3",
-   "bytes": 923994,
-   "counts": {
-    "paints": 8409,
-    "barcodes": 5118,
-    "brands": 21
    }
   }
  ]
