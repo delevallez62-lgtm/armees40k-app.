@@ -78,7 +78,7 @@ function tWK(en){const s=String(en||"").trim();if(!s)return{t:s,st:"no"};
  const m=/^(anti)-(.+?)\s*(\d\+)?$/i.exec(s);if(m){const raw=m[2].toLowerCase().replace(/\s+/g," "),nn=/^non-/.test(raw),w=trWords(raw.replace(/^non-/,""));if(w){return{t:"Anti-"+(nn?"non-":"")+w+(m[3]?" "+m[3]:""),st:"ok"}}}
  const m2=/^([A-Za-z' -]+?)\s*((?:D?\d+[+]?|D\d)?)\s*(?::\s*(.+))?$/i.exec(s);if(m2){const base=m2[1].trim().toLowerCase(),f=WK[base];if(f){let t=f+(m2[2]?" "+m2[2].toUpperCase():"");if(m2[3]){const w=trWords(m2[3]);if(w===null)return{t:s,st:"no"};t+=": "+w}return{t,st:"ok"}}}
  return{t:s,st:"no"}}
-function tKW(en){const s=String(en||"").trim(),f=KW[s.toLowerCase()];return f?{t:f,st:"ok"}:{t:s,st:"no"}}
+function tKW(en){const s=String(en||"").trim(),uu=LB().tr["n:"+nk(s)],f=(uu&&uu.fr)||KW[s.toLowerCase()];return f?{t:f,st:"ok"}:{t:s,st:"no"}}
 function tAB(en){const s=String(en||"").trim(),u=LB().tr["n:"+nk(s)];if(u&&u.fr)return{t:u.fr,st:u.st||"ok",src:"user"};
  {const pm=/^(.*?)\s*((?:D?\d+(?:\")?\+?|D\d)(?:\+\d)?)$/.exec(s);if(pm){const bu=LB().tr["b:"+nk(pm[1])];if(bu&&bu.fr)return{t:bu.fr+" "+pm[2],st:"ok",src:"user"}}}
  const m=/^([A-Za-z' -]+?)\s*((?:D?\d+(?:")?\+?|D\d)?)\s*(\(.*\))?$/.exec(s);if(m){const f=AB[m[1].trim().toLowerCase()];if(f)return{t:f+(m[2]?" "+m[2]:"")+(m[3]?" "+m[3]:""),st:"ok"}}const ov=D.fr[hh(s)];return ov&&nk(ov.fr)!==nk(s)?(LB().vall?{t:ov.fr,st:"ok",src:"validé"}:{t:s,st:"chk",prop:ov.fr,src:"claude"}):{t:s,st:"no"}}
