@@ -100,6 +100,11 @@ window.BLDDUAL2=()=>{const res={checked:0,bad:[]};D.units.forEach(u=>{const nm=w
    want.forEach(d=>{const s=sel.filter(w=>shNz(String(w.en||w.name).split(/\s+[-–]\s+/)[0])===d);const ks=new Set(s.map(kind));if(!(ks.has("t")&&ks.has("m")))res.bad.push({u:u.n,opt:d})})}))});return res};
 /* contrôle qualité (tests) : unités dont un type de figurine n'a pas de profil */
 window.BLDMISS=()=>{const out=[];D.units.forEach(u=>{const m=modelsMissing(u);if(m.length)out.push({n:u.n,fac:(u.f||[]).join(', '),missing:m,have:(u.pr||[]).map(p=>p.n)})});return out};
+/* rapport complet : tous les types de figurine sans profil de caractéristiques propre */
+window.BLDMISS2=()=>{const out=[];const st=s=>nk(s).split(" ").map(w=>w.length>3&&/s$/.test(w)?w.slice(0,-1):w).join(" "),match=(p,t)=>{const a=st(p),c=st(t);return a===c||a.includes(c)||c.includes(a)};
+ D.units.forEach(u=>{try{const M=EQE.model(u);if(!M||!M.usable||(M.types||[]).length<2)return;const pr=u.pr||[],sz=(sizesOf(u,1)[0]||{}).n||1,cn=EQE.counts(M,sz)||[];const main=modelsMissing(u);
+  M.types.forEach((t,k)=>{const exact=pr.some(p=>nk(p.n)===nk(t.name)),fuzzy=pr.some(p=>match(p.n,t.name)||match(p.n,u.n));if(exact)return;const x=cn.find(z=>z.t===k);
+   out.push({unit:u.n,fac:(u.f||[]).join(", "),type:t.name,n:x?x.n:null,size:sz,cat:main.includes(t.name)?"principal":(fuzzy?"partage le profil de l'unité":"secondaire"),have:pr.map(p=>p.n)})})}catch(_){}});return out};
 window.BLDAUDIT=()=>{const E=new Map(catEntries().map(x=>[x.key,x])),out=[];let n=0;
  D.units.forEach(u=>{const e=E.get("u:"+u.id);if(!e)return;let M;try{M=EQE.model(u)}catch(_){return}if(!M||!M.usable)return;n++;
   const items=new Set();Object.values(M.base||{}).forEach(l=>(l||[]).forEach(x=>items.add(x.n)));M.rules.forEach(r=>{(r.from||[]).forEach(x=>items.add(typeof x==="string"?x:x&&x.n));(r.alts||[]).forEach(a=>a.forEach(x=>items.add(x.n)))});
