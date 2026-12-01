@@ -50,7 +50,7 @@ function index(){KP=null;KPB=false;KPREADY=false;ATC.clear();D.lexB=D.lexB||{};D
  D.units.forEach(u=>{if(u.ab)u.ab=u.ab.filter(a=>!/^\s*templar vows\b/i.test(a.n))});
  /* armes en double dans les données source (même nom, mêmes caractéristiques, ex. Flamestorm Gauntlets des Aggressors) : une seule ligne */
  D.units.forEach(u=>["rw","mw"].forEach(k=>{if(!Array.isArray(u[k]))return;const seen=new Set();u[k]=u[k].filter(w=>{const key=[w.n,w.r,w.a,w.sk,w.s,w.ap,w.d,JSON.stringify((w.kw||[]).slice().sort())].join("|").toLowerCase();if(seen.has(key))return false;seen.add(key);return true})}));
- D.units.sort((a,b)=>a.n.localeCompare(b.n));applyOvr();try{cxApplyAll()}catch(_){}}
+ D.units.sort((a,b)=>a.n.localeCompare(b.n));applyOvr();try{cxApplyAll()}catch(_){}D.leg=D.units.filter(u=>/\[legends\]/i.test(String(u.n||"")));if(!LB().legends)D.units=D.units.filter(u=>!/\[legends\]/i.test(String(u.n||"")));}
 /* même nom ET mêmes caractéristiques : une seule ligne dans les fiches déjà créées (collection et unités de listes) */
 function dedupeW(arr){if(!Array.isArray(arr)||arr.length<2)return 0;const seen=new Set(),out=[];arr.forEach(w=>{const k=[nk(w&&w.name),wSig(w||{}),nk((w&&w.caps)||"")].join("|");if(seen.has(k))return;seen.add(k);out.push(w)});const n=arr.length-out.length;if(n){arr.length=0;out.forEach(w=>arr.push(w))}return n}
 function dedupeAll(){let n=0;Object.values(S.coll||{}).forEach(m=>{n+=dedupeW(m.weapons)});(S.lists||[]).forEach(L=>(L.units||[]).forEach(u=>{n+=dedupeW(u.weapons);(u.subs||[]).forEach(s=>{n+=dedupeW(s.weapons)})}));return n}

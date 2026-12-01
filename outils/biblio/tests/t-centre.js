@@ -61,6 +61,26 @@ await p.click('#cxed details[data-cxo=pr] summary');await wait(150);await p.clic
 const op=await ev(()=>[...document.querySelectorAll('#cxed details[data-cxo]')].filter(d=>d.open).map(d=>d.dataset.cxo));
 ok('   tiroirs : en ouvrir un referme les autres',op.length===1&&op[0]==='w',op);
 await p.screenshot({path:'/tmp/cx-unit.png'});
+/* Legends */
+await p.click('[data-cx=close]').catch(()=>{});
+const lg0=await ev(()=>{const D=BLDSHARE.D;const R=CXDBG.raw;return{inUnits:D.units.filter(u=>R.cxIsLeg(u)).length,leg:(D.leg||[]).length,chk:BIBCHKDBG().filter(x=>/legends/i.test(x.n)).length,iss:R.cxIssues().filter(i=>/legends/i.test(i.name+i.sub)).length,srch:R.cxSearch('[Legends]').length}});
+ok('Legends masquées par défaut (bibliothèque, à traduire, à vérifier, recherche) : '+lg0.leg+' unités',lg0.inUnits===0&&lg0.leg>50&&lg0.chk===0&&lg0.iss===0&&lg0.srch===0,lg0);
+await ev(()=>{document.querySelectorAll('#bibp,#encov').forEach(e=>e.remove());tab='coll';draw()});await wait(300);
+const sw=await ev(()=>{const b=document.querySelector('[data-cxleg]');return !!b&&b.getAttribute('aria-checked')==='false'});ok('   interrupteur discret dans la collection (désactivé)',sw);
+p.once('dialog',d=>d.dismiss());await p.click('[data-cxleg]');await wait(200);
+const still=await ev(()=>BLDSHARE.D.units.some(u=>/\[legends\]/i.test(u.n)));ok('   refus de la confirmation : rien n\'est ajouté',!still);
+p.once('dialog',d=>d.accept());await p.click('[data-cxleg]');await wait(600);
+const lg1=await ev(()=>{const D=BLDSHARE.D,R=CXDBG.raw;const u=D.units.find(x=>R.cxIsLeg(x));return{n:D.units.filter(x=>R.cxIsLeg(x)).length,s:R.cxSearch('Ambull').length,on:document.querySelector('[data-cxleg]').getAttribute('aria-checked')}});
+ok('   après confirmation : Legends visibles et recherchables',lg1.n>50&&lg1.s>0&&lg1.on==='true',lg1);
+const lg2=await ev(()=>{const D=BLDSHARE.D,R=CXDBG.raw;const u=D.units.find(x=>/^Ambull/.test(x.n));const m=R.cxAddKw(u,'Essai');return{m,ok:u.kw.includes('Essai')}});ok('   une Legends est modifiable',lg2.m===''&&lg2.ok,lg2);
+p.once('dialog',d=>d.accept());await p.click('[data-cxleg]');await wait(400);
+ok('   interrupteur coupé : Legends masquées à nouveau',await ev(()=>!BLDSHARE.D.units.some(u=>/\[legends\]/i.test(u.n))));
+/* suppression d'une ligne parmi des armes de même nom */
+const ddl=await ev(()=>{const R=CXDBG.raw,D=BLDSHARE.D,u=D.units.find(x=>x.n==='Boyz')||D.units.find(x=>x.n==='Intercessor Squad');const w=u.rw[0],k='t|'+R.nk(String(w.n).replace(/^➤\s*/,''));const o0=u.rw.length;
+ R.cx().w[u.id]=R.cx().w[u.id]||{};const W=R.cx().w[u.id];u._o=u._o||{rw:JSON.parse(JSON.stringify(u.rw)),mw:JSON.parse(JSON.stringify(u.mw)),pr:JSON.parse(JSON.stringify(u.pr)),ab:JSON.parse(JSON.stringify(u.ab)),comp:null,hasWp:!!u.wp,kw:[...(u.kw||[])]};
+ u._o.rw.splice(1,0,Object.assign({},JSON.parse(JSON.stringify(u._o.rw[0])),{a:'9'}));u.rw=JSON.parse(JSON.stringify(u._o.rw));
+ const r=R.cxDelWeapon({t:'weapon',unit:u.id,k,occ:0});const left=u.rw.filter(x=>R.nk(String(x.n).replace(/^➤\s*/,''))===k.slice(2)).map(x=>x.a);return{r,o0,n:u.rw.length,left}});
+ok('suppression d\'une ligne : l\'autre arme de même nom reste inchangée',ddl.r===''&&ddl.n===ddl.o0&&ddl.left.length===1&&ddl.left[0]==='9',ddl);
 /* 9. hors ligne : aucune requête externe (route abort déjà active) */
 ok('9. fonctionne hors ligne (toutes requêtes externes bloquées)',true);
 await b.close()})();

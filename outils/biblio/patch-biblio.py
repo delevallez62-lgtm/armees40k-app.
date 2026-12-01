@@ -11,6 +11,7 @@ def rep(a,b,n=1):
     assert c==n,(c,a[:90]);s=s.replace(a,b)
 rep('learn:["book","Apprendre à jouer","#f0b429"],','learn:["book","Apprendre à jouer","#f0b429"],bib:["book","Bibliothèque V11","#7f9cff"],news:["star","Nouveautés","#f0b429"],ctr:["search","À VÉRIFIER","#e05555"],trw:["flag","À traduire","#e0a030"],lore:["book","Lore","#c9a227"],bld:["shield","Constructeur d\'armée","#55c46e"],')
 rep('const prof=p=>`<div class="encu" data-encr="${esc(p.ref||"")}" data-encn="${esc(p.name||"")}">`','const prof=p=>`<div class="encu" data-encr="${esc(p.ref||"")}" data-encn="${esc(p.name||"")}">${window.BIBSYNC?window.BIBSYNC(p):""}`')
+rep('<div id="res">${cres()}</div>`;','<div id="res">${cres()}</div>${window.BIBLEG?BIBLEG():""}`;')
 rep('function cres(){','function cres(){const _r=cres0();return _r+(window.BIBCS?window.BIBCS(q):"")}function cres0(){')
 rep('function doImport(r,items,o){','function doImport(r,items,o){if(window.BIBMERGE&&!o.bm&&window.BIBMERGE.ask(r,items,o,doImport))return;')
 rep('syncAll(r.units);','syncAll(r.units);window.BIBMERGE&&window.BIBMERGE.post(o);window.BIBCLEAN&&window.BIBCLEAN();setTimeout(()=>{try{window.BIBUNI&&window.BIBUNI()}catch(_){}},300);',2)
