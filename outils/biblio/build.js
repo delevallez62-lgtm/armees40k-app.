@@ -83,6 +83,21 @@ window.BLDSMOKE=()=>{const E=new Map(catEntries().map(x=>[x.key,x])),bad=[];let 
   [0,f0.length-1].forEach(i=>{BLD.fig=i;try{const h=figSheetHtml(c,e,M);const t=h.replace(/<[^>]+>/g," ");if(/undefined|NaN|\[object/.test(t))bad.push({u:u.n,i,err:"valeur cassée : "+((t.match(/.{0,40}(?:undefined|NaN|\[object).{0,40}/)||[""])[0])});if(!/Enregistrer/.test(h))bad.push({u:u.n,i,err:"bouton absent"})}catch(x){bad.push({u:u.n,i,err:String(x)})}})});
  BLD.fig=save;return{units:n,bad}};
 window.BLDSHARE={shareCode,readCode,importShared,detsOf,get D(){return D},get EQE(){return EQE}};
+/* contrôle qualité (tests) : armes portant le même nom en tir ET en mêlée */
+window.BLDDUAL=()=>{const out=[];D.units.forEach(u=>{const nm=w=>shNz(String(w.n).split(/\s+[-–]\s+/)[0]);const rn=new Set((u.rw||[]).map(nm)),dups=[...new Set((u.mw||[]).map(nm).filter(x=>rn.has(x)))];if(!dups.length)return;const e=entryOf("u:"+u.id);if(!e)return;
+  let sz=(sizesOf(u,1)[0]||{}).n||1;const W=weaponsOf(e);const c={key:e.key,idx:null,wq:{},wn:{},wg:{},enh:null,subs:[],manual:0,size:sz};
+  const dw=W.filter(w=>dups.includes(shNz(String(w.en||w.name).split(/\s+[-–]\s+/)[0])));dw.forEach(w=>{c.wq[w.name]=1});
+  const sel=wSel(e,c),kind=w=>(!w.range||/m[êe]l/i.test(w.range))?"m":"t",miss=[];
+  dups.forEach(d=>{const s=sel.filter(w=>shNz(String(w.en||w.name).split(/\s+[-–]\s+/)[0])===d);const ks=new Set(s.map(kind));if(!(ks.has("t")&&ks.has("m")))miss.push(d)});
+  const LW0=shLibW(u.id);out.push({id:u.id,n:u.n,size:sz,qs:dw.map(w=>{const ix=LW0.findIndex(x=>shNz(x.name)===shNz(w.name)||shNz(x.en||"")===shNz(w.en||""));return ix<0?null:[ix,shH8(LW0[ix].name),1]}).filter(Boolean),dups:dups.map(d=>{const w=dw.find(x=>shNz(String(x.en||x.name).split(/\s+[-–]\s+/)[0])===d);return{k:d,fr:w?String(w.name).replace(/^➤\s*/,"").split(/\s+[-–]\s+/)[0]:d}}),miss,char:isChar(u)})});return out};
+/* contrôle qualité (tests) : une arme double obtenue par une OPTION d'armement garde ses deux profils */
+window.BLDDUAL2=()=>{const res={checked:0,bad:[]};D.units.forEach(u=>{const nm=w=>shNz(String(w.n).split(/\s+[-–]\s+/)[0]);const rn=new Set((u.rw||[]).map(nm)),dups=new Set((u.mw||[]).map(nm).filter(x=>rn.has(x)));if(!dups.size)return;const e=entryOf("u:"+u.id);if(!e)return;let M;try{M=EQE.model(u)}catch(_){return}if(!M||!M.usable)return;
+  const sz=(sizesOf(u,1)[0]||{}).n;if(!sz||!EQE.counts(M,sz))return;
+  M.rules.forEach((r,ri)=>r.alts.forEach((a,ai)=>{const want=a.map(x=>shNz(String(x.n).split(/\s+[-–]\s+/)[0])).filter(x=>dups.has(x));if(!want.length)return;
+   const f0=EQE.newFigs(M,sz);if(!f0)return;const j=f0.findIndex(f=>r.types.includes(f.t));if(j<0)return;f0[j].c=f0[j].c||{};f0[j].c[ri]=[ai];if(EQE.validate(M,sz,f0).errors.length)return;
+   const c={key:e.key,idx:null,wq:{},wn:{},wg:{},enh:null,subs:[],manual:0,size:sz,figs:f0};try{figSync(c,e)}catch(x){res.bad.push({u:u.n,err:String(x)});return}
+   const sel=wSel(e,c),kind=w=>(!w.range||/m[êe]l/i.test(w.range))?"m":"t";res.checked++;
+   want.forEach(d=>{const s=sel.filter(w=>shNz(String(w.en||w.name).split(/\s+[-–]\s+/)[0])===d);const ks=new Set(s.map(kind));if(!(ks.has("t")&&ks.has("m")))res.bad.push({u:u.n,opt:d})})}))});return res};
 window.BLDAUDIT=()=>{const E=new Map(catEntries().map(x=>[x.key,x])),out=[];let n=0;
  D.units.forEach(u=>{const e=E.get("u:"+u.id);if(!e)return;let M;try{M=EQE.model(u)}catch(_){return}if(!M||!M.usable)return;n++;
   const items=new Set();Object.values(M.base||{}).forEach(l=>(l||[]).forEach(x=>items.add(x.n)));M.rules.forEach(r=>{(r.from||[]).forEach(x=>items.add(typeof x==="string"?x:x&&x.n));(r.alts||[]).forEach(a=>a.forEach(x=>items.add(x.n)))});
