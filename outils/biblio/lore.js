@@ -81,6 +81,11 @@ function loreCss(){if(document.getElementById("lorecss"))return;const s=document
 #lormd input[type=text],#lormd textarea{width:100%;box-sizing:border-box;border-radius:10px;border:1.5px solid #b8902f;background:#0a0806;color:#f1e8cf;padding:10px;font:inherit;font-size:16px;margin-top:4px}#lormd textarea{min-height:140px}#lormd textarea.big{min-height:260px}
 #lormd input[type=color]{width:60px;height:44px;border:1.5px solid #b8902f;border-radius:10px;background:#0a0806;margin-top:4px}
 
+
+.lo-read{margin:-4px -6px}.lo-arw{position:sticky;top:0;z-index:20;display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.lo-arb{pointer-events:auto;width:56px;height:30px;border:1.5px solid #b8902f;border-top:0;border-radius:0 0 14px 14px;background:linear-gradient(#2a2110,#120e07);color:#f3d98a;font-size:20px;line-height:1;cursor:pointer;opacity:.85;transition:transform .2s}.lo-arb.on{transform:none}.lo-arb.on{background:linear-gradient(#c9a227,#8c6a12);color:#17120a}
+.lo-drop{pointer-events:auto;display:none;flex-direction:column;gap:6px;width:min(320px,92%);padding:10px;margin-top:2px;border:1.5px solid #b8902f;border-radius:12px;background:#120e07ee;box-shadow:0 8px 24px #000a}.lo-drop.on{display:flex}
+.lo-read .lo-book{margin-top:-18px}
 .lo-c.nm:before{background:var(--i,linear-gradient(135deg,#3a2c0c,#120e07)) center/cover no-repeat}
 .lo-book{position:relative;margin:6px 0 16px;padding:22px 18px 26px;border-radius:6px;border:1px solid #6b4a1c;color:#3a2a14;font-family:"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:18px;line-height:1.65;background:radial-gradient(ellipse at 50% 0,#f2e6c4 0,#e6d5a6 60%,#d6c08a 100%);box-shadow:inset 0 0 40px rgba(110,70,20,.45),inset 0 0 0 6px #e6d5a6,inset 0 0 0 7px rgba(107,74,28,.55),0 6px 22px rgba(0,0,0,.6)}
 .lo-book:before{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;background:linear-gradient(90deg,rgba(60,35,10,.45),transparent);pointer-events:none}
@@ -93,6 +98,7 @@ function loreCss(){if(document.getElementById("lorecss"))return;const s=document
 .lo-book .lo-pgx{margin-top:22px}.lo-book .lo-chx{margin:0 0 10px;text-align:center;font-size:clamp(21px,5.6vw,28px);color:#5a1a0e;font-variant:small-caps;letter-spacing:.03em;border-bottom:1px solid #8a5a1a;padding-bottom:6px}
 .lo-book .lo-chx small{display:block;font-size:13px;letter-spacing:.3em;color:#8a5a1a}
 .lo-book .lo-p{color:#3a2a14;text-align:justify;hyphens:auto;margin:0 0 12px;text-indent:1.2em;white-space:pre-wrap}.lo-book .lo-pgx>.lo-p:first-of-type:first-letter,.lo-book .lo-pgx>.lo-b:first-of-type .lo-p:first-letter{float:left;font-size:3.2em;line-height:.85;padding:4px 8px 0 0;color:#7a1f10;font-weight:700}
+.lo-book .lo-pgx>.lo-p:first-of-type,.lo-book .lo-pgx>.lo-b:first-of-type .lo-p{text-indent:0}
 .lo-book .lo-h{color:#5a1a0e;font-size:22px;margin:16px 0 6px;text-align:center}.lo-book .lo-s{color:#6b3a1a;font-size:19px;margin:12px 0 4px;font-style:italic}
 .lo-book .lo-im{margin:12px 0;text-align:center}.lo-book .lo-im img{max-width:100%;border:3px double #6b4a1c;padding:3px;background:#e9dcb8;filter:sepia(.25)}.lo-book .lo-im small{display:block;font-style:italic;color:#6b4a2a;margin-top:4px}
 .lo-book .lo-e{color:#6b4a2a}.lo-book .lo-end{text-align:center;color:#8a5a1a;font-size:22px;margin-top:20px}
@@ -141,7 +147,8 @@ function bookV(id){const L=LD(),m=L.menus.find(x=>x.id===id);if(!m){LORE.v="home
   ${ch.length>1?`<div class="lo-som"><b>Sommaire</b>${ch.map((c,i)=>`<button type="button" data-lo="jump" data-h="${c.id}">${i+1}. ${E(c.t||"Chapitre sans titre")}</button>`).join("")}</div>`:""}
   ${ch.length?ch.map((c,i)=>chV(c,m.id,ed,ch.length>1?i+1:0)).join(""):`<p class="lo-e">${ed?"Aucun chapitre : ajoute le premier ci-dessous.":"Ce livre est encore vide. Touche « ✎ Modifier » pour écrire le premier chapitre."}</p>`}
   ${ed?`<button type="button" class="lo-btn lo-add" data-lo="cadd" data-d="${m.id}">＋ Ajouter un chapitre</button>`:`<div class="lo-end">❦</div>`}</div>`;
- return shell(m.t||"Sans titre","",body+(ed?`<div class="lo-tools"><button type="button" class="lo-btn s" data-lo="medit" data-m="${m.id}">✎ Titre, légende et image du menu</button></div>`:""),{})}
+ if(!ed){loreCss();const op=!!LORE.mm;return`<div class="lo lo-read"><div class="lo-arw"><button type="button" class="lo-arb ${op?"on":""}" data-lo="mmenu" aria-label="Menu du livre" aria-expanded="${op}">▾</button><div class="lo-drop ${op?"on":""}"><button type="button" class="lo-btn" data-lo="back">← Retour à Lore</button><button type="button" class="lo-btn" data-lo="mode">✎ Modifier le livre</button><button type="button" class="lo-btn" data-lo="medit" data-m="${m.id}">Titre, légende, image</button><button type="button" class="lo-btn x" data-lo="mdel" data-m="${m.id}">🗑 Supprimer</button></div></div>${body}</div>`}
+ return shell(m.t||"Sans titre","",body+`<div class="lo-tools"><button type="button" class="lo-btn s" data-lo="medit" data-m="${m.id}">✎ Titre, légende et image du menu</button></div>`,{})}
 function loreView(){loreCss();const v=LORE.v;if(v==="home")return homeV();if(v==="hist")return histV();if(v==="menu")return bookV(LORE.mid);if(LSCH[v]){return LORE.id?itemV(v,LORE.id):listV(v)}return homeV()}
 window.XV=window.XV||{};XV.lore=function(){try{return loreView()}catch(e){return`<div class="card"><b>Erreur</b><p class="mu">${E(e&&e.message)}</p></div>`}};
 /* ----- actions ----- */
@@ -153,6 +160,7 @@ document.addEventListener("click",e=>{const tl=e.target.closest&&e.target.closes
  const sm=e.target.closest&&e.target.closest('details.lo-dr>summary');if(sm){const d=sm.parentElement;setTimeout(()=>{LORE.open[d.dataset.did]=d.open},0);return}
  const b=e.target.closest&&e.target.closest("[data-lo]");if(!b)return;e.preventDefault();e.stopPropagation();const a=b.dataset.lo,L=LD(),ds=b.dataset,k=ds.c,go=()=>{try{draw()}catch(_){}try{window.scrollTo(0,0)}catch(_){}};
  const ask2=(t,p,cb)=>{try{ask({t,p,ok:"Supprimer",dg:1},cb)}catch(_){cb()}};
+ if(["back","mode","medit","mdel"].includes(a))LORE.mm=false;
  if(a==="go"){LORE.v=k;LORE.id=null;LORE.open={};go()}
  else if(a==="back"){if(LORE.v==="home"){tab=LORE.prev&&LORE.prev!=="lore"?LORE.prev:"home";LORE.mode="view";go()}else if(LORE.id){LORE.id=null;go()}else{LORE.v="home";go()}}
  else if(a==="mode"){LORE.mode=ledit()?"view":"edit";loreDraw()}
@@ -160,7 +168,8 @@ document.addEventListener("click",e=>{const tl=e.target.closest&&e.target.closes
  else if(a==="ttl"){const w=ds.w;if(w==="home")lmodal("Titre et sous-titre",[{k:"t",l:"Titre",v:L.title||"LORE"},{k:"s",l:"Sous-titre",v:L.sub==null||L.sub===""?"Warhammer 40 000":L.sub}],s=>{L.title=s.t.trim();L.sub=s.s.trim()});else lmodal("Sous-titre de la page",[{k:"s",l:"Sous-titre",v:w==="hist"?L.hist.sub||"":(L.pg&&L.pg[w])||""}],s=>{if(w==="hist")L.hist.sub=s.s.trim();else{L.pg=L.pg||{};L.pg[w]=s.s.trim()}})}
  else if(a==="card"){const c=lcard(k),cu=L.cards[k]||{};lmodal("Modifier la rubrique",[{k:"t",l:"Nom de la rubrique",v:c.t},{k:"d",l:"Description",t:"area",v:c.d},{k:"img",l:"Illustration",t:"img",v:cu.img||"",dflt:1}],s=>{L.cards[k]={t:s.t.trim()||LDEF[k].t,d:s.d.trim()||LDEF[k].d,img:s.img||""}})}
  /* menus personnalisés */
- else if(a==="mopen"){LORE.v="menu";LORE.mid=ds.m;LORE.id=null;go()}
+ else if(a==="mopen"){LORE.v="menu";LORE.mid=ds.m;LORE.id=null;LORE.mm=false;go()}
+ else if(a==="mmenu"){LORE.mm=!LORE.mm;const bt=b,dr=document.querySelector(".lo-drop");bt.classList.toggle("on",LORE.mm);bt.setAttribute("aria-expanded",LORE.mm);if(dr)dr.classList.toggle("on",LORE.mm)}
  else if(a==="jump"){const el=document.getElementById("lch"+ds.h);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}
  else if(a==="mnew")lmodal("Nouveau menu",[{k:"t",l:"Titre (en or)",p:"ex. Ma campagne, Mon codex perso…"},{k:"d",l:"Petite légende",t:"area",p:"Une ou deux phrases"},{k:"img",l:"Image",t:"img"}],s=>{const id=luid();L.menus.push({id,t:s.t.trim()||"Nouveau menu",d:s.d.trim(),img:s.img||"",ch:[]})})
  else if(a==="medit"){const m=L.menus.find(x=>x.id===ds.m);lmodal("Modifier le menu",[{k:"t",l:"Titre",v:m.t},{k:"d",l:"Petite légende",t:"area",v:m.d||""},{k:"img",l:"Image",t:"img",v:m.img||""}],s=>{m.t=s.t.trim()||m.t;m.d=s.d.trim();m.img=s.img||""})}
