@@ -46,11 +46,20 @@ await ev(()=>{document.querySelectorAll('#bibp,#encov').forEach(e=>e.remove())})
 const sr=await ev(()=>document.getElementById('cxres').innerText);ok('   recherche universelle : résultats',/Intercessor/i.test(sr)&&/Modifier/.test(sr),sr.slice(0,100));
 await p.click('#cxres [data-cx=open]');await wait(300);
 const ed=await ev(()=>({t:document.getElementById('cxed')?document.getElementById('cxed').textContent:''}));ok('   éditeur : boutons Enregistrer / Valider / Annuler / Ajouter une arme',/Enregistrer les modifications/.test(ed.t)&&/Valider la fiche/.test(ed.t)&&/Fermer/.test(ed.t)&&/Ajouter une arme/.test(ed.t),ed.t.slice(-200));
-await p.click('[data-cx=tab][data-k=v]');const dd=await ev(()=>document.querySelectorAll('details[data-cxod]').length);ok('   À vérifier : tiroirs par catégorie ('+dd+')',dd>=3,dd);await ev(()=>document.querySelector('details[data-cxod]').open=true);await wait(100);await p.click('[data-cx=fix]');await wait(300);
+await p.click('[data-cx=close]').catch(()=>{});await p.click('[data-cx=tab][data-k=v]');const dd=await ev(()=>document.querySelectorAll('details[data-cxod]').length);ok('   À vérifier : tiroirs par catégorie ('+dd+')',dd>=3,dd);await ev(()=>document.querySelector('details[data-cxod]').open=true);await wait(100);await p.click('[data-cx=fix]');await wait(300);
 const bn=await ev(()=>({b:document.querySelector('.cxban')?document.querySelector('.cxban').innerText:'',e:document.querySelectorAll('.cxe').length}));ok('   éditeur ouvert depuis une alerte : titre « À corriger » + champs vides en rouge',/À corriger/.test(bn.b)&&bn.e>=0,bn);
 await ev(()=>{CXDBG.raw.open&&0});
-await p.click('[data-cx=cancel]').catch(()=>{});await p.click('[data-cx=tab][data-k=s]');await p.fill('[data-cx-q=main]','intercessor squad');await wait(300);await p.click('#cxres [data-cx=open]');await wait(300);
+await p.click('[data-cx=close]').catch(()=>{});await p.click('[data-cx=tab][data-k=s]');await p.fill('[data-cx-q=main]','intercessor squad');await wait(300);await p.click('#cxres [data-cx=open]');await wait(300);
 const pv=await ev(()=>({pv:!!document.querySelector('.cxpv'),tbl:document.querySelector('.cxpv')?document.querySelector('.cxpv').innerText.length:0,dr:document.querySelectorAll('#cxed details.cxd').length}));ok('   fiche d\'unité ouverte comme une fiche enregistrée + tiroirs',pv.pv&&pv.tbl>30&&pv.dr>=4,pv);
+const id0=await ev(()=>CXDBG.raw.CXS.ed.ref.id);
+await p.screenshot({path:'/tmp/cx-unit.png'});await p.click('#cxed .cxc[data-cxe=stat][data-f=M]',{timeout:4000});await wait(200);
+const fe=await ev(()=>({o:!!document.querySelector('#cxfe'),pos:getComputedStyle(document.querySelector('.cxov')).position}));
+await p.fill('#cxfe input','9');await p.click('[data-cx=fesave]');await wait(300);
+const ce=await ev((id)=>({m:BLDSHARE.D.byId[id].pr[0].M,msg:CXDBG.raw.CXS.msg,coll:Object.values(S.coll).some(m=>m.stats&&String(m.stats.M).includes('9'))}),id0);
+ok('   clic sur un texte de la fiche : popup d\'édition, enregistré et propagé (M='+ce.m+')',fe.o&&fe.pos==='fixed'&&ce.m==='9',{fe,ce});
+await p.click('#cxed details[data-cxo=pr] summary');await wait(150);await p.click('#cxed details[data-cxo=w] summary');await wait(200);
+const op=await ev(()=>[...document.querySelectorAll('#cxed details[data-cxo]')].filter(d=>d.open).map(d=>d.dataset.cxo));
+ok('   tiroirs : en ouvrir un referme les autres',op.length===1&&op[0]==='w',op);
 await p.screenshot({path:'/tmp/cx-unit.png'});
 /* 9. hors ligne : aucune requête externe (route abort déjà active) */
 ok('9. fonctionne hors ligne (toutes requêtes externes bloquées)',true);
