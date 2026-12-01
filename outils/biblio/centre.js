@@ -238,7 +238,7 @@ function cxLegHtml(){const on=!!LB().legends;if(!document.getElementById("cxlegc
  return`<div class="cxleg"><span>Legends</span><button type="button" class="cxsw ${on?"on":""}" role="switch" aria-checked="${on}" aria-label="Afficher les unités Legends" data-cxleg="t"><i></i></button></div>`}
 window.BIBLEG=cxLegHtml;
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-cxleg]");if(!b)return;e.preventDefault();e.stopPropagation();const lb=LB();
- if(!lb.legends){const n=(D.leg||[]).length;if(!confirm("Ajouter les unités Legends ("+n+") à la bibliothèque ?\n\nElles seront visibles et modifiables, et leurs textes à vérifier apparaîtront aussi dans « À VÉRIFIER ». Tu pourras les masquer à tout moment."))return;lb.legends=true}else lb.legends=false;
+ if(!lb.legends){const n=(D.leg||[]).length;if(!confirm("Ajouter les unités Legends ("+n+") à la bibliothèque ?\n\nElles seront visibles et modifiables, et leurs textes à vérifier apparaîtront aussi dans L'Administratum. Tu pourras les masquer à tout moment."))return;lb.legends=true}else lb.legends=false;
  sv();try{index()}catch(err){try{console.error(err)}catch(_){}}CXI=null;SI=null;try{draw()}catch(_){}},true);
 window.CXDBG=()=>{const l=cxIssues(),c={};l.forEach(x=>{const k=x.cat+'/'+x.kind;c[k]=(c[k]||0)+1});return{n:l.length,c,idx:cxIndex().length}};
 /* ===== interface ===== */
@@ -280,7 +280,7 @@ function cxIssueHtml(i){const st=i.state,r=cxResolved(i)&&st!=="ok";return`<div 
 function cxView(){cxCss();if(!D.ready&&!D.err)init();const all=cxIssues(),cnt={todo:0,prog:0,ok:0};all.forEach(i=>cnt[i.state]++);
  let list=all.filter(i=>(!CXS.cat||i.cat===CXS.cat)&&(!CXS.kind||i.kind===CXS.kind)&&(CXS.v==="all"||(CXS.v==="a"?i.state!=="ok":i.state===CXS.v))).sort((a,b)=>a.pr-b.pr||a.name.localeCompare(b.name));
  const chip=(a,k,l,on)=>`<button class="b ${on?"on":""}" data-cx="${a}" data-k="${k}">${l}</button>`;
- let h=`<div class="card"><b>🔎 À VÉRIFIER</b><p class="bib-meta">Ici tu retrouves ce qui manque ou paraît douteux dans la bibliothèque, et tu le corriges. Rien n'est jamais inventé : une alerte disparaît quand la donnée est vraiment renseignée et que tu la valides.</p>${CXS.msg?`<div class="cxok">${E(CXS.msg)}</div>`:""}</div>`+cxEditor();
+ let h=`<div class="card"><b>🔎 L'Administratum</b><p class="bib-meta">Ici tu retrouves ce qui manque ou paraît douteux dans la bibliothèque, et tu le corriges. Rien n'est jamais inventé : une alerte disparaît quand la donnée est vraiment renseignée et que tu la valides.</p>${CXS.msg?`<div class="cxok">${E(CXS.msg)}</div>`:""}</div>`+cxEditor();
  const tb=(k,l)=>`<button class="b ${CXS.tab===k?"on":""}" data-cx="tab" data-k="${k}">${l}</button>`;h+=`<div class="cxch">${tb("v","⚠ À vérifier ("+(cnt.todo+cnt.prog)+")")}${tb("s","🔎 Rechercher et modifier")}${tb("h","🕘 Historique")}</div>`;
  if(CXS.tab==="v"){
  h+=`<h3 style="margin:10px 0 6px">Éléments à vérifier (${cnt.todo+cnt.prog} à traiter · ${cnt.ok} validés)</h3><div class="cxch">${chip("v","a","À traiter",CXS.v==="a")}${chip("v","todo","À vérifier",CXS.v==="todo")}${chip("v","prog","En cours",CXS.v==="prog")}${chip("v","ok","Validés",CXS.v==="ok")}${chip("v","all","Tout",CXS.v==="all")}</div><div class="cxch">${chip("kind","","Tous types",!CXS.kind)}${Object.keys(KND).map(k=>chip("kind",k,E(KND[k]),CXS.kind===k)).join("")}</div>`;

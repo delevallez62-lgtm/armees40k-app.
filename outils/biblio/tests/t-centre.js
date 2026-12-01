@@ -41,7 +41,7 @@ ok('   modifier absolument tout : mot-clé, compétence ajoutée/supprimée (pro
 /* 8. interface : onglet, filtres, recherche, éditeur sur mobile */
 await ev(()=>{tab='ctr';draw()});await wait(300);
 const ui=await ev(()=>({t:document.body.textContent,btn:[...document.querySelectorAll('[data-cx="fix"]')].length,ov:document.documentElement.scrollWidth>innerWidth+2}));
-ok('8. écran À VÉRIFIER : sections, boutons explicites, pas de débordement',/Éléments à vérifier/.test(ui.t)&&/Rechercher et modifier/.test(ui.t)&&/Historique/.test(ui.t)&&ui.btn>0&&/Corriger la fiche/.test(ui.t)&&!ui.ov,{b:ui.btn,ov:ui.ov});
+ok('8. écran L'Administratum : sections, boutons explicites, pas de débordement',/Éléments à vérifier/.test(ui.t)&&/Rechercher et modifier/.test(ui.t)&&/Historique/.test(ui.t)&&ui.btn>0&&/Corriger la fiche/.test(ui.t)&&!ui.ov,{b:ui.btn,ov:ui.ov});
 await ev(()=>{document.querySelectorAll('#bibp,#encov').forEach(e=>e.remove())});await p.click('[data-cx=tab][data-k=s]');await p.fill('[data-cx-q=main]','intercessor');await wait(300);
 const sr=await ev(()=>document.getElementById('cxres').innerText);ok('   recherche universelle : résultats',/Intercessor/i.test(sr)&&/Modifier/.test(sr),sr.slice(0,100));
 await p.click('#cxres [data-cx=open]');await wait(300);
