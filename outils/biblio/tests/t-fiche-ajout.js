@@ -20,9 +20,9 @@ await open('Orks','breaka',"Breaka Boyz");
 const t2=await ev(()=>document.querySelector('.bld-fi')?document.querySelector('.bld-fi').innerText:'');
 ok('unité à deux profils (Breaka Boy + Nob) : les deux profils sont visibles',/Nob/.test(t2)&&(t2.match(/\bM\b/g)||[]).length>=2,t2.slice(0,200));
 // 3. profil de modèle absent des données : signalé
-await open('Orks','snagga',"Boyz Alpagueurs");
+await open('Orks','warbiker',"Motards");
 const t3=await ev(()=>document.querySelector('.bld-fi')?document.querySelector('.bld-fi').innerText:'');
-ok('profil manquant dans les données (Boyz Alpagueurs = Beast Snagga Boyz) : signalé, pas masqué',/absent des données/.test(t3),t3.slice(0,200));
+ok('profil manquant dans les données (Warbikers) : signalé, pas masqué',/absent des données/.test(t3),t3.slice(0,200));
 // 3b. Boyz : stats fournies (Boy PV1 + Boss Nob PV3) ajoutées à la bibliothèque, plus d'avertissement
 await open('Orks','boyz',"Boyz");
 const t3b=await ev(()=>document.querySelector('.bld-fi')?document.querySelector('.bld-fi').innerText.replace(/\n+/g,' '):'');
@@ -48,8 +48,12 @@ const mig=await ev(async()=>{const D=BLDSHARE.D,u=D.units.find(x=>x.n==='Boyz');
 ok('fiche Boyz déjà créée : profil Boy (PV 1) appliqué sans toucher aux fiches modifiées',mig.pv==='1'&&mig.mdl.length===2,mig);
 const nm=await ev(()=>{const D=BLDSHARE.D,u=D.units.find(x=>x.n==='Boyz');S.coll['rmig2']={ref:'rmig2',name:'Boyz',stats:{M:'6"',E:'5',SV:'5+',PV:'2',CD:'7+',CO:'2'},weapons:[],equip:'',apt:'',kw:'',fkw:'Orks',text:[],xab:[],mdl:[],pts:85,nb:0,subs:[],fromLib:1};BIB.LB().links['rmig2']={id:u.id,h:u.h,v:'x',at:1,prof:0,applied:[],stale:false};try{BIBSNAP()}catch(e){}return S.coll['rmig2'].stats.PV});
 ok('fiche modifiée à la main (PV 2) : conservée',nm==='2',nm);
+// 3c. stats fournies (Kommandos, Crisis…) : profils présents, plus d'avertissement
+await open('Orks','kommando',"Kommandos");
+const t3c=await ev(()=>document.querySelector('.bld-fi')?document.querySelector('.bld-fi').innerText.replace(/\s+/g,' '):'');
+ok('Kommandos : Kommando (PV 1) et Nob (PV 3) présents, sans avertissement',!/absent des données/.test(t3c)&&/PV 1/.test(t3c)&&/PV 3/.test(t3c),t3c.slice(0,260));
 // 8. avertissement à l'étape « Vérifier » : unité dont le profil d'un type de figurine manque (Kommandos)
-const w8=await ev(async()=>{S.lists=[];const D=BLDSHARE.D,u=D.units.find(x=>x.n==='Kommandos');await BLDSHARE.importShared({name:'K',fac:'orks',fmt:'',limit:5000,dets:[],units:[{lib:u.id,size:10,ch:[],qs:[],ex:{},subs:[]}],miss:0});BLDSTATE.cfg=null;BLDSTATE.scr='edit';BLDSTATE.step='4';tab='bld';draw();return 1});await wait(500);
-const t8=await ev(()=>document.body.innerText);
-ok('étape « Vérifier » : avertissement quand une unité n\'a pas les stats d\'un type de figurine',/absentes de la bibliothèque/.test(t8)&&/Kommando/.test(t8),t8.slice(0,200));
+const w8=await ev(async()=>{S.lists=[];const D=BLDSHARE.D,u=D.units.find(x=>x.n==='Warbikers');await BLDSHARE.importShared({name:'K',fac:'orks',fmt:'',limit:5000,dets:[],units:[{lib:u.id,size:10,ch:[],qs:[],ex:{},subs:[]}],miss:0});BLDSTATE.cfg=null;BLDSTATE.scr='edit';BLDSTATE.step='4';tab='bld';draw();return 1});await wait(500);
+const t8=await ev(()=>{const r=BIBLCK.run(S.lists[0]);return r.sec.flatMap(s=>s.items).filter(x=>x.lv==='warn'&&/absentes de la bibliothèque/.test(x.t)).map(x=>x.u+' : '+x.t)});
+ok('étape « Vérifier » : avertissement quand une unité n\'a pas les stats d\'un type de figurine',t8.length===1&&/Warbiker/.test(t8[0]),t8);
 await b.close()})();

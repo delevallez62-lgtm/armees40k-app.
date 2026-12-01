@@ -1,0 +1,28 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.addInitScript(()=>{window.__dr=1});
+await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForTimeout(3500);
+const ok=(n,c,x)=>console.log((c?'✅ ':'❌ ')+n,c?'':JSON.stringify(x));const ev=(f,a)=>p.evaluate(f,a),wait=t=>p.waitForTimeout(t);
+await ev(async()=>{await BIB.init();window.__majPop=1;document.querySelectorAll('.ov,.bib-ov,#encov').forEach(e=>e.remove());S.lists=[];const D=BLDSHARE.D;const u=D.units.find(x=>x.n==='Terminator Squad');
+ await BLDSHARE.importShared({name:'T',fac:'space-marines',fmt:'',limit:5000,dets:[],units:[{lib:u.id,size:5,ch:[],qs:[],ex:{},subs:[]}],miss:0});BLDSTATE.scr='edit';BLDSTATE.step='3';tab='bld';draw()});await wait(400);
+const pts=()=>ev(()=>BLDCALC(BLDL()).total);
+ok('Terminators 5 figurines sans lance-missiles Cyclone : 190 pts',await pts()===190,await pts());
+const choose=async(re)=>{await ev(()=>document.querySelector('[data-bld="edit"]').click());await wait(400);await ev(()=>document.querySelector('[data-bld="fig"]').click());await wait(400);await ev(()=>{const n=document.querySelector('.bld-fnav button[data-i="1"]');if(n)n.click()});await wait(300);
+ await ev(()=>document.querySelectorAll('details.bld-dr').forEach(d=>d.open=true));await wait(150);
+ const t=await ev(r=>{const x=[...document.querySelectorAll('[data-bld="figo"]')].find(e=>new RegExp(r,'i').test(e.innerText)&&!e.disabled);if(!x)return null;x.click();return x.innerText.replace(/\n+/g,' ').slice(0,60)},re);await wait(300);
+ const bar=await ev(()=>(document.querySelector('.bld-bar')||{}).innerText);
+ await ev(()=>document.querySelector('[data-bld="figback"]').click());await wait(300);await ev(()=>document.querySelector('[data-bld="ok"]').click());await wait(700);return{t,bar}};
+const a=await choose('Cyclone');
+ok('on ajoute le lance-missiles Cyclone : +10 pts comptés automatiquement (200)',await pts()===200&&/\+10 pts/.test(a.t||''),{a,p:await pts()});
+const b2=await choose('Canon d.assaut|Assault');
+ok('on le remplace par un autre choix : retour automatique à 190',await pts()===190,{b2,p:await pts()});
+const c2=await choose('Cyclone');const d2=await ev(()=>{const u=S.lists[0].units[0];return{pts:u.pts,wg:u.cfg.wg}});
+ok('le total de l\'unité dans la liste est à jour (200)',d2.pts===200,d2);
+// liste enregistrée avant ce correctif : wg absent mais Cyclone dans les figurines -> compté
+const old=await ev(()=>{const u=S.lists[0].units[0];delete u.cfg.wg;return BLDCALC(BLDL()).total});
+ok('liste existante sans compteur payant : le Cyclone est quand même compté',old===200,old);
+const all=await ev(()=>BLDPAID());
+console.log('armes payantes :',all.paidItems,'dans',all.units,'unités ; options testées :',all.checked,'; sans option correspondante :',all.noRule.length,'(dont réglées à la main :',all.unlinked||0,')');
+ok('toutes les armes payantes obtenues par une option ajoutent leurs points automatiquement',all.bad.length===0&&all.checked>0,all.bad.slice(0,6));
+if(all.noRule.length)console.log('  (non liées à une option, comptées à la main) :',all.noRule.slice(0,12).join(' ; '));
+await b.close()})();

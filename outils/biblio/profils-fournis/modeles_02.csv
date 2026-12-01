@@ -1,0 +1,12 @@
+faction_id;unite_nom_source;modele_nom_en;modele_nom_fr;alias;M;E;SV;PV;CD;CO;statut_verification;source
+orks;Kommandos;Kommando;Kommando;kommando;6";5;5+;1;7+;1;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+orks;Kommandos;Kommando Nob;Kommando Nob;kommando nob|nob;6";5;5+;3;7+;1;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+orks;Beast Snagga Boyz;Beast Snagga Boy;Beast Snagga Boy;beast snagga boy|beast snagga boyz;6";5;5+;1;7+;2;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+orks;Beast Snagga Boyz;Nob;Nob;nob|boss nob;6";5;5+;3;7+;2;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+t-au-empire;Crisis Fireknife Battlesuits;Crisis Fireknife Shas’ui;Crisis Fireknife Shas’ui;crisis fireknife shas ui;10";5;3+;4;7+;2;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+t-au-empire;Crisis Fireknife Battlesuits;Crisis Fireknife Shas’vre;Crisis Fireknife Shas’vre;crisis fireknife shas vre;10";5;3+;4;7+;2;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+t-au-empire;Crisis Starscythe Battlesuits;Crisis Starscythe Shas’ui;Crisis Starscythe Shas’ui;crisis starscythe shas ui;10";5;3+;4;7+;2;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+t-au-empire;Crisis Starscythe Battlesuits;Crisis Starscythe Shas’vre;Crisis Starscythe Shas’vre;crisis starscythe shas vre;10";5;3+;4;7+;2;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+chaos-space-marines;Masters of the Maelstrom;Garreon the Corpsemaster;Garreon the Corpsemaster;garreon the corpsemaster epic hero;6";3;4+;3;6+;1;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+chaos-space-marines;Masters of the Maelstrom;Garlon Souleater;Garlon Souleater;garlon souleater epic hero;6";3;4+;3;6+;1;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
+chaos-space-marines;Masters of the Maelstrom;Katar Garrix;Katar Garrix;katar garrix epic hero;6";3;4+;3;6+;1;Fourni par l'utilisateur (2026-12-01);message de l'utilisateur
