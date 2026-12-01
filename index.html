@@ -8414,6 +8414,7 @@ function unitHtml(u){const tn=tName(u.n);
   +(w.loadout?`<div class="bib-row"><b>Équipement de base</b>${trx(w.loadout,"équipement de base")}</div>`:"")
   +(w.comp&&w.comp.length?`<div class="bib-row"><b>Composition</b>${w.comp.map(t=>`<div class="bib-opt">${trx(t,"composition")}</div>`).join("")}</div>`:"")
   +(w.opt&&w.opt.length?`<div class="bib-row"><b>Options d'équipement</b>${w.opt.map(t=>`<div class="bib-opt">${trx(t,"option d'équipement")}</div>`).join("")}</div>`:"")
+  +(typeof eqSummaryHtml==="function"?eqSummaryHtml(u):"")
   +(w.ledby&&w.ledby.length?`<div class="bib-row"><b>Peut être mené par</b><br>${E(w.ledby.join(", "))}</div>`:"")+(w.leads&&w.leads.length?`<div class="bib-row"><b>Peut mener</b><br>${E(w.leads.join(", "))}</div>`:"")+(w.transport?`<div class="bib-row"><b>Transport</b>${trx(w.transport,"composition")}</div>`:"")}
  else h+=`<p class="bib-meta">Options d'équipement et restrictions : absentes de cette source.</p>`;return h}
 const FACN={"space-marines":"Space Marines","orks":"Orks"};
@@ -8767,6 +8768,7 @@ window.BIB={hh,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:
 /* ---------- mises à jour : détail, propagation, nouvelles fiches, nouveautés, modifications de l'utilisateur ---------- */
 /* Journal de l'application (écrit à la main, plus récent d'abord). id croissant. */
 const APPLOG=[
+ {id:115,d:"2026-12-01",t:"Administratum : corriger les options d'équipement",s:"Dans L'Administratum → Recherche → fiche d'une unité → « Options d'équipement », tu peux relier les noms d'armes écrits dans le texte officiel aux armes déjà enregistrées dans la fiche (jamais de création ni de modification d'arme), puis définir des restrictions : incompatible avec, obligatoirement avec, remplace, choix exclusif, conditionnel, quantités minimale et maximale. Le configurateur d'armée, la modification d'unité, les listes et le validateur de légalité appliquent immédiatement ces corrections, valables aussi pour les fiches identiques. Chaque changement est dans l'historique et peut être annulé. Une catégorie « Options d'équipement à relier » liste les fiches que l'appli lit mal."},
  {id:114,d:"2026-12-01",t:"Lore : lecture de livre immersive",s:"Un livre Lore enregistré se lit en pleine page, comme un vrai livre : on fait défiler sans barre ni boutons. Une petite flèche ▾ en haut déroule le menu (retour, modifier, titre/légende/image, supprimer)."},
  {id:113,d:"2026-12-01",t:"Administratum : traductions libres, fiches complètes, armes liées",s:"« Corriger la fiche » sur une traduction ouvre un champ où tu écris toi-même le texte. Pour les stratagèmes et les améliorations, toutes les informations de l'appli s'affichent, avec les points ou les PC manquants signalés en rouge (les points manquants des améliorations sont maintenant listés). Un bouton « Ajouter un profil d'arme » (distance ou mêlée, caractéristiques, mots-clés, nom) lie des armes à une amélioration : quand tu la donnes à une unité d'une de tes armées, seules ces armes s'ajoutent à sa fiche, dans cette armée uniquement."},
  {id:112,d:"2026-12-01",t:"Lore : menus à volonté et lecture « vieux livre »",s:"Dans Lore, le bouton « ＋ Nouveau menu » crée une rubrique avec titre doré, petite légende et image. En l'ouvrant puis « ✎ Modifier », tu écris des chapitres avec paragraphes, titres, sous-titres et images légendées. Une fois terminé, le menu se lit comme un vieux livre : parchemin, sommaire, chapitres et lettrines. Tout est gardé sur ton appareil."},
@@ -9274,7 +9276,7 @@ function figSheetHtml(c,e,M){const v=EQE.validate(M,c.size,c.figs),sel=Math.min(
   const alts=o.alts.slice().sort((x,y)=>(y.ok||y.sel?1:0)-(x.ok||x.sel?1:0)),gone=!!(o.rule.from&&o.rule.from.length)&&!o.alts.some(x=>x.sel)&&!o.rule.from.every(hasIt);
   const selA=o.alts.find(x=>x.sel),curItems=selA?o.rule.alts[selA.ai]:(o.rule.from||[]).map(n=>({n})),curQ=wprof(e,curItems),nOff=o.alts.filter(x=>!x.ok&&!x.sel).length;
   return`<details class="bld-fo bld-dr${selA?" chg":""}${gone?" gone":""}" data-figdr="${o.rule.id}"${BLD.figDr&&BLD.figDr[o.rule.id]?" open":""}><summary><span class="bld-dk">${o.from?"Remplacer":"Ajouter"}</span><span class="bld-dn">${selA?"✓ "+E(selA.txt):(o.from?(gone?"🔒 ":"")+E(o.from)+" <em>(de base"+(gone?" · remplacé par un autre choix":"")+")</em>":"Rien de plus")}</span>${curQ?`<span class="bld-wp">${curQ}</span>`:""}<span class="bld-dh"><b>▾</b></span></summary><div class="bld-fcs"><span class="bld-fcw"><button type="button" class="bld-fc bld-fb${gone?" off":cur?"":" on"}" ${gone?"disabled ":""}data-bld="figbase" data-r="${o.rule.id}"><span class="bld-n">${gone?"🔒 ":cur?"↩ Revenir à ":"✓ Garder "}${gone?"":": "}${o.from?E(o.from)+" (de base)":"rien de plus"}${gone?" — remplacé par un autre choix":""}</span>${(()=>{const q=wprof(e,(o.rule.from||[]).map(n=>({n})));return q?`<span class="bld-wp">${q}</span>`:`<span class="bld-wp"><em class="bld-np">Pas de profil dans les données de cette unité</em></span>`})()}</button></span>${alts.map(a=>`<span class="bld-fcw"><button type="button" class="bld-fc kd-${kindOf(wob(e,o.rule.alts[a.ai]))}${a.sel?" on":a.ok?"":" off"}" ${a.ok?"":"disabled"} data-bld="figo" data-r="${o.rule.id}" data-a="${a.ai}"><span class="bld-n"><span class="bld-ix">${alts.indexOf(a)+1}</span>${a.sel?"✓ ":a.ok?"":"🔒 "}${E(a.txt)}${kindBadge(wob(e,o.rule.alts[a.ai]))}${(()=>{const pw=((pcOf(e.lib)||{}).wg)||[];let s=0;(o.rule.alts[a.ai]||[]).forEach(x=>{const m=pw.find(w=>lckBase(w.n)===lckBase(x.n));if(m)s+=(x.q||1)*m.pts});return s?`<span class="bld-pp">+${s} pts</span>`:""})()}</span>${(()=>{const q=wprof(e,o.rule.alts[a.ai],baseW);return q?`<span class="bld-wp">${q}</span>`:`<span class="bld-wp"><em class="bld-np">Pas de profil dans les données de cette unité</em></span>`})()}</button>${a.ok&&o.rule.kind==="any"?`<button type="button" class="bld-fa" data-bld="figall" data-r="${o.rule.id}" data-a="${a.ai}" title="Appliquer à toutes les figurines possibles">Toutes</button>`:""}${!a.ok&&a.why?`<small class="bld-why">🔒 ${E(a.why)}</small>`:""}</span>`).join("")}</div></details>`}).join(""):`<p class="bib-meta">Cette figurine n'a aucune option : elle garde son équipement de base.</p>`);
- if(lib&&lib.wp&&((lib.wp.opt||[]).length||lib.wp.loadout))h+=`<div class="bld-sec op">📜 Options d'équipement de l'unité</div><div class="bld-ops">${lib.wp.loadout?`<p>${frItem(lib.wp.loadout,"équipement de base").html}</p>`:""}<ul>${(lib.wp.opt||[]).map(o=>`<li>${frItem(o,"option d'équipement").html}</li>`).join("")}</ul></div>`;
+ if(lib&&lib.wp&&((lib.wp.opt||[]).length||lib.wp.loadout))h+=`<div class="bld-sec op">📜 Options d'équipement de l'unité</div><div class="bld-ops">${lib.wp.loadout?`<p>${frItem(lib.wp.loadout,"équipement de base").html}</p>`:""}<ul>${(lib.wp.opt||[]).map(o=>`<li>${frItem(o,"option d'équipement").html}</li>`).join("")}</ul>${typeof eqSummaryHtml==="function"?eqSummaryHtml(lib):""}</div>`;
  h+=`<div class="bld-bar"><button class="b p" data-bld="figback" style="flex:1">✔ Enregistrer — retour aux figurines</button></div><div class="bld-endsp"></div>`;return h}
 function figHtml(c,e,M){const v=EQE.validate(M,c.size,c.figs),sel=Math.min(BLD.fig||0,c.figs.length-1);
  let h=`<h4>Équipement</h4>`;
@@ -9358,7 +9360,7 @@ function cfgHtml(){const L=curL(),c=BLD.cfg,e=entryOf(c.key);if(!L||!e)return"";
  else h+=``+wgroups(W).map(g=>{const q=Math.max(0,...g.ws.map(w=>c.wq[w.name]||0)),why=(()=>{if(q>=c.size||!window.BIBLCK||!e.lib)return q>=c.size?"Maximum atteint":"";try{const c2=JSON.parse(JSON.stringify(c));g.ws.forEach(w=>{c2.wq[w.name]=q+1});const pr=BIBLCK.cfgTryFull(LW(L,c),c,e,c2);return pr.length?String(pr[0].t||pr[0].d||"Non permis par la fiche"):""}catch(_){return""}})(),st=w=>`${E(w.range||"")}${/^\d/.test(w.range||"")?'"':""} · A ${E(w.a)} · ${E(w.hit)} · F ${E(w.f)} · PA ${E(w.pa)} · D ${E(w.d)}${w.caps?" · "+E(w.caps):""}`;
   return`<div class="bld-w ${q?"on":""}"><div class="row" style="justify-content:space-between;gap:6px"><button type="button" class="bld-fc${q?" on":why?" off":""}" ${!q&&why?"disabled":""} data-bld="wq" data-k="${E(g.name)}" data-d="${q?-q:1}" style="flex:1">${q?"✓ ":""}${E(g.name)}</button>${q?stepper("wq",g.name,q,c.size):""}</div>${!q&&why?`<small class="bld-why">${E(why)}</small>`:""}${g.ws.map(w=>{const suf=String(w.name).replace(/^➤\s*/,"").slice(wgk(w.name).length).replace(/^\s*[-–]\s*/,"").replace(/^\((.*)\)$/,"$1").trim();return`<div class="bib-meta">${suf&&g.ws.length>1?"<i>"+E(suf)+"</i> · ":""}${st(w)}</div>`}).join("")}${q?`<input class="bldnote" data-bldn="${E(g.name)}" placeholder="Porteur (facultatif)" value="${E((c.wn||{})[g.ws[0].name]||"")}">`:""}</div>`}).join("");}
  if(pc&&pc.wg&&pc.wg.length)h+=`<h4>Équipements payants</h4>${pc.wg.map(w=>`<div class="row" style="justify-content:space-between;gap:6px;margin:4px 0"><span><b>${E(w.n)}</b><div class="bib-meta">${w.pts} pts pièce</div></span>${stepper("wg",w.n,(c.wg||{})[w.n]||0,null)}</div>`).join("")}`;
- const eq=lib&&lib.wp&&((lib.wp.opt||[]).length||lib.wp.loadout);if(eq)h+=`<details class="bib-nw"><summary><b>Options et restrictions d'équipement</b> <span class="bib-meta">À vérifier à la main</span></summary>${lib.wp.loadout?`<p>${frItem(lib.wp.loadout,"équipement de base").html}</p>`:""}<ul style="padding-left:18px">${(lib.wp.opt||[]).map(o=>`<li>${frItem(o,"option d'équipement").html}</li>`).join("")}</ul></details>`;
+ const eq=lib&&lib.wp&&((lib.wp.opt||[]).length||lib.wp.loadout);if(eq)h+=`<details class="bib-nw"><summary><b>Options et restrictions d'équipement</b> <span class="bib-meta">À vérifier à la main</span></summary>${lib.wp.loadout?`<p>${frItem(lib.wp.loadout,"équipement de base").html}</p>`:""}<ul style="padding-left:18px">${(lib.wp.opt||[]).map(o=>`<li>${frItem(o,"option d'équipement").html}</li>`).join("")}</ul>${typeof eqSummaryHtml==="function"?eqSummaryHtml(lib):""}</details>`;
  if(lib&&isChar(lib)){const det=detsOf(L).length,list=enhFor(L),used=new Set([...L.units.filter((u,i)=>i!==c.idx&&u.cfg&&u.cfg.enh).map(u=>u.cfg.enh.id),...L.units.flatMap((u,i)=>(u.subs||[]).filter((s,j)=>!(c.sub&&c.sub.i===i&&c.sub.j===j)&&s.cfg&&s.cfg.enh).map(s=>s.cfg.enh.id))]);
   h+=`<h4>Amélioration de personnage <span class="bib-meta">(optimisation, coûte des points)</span></h4>`+(!det?`<p class="bib-meta">Choisis d'abord un détachement pour voir ses optimisations.</p>`:!list.length?`<p class="bib-meta">Aucune optimisation connue pour ce détachement.</p>`:`<button type="button" class="b ${!c.enh?"p":""}" data-bld="enh" data-v="">Aucune</button>`+list.map(x=>`<div class="bld-w ${c.enh&&c.enh.id===x.id?"on":""}"><div class="row" style="justify-content:space-between;gap:6px"><b>${E(tName(x.n).t)}</b><span>${x.pts==null?"à vérifier":"+"+x.pts+" pts"}</span></div><div class="bib-meta">${md2(trDesc(x.d).st==="ok"?trDesc(x.d).t:(trDesc(x.d).prop||x.d))}</div>${used.has(x.id)?`<span class="bib-meta">Déjà prise par une autre unité</span>`:`<button type="button" class="b ${c.enh&&c.enh.id===x.id?"p":""}" data-bld="enh" data-v="${E(x.id)}">${c.enh&&c.enh.id===x.id?"✓ Choisie":"Choisir"}</button>`}</div>`).join(""))}
  if((!lib||!isChar(lib))&&!c.sub){const slot=(kind,hint)=>{const mine=(c.subs||[]).map((x,j)=>[x,j]).filter(([x])=>(x.label||"Meneur")===kind);return`<h4>${kind} <span class="bib-meta">(${hint})</span></h4>`+(mine.length?mine.map(([sb])=>{const sl=sb.cfg&&sb.cfg.lib&&D.byId[sb.cfg.lib],cm=compat(lib,sl,kind);return`<div class="bld-w on"><div class="row" style="gap:8px;align-items:center"><span class="bld-im" style="width:44px;height:44px">${imgOf(S.coll[sb.ref])?`<img src="${imgOf(S.coll[sb.ref])}" alt="">`:"🛡"}</span><span style="flex:1"><b>${E(sb.name)}</b><div class="bib-meta">${sl?(costOf(sl,1,1).pts==null?"Coût à vérifier":costOf(sl,1,1).pts+" pts"):"coût saisi"} · ${E(cm.t)}</div></span></div><div class="row" style="gap:6px;margin-top:6px"><button type="button" class="b" data-bld="ldr" data-kind="${kind}">Changer</button><button type="button" class="b x" data-bld="ldrx" data-kind="${kind}">Retirer</button></div></div>`}).join(""):`<button type="button" class="b" data-bld="ldr" data-kind="${kind}" style="width:100%">➕ Ajouter ${kind==="Appui"?"un appui":"un meneur"}</button>`)};h+=slot("Meneur","un personnage qui rejoint l'unité")+slot("Appui","un personnage de soutien qui s'ajoute à l'unité")}
@@ -9928,6 +9930,8 @@ function lckEquip(u,lib){/* effectifs d'armes choisis, profils d'une même arme 
  if(c.wq){src="cfg";Object.keys(c.wq).forEach(k=>{if(c.wq[k]>0)raw[k]=c.wq[k]})}
  else String(u.equip||"").split(/[;\n]+/).forEach(x=>{const m=/^\s*(\d+)\s*[x×]\s*(.+?)(?:\s+[—–-]\s+.*)?$/.exec(x);if(m)raw[m[2].trim()]=(raw[m[2].trim()]||0)+(+m[1])});
  const g={};Object.keys(raw).forEach(k=>{const b=lckBase(k);if(!g[b])g[b]={name:k,n:0};g[b].n=Math.max(g[b].n,raw[k])});return{src,g}}
+/* noms du texte reliés par l'administrateur à une arme de la fiche (L'Administratum) */
+const lckAdC=(lib,n)=>{try{const a=typeof eqAdm==="function"?eqAdm(lib):null,c=a&&a.canon(n);return c==null?n:c}catch(_){return n}};
 function lckEquipCheck(u,lib,size,out){
  const {rules,unk}=lckParseOpts(lib),eq=lckEquip(u,lib),nm=lckName(lib);
  const pc=pcOf(lib),paid=((pc&&pc.wg)||[]);
@@ -9942,7 +9946,8 @@ function lckEquipCheck(u,lib,size,out){
  const loadout=nk(String((lib.wp&&lib.wp.loadout)||""));
  /* règles → composantes connexes (règles partageant une arme de remplacement) : capacité = somme des plafonds */
  const nl=t=>!(loadout&&loadout.includes(nk(t)));
- const R=[];rules.forEach(r=>{const alts=(r.alts||r.to.map(t=>[t])).map(a=>a.filter(nl).map(lckBase)).filter(a=>a.length);if(!alts.length)return;
+ const lbU=n=>lckBase(lckAdC(lib,n));
+ const R=[];rules.forEach(r=>{const alts=(r.alts||r.to.map(t=>[t])).map(a=>a.filter(nl).map(lbU)).filter(a=>a.length);if(!alts.length)return;
   let lim=r.kind==="per"?Math.floor(size/r.per)*r.k:(r.kind==="fix"||r.kind==="add")?r.k:size;if(r.cond){const q=r.cond;const okc=q.m==="more"?size>=q.n:q.m==="fewer"?size<=q.n:size===q.n;if(!okc)lim=0}R.push({r,alts,own:new Set(alts.flat()),lim,soft:!!r.soft})});
  const comp=[];R.forEach(x=>{const hit=comp.filter(c=>[...x.own].some(w=>c.w.has(w)));const m={w:new Set(x.own),lim:x.lim,rs:[x],alts:[...x.alts],soft:x.soft};hit.forEach(c=>{c.w.forEach(w=>m.w.add(w));m.lim+=c.lim;m.soft=m.soft||c.soft;m.rs.push(...c.rs);m.alts.push(...c.alts);comp.splice(comp.indexOf(c),1)});comp.push(m)});
  let issues=0;
@@ -9955,7 +9960,7 @@ function lckEquipCheck(u,lib,size,out){
   const cite=unk.some(x=>{const z=nk(x);return [...c.w].some(w=>w&&z.includes(w))});
   if(n>c.lim){issues++;out.push({lv:cite||c.soft?"warn":"bad",u:nm,t:(c.lim?"Trop d'armes de remplacement : "+n+" (maximum "+c.lim+")":"Armes de remplacement non permises à "+size+" figurine"+(size>1?"s":"")),d:used.join(" + ")+(c.rs[0].r.kind==="per"?" · Règle : "+c.rs[0].r.k+" pour "+c.rs[0].r.per+" figurines":"")+(cite?" · À vérifier sur la fiche":"")})}});
  /* armes dont le nom n'est reconnu ni dans la fiche ni dans ses options : information seulement (nom personnalisé ou traduit autrement) */
- const inR=new Set();R.forEach(x=>x.own.forEach(w=>inR.add(w)));rules.forEach(r=>r.to.forEach(t=>inR.add(lckBase(t))));
+ const inR=new Set();R.forEach(x=>x.own.forEach(w=>inR.add(w)));rules.forEach(r=>r.to.forEach(t=>inR.add(lbU(t))));
  /* arme de la fiche, mais ni dans l'équipement de base ni dans une option : impossible si toutes les options ont été analysées */
  const loadStem=lckStem(loadout);
  const GEN=new Set(["weapon","weapons","heavy","light","master","crafted","special","issue","twin","combat","close","model","models","each","every","with","equipped"]);
@@ -9966,6 +9971,7 @@ function lckEquipCheck(u,lib,size,out){
  if(!unk.length)sel.forEach(k=>{const b=lckBase(k);if(known.has(b)&&!inR.has(b)&&!(loadout&&(loadout.includes(b)||loadStem.includes(b)))&&!near(k)&&!near(b)){out.push({lv:"warn",u:nm,t:eq.g[k].name+" : absente de la fiche officielle",d:"À vérifier : certaines fiches omettent des armes"})}});
  const unr=sel.filter(k=>{const b=lckBase(k);return !(known.has(b)||inR.has(b)||(loadout&&loadout.includes(b)))}).map(k=>eq.g[k].name);
  if(unr.length)out.push({lv:"info",u:nm,t:"Nom d'arme non reconnu : "+unr.join(", ")});
+ try{if(typeof eqTotalsCheck=="function")eqTotalsCheck(lib,size,eq.g,out,nm)}catch(_){}
  if(!issues)out.push({lv:"ok",u:nm,t:"Équipement conforme"+(unk.length?" ("+unk.length+" option"+(unk.length>1?"s":"")+" à relire sur la fiche)":"")});
  else if(unk.length)out.push({lv:"info",u:nm,t:unk.length+" option"+(unk.length>1?"s":"")+" non analysable"+(unk.length>1?"s":"")+" : relis la fiche"})}
 /* ----- restrictions d'une optimisation (texte : « X model only ») ----- */
@@ -9977,7 +9983,7 @@ function lckEnhRestrict(e,bearer){const m=/^\s*([^.:]+?)\s+(?:model|unit)s?\s+on
 function lckEqEntry(e,Q){if(!e.lib)return;const n=(e.u.cfg&&e.u.cfg.size)||+e.u.size||1;
   try{const M=e.u.cfg&&e.u.cfg.figs?EQE.model(e.lib):null;
    if(M&&EQE.compatible(M,n)&&e.u.cfg.figs.length===n){const v=EQE.validate(M,n,e.u.cfg.figs),nm=lckName(e.lib),fn=(i)=>{const f=e.u.cfg.figs[i],same=e.u.cfg.figs.filter(g=>g.t===f.t);return M.types[f.t].name+(same.length>1?" "+(e.u.cfg.figs.slice(0,i+1).filter(g=>g.t===f.t).length):"")};
-    v.errors.forEach(x=>Q.push({lv:"bad",u:nm,t:(x.fig!=null?fn(x.fig)+" : ":"")+x.msg,d:x.rule!=null?"Règle : "+M.rules[x.rule].txt.slice(0,120):""}));
+    v.errors.forEach(x=>Q.push({lv:"bad",u:nm,t:(x.fig!=null?fn(x.fig)+" : ":"")+x.msg,d:x.rule!=null?"Règle : "+M.rules[x.rule].txt.slice(0,120):(x.adm?"Restriction ajoutée dans L'Administratum":"")}));
     if(!v.errors.length)Q.push({lv:"ok",u:nm,t:"Équipement conforme (figurine par figurine)"});
     if(!M.reliable)Q.push({lv:"info",u:nm,t:"Validation partielle",d:M.issues.slice(0,2).join(" · ")});return}}catch(x){}
   try{lckEquipCheck(e.u,e.lib,n,Q)}catch(x){}}
@@ -10144,7 +10150,7 @@ function lckCfgTryFull(L,c,e,c2){if(!L||!c||!e||!e.lib)return[];const others=(L.
  const before=new Set(lckBadOf(L,[...others,lckTmpUnit(e,c)]).map(x=>x.k));return lckBadOf(L,[...others,lckTmpUnit(e,c2)]).filter(x=>!before.has(x.k))}
 /* armes dont l'autorisation figure dans une option que je n'ai pas pu lire : à confirmer par l'utilisateur */
 function lckUnverif(e,names){const lib=e&&e.lib;if(!lib)return[];const P=lckParseOpts(lib);
- const loadout=nk(String((lib.wp&&lib.wp.loadout)||"")),z=P.unk.map(nk).join(" "),inR=new Set();P.rules.forEach(r=>r.to.forEach(t=>inR.add(lckBase(t))));
+ const loadout=nk(String((lib.wp&&lib.wp.loadout)||"")),z=P.unk.map(nk).join(" "),inR=new Set();P.rules.forEach(r=>r.to.forEach(t=>inR.add(lckBase(lckAdC(lib,t)))));
  const GEN=new Set(["weapon","weapons","heavy","light","master","crafted","special","issue","twin","combat","close","model","models","each","every","with","equipped"]);
  const pool=nk(String((lib.wp&&lib.wp.loadout)||"")+" "+((lib.wp&&lib.wp.opt)||[]).join(" ")).split(" ");
  const near=w=>nk(w).split(" ").filter(x=>x.length>=4&&!GEN.has(x)).some(t=>pool.some(p=>p.length>=4&&(p.includes(t)||t.includes(p))));
@@ -10171,6 +10177,8 @@ window.BIBLCK={unitStatus:lckUnitStatus,lib:lckLib,eqe:()=>EQE,run:lckRun,text:l
    Le même moteur sert au constructeur, à la vérification de liste et au contrôle final. */
 const EQE=(()=>{
  const K=n=>lckBase(n);
+ /* corrections de l'administrateur (L'Administratum) : associations de noms et restrictions, une seule source (centre.js / eqadm.js) */
+ const ADM=lib=>{try{return typeof eqAdm==="function"?eqAdm(lib):null}catch(_){return null}};
  const NUM={one:1,two:2,three:3,four:4,five:5,six:6};
  const num=x=>{x=String(x||"").toLowerCase();return NUM[x]||(/^\d+$/.test(x)?+x:null)};
  const strip=t=>String(t||"").replace(/\*\*/g,"");
@@ -10202,19 +10210,19 @@ const EQE=(()=>{
    hit.forEach(t=>{out[t.i]=(out[t.i]||[]).concat(its)})});
   return{base:out,issues}}
  /* ----- règles d'options ----- */
- function parseRules(lib,T){KNOWN=new Set([...(lib.rw||[]),...(lib.mw||[])].map(w=>K(String(w.n).replace(/^➤\s*/,""))));const opt=(lib.wp&&lib.wp.opt)||[],R=[],issues=[];
-  opt.forEach((s0,idx)=>{s0=String(s0||"").trim();if(!s0)return;const lines=s0.split("\n");let f=strip(lines[0]).replace(/\s+/g," ").trim();const rest="\n"+lines.slice(1).join("\n"),inl=f.indexOf(":")>=0?f.slice(f.indexOf(":")+1).trim():"";
-   if(/^none\.?$/i.test(f)||/^\s*\*/.test(f)||/^a model can only/i.test(f)||/ is equipped with:/i.test(f)){if(/^\s*\*/.test(f)&&/cannot|only|more than/i.test(f))issues.push("restriction à relire : "+f.replace(/^\*+\s*/,"").slice(0,90));return}
+ function parseRules(lib,T,adm){KNOWN=new Set([...(lib.rw||[]),...(lib.mw||[])].map(w=>K(String(w.n).replace(/^➤\s*/,""))));if(adm&&adm.known)adm.known.forEach(k=>KNOWN.add(k));const opt=(lib.wp&&lib.wp.opt)||[],R=[],issues=[],issuesX=[];
+  opt.forEach((s0,idx)=>{const iss=m=>{issues.push(m);issuesX.push({msg:m,idx})};s0=String(s0||"").trim();if(!s0)return;const lines=s0.split("\n");let f=strip(lines[0]).replace(/\s+/g," ").trim();const rest="\n"+lines.slice(1).join("\n"),inl=f.indexOf(":")>=0?f.slice(f.indexOf(":")+1).trim():"";
+   if(/^none\.?$/i.test(f)||/^\s*\*/.test(f)||/^a model can only/i.test(f)||/ is equipped with:/i.test(f)){if(/^\s*\*/.test(f)&&/cannot|only|more than/i.test(f))iss("restriction à relire : "+f.replace(/^\*+\s*/,"").slice(0,90));return}
    let cond=null;const cm=/^if this unit contains (only )?(\d+)( or (more|fewer))? models?,\s*(.+)$/i.exec(f);if(cm){cond={n:+cm[2],m:cm[4]?cm[4].toLowerCase():"eq"};f=cm[5]}
    const per=/for (?:every|each) (\d+) models?(?: in this unit)?/i.exec(f);let body=per?f.replace(per[0],"").replace(/^[\s,:]+/,""):f;
-   if(/duplicates|up to (?:two|three|\d+) of the following|cannot be taken on the same|more than/i.test(f)&&!/up to \d+ [A-Za-z’' -]*models/i.test(f)){issues.push("option complexe non prise en charge : "+f.slice(0,100));return}
+   if(/duplicates|up to (?:two|three|\d+) of the following|cannot be taken on the same|more than/i.test(f)&&!/up to \d+ [A-Za-z’' -]*models/i.test(f)){iss("option complexe non prise en charge : "+f.slice(0,100));return}
    let m,subj="",from=null,tail=null,add=false,req=null;
    if((m=/^(.*?)\s+(?:can|may)\s+(?:each\s+)?have\s+(?:their|its|his|her)\s+(.+?)\s+replaced\s+(?:with|by)\s+(.+)$/i.exec(body))){subj=m[1];from=m[2];tail=m[3]}
    else if((m=/^(.*?)\s+(?:can|may)\s+(?:each\s+)?replace\s+(?:their|its|his|her)\s+(.+?)\s+with\s+(.+)$/i.exec(body))){subj=m[1];from=m[2];tail=m[3]}
    else if((m=/^(.*?)(?:’|')s\s+(.+?)\s+(?:can\s+be\s+replaced|can\s+be\s+replaced)\s+(?:with|by)\s+(.+)$/i.exec(body))){subj=m[1];from=m[2];tail=m[3]}
    else if((m=/^(.*?)\s+(?:can|may)\s+(?:also\s+)?be\s+equipped\s+(?:with\s+)?(.+)$/i.exec(body))&&!/\bor can\b/i.test(body)){subj=m[1];tail=m[2];add=true}
    else if((m=/^(.*?)\s+(?:can|may)\s+(?:also\s+)?take\s+(.+)$/i.exec(body))){subj=m[1];tail=m[2];add=true}
-   if(tail==null){issues.push("option non lue : "+f.slice(0,100));return}
+   if(tail==null){iss("option non lue : "+f.slice(0,100));return}
    const rq=/^(.*?)\s+equipped\s+with\s+(.+)$/i.exec(subj);if(rq){subj=rq[1];req=fromNames(rq[2])}
    /* portée */
    const anyN=/\bany numbers? of\b|^all\b|\ball models\b/i.test(subj+" "+body.slice(0,40))&&!/up to/i.test(f);let k=null;const up=/up to (\d+|one|two|three|four|five)\b/i.exec(f);
@@ -10227,18 +10235,63 @@ const EQE=(()=>{
    if(!sk)types=T.map(t=>t.i);
    else{let h=T.filter(t=>t.k===sk);if(!h.length)h=T.filter(t=>(" "+t.k+" ").includes(" "+sk+" "));if(!h.length)h=T.filter(t=>(" "+sk+" ").includes(" "+t.k+" "));
     if(h.length===1)types=[h[0].i];else if(h.length>1&&T.length===h.length&&0)types=h.map(t=>t.i)}
-   if(!types){issues.push("figurine concernée non identifiée : "+f.slice(0,100));return}
-   const alts=altsOf(tail,inl,rest);if(!alts.length){issues.push("armes proposées non lues : "+f.slice(0,100));return}
+   if(!types){iss("figurine concernée non identifiée : "+f.slice(0,100));return}
+   const alts=altsOf(tail,inl,rest);if(!alts.length){iss("armes proposées non lues : "+f.slice(0,100));return}
    R.push({id:R.length,idx,txt:f,types,kind:per?"per":anyN?"any":"n",k:per?(k||1):k,per:per?+per[1]:null,cond,from:from?fromNames(from):[],req:req||[],alts,add})});
-  return{rules:R,issues}}
+  return{rules:R,issues,issuesX}}
  const cache=new Map();
- function model(lib){if(!lib)return null;const key=lib.id+"|"+((lib.wp&&lib.wp.opt)||[]).length+"|"+(D.man&&D.man.version||"");if(cache.has(key))return cache.get(key);
-  const T=parseTypes(lib);let M={lib,types:T,rules:[],base:{},issues:[],usable:false,reliable:false};
-  if(T.length){const b=parseBase(lib,T),r=parseRules(lib,T);M.base=b.base;M.rules=r.rules;M.issues=[...b.issues,...r.issues];
-   const baseOk=T.every(t=>b.base[t.i]&&b.base[t.i].length);M.usable=baseOk;M.reliable=baseOk&&!M.issues.length;
+ /* noms d'équipement lus dans la fiche (avant toute correction) : base + options */
+ function collectNames(M){const out=new Map();const add=(n,w)=>{if(!n)return;const k=nk(n);let e=out.get(k);if(!e){e={key:k,n,where:[]};out.set(k,e)}e.where.push(w)};
+  Object.keys(M.base||{}).forEach(i=>(M.base[i]||[]).forEach(x=>add(x.n,{t:"base",ty:+i})));
+  (M.rules||[]).forEach(r=>{(r.from||[]).forEach(n=>add(typeof n==="string"?n:n&&n.n,{t:"from",o:r.idx,r:r.id}));(r.req||[]).forEach(n=>add(typeof n==="string"?n:n&&n.n,{t:"req",o:r.idx,r:r.id}));(r.alts||[]).forEach(a=>a.forEach(x=>add(x.n,{t:"alt",o:r.idx,r:r.id})))});
+  return[...out.values()]}
+ function build(lib,adm){
+  const T=parseTypes(lib);let M={lib,types:T,rules:[],base:{},issues:[],issuesX:[],usable:false,reliable:false,names:[]};
+  if(T.length){const b=parseBase(lib,T),r=parseRules(lib,T,adm);M.base=b.base;M.rules=r.rules;M.issues=[...b.issues,...r.issues];M.issuesX=r.issuesX||[];
+   M.names=collectNames(M);
+   /* corrections de l'administrateur : les noms du texte sont remplacés par l'arme existante choisie (identité = nom canonique de l'arme) */
+   if(adm){const cn=n=>{const c=adm.canon(n);return c==null?n:c};
+    Object.keys(M.base).forEach(i=>{M.base[i]=(M.base[i]||[]).map(x=>({n:cn(x.n),q:x.q}))});
+    M.rules.forEach(r=>{r.from=(r.from||[]).map(x=>cn(typeof x==="string"?x:x&&x.n));r.req=(r.req||[]).map(x=>cn(typeof x==="string"?x:x&&x.n));r.alts=r.alts.map(a=>a.map(x=>({n:cn(x.n),q:x.q})))});
+    M.adm={gid:adm.gid,sig:adm.sig,rel:adm.rel||[]}}
+   const baseOk=T.every(t=>M.base[t.i]&&M.base[t.i].length);M.usable=baseOk;M.reliable=baseOk&&!M.issues.length;
    if(!baseOk)M.issues.push("équipement de base incomplet")}
   else M.issues.push("composition de l'unité non lue");
-  cache.set(key,M);return M}
+  return M}
+ function model(lib){if(!lib)return null;const adm=ADM(lib),key=lib.id+"|"+((lib.wp&&lib.wp.opt)||[]).length+"|"+(D.man&&D.man.version||"")+"|"+(adm?adm.sig:"");if(cache.has(key))return cache.get(key);
+  const M=build(lib,adm);if(cache.size>600)cache.clear();cache.set(key,M);return M}
+ /* noms détectés, y compris dans les options que le moteur ne comprend pas (lecture simple du texte, jamais appliquée) */
+ function fbNames(s){const t=String(s||"").replace(/\*\*/g,""),lines=t.split("\n"),f=lines[0].replace(/\s+/g," ").trim(),rest=lines.slice(1),out=[];
+  const push=x=>{x=cleanName(String(x||"").replace(/^\d+\s*[x×]?\s*/,"").replace(/^(?:an?|one|the|up to \d+|up to \w+)\s+/i,""));if(x&&x.length<=60&&/[a-z]/i.test(x)&&!out.includes(x))out.push(x)};
+  rest.forEach(l=>{const m=/^\s*[•■]\s*(.+)$/.exec(l);if(m)m[1].split(/\s+and\s+/i).forEach(push)});
+  const i=f.indexOf(":");if(i>=0)f.slice(i+1).split(/,\s*(?:and\s+|or\s+)?|\s+or\s+/i).forEach(x=>x.split(/\s+and\s+/i).forEach(push));
+  const m2=/(?:replaced?\s+(?:with|by)|equipped\s+with|can\s+take|can\s+have)\s+(.+?)\.?$/i.exec(f);if(m2&&!/following/i.test(m2[1]))m2[1].split(/,\s*(?:and\s+|or\s+)?|\s+or\s+/i).forEach(x=>x.split(/\s+and\s+/i).forEach(push));
+  return out}
+ function names(lib){const M=model(lib);if(!M)return{names:[],unread:[],opts:[]};const adm=ADM(lib);
+  const opts=((lib.wp&&lib.wp.opt)||[]).map((t,i)=>({i,t:String(t||"")}));const covered=new Set(M.rules.map(r=>r.idx));
+  const unread=[];opts.forEach(o=>{if(covered.has(o.i)||!o.t.trim())return;const x=(M.issuesX||[]).find(z=>z.idx===o.i);const f=o.t.split("\n")[0];
+   if(!x&&(/^none\.?$/i.test(f.replace(/\*\*/g,"").trim())||/^\s*\*/.test(f)||/^a model can only/i.test(f)||/ is equipped with:/i.test(f)))return;
+   unread.push({idx:o.i,msg:x?x.msg:"option non lue",names:fbNames(o.t)})});
+  const all=M.names.map(x=>({key:x.key,n:x.n,where:x.where.slice()}));const have=new Set(all.map(x=>x.key));
+  unread.forEach(u=>u.names.forEach(n=>{const k=nk(n);let e=all.find(x=>x.key===k);if(!e){e={key:k,n,where:[]};all.push(e)}e.where.push({t:"txt",o:u.idx})}));
+  if(adm&&adm.names)Object.keys(adm.names).forEach(k=>{const x=adm.names[k];let e=all.find(z=>z.key===k);if(!e){e={key:k,n:x.n,where:[]};all.push(e)}e.man=true;e.where.push({t:"man",o:x.o})});
+  return{names:all,unread,opts,M}}
+ /* restrictions de l'administrateur */
+ const relFind=(items,k)=>items.filter(x=>K(x.n)===k).reduce((s,x)=>s+(x.q||0),0);
+ function relCheck(M,size,final,errors){const rels=(M.adm&&M.adm.rel)||[];if(!rels.length)return;const nm=n=>itemTxt(n),qy=(it,k)=>relFind(it,k),has=(it,k)=>qy(it,k)>0;
+  rels.forEach(r=>{const ak=r.ak||(r.a||[]).map(K),bk=r.bk||(r.b||[]).map(K);
+   if(r.t==="qty"){const tot=final.reduce((s,it)=>s+qy(it,ak[0]),0),lm=v=>v==null||v===""?null:(r.per?Math.floor(size/r.per)*+v:+v),mx=lm(r.max),mn=lm(r.min);
+    if(mx!=null&&tot>mx)errors.push({adm:r.id,msg:"« "+nm(r.a[0])+" » : maximum "+mx+" dans l'unité ("+tot+" prévus)"+(r.per?" pour "+size+" figurines":"")});
+    if(mn!=null&&tot<mn)errors.push({adm:r.id,msg:"« "+nm(r.a[0])+" » : minimum "+mn+" dans l'unité ("+tot+" prévus)"+(r.per?" pour "+size+" figurines":"")});return}
+   final.forEach((it,i)=>{
+    if(r.t==="inc"){if(has(it,ak[0]))bk.forEach((k,j)=>{if(has(it,k))errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » ne peut pas être pris avec « "+nm(r.b[j])+" »"})})}
+    else if(r.t==="req"){if(has(it,ak[0])){const ok=r.any?bk.some(k=>has(it,k)):bk.every(k=>has(it,k));if(!ok)errors.push({fig:i,adm:r.id,msg:r.any?"« "+nm(r.a[0])+" » nécessite l'un de : "+r.b.map(nm).join(", "):"« "+nm(r.a[0])+" » nécessite « "+r.b.filter((n,j)=>!has(it,bk[j])).map(nm).join(" », « ")+" »"})}}
+    else if(r.t==="exc"){const gk=r.gk||[...ak,...bk],gn=r.g||[...r.a,...r.b],pres=gk.map((k,j)=>has(it,k)?j:-1).filter(j=>j>=0);if(pres.length>1)errors.push({fig:i,adm:r.id,msg:"Choix exclusif : « "+nm(gn[pres[0]])+" » et « "+nm(gn[pres[1]])+" » ne peuvent pas être pris ensemble"})}
+    else if(r.t==="cnd"){if(has(it,ak[0])){(r.conds||[]).forEach(c=>{if(c.t==="size"){const ok=c.op==="<="?size<=c.n:size>=c.n;if(!ok)errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » n'est possible que si l'unité compte "+(c.op==="<="?"au plus ":"au moins ")+c.n+" figurines"})}
+      else{const k=K(c.cn||c.w),h=has(it,k);if(c.has?!h:h)errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » n'est possible que si la figurine "+(c.has?"porte":"ne porte pas")+" « "+nm(c.cn||c.w)+" »"})}})}}})})}
+ /* « A remplace B » : l'équipement B disparaît quand A est choisi par une option (jamais d'ajout en plus) */
+ function relReplace(M,items,added){const rels=((M.adm&&M.adm.rel)||[]).filter(r=>r.t==="rep");if(!rels.length)return items;
+  rels.forEach(r=>{const ak=r.ak||(r.a||[]).map(K),bk=r.bk||(r.b||[]).map(K);if(!added.has(ak[0]))return;let n=relFind(items,ak[0]);bk.forEach(k=>{let rm=n;items=items.map(x=>{if(rm>0&&K(x.n)===k){const d=Math.min(rm,x.q);rm-=d;return x.q-d>0?{n:x.n,q:x.q-d}:null}return x}).filter(Boolean)})});return items}
  /* composition pour un effectif donné : types fixes + au plus un type variable */
  function counts(M,size){const T=M.types,fixed=T.filter(t=>t.min===t.max),flex=T.filter(t=>t.min!==t.max);
   const fs=fixed.reduce((a,t)=>a+t.min,0);
@@ -10265,15 +10318,16 @@ const EQE=(()=>{
  const altTxt=a=>a.map(x=>(()=>{try{return frName(x.n)}catch(_){return x.n}})()+(x.q>1?" ×"+x.q:"")).join(" + ");
  const itemTxt=n=>{try{return frName(n)}catch(_){return n}};
  /* équipement final d'une figurine ; renvoie aussi les erreurs de cette figurine */
- function figItems(M,fig){const err=[];let items=(M.base[fig.t]||[]).map(x=>({n:x.n,q:x.q}));const chosen=[];Object.keys(fig.c||{}).forEach(rid=>{const r=M.rules[+rid];(fig.c[rid]||[]).forEach(ai=>chosen.push({r,ai}))});
+ function figItems(M,fig){const err=[];const added=new Set();let items=(M.base[fig.t]||[]).map(x=>({n:x.n,q:x.q}));const chosen=[];Object.keys(fig.c||{}).forEach(rid=>{const r=M.rules[+rid];(fig.c[rid]||[]).forEach(ai=>chosen.push({r,ai}))});
   const pending=chosen.slice();let prog=true;const have=n=>items.filter(x=>K(x.n)===K(n)).reduce((a,x)=>a+x.q,0);
   while(pending.length&&prog){prog=false;for(let i=0;i<pending.length;i++){const {r,ai}=pending[i];
     if(!r||!r.types.includes(fig.t)||!r.alts[ai]){pending.splice(i,1);err.push({rule:r?r.id:null,msg:"option non applicable à cette figurine"});prog=true;break}
     const need=r.from.concat(r.req||[]);let okk=true;r.from.forEach(n=>{if(have(n)<1)okk=false});(r.req||[]).forEach(n=>{if(have(n)<1)okk=false});
     if(!okk)continue;
     r.from.forEach(n=>{let rm=1;items=items.map(x=>{if(rm&&K(x.n)===K(n)){rm--;return x.q>1?{n:x.n,q:x.q-1}:null}return x}).filter(Boolean)});
-    r.alts[ai].forEach(a=>{const e=items.find(x=>K(x.n)===K(a.n));if(e)e.q+=a.q;else items.push({n:a.n,q:a.q})});pending.splice(i,1);prog=true;break}}
+    r.alts[ai].forEach(a=>{added.add(K(a.n));const e=items.find(x=>K(x.n)===K(a.n));if(e)e.q+=a.q;else items.push({n:a.n,q:a.q})});pending.splice(i,1);prog=true;break}}
   pending.forEach(({r})=>err.push({rule:r.id,msg:"« "+(r.from.map(itemTxt).join(" + ")||"équipement")+" » n'est plus disponible (déjà remplacé ou absent)"}));
+  items=relReplace(M,items,added);
   return{items,err}}
  /* validation complète : erreurs précises (figurine, équipement, règle) */
  function validate(M,size,figs){const errors=[];if(!M||!M.usable)return{errors:[{msg:"équipement non vérifiable pour cette fiche"}],final:[]};
@@ -10283,6 +10337,7 @@ const EQE=(()=>{
   (figs||[]).forEach((f,i)=>{const fi=figItems(M,f);final.push(fi.items);fi.err.forEach(e=>errors.push({fig:i,rule:e.rule,msg:e.msg}));
    Object.keys(f.c||{}).forEach(rid=>{if((f.c[rid]||[]).length>1)errors.push({fig:i,rule:+rid,msg:"Une seule option à la fois pour « "+((M.rules[+rid]||{from:[]}).from.map(itemTxt).join(" + ")||"cette option")+" »"})});
    Object.keys(f.c||{}).forEach(rid=>{if((f.c[rid]||[]).length){(use[rid]=use[rid]||[]).push(i)}})});
+  relCheck(M,size,final,errors);
   Object.keys(use).forEach(rid=>{const r=M.rules[+rid];if(!r)return;const L=lim(r,size);if(use[rid].length>L)errors.push({rule:r.id,figs:use[rid],fig:use[rid][L],msg:L?"Maximum "+L+" figurine"+(L>1?"s":"")+" pour cette option ("+size+" figurines)":"Option non permise à "+size+" figurine"+(size>1?"s":"")})});
   return{errors,final}}
  /* options offertes à une figurine, avec état et raison */
@@ -10311,7 +10366,7 @@ const EQE=(()=>{
      for(let j=0;j<figs.length&&n>0;j++){const f=figs[j];if(!r.types.includes(f.t)||(f.c[r.id]||[]).length)continue;
       const t=JSON.parse(JSON.stringify(figs));t[j].c[r.id]=[ai];const v=validate(M,size,t);if(!v.errors.length){figs[j].c[r.id]=[ai];n--}}})});
   return figs}
- return{model,counts,compatible,newFigs,resize,setCount,flexN,tally,validate,options,totals,fromCounts,setAlias,alias:(n,c)=>ALIAS(n,c),figItems,lim,itemTxt,altTxt}})();
+ return{model,names,reset:()=>cache.clear(),rel:relCheck,counts,compatible,newFigs,resize,setCount,flexN,tally,validate,options,totals,fromCounts,setAlias,alias:(n,c)=>ALIAS(n,c),figItems,lim,itemTxt,altTxt}})();
 
 /* ===== Unification des fiches : noms français, rapprochements fiables, vue anglaise en consultation ===== */
 /* Règles : jamais de nom inventé ; un nom n'est « confirmé » que s'il vient de toi (collection, correction) ; rien n'est fusionné quand c'est incertain ; les données personnelles ne sont jamais modifiées. */
@@ -10408,7 +10463,7 @@ setTimeout(async()=>{try{await init();unify()}catch(_){}},2800);
    qui en dépendent sont mises à jour par les mêmes fonctions que les mises à jour de la bibliothèque (pushUnitToSheet / pushSheetToLists).
    Rien n'est inventé : une alerte ne disparaît que si la donnée est réellement renseignée, puis validée par l'utilisateur. */
 const CXS={o:{},od:{},tab:"v",v:"a",cat:"",kind:"",done:false,more:25,q:"",qs:"",ed:null,msg:"",hist:false,qmore:30};
-function cx(){const lb=LB();if(!lb.cx)lb.cx={v:1};const c=lb.cx;["st","w","wl","pr","ab","comp","del","trk","kw","ew"].forEach(k=>{if(!c[k])c[k]={}});["hist","rules","strs"].forEach(k=>{if(!c[k])c[k]=[]});return c}
+function cx(){const lb=LB();if(!lb.cx)lb.cx={v:1};const c=lb.cx;["st","w","wl","pr","ab","comp","del","trk","kw","ew","eq"].forEach(k=>{if(!c[k])c[k]={}});["hist","rules","strs"].forEach(k=>{if(!c[k])c[k]=[]});return c}
 const cxRaw=w=>String(w==null?"":w).replace(/"/g,"").trim();
 const cxWn=w=>String(w.n||"").replace(/^➤\s*/,"").trim();
 const cxKind=(w,def)=>def||(/m[êe]l|melee/i.test(String(w.r||""))?"m":"t");
@@ -10443,7 +10498,7 @@ function cxReapply(unitIds){const out={sheets:0,lists:0};[...new Set(unitIds)].f
 /* ----- historique : ancienne et nouvelle valeur, annulation ----- */
 function cxEdit(label,ref,paths,fn){const before=paths.map(p=>clone(cxGet(p))),r=fn();const after=paths.map(p=>clone(cxGet(p)));const c=cx();
  c.hist.unshift({id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),at:Date.now(),label,ref,paths,before,after});if(c.hist.length>400)c.hist.length=400;sv();return r}
-function cxUndo(id){const c=cx(),h=c.hist.find(x=>x.id===id);if(!h||h.undone)return false;h.paths.forEach((p,i)=>cxSet(p,h.before[i]));h.undone=Date.now();
+function cxUndo(id){const c=cx(),h=c.hist.find(x=>x.id===id);if(!h||h.undone)return false;h.paths.forEach((p,i)=>cxSet(p,h.before[i]));h.undone=Date.now();try{eqChanged()}catch(_){}
  const units=[];if(h.ref&&h.ref.unit)units.push(h.ref.unit);if(h.ref&&h.ref.wid)Object.keys(c.w).forEach(u=>{if((c.w[u].ref||[]).includes(h.ref.wid))units.push(u)});
  try{applyOvr()}catch(_){}cxReapply(units);sv();return true}
 const cxHistDesc=h=>{const f=(v)=>{if(v==null)return"∅";const s=typeof v==="string"?v:JSON.stringify(v);return s.length>90?s.slice(0,90)+"…":s};return h.paths.map((p,i)=>(h.before[i]===undefined?"nouveau":f(h.before[i]))+" → "+(h.after[i]===undefined?"supprimé":f(h.after[i]))).join(" | ")};
@@ -10455,7 +10510,7 @@ function cxWModels(u,en){if(!en)return[];return[...new Set(cxLoad(u).filter(x=>c
 function cxCands(u){const names=[...(u.rw||[]),...(u.mw||[])].map(cxWn).filter(Boolean),seen=new Set(),out=[];cxLoad(u).forEach(x=>{if(names.some(n=>cxSame(n,x.it)))return;const k=nk(x.it);if(seen.has(k))return;seen.add(k);out.push(x)});return out}
 /* ===== détection des problèmes ===== */
 let CXI=null,CXK="";
-const CAT={units:"Unités et figurines",weapons:"Armes et équipements",abilities:"Compétences et mots-clés",rules:"Règles et capacités",strats:"Stratagèmes et améliorations",trans:"Traductions",dups:"Doublons et incohérences"};
+const CAT={units:"Unités et figurines",equip:"Options d'équipement à relier",weapons:"Armes et équipements",abilities:"Compétences et mots-clés",rules:"Règles et capacités",strats:"Stratagèmes et améliorations",trans:"Traductions",dups:"Doublons et incohérences"};
 const KND={missing:"Donnée manquante",incoh:"Donnée incohérente",unver:"Donnée non vérifiée",dup:"Doublon potentiel"};
 const PRIO={1:"Haute",2:"Moyenne",3:"Basse"};
 const isBlank=v=>v==null||String(v).trim()==="";
@@ -10479,6 +10534,11 @@ function cxIssues(){if(!D.ready)return[];const c=cx(),key=(D.man&&D.man.version|
  (D.rules||[]).forEach(r=>{if(isBlank(r.d)&&r.n)add({id:"ru|"+nk(r.n),cat:"rules",kind:"missing",pr:2,name:r.n,sub:"Règle",title:"Description absente",why:"Cette règle n'a pas de texte.",ref:{t:"rule",id:r.n},done:()=>!isBlank(((D.rules.find(x=>x.n===r.n))||{}).d)})});
  D.str.forEach(s=>{const mis=[["fx","Effet"],["when","Moment"]].filter(([f])=>isBlank(s[f])).map(x=>x[1]);if(isBlank(s.cp))mis.push("Coût en PC");if(mis.length)add({id:"st|"+s.id,cat:"strats",kind:"missing",pr:2,name:tName(s.n).t,sub:"Stratagème"+(s.det?" · "+tName(s.det).t:""),title:"Information absente : "+mis.join(", "),why:"Ce stratagème n'est pas complet.",ref:{t:"strat",id:s.id},done:()=>{const x=D.str.find(y=>y.id===s.id)||{};return !isBlank(x.fx)&&!isBlank(x.when)&&!isBlank(x.cp)}})});
  D.enh.forEach(e=>{if(e.pts==null||e.pts==="")add({id:"ep|"+e.id,cat:"strats",kind:"missing",pr:1,name:tName(e.n).t,sub:"Amélioration · "+tName(e.det||"").t,title:"Points manquants",why:"Le coût en points de cette amélioration n'est pas connu : l'appli affiche « à vérifier » dans les listes. Complète-le.",ref:{t:"enh",id:e.id},done:()=>{const x=D.enh.find(y=>y.id===e.id)||{};return !(x.pts==null||x.pts==="")}});if(isBlank(e.d))add({id:"en|"+e.id,cat:"strats",kind:"missing",pr:2,name:tName(e.n).t,sub:"Amélioration",title:"Description absente",why:"Cette amélioration n'a pas de texte.",ref:{t:"enh",id:e.id},done:()=>!isBlank((D.enh.find(y=>y.id===e.id)||{}).d)})});
+ /* 3b. options d'équipement : noms non reliés aux armes de la fiche, associations incertaines, options non comprises, restrictions contradictoires (une ligne par groupe de fiches identiques) */
+ try{const sg=new Set();D.units.forEach(u=>{if(!eqHas(u))return;const g=eqGid(u);if(sg.has(g))return;sg.add(g);const A=eqCached(u);if(!A||!A.P.length)return;const n=k=>A.P.filter(x=>x.k===k).length,parts=[];
+  if(n("none"))parts.push(n("none")+" nom"+(n("none")>1?"s":"")+" non associé"+(n("none")>1?"s":""));if(n("maybe"))parts.push(n("maybe")+" association"+(n("maybe")>1?"s":"")+" incertaine"+(n("maybe")>1?"s":""));if(n("missing"))parts.push(n("missing")+" arme absente");if(n("contra")+n("dangling"))parts.push((n("contra")+n("dangling"))+" restriction à revoir");if(n("restr"))parts.push(n("restr")+" restriction à définir");if(n("unread"))parts.push(n("unread")+" option non comprise");
+  const tw=eqTwins(u).length,hard=n("missing")+n("contra")+n("dangling")>0;
+  add({id:"eq|"+g,cat:"equip",kind:hard?"incoh":"unver",pr:hard?1:3,name:tName(u.n).t+(tw?" (+"+tw+" fiche"+(tw>1?"s":"")+" identique"+(tw>1?"s":"")+")":""),sub:facLbl(u),title:parts.join(" · "),why:"HAMMER n'arrive pas à relier tous les noms d'armes du texte d'équipement aux armes de la fiche. Ouvre « Options d'équipement » pour les associer et définir les restrictions.",ref:{t:"unit",id:u.id,eq:1},done:()=>{const uu=D.byId[u.id],A2=uu&&eqAnalyse(uu);return !A2||!A2.P.length}})})}catch(err){try{console.error(err)}catch(_){}}
  /* 4. traductions non vérifiées (une seule ligne par nom) */
  const seen=new Set();
  D.units.forEach(u=>{const t=tName(u.n);if(t.st==="chk"&&t.prop&&!seen.has("u"+nk(u.n))){seen.add("u"+nk(u.n));add({id:"tu|"+nk(u.n),cat:"trans",kind:"unver",pr:3,name:u.n,sub:"Nom d'unité",title:"Traduction proposée, non vérifiée : « "+t.prop+" »",why:"Ce nom français est une proposition automatique. Confirme-le ou corrige-le.",ref:{t:"tr",en:u.n,fr:t.prop},done:()=>tName(u.n).st==="ok"})}});
@@ -10664,12 +10724,14 @@ const CXST={todo:"À vérifier",prog:"En cours",ok:"Validé"},CXKI={unit:"Unité
 const cxIn=(f,l,v,o)=>`<label class="cxl${isBlank(v)&&!(o&&o.opt)?" cxe":""}">${E(l)}<input data-cxf="${f}" value="${E(v==null?"":v)}" ${o&&o.ph?`placeholder="${E(o.ph)}"`:""} ${o&&o.num?'inputmode="decimal"':""} autocomplete="off"></label>`;
 const cxTa=(f,l,v,r,opt)=>`<label class="cxl${isBlank(v)&&!opt?" cxe":""}">${E(l)}<textarea data-cxf="${f}" rows="${r||4}">${E(v==null?"":v)}</textarea></label>`;
 const cxRd=()=>{const o={};document.querySelectorAll("#cxed [data-cxf]").forEach(e=>{o[e.dataset.cxf]=e.type==="checkbox"?e.checked:e.value});return o};
-const cxRedraw=()=>{try{draw()}catch(_){}};
+const cxRedraw=()=>{let st=0;try{const o=document.querySelector(".cxov:not(.cxov2)");st=o?o.scrollTop:0}catch(_){}try{draw()}catch(_){}try{const o=document.querySelector(".cxov:not(.cxov2)");if(o&&st)o.scrollTop=st}catch(_){}};
 function cxCss(){if(document.getElementById("cxcss"))return;const s=document.createElement("style");s.id="cxcss";s.textContent=`.cxl{display:block;font-size:12px;color:var(--mu,#9aa);margin:6px 0 0}.cxl input,.cxl textarea,.cxl select{width:100%;box-sizing:border-box;margin-top:2px;font-size:16px}.cxg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.cxi{border-left:4px solid #888}.cxi.p1{border-left-color:#e05555}.cxi.p2{border-left-color:#e0a030}.cxi.p3{border-left-color:#6a8}.cxbt{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.cxbt .b{min-height:44px}.cxch{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.cxch .b.on{background:#7f9cff;color:#000}.cxok{color:#55c46e}.cxe input,.cxe textarea{border:2px solid #e05555}.cxban{background:#e0553522;border:1px solid #e05555;border-radius:8px;padding:8px;margin:6px 0}.cxd>summary{padding:6px 0;cursor:pointer;min-height:36px}.cxpv{border:1px solid #8886;border-radius:8px;padding:8px;margin:6px 0}.cxov{position:fixed;inset:0;z-index:9000;background:#000b;overflow:auto;padding:8px 8px 90px}.cxov2{z-index:9100}.cxpn{background:var(--card,#1b1b20);border:1px solid #8886;border-radius:12px;padding:10px;max-width:640px;margin:0 auto}.cxst{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:4px 0}.cxc{border:1px solid #8886;border-radius:8px;text-align:center;padding:3px 2px;cursor:pointer;min-height:40px}.cxc small{display:block;font-size:10px;opacity:.7}.cxc b{font-size:15px}.cxc.cxe2{border-color:#e05555;background:#e0555522}.cxw{border:1px solid #8884;border-radius:8px;padding:6px;margin:6px 0}.cxw.bad{border-color:#e05555}.cxw.cxhl{box-shadow:0 0 0 2px #e0a030}.cxwn{font-weight:700;cursor:pointer}.cxwg{display:grid;gap:4px;margin-top:4px}.cxtx{cursor:pointer;text-decoration:underline dotted}.cxer{color:#e05555;font-weight:600;margin:6px 0}`;document.head.appendChild(s)}
-function cxEditor(){const e=CXS.ed;if(!e)return"";const r=e.ref,bt=(a,t,cls,x)=>`<button class="b ${cls||""}" data-cx="${a}" ${x||""}>${t}</button>`;const is=e.issue&&cxIssues().find(x=>x.id===e.issue);let h=`<div class="cxov"><div class="cxpn" id="cxed"><div class="row" style="justify-content:space-between"><b>✏️ ${E(e.title||"Modifier")}</b><button class="b" data-cx="close" aria-label="Fermer">✕</button></div><p class="bib-meta">Touche n'importe quel texte de la fiche pour le modifier.</p>`+(is?`<div class="cxban"><b>À corriger : ${E(is.name)}</b><br>${E(is.title)}<br><small>${E(is.why)}</small><br><small>Les champs vides sont entourés en rouge.</small></div>`:"");
+function cxEditor(){const e=CXS.ed;if(!e)return"";const r=e.ref,bt=(a,t,cls,x)=>`<button class="b ${cls||""}" data-cx="${a}" ${x||""}>${t}</button>`;const is=e.issue&&cxIssues().find(x=>x.id===e.issue);let h=`<div class="cxov"><div class="cxpn" id="cxed"><div class="row" style="justify-content:space-between"><b>✏️ ${E(e.sub==="eq"?"Options d'équipement : "+((r.unit?D.byId[r.unit]:D.byId[r.id])?tName((r.unit?D.byId[r.unit]:D.byId[r.id]).n).t:""):(e.title||"Modifier"))}</b><button class="b" data-cx="close" aria-label="Fermer">✕</button></div>${e.sub==="eq"?"":`<p class="bib-meta">Touche n'importe quel texte de la fiche pour le modifier.</p>`}`+(is?`<div class="cxban"><b>À corriger : ${E(is.name)}</b><br>${E(is.title)}<br><small>${E(is.why)}</small>${e.sub==="eq"?"":"<br><small>Les champs vides sont entourés en rouge.</small>"}</div>`:"");
  if(e.err)h+=`<div class="cxer">⚠ ${E(e.err)}</div>`;
+ if(e.note)h+=`<div class="cxok">${E(e.note)}</div>`;
  const u=r.unit?D.byId[r.unit]:(r.t==="unit"?D.byId[r.id]:null);
- if(e.sub==="addew"){const cur=e.eidx!=null?cxEW(r.id)[e.eidx]:null,v=cur||{};h+=`<p class="bib-meta">${cur?"Modifier":"Nouveau"} profil d'arme lié. Tous les champs doivent être remplis.</p>`+cxIn("n","Nom de l'arme (anglais)",v.n||"")+cxIn("fr","Nom français (facultatif)",cur?tName(v.n).t:"",{opt:1})+`<label class="cxl">Type<select data-cxf="kind"><option value="t" ${v.k!=="m"?"selected":""}>Distance</option><option value="m" ${v.k==="m"?"selected":""}>Mêlée</option></select></label><div class="cxg">${cxIn("r","Portée",v.r&&v.r!=="Melee"?v.r:"",{ph:'24"'})}${cxIn("a","Attaques",v.a)}${cxIn("sk","CT / CC",v.sk,{ph:"3+"})}${cxIn("s","Force",v.s)}${cxIn("ap","PA",v.ap)}${cxIn("d","Dégâts",v.d)}</div>`+cxIn("kw","Mots-clés de l'arme (séparés par des virgules)",(v.kw||[]).join(", "),{opt:1})+`<div class="cxbt">${bt("saveew","Enregistrer le profil","p")}${bt("cancelsub","Annuler")}</div>`}
+ if(e.sub==="eq"&&u){h+=eqPanelHtml(u,e)}
+ else if(e.sub==="addew"){const cur=e.eidx!=null?cxEW(r.id)[e.eidx]:null,v=cur||{};h+=`<p class="bib-meta">${cur?"Modifier":"Nouveau"} profil d'arme lié. Tous les champs doivent être remplis.</p>`+cxIn("n","Nom de l'arme (anglais)",v.n||"")+cxIn("fr","Nom français (facultatif)",cur?tName(v.n).t:"",{opt:1})+`<label class="cxl">Type<select data-cxf="kind"><option value="t" ${v.k!=="m"?"selected":""}>Distance</option><option value="m" ${v.k==="m"?"selected":""}>Mêlée</option></select></label><div class="cxg">${cxIn("r","Portée",v.r&&v.r!=="Melee"?v.r:"",{ph:'24"'})}${cxIn("a","Attaques",v.a)}${cxIn("sk","CT / CC",v.sk,{ph:"3+"})}${cxIn("s","Force",v.s)}${cxIn("ap","PA",v.ap)}${cxIn("d","Dégâts",v.d)}</div>`+cxIn("kw","Mots-clés de l'arme (séparés par des virgules)",(v.kw||[]).join(", "),{opt:1})+`<div class="cxbt">${bt("saveew","Enregistrer le profil","p")}${bt("cancelsub","Annuler")}</div>`}
  else if(e.sub==="addw"){h+=`<p class="bib-meta">Nouvelle arme pour « ${E(tName(u.n).t)} ». Tous les champs doivent être remplis.</p>`+cxIn("n","Nom de l'arme (anglais)","")+cxIn("fr","Nom français (facultatif)","",{opt:1})+`<label class="cxl">Type<select data-cxf="kind"><option value="t" ${e.kind!=="m"?"selected":""}>Tir (à distance)</option><option value="m" ${e.kind==="m"?"selected":""}>Mêlée</option></select></label>`+`<div class="cxg">${cxIn("r","Portée","",{ph:'24"'})}${cxIn("a","Attaques","")}${cxIn("sk","CT / CC","",{ph:"3+"})}${cxIn("s","Force","")}${cxIn("ap","PA","")}${cxIn("d","Dégâts","")}</div>`+cxIn("kw","Mots-clés de l'arme (séparés par des virgules)","",{opt:1});
   h+=`<div class="cxbt">${bt("saveaddw","Ajouter l'arme","p")}${bt("cancelsub","Annuler")}</div>`}
  else if(e.sub==="addp"){h+=`<p class="bib-meta">Nouveau profil de figurine pour « ${E(tName(u.n).t)} ».</p>`+cxIn("n","Nom du profil",e.pn||"")+`<div class="cxg">${["M","E","SV","PV","CD","CO"].map(k=>cxIn(k,k,"")).join("")}</div><div class="cxbt">${bt("saveaddp","Ajouter le profil","p")}${bt("cancelsub","Annuler")}</div>`}
@@ -10683,6 +10745,7 @@ function cxEditor(){const e=CXS.ed;if(!e)return"";const r=e.ref,bt=(a,t,cls,x)=>
   h+=dr("w","🎯 Armes ("+((u.rw||[]).length+(u.mw||[]).length)+")",[["rw","t"],["mw","m"]].map(([f,k])=>(u[f]||[]).map(w=>`<div class="row" style="justify-content:space-between;gap:6px"><span>${k==="m"?"⚔":"🎯"} ${E(tName(cxWn(w)).t)}${(w.a==null||w.a==="")?" ⚠":""}</span><span><button class="b" data-cx="editw" data-r="${cxEnc({t:"weapon",unit:u.id,k:cxWk(w,k)})}">Modifier</button> <button class="b" data-cx="delw" data-r="${cxEnc({t:"weapon",unit:u.id,k:cxWk(w,k)})}">Supprimer</button></span></div>`).join("")).join("")+`<div class="cxbt">${bt("addw","Ajouter une arme")}${bt("assoc","Associer une arme existante")}</div>`,false);
   h+=dr("ab","✨ Compétences ("+(u.ab||[]).length+")",(u.ab||[]).map(a=>`<div class="row" style="justify-content:space-between;gap:6px"><span>${E(tAB(a.n).t)}${isBlank(a.d)?" ⚠":""}</span><span><button class="b" data-cx="edita" data-r="${cxEnc({t:"ability",unit:u.id,n:a.n})}">Modifier</button> <button class="b" data-cx="dela" data-n="${E(a.n)}">Supprimer</button></span></div>`).join("")+`<div class="cxbt">${bt("adda","Ajouter une compétence")}</div>`,false);
   h+=dr("kw","🏷 Mots-clés ("+(u.kw||[]).length+")",`<div class="cxch">${(u.kw||[]).map(k=>`<button class="b" data-cx="delkw" data-n="${E(k)}" title="Retirer">${E(tKW(k).t)} ✕</button>`).join("")}</div>`+cxIn("kwadd","Ajouter un mot-clé","",{opt:1})+`<div class="cxbt">${bt("addkw","Ajouter le mot-clé")}</div>`,false);
+  h+=dr("eq","⚙ Options d'équipement"+(()=>{try{const A=eqAnalyse(u);return A&&A.P.length?" ⚠ "+A.P.length:""}catch(_){return""}})(),(()=>{try{if(!eqHas(u))return`<p class="bib-meta">Cette fiche n'a pas d'options d'équipement.</p>`;const w=u.wp||{},tw=eqTwins(u);return`<p class="bib-meta">Texte officiel de la fiche :</p>`+(w.loadout?`<div class="eqt" style="margin-bottom:6px"><b>Équipement de base</b><br>${E(String(w.loadout).replace(/\*\*/g,""))}</div>`:"")+(w.opt||[]).map((t,i)=>`<div class="eqt" style="margin-bottom:6px"><b>Option ${i+1}</b><br>${E(String(t).replace(/\*\*/g,""))}</div>`).join("")+(tw.length?`<p class="bib-meta">🔗 ${tw.length} fiche${tw.length>1?"s":""} identique${tw.length>1?"s":""} partage${tw.length>1?"nt":""} ces corrections.</p>`:"")+`<div class="cxbt">${bt("eqopen","Corriger les associations et les restrictions","p")}</div>`}catch(err){return`<p class="cxer">${E(err&&err.message)}</p>`}})(),false);
   h+=`<div class="cxbt">${bt("saveu","Enregistrer les modifications","p")}${bt("valid","Valider la fiche")}${bt("cancel","Fermer")}</div><div class="cxbt">${bt("delu","Supprimer la fiche")}</div>`} else if(r.t==="weapon"){const k=r.k.split("|")[0],f=k==="m"?"mw":"rw",w=(u[f]||[]).find(x=>cxWk(x,k)===r.k)||{};const nameless=!cxWn(w),md=cxWModels(u,cxWn(w)),cd=nameless?cxCands(u):[];h+=`<p class="bib-meta"><b>Unité :</b> ${E(tName(u.n).t)} · <b>Figurine :</b> ${E(md.length?md.join(", "):nameless&&cd.length===1?cd[0].m:(u.pr||[]).map(p=>tName(p.n).t).join(", "))}</p>`+(nameless?cxIn("n","Nom de l'arme (anglais)",cd.length===1?cd[0].it:"")+(cd.length?`<div class="cxch">${cd.map(x=>`<button class="b" data-cx="pickn" data-n="${E(x.it)}">${E(x.it)} <small>(${E(x.m)})</small></button>`).join("")}</div>`:"")+(r.empty?`<div class="cxbt"><button class="b" data-cx="delw1">Supprimer cette ligne vide</button></div>`:""):"")+cxFiche(u,r.k)+`<p class="bib-meta">Les valeurs déjà connues sont préremplies ; ce qui manque est entouré en rouge.</p><p class="bib-meta">Arme de « ${E(tName(u.n).t)} » · ${E(cxWn(w))}${w._ref?" · arme partagée : la modifier la change pour toutes les unités qui l'utilisent":""}</p>`+cxIn("fr","Nom français",tName(cxWn(w)).t)+(k==="t"?cxIn("r","Portée",w.r):"")+`<div class="cxg">${cxIn("a","Attaques",w.a)}${cxIn("sk","CT / CC",w.sk)}${cxIn("s","Force",w.s)}${cxIn("ap","PA",w.ap)}${cxIn("d","Dégâts",w.d)}</div>`+cxIn("kw","Mots-clés de l'arme (virgules)",(w.kw||[]).join(", "),{opt:1})+(w._ref?"":`<label class="cxl"><input type="checkbox" data-cxf="all" style="width:auto;margin-right:6px">Appliquer aussi aux autres unités qui ont exactement cette arme</label>`)+`<div class="cxbt">${bt("savew","Enregistrer les modifications","p")}${bt("validw","Valider la fiche")}${bt("delw1","Supprimer l'arme")}${bt("cancel","Annuler")}</div>`}
  else if(r.t==="ability"){const a=(u.ab||[]).find(x=>nk(x.n)===nk(r.n))||{};h+=cxFiche(u)+`<p class="bib-meta">Compétence de « ${E(tName(u.n).t)} »</p>`+cxIn("fr","Nom français",tAB(a.n).t)+cxTa("d","Description",a.d,6)+`<div class="cxbt">${bt("savea","Enregistrer les modifications","p")}${bt("dela1","Supprimer")}${bt("cancel","Annuler")}</div>`}
  else if(r.t==="rule"){const x=D.rules.find(y=>y.n===r.id)||{};h+=`<p class="bib-meta">Nom d'origine : ${E(x.n)}</p>`+cxIn("fr","Nom français",tAB(x.n).t)+cxTa("d","Description",x.d,6)+`<div class="cxbt">${bt("saver","Enregistrer les modifications","p")}${bt("delr","Supprimer")}${bt("cancel","Annuler")}</div>`}
@@ -10700,7 +10763,7 @@ function cxView(){cxCss();if(!D.ready&&!D.err)init();const all=cxIssues(),cnt={t
  let list=all.filter(i=>(!CXS.cat||i.cat===CXS.cat)&&(!CXS.kind||i.kind===CXS.kind)&&(CXS.v==="all"||(CXS.v==="a"?i.state!=="ok":i.state===CXS.v))).sort((a,b)=>a.pr-b.pr||a.name.localeCompare(b.name));
  const chip=(a,k,l,on)=>`<button class="b ${on?"on":""}" data-cx="${a}" data-k="${k}">${l}</button>`;
  let h=`<div class="card"><b>🔎 L'Administratum</b><p class="bib-meta">Ici tu retrouves ce qui manque ou paraît douteux dans la bibliothèque, et tu le corriges. Rien n'est jamais inventé : une alerte disparaît quand la donnée est vraiment renseignée et que tu la valides.</p>${CXS.msg?`<div class="cxok">${E(CXS.msg)}</div>`:""}</div>`+cxEditor();
- const tb=(k,l)=>`<button class="b ${CXS.tab===k?"on":""}" data-cx="tab" data-k="${k}">${l}</button>`;h+=`<div class="cxch">${tb("v","⚠ À vérifier ("+(cnt.todo+cnt.prog)+")")}${tb("s","🔎 Rechercher et modifier")}${tb("h","🕘 Historique")}</div>`;
+ const tb=(k,l)=>`<button class="b ${CXS.tab===k?"on":""}" data-cx="tab" data-k="${k}">${l}</button>`;h+=`<div class="cxch">${tb("v","⚠ À vérifier ("+(cnt.todo+cnt.prog)+")")}${tb("s","🔎 Recherche")}${tb("h","🕘 Historique")}</div>`;
  if(CXS.tab==="v"){
  h+=`<h3 style="margin:10px 0 6px">Éléments à vérifier (${cnt.todo+cnt.prog} à traiter · ${cnt.ok} validés)</h3><div class="cxch">${chip("v","a","À traiter",CXS.v==="a")}${chip("v","todo","À vérifier",CXS.v==="todo")}${chip("v","prog","En cours",CXS.v==="prog")}${chip("v","ok","Validés",CXS.v==="ok")}${chip("v","all","Tout",CXS.v==="all")}</div><div class="cxch">${chip("kind","","Tous types",!CXS.kind)}${Object.keys(KND).map(k=>chip("kind",k,E(KND[k]),CXS.kind===k)).join("")}</div>`;
  if(!list.length)h+=`<div class="card"><p class="bib-meta">Rien à afficher avec ce filtre. 🎉</p></div>`;
@@ -10713,17 +10776,19 @@ function cxView(){cxCss();if(!D.ready&&!D.err)init();const all=cxIssues(),cnt={t
  if(dl.length&&CXS.tab==="s")h+=`<h3 style="margin:18px 0 6px">Fiches masquées</h3>`+dl.map(k=>`<div class="card row" style="justify-content:space-between"><span>${E(cxDelLabel(k))}</span><button class="b" data-cx="restore" data-i="${E(k)}">Restaurer</button></div>`).join("");
 if(CXS.tab==="h")h+=`<div class="card"><b>🕘 Historique des modifications (${c.hist.length})</b></div>`+(c.hist.length?c.hist.slice(0,40).map(x=>`<div class="card"><b>${E(x.label)}</b><div class="bib-meta">${new Date(x.at).toLocaleString("fr-FR")}${x.undone?" · annulée":""}</div><div class="bib-meta">${E(cxHistDesc(x))}</div>${x.undone?"":`<button class="b" data-cx="undo" data-i="${E(x.id)}">Annuler cette modification</button>`}</div>`).join(""):'<p class="bib-meta">Aucune modification pour l\'instant.</p>');
  return h}
-function cxResHtml(){const q=CXS.q;if(nk(q).length<2)return'<p class="bib-meta">Tape au moins 2 lettres.</p>';const l=cxSearch(q);if(!l.length)return'<p class="bib-meta">Aucun résultat. Tu peux créer la donnée avec les boutons ci-dessous.</p>';return l.slice(0,CXS.qmore).map(x=>`<div class="row" style="justify-content:space-between;gap:6px;padding:6px 0;border-bottom:1px solid #8883"><span><b>${E(x.fr||x.en)}</b>${nk(x.fr)!==nk(x.en)?` <small class="bib-meta">(${E(x.en)})</small>`:""}<br><small class="bib-meta">${CXKI[x.t]||x.t} · ${E(x.sub)}</small></span><button class="b" data-cx="open" data-r="${cxEnc(x.ref)}">Modifier</button></div>`).join("")+(l.length>CXS.qmore?`<button class="b" data-cx="qmore">Afficher la suite (${l.length-CXS.qmore})</button>`:"")}
+function cxResHtml(){const q=CXS.q;if(nk(q).length<2)return'<p class="bib-meta">Tape au moins 2 lettres.</p>';const l=cxSearch(q);if(!l.length)return'<p class="bib-meta">Aucun résultat. Tu peux créer la donnée avec les boutons ci-dessous.</p>';return l.slice(0,CXS.qmore).map(x=>`<div class="row" data-cx="open" data-r="${cxEnc(x.ref)}" style="justify-content:space-between;gap:6px;padding:6px 0;border-bottom:1px solid #8883;cursor:pointer"><span><b>${E(x.fr||x.en)}</b>${nk(x.fr)!==nk(x.en)?` <small class="bib-meta">(${E(x.en)})</small>`:""}<br><small class="bib-meta">${CXKI[x.t]||x.t} · ${E(x.sub)}</small></span><button class="b" data-cx="open" data-r="${cxEnc(x.ref)}">Modifier</button></div>`).join("")+(l.length>CXS.qmore?`<button class="b" data-cx="qmore">Afficher la suite (${l.length-CXS.qmore})</button>`:"")}
 function cxOpen(ref,back){CXS.ed={ref,back:back||null,title:"Modifier",sub:null,err:""};const u=ref.unit?D.byId[ref.unit]:(ref.t==="unit"?D.byId[ref.id]:null);if(ref.t==="unit"&&u)CXS.ed.title="Fiche « "+tName(u.n).t+" »";else if(ref.t==="weapon"){const w=(u&&[...(u.rw||[]),...(u.mw||[])].find(x=>cxWk(x,"t")===ref.k||cxWk(x,"m")===ref.k));CXS.ed.title="Fiche de l'arme : "+(w&&cxWn(w)?tName(cxWn(w)).t:"arme sans nom")}else if(ref.t==="ability")CXS.ed.title="Fiche de la compétence : "+tAB(ref.n).t;else if(ref.t==="newrule")CXS.ed.title="Nouvelle règle";else if(ref.t==="newstrat")CXS.ed.title="Nouveau stratagème";else CXS.ed.title="Modifier : "+(CXKI[ref.t]||"")}
 function cxDone(res,back){if(res&&res.err){CXS.ed.err=res.err;return false}const r=(res&&res.r)||{sheets:0,lists:0};CXS.msg="✓ Enregistré"+(r.sheets||r.lists?" · "+r.sheets+" fiche(s) de collection et "+r.lists+" liste(s) mises à jour":"")+".";CXS.ed=back!==false&&CXS.ed&&CXS.ed.back?CXS.ed.back:null;return true}
 document.addEventListener("input",e=>{const q=e.target&&e.target.dataset&&e.target.dataset.cxQ;if(!q)return;if(q==="main"){CXS.q=e.target.value;CXS.qmore=30;const r=document.getElementById("cxres");if(r)r.innerHTML=cxResHtml()}else if(q==="assoc"&&CXS.ed){CXS.ed.q=e.target.value;const f=cxRd();clearTimeout(cxResT);cxResT=setTimeout(()=>{cxRedraw();setTimeout(()=>{const i=document.querySelector("[data-cx-q=assoc]");if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}},0)},350)}});
 let cxResT=0;
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-cx]");if(!b)return;e.preventDefault();e.stopPropagation();const a=b.dataset.cx,ed=CXS.ed,r=b.dataset.r?cxDec(b.dataset.r):null;let ok=true;
  try{
- if(ed&&ed.ref&&ed.ref.t==="unit"&&!ed.sub&&["editw","edita","addw","assoc","addp","adda","delp","dela","delkw","delw"].includes(a)){const u0=D.byId[ed.ref.id];if(u0&&document.getElementById("cxed")&&document.querySelector("#cxed [data-cxf=pts]"))cxSaveUnit(u0,cxRd())}
+ if(ed&&ed.note&&a.indexOf("eq")!==0)ed.note="";
+ if(ed&&ed.ref&&ed.ref.t==="unit"&&!ed.sub&&["eqopen","editw","edita","addw","assoc","addp","adda","delp","dela","delkw","delw"].includes(a)){const u0=D.byId[ed.ref.id];if(u0&&document.getElementById("cxed")&&document.querySelector("#cxed [data-cxf=pts]"))cxSaveUnit(u0,cxRd())}
  if(a==="v"){CXS.v=b.dataset.k;CXS.more=25}else if(a==="cat"){CXS.cat=b.dataset.k;CXS.more=25}else if(a==="kind"){CXS.kind=b.dataset.k;CXS.more=25}
  else if(a==="more")CXS.od["m"+b.dataset.k]=(CXS.od["m"+b.dataset.k]||25)+25;else if(a==="qmore")CXS.qmore+=30;
- else if(a==="fix"){const i=cxIssues().find(x=>x.id===b.dataset.i);if(i){CXS.ed=null;cxOpen(i.ref);CXS.ed.issue=i.id;if(i.ref.pm){CXS.ed.sub="addp";CXS.ed.pn=i.ref.pm}if(/^ps\|/.test(i.id))CXS.o.pr=true;if(/^pc\|/.test(i.id))CXS.o.id=true;if(/^(dw|tc)\|/.test(i.id))CXS.o.w=true;const c=cx();if(!c.st[i.id]||c.st[i.id].s!=="ok"){c.st[i.id]={s:"prog",at:Date.now()};sv();CXI=null}}}
+ else if(a.indexOf("eq")===0&&typeof eqClick==="function"){if(ed)eqClick(a,b,ed)}
+ else if(a==="fix"){const i=cxIssues().find(x=>x.id===b.dataset.i);if(i){CXS.ed=null;cxOpen(i.ref);CXS.ed.issue=i.id;if(i.ref.pm){CXS.ed.sub="addp";CXS.ed.pn=i.ref.pm}if(i.ref.eq){CXS.ed.sub="eq"}if(/^ps\|/.test(i.id))CXS.o.pr=true;if(/^pc\|/.test(i.id))CXS.o.id=true;if(/^(dw|tc)\|/.test(i.id))CXS.o.w=true;const c=cx();if(!c.st[i.id]||c.st[i.id].s!=="ok"){c.st[i.id]={s:"prog",at:Date.now()};sv();CXI=null}}}
  else if(a==="vi"){const i=cxIssues().find(x=>x.id===b.dataset.i);const m=i&&cxValidate(i);CXS.msg=m||"✓ Fiche validée.";if(m)toast(m)}
  else if(a==="open")cxOpen(r);else if(a==="nr")cxOpen({t:"newrule"});else if(a==="ns")cxOpen({t:"newstrat"});
  else if(a==="cancel"){CXS.ed=ed&&ed.back?ed.back:null}
@@ -10772,12 +10837,222 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
  else if(a==="restore"){cxRestoreUnit(b.dataset.i);CXS.msg="✓ Fiche restaurée."}
  else if(a==="undo"){cxUndo(b.dataset.i);CXS.tab="h";CXS.msg="✓ Modification annulée."}
  }catch(err){try{console.error(err)}catch(_){}if(CXS.ed)CXS.ed.err="Erreur : "+(err&&err.message)}
- cxRedraw();if(a==="fix"||a==="open"||a==="nr"||a==="ns"||a==="editw"||a==="edita"||a==="addw"||a==="addp"||a==="adda"||a==="assoc")setTimeout(()=>{const x=document.querySelector(".cxov");x&&(x.scrollTop=0)},30)},true);
+ cxRedraw();if(a==="eqpick"||a==="eqrnew"||a==="eqredit"||a==="eqwo")setTimeout(()=>{const x=a==="eqpick"?document.getElementById("eqpk"):a==="eqwo"?document.querySelector("#cxed .eqt.wo"):document.getElementById("eqf");x&&x.scrollIntoView({block:"center"})},40);
+ if(a==="fix"||a==="open"||a==="nr"||a==="ns"||a==="editw"||a==="edita"||a==="addw"||a==="addp"||a==="adda"||a==="assoc"||a==="eqopen"||a==="eqback")setTimeout(()=>{const x=document.querySelector(".cxov");x&&(x.scrollTop=0)},30)},true);
 document.addEventListener("click",e=>{const x=e.target.closest&&e.target.closest("[data-cxe]");if(!x||e.target.closest("[data-cx]"))return;const ed=CXS.ed;if(!ed)return;e.preventDefault();e.stopPropagation();const d=x.dataset,uid=ed.ref.unit||ed.ref.id;cxFeOpen({u:uid,t:d.cxe,k:d.k,f:d.f,p:d.p,n:d.n});cxRedraw();setTimeout(()=>{const i=document.querySelector("#cxfe [data-cxfv]");i&&i.focus()},60)},true);
-document.addEventListener("toggle",e=>{const d=e.target;if(!d||!d.dataset)return;if(d.dataset.cxod!==undefined){CXS.od[d.dataset.cxod]=d.open;if(d.open)document.querySelectorAll("details[data-cxod]").forEach(o=>{if(o!==d&&o.open){o.open=false;CXS.od[o.dataset.cxod]=false}})}else if(d.dataset.cxo!==undefined){CXS.o[d.dataset.cxo]=d.open;if(d.open)document.querySelectorAll("details[data-cxo]").forEach(o=>{if(o!==d&&o.open){o.open=false;CXS.o[o.dataset.cxo]=false}})}},true);
+document.addEventListener("toggle",e=>{const d=e.target;if(!d||!d.dataset)return;if(d.dataset.eqo!==undefined){if(CXS.ed&&CXS.ed.eq)CXS.ed.eq.openAuto=d.open;return}if(d.dataset.cxod!==undefined){CXS.od[d.dataset.cxod]=d.open;if(d.open)document.querySelectorAll("details[data-cxod]").forEach(o=>{if(o!==d&&o.open){o.open=false;CXS.od[o.dataset.cxod]=false}})}else if(d.dataset.cxo!==undefined){CXS.o[d.dataset.cxo]=d.open;if(d.open)document.querySelectorAll("details[data-cxo]").forEach(o=>{if(o!==d&&o.open){o.open=false;CXS.o[o.dataset.cxo]=false}})}},true);
 window.XV=window.XV||{};XV.ctr=function(){try{return cxView()}catch(e){return`<div class="card"><b>Erreur</b><p class="mu">${E(e&&e.message)}</p></div>`}};
-window.CXN=()=>{try{return cxIssues().filter(i=>i.state!=="ok").length}catch(_){return 0}};
+window.CXN=()=>{try{return cxIssues().filter(i=>i.state!=="ok"&&!(i.cat==="equip"&&i.pr>2)).length}catch(_){return 0}};
 Object.assign(window.CXDBG,{raw:{tName,enhApplyAll,cxSaveEW,cxDelEW,cxEW,cxIsLeg,CXS,nk,cx,sv,cxAddWeapon,cxAssocWeapon,cxSaveWeapon,cxSaveUnit,cxDelWeapon,cxDelUnit,cxUndo,cxValidate,cxSearch,cxIssues,cxSetTr,cxSaveAbility,cxAddAbility,cxAddProfile,cxUsage,cxResolved,cxSaveRule,cxAddRule,cxAddKw,cxDelKw,cxDelAbility,cxDelProfile,cxDelItem}});
+
+
+/* ===== L'Administratum : correction des options d'équipement =====
+   Associations « nom lu dans le texte de la fiche » → « arme existante de la fiche » et restrictions entre armes.
+   Source de vérité unique : LB().cx.eq[<groupe de fiches identiques>] (même sauvegarde, même historique que le reste de L'Administratum).
+   Le moteur EQE (equip.js) lit ces corrections à chaque calcul : configurateur, modification d'unité, listes, validateur…
+   Rien n'est inventé ni modifié automatiquement : le texte officiel, les profils, les points et les armes restent intacts. */
+const EQR={inc:"Incompatible avec",req:"Obligatoirement avec",rep:"Remplace",exc:"Choix exclusif",cnd:"Conditionnel",qty:"Quantité minimale / maximale"};
+const EQRH={inc:"Les deux armes ne peuvent pas être portées par la même figurine.",req:"Si la première arme est portée, les autres doivent l'être aussi.",rep:"La première arme prend la place des autres : elle ne s'ajoute pas.",exc:"Parmi ces armes, une seule peut être portée par une figurine.",cnd:"La première arme n'est possible que si une condition d'équipement est remplie.",qty:"Nombre minimal et maximal d'exemplaires dans l'unité."};
+const eqHash=s=>{let a=5381,b=52711;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=((a<<5)+a+c)|0;b=((b<<5)^b)+c|0}return (a>>>0).toString(36)+(b>>>0).toString(36)};
+const EQGM=new WeakMap();
+/* groupe de fiches identiques : même équipement de base et mêmes options (texte officiel) → mêmes corrections partout */
+function eqGid(u){if(!u)return"";let g=EQGM.get(u);if(g)return g;const w=u.wp||{};g="q"+eqHash(nk(String(w.loadout||""))+"|"+(w.opt||[]).map(x=>nk(String(x||""))).join("|"));EQGM.set(u,g);return g}
+function eqTwins(u){const g=eqGid(u);return D.units.filter(x=>x!==u&&x.wp&&((x.wp.opt||[]).length||x.wp.loadout)&&eqGid(x)===g)}
+const eqHas=u=>!!(u&&u.wp&&((u.wp.opt||[]).length||u.wp.loadout));
+function eqData(u){const e=cx().eq;return(e&&e[eqGid(u)])||null}
+/* armes existantes de la fiche : une entrée par équipement (profils d'une même arme regroupés) ; identifiant unique = « e| » + nom normalisé */
+function eqWeapons(u){const m=new Map();[["rw","t"],["mw","m"]].forEach(([f,k])=>(u[f]||[]).forEach(w=>{const raw=cxWn(w),base=wgk(raw),key=nk(base);if(!key)return;let e=m.get(key);if(!e){e={id:"e|"+key,name:base,ws:[],kinds:new Set()};m.set(key,e)}e.ws.push({k,n:raw,key:cxWk(w,k)});e.kinds.add(k)}));return[...m.values()]}
+const eqDisp=n=>{try{return tName(n).t||n}catch(_){return n}};
+const eqKind=e=>e.kinds.size===2?"🎯⚔":e.kinds.has("m")?"⚔":"🎯";
+/* fournisseur du moteur d'équipement : appelé par EQE.model pour chaque fiche */
+const EQC=new Map();
+function eqAdm(lib){if(!lib)return null;const e=(LB().cx||{}).eq;if(!e)return null;const d=e[eqGid(lib)];if(!d)return null;
+ const ent=eqWeapons(lib),s=JSON.stringify(d),ws=ent.map(x=>x.id+x.name).join(","),hit=EQC.get(lib.id);if(hit&&hit.s===s&&hit.w===ws)return hit.adm;
+ const by=new Map(ent.map(x=>[x.id,x])),assoc=new Map(),assoc2=new Map(),known=new Set(),st=n=>nk(String(n||"").replace(/^(?:up to\s+)?\d+\s*[x×]?\s*/i,"").replace(/^(?:an?|one|the)\s+/i,""));
+ Object.keys(d.assoc||{}).forEach(k=>{const a=d.assoc[k];if(!a)return;try{known.add(lckBase(a.n||k))}catch(_){}if(a.w){const x=by.get(a.w);if(x){assoc.set(k,x.name);const s2=st(a.n||k);if(s2&&!assoc2.has(s2))assoc2.set(s2,x.name)}}});
+ Object.keys(d.names||{}).forEach(k=>{const x=d.names[k];if(x&&x.n){try{known.add(lckBase(x.n))}catch(_){}}});
+ const rel=[];(d.rel||[]).forEach(r=>{const nm=id=>{const x=by.get(id);return x?x.name:null},A=(r.a||[]).map(nm),B=(r.b||[]).map(nm);if(A.some(x=>!x)||B.some(x=>!x))return;
+  const cds=[];let bad=false;(r.conds||[]).forEach(c=>{if(c.t==="size"){cds.push({t:"size",op:c.op==="<="?"<=":">=",n:+c.n})}else{const x=nm(c.w);if(!x)bad=true;else cds.push({t:"w",has:!!c.has,w:c.w,cn:x})}});if(bad)return;
+  const o={id:r.id,t:r.t,a:A,b:B,ak:A.map(x=>lckBase(x)),bk:B.map(x=>lckBase(x)),any:!!r.any,conds:cds,min:r.min==null||r.min===""?null:+r.min,max:r.max==null||r.max===""?null:+r.max,per:r.per?+r.per:null};
+  if(r.t==="exc"){o.g=[...A,...B];o.gk=o.g.map(x=>lckBase(x))}rel.push(o)});
+ const adm={gid:eqGid(lib),sig:eqHash(s+"|"+ws),canon:n=>{const k=nk(n);if(assoc.has(k))return assoc.get(k);const s2=st(n);return s2&&assoc2.has(s2)?assoc2.get(s2):null},known,rel,names:d.names||{}};EQC.set(lib.id,{s,w:ws,adm});return adm}
+/* contrôle par totaux (listes importées sans équipement figurine par figurine) : quantités ; les autres relations seulement pour une figurine seule */
+function eqTotalsCheck(lib,size,g,out,nm){try{const M=EQE.model(lib),rel=(M&&M.adm&&M.adm.rel)||[];if(!rel.length)return;
+ const items=Object.keys(g).map(k=>({n:g[k].name,q:g[k].n})),use=size===1?rel:rel.filter(r=>r.t==="qty"),errs=[];EQE.rel({adm:{rel:use}},size,[items],errs);
+ errs.forEach(e=>out.push({lv:"bad",u:nm,t:e.msg,d:"Restriction ajoutée dans L'Administratum"}));
+ if(size>1&&rel.some(r=>r.t!=="qty"))out.push({lv:"info",u:nm,t:"Restrictions personnalisées vérifiables seulement avec l'équipement figurine par figurine"})}catch(_){}}
+/* ----- analyse d'une fiche : noms lus, état d'association, problèmes ----- */
+const eqTok=s=>nk(String(s||"").replace(/^➤\s*/,"").replace(/\(.*?\)/g,"")).split(" ").map(w=>w.length>3&&/[sx]$/.test(w)?w.slice(0,-1):w).filter(w=>w&&!/^(?:de|du|des|la|le|les|d|l|a|au|aux|et|the|of|and|or|with|weapon|weapons)$/.test(w));
+function eqCands(name,ent){const A=eqTok(name);if(!A.length)return[];return ent.map(e=>{const B=eqTok(e.name);if(!B.length)return null;const as=new Set(A),bs=new Set(B);let i=0;as.forEach(x=>{if(bs.has(x))i++});const sc=i/Math.min(as.size,bs.size)*0.7+i/Math.max(as.size,bs.size)*0.3;return i?{e,sc}:null}).filter(Boolean).sort((x,y)=>y.sc-x.sc)}
+function eqStatus(u,x,d,ent){const a=(d.assoc||{})[x.key];
+ if(a){if(a.none)return{st:"nowpn"};const e=ent.find(z=>z.id===a.w);return e?{st:"assoc",e}:{st:"missing",id:a.w}}
+ const ex=ent.find(z=>{try{return lckBase(z.name)===lckBase(x.n)}catch(_){return false}});if(ex)return{st:"auto",e:ex};
+ try{const pw=((pcOf(u)||{}).wg)||[];if(pw.some(w=>lckBase(w.n)===lckBase(x.n)))return{st:"paid"}}catch(_){}
+ try{if(eqfx({lib:u},x.n).length)return{st:"fx"}}catch(_){}
+ const cs=eqCands(x.n,ent);let al=null;try{al=EQE.alias(x.n,ent.map(z=>z.name))}catch(_){}
+ const top=cs[0];if(al){const e=ent.find(z=>z.name===al);if(e)return{st:"maybe",e,cands:cs}}
+ if(top&&top.sc>=0.66&&(!cs[1]||cs[1].sc<top.sc))return{st:"maybe",e:top.e,cands:cs};
+ return{st:"none",cands:cs}}
+/* relations contradictoires ou qui visent une arme absente de la fiche */
+function eqRelProblems(d,ent){const by=new Map(ent.map(e=>[e.id,e])),out=[],R=d.rel||[];
+ R.forEach(r=>{const ids=[...(r.a||[]),...(r.b||[]),...(r.conds||[]).filter(c=>c.t==="w").map(c=>c.w)];[...new Set(ids)].forEach(id=>{if(!by.has(id))out.push({k:"dangling",rel:r.id,msg:"Une arme de cette restriction n'existe plus dans la fiche",id})});
+  if(r.t==="qty"&&r.min!=null&&r.min!==""&&r.max!=null&&r.max!==""&&+r.min>+r.max)out.push({k:"contra",rel:r.id,msg:"le minimum est supérieur au maximum"});
+  if((r.a||[]).some(x=>(r.b||[]).includes(x)))out.push({k:"contra",rel:r.id,msg:"la même arme apparaît des deux côtés"})});
+ const pr=(a,b)=>a+"|"+b,inc=new Set(),req=new Set(),rep=new Set();
+ R.forEach(r=>{(r.b||[]).forEach(b=>{(r.a||[]).forEach(a=>{if(r.t==="inc"){inc.add(pr(a,b));inc.add(pr(b,a))}else if(r.t==="req"&&!r.any)req.add(pr(a,b));else if(r.t==="rep")rep.add(pr(a,b))})})});
+ const nm=id=>{const e=by.get(id);return e?eqDisp(e.name):id};
+ req.forEach(k=>{if(inc.has(k)){const[a,b]=k.split("|");out.push({k:"contra",msg:"« "+nm(a)+" » est à la fois incompatible avec « "+nm(b)+" » et obligatoirement avec elle"})}});
+ rep.forEach(k=>{const[a,b]=k.split("|");if(req.has(k))out.push({k:"contra",msg:"« "+nm(a)+" » remplace « "+nm(b)+" » mais exige aussi de la porter"});if(rep.has(pr(b,a))&&a<b)out.push({k:"contra",msg:"« "+nm(a)+" » et « "+nm(b)+" » se remplacent l'une l'autre"})});
+ R.forEach(r=>{if(r.t==="exc"){const g=[...(r.a||[]),...(r.b||[])];g.forEach(a=>g.forEach(b=>{if(a!==b&&req.has(pr(a,b)))out.push({k:"contra",rel:r.id,msg:"choix exclusif entre « "+nm(a)+" » et « "+nm(b)+" » alors que l'une exige l'autre"})}))}
+  if(r.t==="cnd"){(r.conds||[]).forEach(c=>{if(c.t==="w"&&c.has)(r.a||[]).forEach(a=>{if(inc.has(pr(a,c.w)))out.push({k:"contra",rel:r.id,msg:"« "+nm(a)+" » exige « "+nm(c.w)+" » alors qu'elles sont incompatibles"})})})}});
+ const seen=new Set();return out.filter(x=>{const k=x.k+"|"+(x.rel||"")+"|"+x.msg;if(seen.has(k))return false;seen.add(k);return true})}
+/* analyse complète d'une fiche pour L'Administratum */
+function eqAnalyse(u){if(!eqHas(u))return null;const N=EQE.names(u);if(!N||!N.M)return null;const d=eqData(u)||{},ent=eqWeapons(u);
+ const names=N.names.map(x=>Object.assign({},x,eqStatus(u,x,d,ent)));const P=[];
+ names.forEach(x=>{if(x.st==="none")P.push({k:"none",name:x.n,key:x.key});else if(x.st==="maybe")P.push({k:"maybe",name:x.n,key:x.key});else if(x.st==="missing")P.push({k:"missing",name:x.n,key:x.key})});
+ N.unread.forEach(x=>P.push({k:/^restriction/.test(x.msg)?"restr":"unread",idx:x.idx,msg:x.msg}));
+ eqRelProblems(d,ent).forEach(x=>P.push(x));
+ return{u,gid:eqGid(u),M:N.M,opts:N.opts,unread:N.unread,names,ent,d,P}}
+/* analyse mise en cache par groupe de fiches (la liste des alertes ne recalcule que ce qui a changé) */
+const EQIC=new Map();
+function eqCached(u){const g=eqGid(u),k=g+"|"+JSON.stringify(eqData(u)||0)+"|"+eqWeapons(u).map(e=>e.id).join(",")+"|"+((D.man&&D.man.version)||"")+"|"+Object.keys((LB().tr)||{}).length+"|"+D.units.length,h=EQIC.get(g);if(h&&h.k===k)return h.A;const A=eqAnalyse(u);EQIC.set(g,{k,A});return A}
+/* phrases lisibles */
+function eqRelName(id,ent){const e=ent.find(z=>z.id===id);return e?eqDisp(e.name):"(arme absente)"}
+function eqRelText(r,ent){const n=id=>"« "+eqRelName(id,ent)+" »",L=a=>(a||[]).map(n).join(", ");
+ if(r.t==="inc")return n(r.a[0])+" ne peut pas être portée avec "+L(r.b);
+ if(r.t==="req")return n(r.a[0])+" doit être portée avec "+(r.any?"au moins une de : ":"")+L(r.b);
+ if(r.t==="rep")return n(r.a[0])+" remplace "+L(r.b)+" (elle ne s'ajoute pas)";
+ if(r.t==="exc")return"Une seule arme parmi : "+L([...(r.a||[]),...(r.b||[])]);
+ if(r.t==="cnd")return n(r.a[0])+" seulement "+(r.conds||[]).map(c=>c.t==="size"?"si l'unité compte "+(c.op==="<="?"au plus ":"au moins ")+c.n+" figurines":"si la figurine "+(c.has?"porte":"ne porte pas")+" "+n(c.w)).join(" et ");
+ if(r.t==="qty"){const p=r.per?" pour chaque "+r.per+" figurines":" dans l'unité";return n(r.a[0])+" : "+(r.min!=null&&r.min!==""?"minimum "+r.min:"")+(r.min!=null&&r.min!==""&&r.max!=null&&r.max!==""?", ":"")+(r.max!=null&&r.max!==""?"maximum "+r.max:"")+p}
+ return""}
+/* ----- enregistrement (historique : valeur précédente, nouvelle valeur, fiche, date ; annulable) ----- */
+function eqChanged(){try{WGM.clear();LKM.clear()}catch(_){}try{EQE.reset()}catch(_){}EQC.clear();CXI=null;SI=null;try{Object.keys(AM).forEach(k=>delete AM[k])}catch(_){}}
+function eqSet(u,label,fn){const gid=eqGid(u),c=cx();let res;cxEdit(label,{unit:u.id,eq:gid},[["cx","eq",gid]],()=>{const d=c.eq[gid]=c.eq[gid]||{v:1,ids:[],assoc:{},names:{},rel:[]};d.assoc=d.assoc||{};d.names=d.names||{};d.rel=d.rel||[];if(!(d.ids||[]).includes(u.id))(d.ids=d.ids||[]).push(u.id);res=fn(d)});eqChanged();return res}
+function eqAssoc(u,key,name,wid,none){const ent=eqWeapons(u),e=wid?ent.find(x=>x.id===wid):null;if(wid&&!e)return"Cette arme n'existe pas dans la fiche.";
+ eqSet(u,none?"« "+name+" » : équipement sans profil":"Association « "+name+" » → « "+(e?e.name:"")+" »",d=>{d.assoc[key]={n:name,w:none?null:wid,none:!!none,at:Date.now()}});return""}
+function eqUnassoc(u,key){const d=eqData(u),a=d&&d.assoc&&d.assoc[key];if(!a)return"";eqSet(u,"Association supprimée : « "+a.n+" »",d=>{delete d.assoc[key]});return""}
+/* nom saisi à partir du texte : doit se trouver réellement dans la phrase choisie */
+function eqAddName(u,frag,o){frag=String(frag||"").replace(/\s+/g," ").trim().replace(/^[\s,;:.()]+|[\s,;:.()]+$/g,"");if(!frag)return"Sélectionne un nom dans le texte.";
+ const t=String(((u.wp||{}).opt||[])[o]||"").replace(/\*\*/g,"").replace(/\s+/g," ");if(!t||!t.toLowerCase().includes(frag.toLowerCase()))return"Ce nom ne figure pas dans la phrase choisie.";
+ const key=nk(frag);if(!key)return"Nom invalide.";const N=EQE.names(u);if(N&&N.names.some(x=>x.key===key&&!x.man))return"Ce nom est déjà détecté dans le texte.";
+ eqSet(u,"Nom ajouté depuis le texte : « "+frag+" »",d=>{d.names[key]={n:frag,o,at:Date.now()}});return""}
+function eqDelName(u,key){const d=eqData(u);if(!d||!d.names||!d.names[key])return"";eqSet(u,"Nom retiré : « "+d.names[key].n+" »",d=>{delete d.names[key];delete d.assoc[key]});return""}
+const eqRid=()=>"r"+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+function eqCheckRel(u,r){const ent=eqWeapons(u),ids=new Set(ent.map(x=>x.id)),A=(r.a||[]).filter(Boolean),B=(r.b||[]).filter(Boolean);
+ if(!r.t||!EQR[r.t])return"Choisis le type de restriction.";if(!A.length)return"Choisis la première arme.";
+ if([...A,...B].some(x=>!ids.has(x)))return"Une arme choisie n'existe pas dans la fiche.";
+ if(A.some(x=>B.includes(x)))return"Une arme ne peut pas être dans les deux listes.";
+ if(["inc","req","rep","exc"].includes(r.t)&&!B.length)return r.t==="exc"?"Choisis au moins une autre arme pour le choix exclusif.":"Choisis au moins une autre arme concernée.";
+ if(r.t==="cnd"){const cs=r.conds||[];if(!cs.length)return"Ajoute au moins une condition.";for(const c of cs){if(c.t==="size"){if(!(+c.n>0))return"L'effectif de la condition doit être un nombre."}else if(!c.w||!ids.has(c.w))return"Choisis l'arme de chaque condition.";else if(c.w===A[0])return"Une condition ne peut pas viser l'arme elle-même."}}
+ if(r.t==="qty"){const mn=r.min===""||r.min==null?null:+r.min,mx=r.max===""||r.max==null?null:+r.max;if(mn==null&&mx==null)return"Indique un minimum ou un maximum.";if((mn!=null&&!(mn>=0))||(mx!=null&&!(mx>=0)))return"Les quantités doivent être des nombres.";if(mn!=null&&mx!=null&&mn>mx)return"Le minimum ne peut pas dépasser le maximum.";if(r.per&&!(+r.per>0))return"Le nombre de figurines doit être un nombre."}
+ const d=eqData(u);const same=((d&&d.rel)||[]).find(x=>x.id!==r.id&&x.t===r.t&&JSON.stringify([x.a||[],x.b||[],x.conds||[],!!x.any,x.min==null?null:x.min,x.max==null?null:x.max,x.per||null])===JSON.stringify([r.a||[],r.b||[],r.conds||[],!!r.any,r.min===""||r.min==null?null:+r.min,r.max===""||r.max==null?null:+r.max,r.per?+r.per:null]));if(same)return"Cette restriction existe déjà.";return""}
+function eqSaveRel(u,r){const m=eqCheckRel(u,r);if(m)return m;const ent=eqWeapons(u);const rec={id:r.id||eqRid(),t:r.t,a:[r.a[0]],b:(r.b||[]).slice(),any:r.t==="req"?!!r.any:false,conds:r.t==="cnd"?(r.conds||[]).map(c=>c.t==="size"?{t:"size",op:c.op==="<="?"<=":">=",n:+c.n}:{t:"w",has:!!c.has,w:c.w}):[],min:r.t==="qty"&&r.min!==""&&r.min!=null?+r.min:null,max:r.t==="qty"&&r.max!==""&&r.max!=null?+r.max:null,per:r.t==="qty"&&r.per?+r.per:null,o:r.o==null||r.o===""?null:+r.o,note:String(r.note||"").trim(),at:Date.now()};
+ eqSet(u,(r.id?"Restriction modifiée : ":"Restriction ajoutée : ")+eqRelText(rec,ent),d=>{const i=d.rel.findIndex(x=>x.id===rec.id);if(i>=0)d.rel[i]=rec;else d.rel.push(rec)});return""}
+function eqDelRel(u,id){const d=eqData(u),r=d&&(d.rel||[]).find(x=>x.id===id);if(!r)return"";eqSet(u,"Restriction supprimée : "+eqRelText(r,eqWeapons(u)),d=>{d.rel=d.rel.filter(x=>x.id!==id)});return""}
+/* bloc lisible pour les fiches (bibliothèque, configurateur) : ce que l'administrateur a corrigé */
+function eqSummaryHtml(lib){try{const d=eqData(lib);if(!d||!(Object.keys(d.assoc||{}).length||(d.rel||[]).length))return"";const ent=eqWeapons(lib),as=Object.keys(d.assoc||{}).map(k=>d.assoc[k]).filter(a=>a&&a.w),rs=d.rel||[];
+ return`<div class="bib-nw" style="margin-top:8px"><b>🛠 Équipement corrigé dans L'Administratum</b>${as.length?`<div class="bib-meta">Noms reliés : ${as.map(a=>E(eqDisp(a.n))+" → "+E(eqRelName(a.w,ent))).join(" · ")}</div>`:""}${rs.map(r=>`<div class="bib-meta">• ${E(eqRelText(r,ent))}</div>`).join("")}</div>`}catch(_){return""}}
+/* outils de test */
+window.EQADM={sz:u=>(sizesOf(u,1)[0]||{}).n,lb:lckBase,gid:eqGid,twins:eqTwins,weapons:eqWeapons,analyse:eqAnalyse,assoc:eqAssoc,unassoc:eqUnassoc,addName:eqAddName,delName:eqDelName,saveRel:eqSaveRel,delRel:eqDelRel,relText:eqRelText,data:eqData,problems:eqRelProblems,undo:u=>cxUndo(u),hist:()=>cx().hist};
+
+/* ===== interface : Administratum → Recherche → fiche d'unité → Options d'équipement ===== */
+function eqCss(){if(document.getElementById("eqcss"))return;const s=document.createElement("style");s.id="eqcss";s.textContent=`.eqt{white-space:pre-wrap;line-height:1.5;padding:6px 8px;border-left:3px solid #b8902f;background:#8881;border-radius:4px}.eqt.wo{line-height:2.1}.eqw{display:inline-block;padding:2px 5px;margin:1px;border:1px dashed #8888;border-radius:6px;cursor:pointer;min-height:28px}.eqw.on{background:#c9a227;color:#17120a;border-style:solid}
+.eqo{border:1px solid #8884;border-radius:10px;padding:8px;margin:8px 0}.eqn{border:1px solid #8884;border-radius:10px;padding:8px;margin:6px 0}.eqn.ok{border-color:#55c46e88}.eqn.warn{border-color:#e0a030}.eqn.bad{border-color:#e05555}
+.eqs{font-size:13px;margin:2px 0 4px}.eqs.ok{color:#55c46e}.eqs.warn{color:#e0a030}.eqs.bad{color:#e05555}.eqch{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.eqch .b{min-height:36px;padding:2px 10px;font-size:14px}.eqch .b.ok{border-color:#55c46e}.eqch .b.warn{border-color:#e0a030}.eqch .b.bad{border-color:#e05555}
+.eqr{border:1px solid #b8902f88;border-radius:10px;padding:8px;margin:6px 0}.eqr.bad{border-color:#e05555}.eqf select,.eqf input[type=text],.eqf input[type=number]{width:100%;box-sizing:border-box;font-size:16px;margin-top:2px}.eqf .eqck{display:flex;align-items:center;gap:8px;min-height:40px}.eqf .eqck input{width:22px;height:22px;flex:none}.eqc{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dotted #8884}.eqsm{min-height:36px!important;padding:2px 10px!important;font-size:14px!important}.eqsec{margin:14px 0 4px;font-weight:700;color:#e8c868}.eqgd{margin:6px 0;padding:8px;border-radius:8px;background:#55c46e18}`;document.head.appendChild(s)}
+function eqSt(ed){return ed.eq=ed.eq||{pick:null,wo:null,sel:null,f:null,msg:"",nin:""}}
+const eqPillT=(x,ent)=>{const dn=e=>E(eqDisp(e.name));return x.st==="assoc"?["ok","✓ Associé à « "+dn(x.e)+" »"]:x.st==="auto"?["ok","✓ Reconnu : « "+dn(x.e)+" »"]:x.st==="paid"?["ok","✓ Équipement payant connu"]:x.st==="fx"?["ok","✓ Équipement connu (sans profil d'arme)"]:x.st==="nowpn"?["ok","✓ Équipement sans profil (confirmé)"]:x.st==="maybe"?["warn","? Incertain : « "+dn(x.e)+" » proposée"]:x.st==="missing"?["bad","⚠ L'arme choisie n'existe plus dans la fiche"]:["bad","⚠ Non associé"]};
+function eqOptText(u,i){return String(((u.wp||{}).opt||[])[i]||"")}
+function eqTokens(raw){return raw.split(/(\s+)/).filter(x=>x!==""&&!/^\s+$/.test(x))}
+function eqTextHtml(u,i,s){const raw=eqOptText(u,i).replace(/\*\*/g,"");if(s.wo!==i)return`<div class="eqt">${E(raw)}</div>`;let k=0;const sel=s.sel&&s.sel.o===i?s.sel:null;
+ const html=raw.split(/(\s+)/).map(tok=>{if(!tok)return"";if(/^\s+$/.test(tok))return tok.indexOf("\n")>=0?"<br>":" ";const idx=k++,on=sel&&idx>=Math.min(sel.a,sel.b)&&idx<=Math.max(sel.a,sel.b);return`<span class="eqw${on?" on":""}" data-cx="eqw" data-i="${idx}">${E(tok)}</span>`}).join("");return`<div class="eqt wo">${html}</div>`}
+function eqSelFrag(u,s){if(!s.sel)return"";const t=eqTokens(eqOptText(u,s.sel.o).replace(/\*\*/g,"")),a=Math.min(s.sel.a,s.sel.b),b=Math.max(s.sel.a,s.sel.b);return t.slice(a,b+1).join(" ").replace(/^[\s,;:.()]+|[\s,;:.()]+$/g,"")}
+function eqNameCompact(u,x,A,s){const[cls,txt]=eqPillT(x,A.ent),fr=eqDisp(x.n);let pick="";if(s.pick===x.key)pick=eqNameRow(u,x,A,s,true);
+ return`<div class="eqc"><span><b>${E(x.n)}</b>${fr&&fr!==x.n?` <small class="bib-meta">(${E(fr)})</small>`:""}<br><span class="eqs ${cls}">${txt}</span></span><button class="b eqsm" data-cx="eqpick" data-k="${E(x.key)}">Changer</button></div>${pick}`}
+function eqNameRow(u,x,A,s,inner){const[cls,txt]=eqPillT(x,A.ent),fr=eqDisp(x.n),ctx=[...new Set(x.where.map(w=>w.t==="base"?"équipement de base":w.o!=null?"option "+(w.o+1):""))].filter(Boolean).join(" · "),dn=e=>E(eqDisp(e.name));
+ let btn="";if(x.st==="none"||x.st==="missing")btn=`<button class="b p" data-cx="eqpick" data-k="${E(x.key)}">Associer une arme</button>`;
+ else if(x.st==="maybe")btn=`<button class="b p" data-cx="eqas" data-k="${E(x.key)}" data-e="${E(x.e.id)}">Confirmer « ${dn(x.e)} »</button><button class="b" data-cx="eqpick" data-k="${E(x.key)}">Choisir une autre arme</button>`;
+ else if(x.st==="assoc"||x.st==="nowpn")btn=`<button class="b" data-cx="eqpick" data-k="${E(x.key)}">Modifier l'association</button><button class="b" data-cx="equn" data-k="${E(x.key)}">Supprimer l'association</button>`;
+ else btn=`<button class="b" data-cx="eqpick" data-k="${E(x.key)}">Choisir une autre arme</button>`;
+ if(x.man)btn+=`<button class="b" data-cx="eqndel" data-k="${E(x.key)}">Retirer ce nom</button>`;
+ let pick="";if(s.pick===x.key){const cs=(x.cands||eqCands(x.n,A.ent)).map(z=>z.e.id),ord=[...A.ent].sort((p,q)=>{const i=cs.indexOf(p.id),j=cs.indexOf(q.id);return(i<0?99:i)-(j<0?99:j)||p.name.localeCompare(q.name)});
+  pick=`<div class="eqgd"><b>Choisis l'arme existante de la fiche :</b><div class="eqch">${ord.map(e=>`<button class="b" data-cx="eqas" data-k="${E(x.key)}" data-e="${E(e.id)}" title="Identifiant de l'arme : ${E(e.id)}">${eqKind(e)} ${E(eqDisp(e.name))}${e.ws.length>1?" <small>("+e.ws.length+" profils)</small>":""}${cs.includes(e.id)?" ★":""}</button>`).join("")||'<span class="bib-meta">Cette fiche n\'a aucune arme enregistrée.</span>'}</div><div class="cxbt"><button class="b" data-cx="eqnone" data-k="${E(x.key)}">Équipement sans profil (pas une arme de la fiche)</button><button class="b" data-cx="eqpickx">Annuler</button></div><p class="bib-meta">★ = proposition d'après le nom. Aucune arme n'est créée ni modifiée.</p></div>`}
+ if(inner)return pick;
+ return`<div class="eqn ${cls}"${s.pick===x.key?' id="eqpk"':""}><div><b>${E(x.n)}</b>${fr&&fr!==x.n?` <small class="bib-meta">(${E(fr)})</small>`:""}${x.man?' <small class="bib-meta">· ajouté par toi</small>':""}</div><div class="bib-meta">${E(ctx)}</div><div class="eqs ${cls}">${txt}</div><div class="cxbt">${btn}</div>${pick}</div>`}
+function eqRelForm(u,A,s){const f=s.f,ent=A.ent,sw=(()=>{const set=new Set();if(f.o!=null&&f.o!==""){A.names.forEach(x=>{if(x.e&&x.where.some(w=>w.o===+f.o))set.add(x.e.id)})}return set})();
+ const opts=sel=>`<option value="">— choisir une arme —</option>`+[...ent].sort((p,q)=>(sw.has(q.id)?1:0)-(sw.has(p.id)?1:0)).map(e=>`<option value="${E(e.id)}"${sel===e.id?" selected":""}>${sw.has(e.id)?"★ ":""}${E(eqKind(e)+" "+eqDisp(e.name))}</option>`).join("");
+ const t=f.t;let h=`<div class="cxpv eqf" id="eqf"><b>${f.id?"Modifier la restriction":"Ajouter une restriction"}</b>${f.err?`<div class="cxer">⚠ ${E(f.err)}</div>`:""}`;
+ h+=`<label class="cxl">1. ${t==="exc"?"Première arme du choix":t==="qty"?"Arme concernée":"Première arme"}<select data-cxf="a">${opts(f.a)}</select></label><div class="cxl">2. Relation</div><div class="eqch">${Object.keys(EQR).map(k=>`<button class="b ${t===k?"p":""}" data-cx="eqft" data-k="${k}">${EQR[k]}</button>`).join("")}</div><p class="bib-meta">${E(EQRH[t])}</p>`;
+ if(["inc","req","rep","exc"].includes(t))h+=`<div class="cxl">3. ${t==="exc"?"Autres armes du choix":"Une ou plusieurs autres armes concernées"}</div>`+ent.filter(e=>e.id!==f.a).map(e=>`<label class="eqck"><input type="checkbox" data-cxf="b:${E(e.id)}"${(f.b||[]).includes(e.id)?" checked":""}><span>${sw.has(e.id)?"★ ":""}${E(eqKind(e)+" "+eqDisp(e.name))}</span></label>`).join("");
+ if(t==="req")h+=`<label class="eqck"><input type="checkbox" data-cxf="any"${f.any?" checked":""}><span>Une seule de ces armes suffit</span></label>`;
+ if(t==="cnd"){h+=`<div class="cxl">Conditions (toutes doivent être remplies)</div>`+(f.conds||[]).map((c,i)=>`<div class="eqr">${c.t==="size"?`<div class="row" style="gap:6px"><select data-cxf="co:${i}" style="flex:1"><option value=">="${c.op!=="<="?" selected":""}>L'unité compte au moins</option><option value="<="${c.op==="<="?" selected":""}>L'unité compte au plus</option></select><input type="number" inputmode="numeric" data-cxf="cn:${i}" value="${E(c.n==null?"":c.n)}" placeholder="figurines" style="width:110px"></div>`:`<div class="bib-meta">${c.has?"La figurine porte :":"La figurine ne porte pas :"}</div><select data-cxf="cw:${i}">${opts(c.w)}</select>`}<button class="b" data-cx="eqfcd" data-i="${i}">Retirer cette condition</button></div>`).join("")+`<div class="cxbt"><button class="b" data-cx="eqfcw" data-h="1">＋ Si la figurine porte…</button><button class="b" data-cx="eqfcw" data-h="0">＋ Si la figurine ne porte pas…</button><button class="b" data-cx="eqfcs">＋ Selon l'effectif</button></div>`}
+ if(t==="qty")h+=`<div class="cxg" style="grid-template-columns:repeat(3,1fr)"><label class="cxl">Minimum<input type="number" inputmode="numeric" data-cxf="min" value="${E(f.min==null?"":f.min)}"></label><label class="cxl">Maximum<input type="number" inputmode="numeric" data-cxf="max" value="${E(f.max==null?"":f.max)}"></label><label class="cxl">Pour chaque N fig.<input type="number" inputmode="numeric" data-cxf="per" value="${E(f.per==null?"":f.per)}" placeholder="unité"></label></div><p class="bib-meta">Laisse « Pour chaque N fig. » vide pour une quantité sur toute l'unité.</p>`;
+ h+=`<label class="cxl">Phrase d'origine (facultatif)<select data-cxf="o"><option value="">— aucune —</option>${A.opts.filter(o=>o.t.trim()).map(o=>`<option value="${o.i}"${f.o!=null&&f.o!==""&&+f.o===o.i?" selected":""}>Option ${o.i+1} : ${E(o.t.replace(/\*\*/g,"").slice(0,48))}…</option>`).join("")}</select></label><label class="cxl">Note (facultative)<input type="text" data-cxf="note" value="${E(f.note||"")}"></label>`;
+ return h+`<div class="cxbt"><button class="b p" data-cx="eqfsave">Enregistrer la restriction</button><button class="b" data-cx="eqfcancel">Annuler</button></div></div>`}
+function eqFormRead(s){const f=s.f;if(!f)return;const q=n=>document.querySelector('#eqf [data-cxf="'+n+'"]');const a=q("a");if(a)f.a=a.value||"";
+ f.b=[...document.querySelectorAll('#eqf [data-cxf^="b:"]')].filter(x=>x.checked).map(x=>x.dataset.cxf.slice(2));const an=q("any");if(an)f.any=an.checked;
+ ["min","max","per","note"].forEach(k=>{const x=q(k);if(x)f[k]=x.value});const o=q("o");if(o)f.o=o.value;
+ (f.conds||[]).forEach((c,i)=>{if(c.t==="size"){const n=q("cn:"+i),p=q("co:"+i);if(n)c.n=n.value;if(p)c.op=p.value}else{const w=q("cw:"+i);if(w)c.w=w.value}})}
+function eqHistHtml(u){const g=eqGid(u),L=(cx().hist||[]).filter(h=>h.ref&&h.ref.eq===g).slice(0,12);if(!L.length)return"";
+ return`<details class="eqo"><summary><b>Historique des corrections de cette fiche (${L.length})</b></summary>${L.map(h=>`<div class="eqc"><span>${E(h.label)}<br><small class="bib-meta">${E(new Date(h.at).toLocaleString("fr-FR"))}${h.undone?" · annulée":""}</small></span>${h.undone?"":`<button class="b eqsm" data-cx="equndo" data-i="${E(h.id)}">Annuler</button>`}</div>`).join("")}</details>`}
+function eqPanelHtml(u,ed){eqCss();const s=eqSt(ed),A=eqAnalyse(u);if(!A)return`<p class="bib-meta">Cette fiche n'a pas d'options d'équipement.</p><div class="cxbt"><button class="b" data-cx="eqback">← Retour à la fiche</button></div>`;
+ const tw=eqTwins(u),sel=eqSelFrag(u,s),pc=k=>A.P.filter(x=>x.k===k).length;
+ let h=`<p class="bib-meta">Relie les noms écrits dans le texte officiel aux armes déjà enregistrées dans la fiche, puis définis les restrictions. Le texte, les profils, les points et les armes ne sont jamais modifiés.</p>${tw.length?`<p class="bib-meta">🔗 Ces corrections valent aussi pour ${tw.length} fiche${tw.length>1?"s":""} identique${tw.length>1?"s":""} : ${E(tw.slice(0,4).map(x=>tName(x.n).t+" ("+facLbl(x)+")").join(" · "))}${tw.length>4?"…":""}</p>`:""}`;
+ if(s.msg)h+=`<div class="cxok">${E(s.msg)}</div>`;
+ const bad=A.P.length;h+=bad?`<div class="cxban"><b>À vérifier (${bad})</b>${pc("none")?`<div>• ${pc("none")} nom${pc("none")>1?"s":""} non associé${pc("none")>1?"s":""}</div>`:""}${pc("maybe")?`<div>• ${pc("maybe")} association${pc("maybe")>1?"s":""} incertaine${pc("maybe")>1?"s":""}</div>`:""}${pc("missing")?`<div>• ${pc("missing")} arme${pc("missing")>1?"s":""} absente${pc("missing")>1?"s":""} de la fiche</div>`:""}${pc("restr")?`<div>• ${pc("restr")} restriction${pc("restr")>1?"s":""} du texte à définir (l'appli ne la comprend pas : utilise « Ajouter une restriction »)</div>`:""}${pc("unread")?`<div>• ${pc("unread")} option${pc("unread")>1?"s":""} que l'appli ne comprend pas (relis le texte)</div>`:""}${pc("contra")?`<div>• ${pc("contra")} restriction${pc("contra")>1?"s":""} contradictoire${pc("contra")>1?"s":""}</div>`:""}${pc("dangling")?`<div>• ${pc("dangling")} restriction${pc("dangling")>1?"s":""} visant une arme absente</div>`:""}</div>`:`<div class="eqgd">✅ Tous les noms sont reconnus ou associés.</div>`;
+ /* armes de la fiche */
+ h+=`<div class="eqsec">Armes enregistrées dans la fiche (${A.ent.length})</div><div class="eqch">${A.ent.map(e=>`<span class="b" style="pointer-events:none" title="Identifiant de l'arme : ${E(e.id)}">${eqKind(e)} ${E(eqDisp(e.name))}${e.ws.length>1?" <small>("+e.ws.length+" profils)</small>":""}</span>`).join("")||'<span class="bib-meta">Aucune arme dans cette fiche.</span>'}</div>`;
+ /* texte original */
+ const w=u.wp||{};h+=`<div class="eqsec">Texte original des options d'équipement</div>`;
+ if(w.loadout)h+=`<details class="eqo"><summary><b>Équipement de base</b></summary><div class="eqt">${E(String(w.loadout).replace(/\*\*/g,""))}</div></details>`;
+ const nbyo={};A.names.forEach(x=>x.where.forEach(wh=>{if(wh.o!=null)(nbyo[wh.o]=nbyo[wh.o]||new Map()).set(x.key,x)}));
+ h+=A.opts.filter(o=>o.t.trim()).map(o=>{const un=A.unread.find(z=>z.idx===o.i),names=[...((nbyo[o.i])||new Map()).values()];let fr="";try{fr=frItem(o.t,"option d'équipement").html}catch(_){}
+  return`<div class="eqo"><div class="row" style="justify-content:space-between"><b>Option ${o.i+1}</b>${un?`<span class="eqs bad">⚠ ${/^restriction/.test(un.msg)?"restriction à définir":"non comprise par l'appli"}</span>`:""}</div>${eqTextHtml(u,o.i,s)}${s.wo===o.i?`<div class="eqgd">${sel&&s.sel.o===o.i?`Nom choisi : <b>« ${E(sel)} »</b>`:"Touche le premier mot du nom, puis le dernier."}<div class="cxbt"><button class="b p" data-cx="eqwuse"${sel&&s.sel.o===o.i?"":" disabled"}>Utiliser ce nom</button><button class="b" data-cx="eqwclr">Effacer</button><button class="b" data-cx="eqwo" data-o="${o.i}">Fermer</button></div><label class="cxl">Ou écris le nom exactement comme dans le texte<input type="text" id="eqnin" value="${E(s.nin||"")}" autocomplete="off"></label><div class="cxbt"><button class="b" data-cx="eqnadd" data-o="${o.i}">Ajouter ce nom</button></div></div>`:""}${fr?`<div class="bib-meta" style="margin-top:4px">${fr}</div>`:""}${un?`<div class="bib-meta">${E(un.msg)}</div>`:""}<div class="eqch">${names.map(x=>{const cl=(eqPillT(x,A.ent)[0]);return`<button class="b ${cl}" data-cx="eqpick" data-k="${E(x.key)}">${E(x.n)}</button>`}).join("")}</div><div class="cxbt"><button class="b eqsm" data-cx="eqwo" data-o="${o.i}">Choisir un nom dans ce texte</button><button class="b eqsm" data-cx="eqrnew" data-o="${o.i}">＋ Restriction depuis cette phrase</button></div></div>`}).join("")||`<p class="bib-meta">Cette fiche n'a pas de phrase d'option.</p>`;
+ /* noms et associations */
+ const byN=sts=>A.names.filter(x=>sts.includes(x.st)).sort((p,q)=>p.n.localeCompare(q.n)),fixN=byN(["none","missing","maybe"]),admN=byN(["assoc","nowpn"]),autoN=byN(["auto","paid","fx"]);
+ h+=`<div class="eqsec">Noms à relier à une arme (${fixN.length})</div>`+(fixN.map(x=>eqNameRow(u,x,A,s)).join("")||'<p class="bib-meta">Aucun nom à relier : tout est reconnu ou associé.</p>');
+ if(admN.length)h+=`<div class="eqsec">Associations enregistrées (${admN.length})</div>`+admN.map(x=>eqNameRow(u,x,A,s)).join("");
+ if(autoN.length)h+=`<details class="eqo" data-eqo="auto"${s.openAuto||autoN.some(x=>x.key===s.pick)?" open":""}><summary><b>Noms reconnus automatiquement (${autoN.length})</b></summary>${autoN.map(x=>eqNameCompact(u,x,A,s)).join("")}</details>`;
+ /* restrictions */
+ const rels=(A.d.rel||[]);const rp=eqRelProblems(A.d,A.ent);
+ h+=`<div class="eqsec">Restrictions entre les armes (${rels.length})</div>`+rels.map(r=>{const pr=rp.filter(x=>x.rel===r.id);return`<div class="eqr${pr.length?" bad":""}"><div><b>${EQR[r.t]}</b> · ${E(eqRelText(r,A.ent))}</div>${r.o!=null?`<div class="bib-meta">Phrase d'origine : option ${r.o+1}</div>`:""}${r.note?`<div class="bib-meta">${E(r.note)}</div>`:""}${pr.map(x=>`<div class="eqs bad">⚠ ${E(x.msg)}</div>`).join("")}<div class="cxbt"><button class="b" data-cx="eqredit" data-id="${E(r.id)}">Modifier la restriction</button><button class="b" data-cx="eqrdel" data-id="${E(r.id)}">Supprimer la restriction</button></div></div>`}).join("")+(rels.length?"":`<p class="bib-meta">Aucune restriction ajoutée. Les règles du texte officiel que l'appli comprend déjà restent actives.</p>`);
+ rp.filter(x=>!x.rel).forEach(x=>{h+=`<div class="eqs bad">⚠ ${E(x.msg)}</div>`});
+ if(s.f)h+=eqRelForm(u,A,s);else h+=`<div class="cxbt"><button class="b p" data-cx="eqrnew">＋ Ajouter une restriction</button></div>`;
+ /* historique des corrections de cette fiche */
+ h+=eqHistHtml(u);
+ /* règles déjà comprises */
+ h+=`<details class="eqo"><summary><b>Règles déjà comprises depuis le texte officiel (${A.M.rules.length})</b></summary>${A.M.rules.map(r=>{const fm=(r.from||[]).map(n=>eqDisp(typeof n==="string"?n:n.n)).join(" + ")||"—",al=(r.alts||[]).map(a=>a.map(x=>(x.q>1?x.q+" × ":"")+eqDisp(x.n)).join(" + ")).join(" / ");return`<div class="bib-meta" style="margin:6px 0">• Option ${r.idx+1} : ${r.add?"ajouter":"remplacer « "+E(fm)+" » par"} ${E(al)} ${r.kind==="any"?"(autant que voulu)":r.kind==="per"?"("+r.k+" pour "+r.per+" figurines)":"(jusqu'à "+(r.k||1)+")"}</div>`}).join("")||'<p class="bib-meta">Aucune règle comprise.</p>'}</details>`;
+ h+=`<div class="cxbt" style="margin-top:12px"><button class="b p" data-cx="eqsave">✔ Enregistrer les modifications</button><button class="b" data-cx="eqback">← Retour à la fiche</button></div><p class="bib-meta">Chaque changement est enregistré tout de suite, appliqué partout (configurateur, listes, validateur) et peut être annulé dans l'historique.</p>`;
+ return h}
+/* actions */
+function eqClick(a,b,ed){const u=D.byId[ed.ref.id||ed.ref.unit];if(!u)return;const s=eqSt(ed),d=b.dataset;let m="";s.msg="";ed.err="";
+ const A=()=>eqAnalyse(u),nameOf=k=>{const x=A().names.find(z=>z.key===k);return x?x.n:k};
+ if(a==="eqopen"){ed.sub="eq"}
+ else if(a==="eqback"){eqFormRead(s);ed.sub=null;s.f=null;s.pick=null;s.wo=null;s.sel=null}
+ else if(a==="eqsave"){const x=A(),n=Object.keys(x.d.assoc||{}).length,r=(x.d.rel||[]).length;ed.note="✓ Options d'équipement enregistrées : "+n+" association"+(n>1?"s":"")+", "+r+" restriction"+(r>1?"s":"")+", appliquées partout (configurateur, listes, validateur).";CXS.msg=ed.note;ed.sub=null;s.f=null;s.pick=null;s.wo=null;s.sel=null}
+ else if(a==="eqpick"){s.pick=s.pick===d.k?null:d.k}
+ else if(a==="eqpickx"){s.pick=null}
+ else if(a==="equndo"){if(cxUndo(d.i))s.msg="✓ Modification annulée."}
+ else if(a==="eqas"){m=eqAssoc(u,d.k,nameOf(d.k),d.e,false);if(!m){s.pick=null;s.msg="✓ Association enregistrée et appliquée à toutes les fiches liées."}}
+ else if(a==="eqnone"){m=eqAssoc(u,d.k,nameOf(d.k),null,true);if(!m){s.pick=null;s.msg="✓ Noté comme équipement sans profil."}}
+ else if(a==="equn"){m=eqUnassoc(u,d.k);if(!m)s.msg="✓ Association supprimée."}
+ else if(a==="eqwo"){s.wo=s.wo===+d.o?null:+d.o;s.sel=null;s.nin=""}
+ else if(a==="eqw"){const i=+d.i,o=s.wo;if(!s.sel||s.sel.o!==o||s.sel.a!==s.sel.b)s.sel={o,a:i,b:i};else s.sel.b=i}
+ else if(a==="eqwclr"){s.sel=null}
+ else if(a==="eqwuse"){const frag=eqSelFrag(u,s);m=eqAddName(u,frag,s.sel?s.sel.o:s.wo);if(!m){s.msg="✓ Nom ajouté : « "+frag+" ». Associe-le maintenant à une arme.";s.pick=nk(frag);s.sel=null;s.wo=null}}
+ else if(a==="eqnadd"){const i=document.getElementById("eqnin"),frag=i?i.value:"";m=eqAddName(u,frag,+d.o);if(!m){s.msg="✓ Nom ajouté : « "+frag.trim()+" ». Associe-le maintenant à une arme.";s.pick=nk(frag);s.wo=null;s.nin=""}else s.nin=frag}
+ else if(a==="eqndel"){m=eqDelName(u,d.k);if(!m)s.msg="✓ Nom retiré."}
+ else if(a==="eqrnew"){s.f={t:"inc",a:"",b:[],any:false,conds:[],min:"",max:"",per:"",o:d.o==null?"":d.o,note:""}}
+ else if(a==="eqredit"){const r=((eqData(u)||{}).rel||[]).find(x=>x.id===d.id);if(r)s.f={id:r.id,t:r.t,a:(r.a||[])[0]||"",b:(r.b||[]).slice(),any:!!r.any,conds:JSON.parse(JSON.stringify(r.conds||[])),min:r.min==null?"":r.min,max:r.max==null?"":r.max,per:r.per==null?"":r.per,o:r.o==null?"":r.o,note:r.note||""}}
+ else if(a==="eqrdel"){if(confirm("Supprimer cette restriction ?")){m=eqDelRel(u,d.id);if(!m){s.msg="✓ Restriction supprimée.";if(s.f&&s.f.id===d.id)s.f=null}}}
+ else if(a==="eqft"){eqFormRead(s);s.f.t=d.k;s.f.err=""}
+ else if(a==="eqfcw"){eqFormRead(s);s.f.conds.push({t:"w",has:d.h==="1",w:""})}
+ else if(a==="eqfcs"){eqFormRead(s);s.f.conds.push({t:"size",op:">=",n:""})}
+ else if(a==="eqfcd"){eqFormRead(s);s.f.conds.splice(+d.i,1)}
+ else if(a==="eqfcancel"){s.f=null}
+ else if(a==="eqfsave"){eqFormRead(s);const f=s.f;m=eqSaveRel(u,Object.assign({},f,{a:f.a?[f.a]:[]}));if(m)f.err=m;else{s.msg="✓ Restriction enregistrée et appliquée partout.";s.f=null}}
+ if(m)ed.err=m}
 
 
 /* ===== LORE : espace narratif personnel (Histoire en tiroirs, Personnages, Organisations, Couleurs et Héraldique) ===== */

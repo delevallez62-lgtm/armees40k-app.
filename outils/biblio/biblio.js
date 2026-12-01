@@ -327,6 +327,7 @@ function unitHtml(u){const tn=tName(u.n);
   +(w.loadout?`<div class="bib-row"><b>Équipement de base</b>${trx(w.loadout,"équipement de base")}</div>`:"")
   +(w.comp&&w.comp.length?`<div class="bib-row"><b>Composition</b>${w.comp.map(t=>`<div class="bib-opt">${trx(t,"composition")}</div>`).join("")}</div>`:"")
   +(w.opt&&w.opt.length?`<div class="bib-row"><b>Options d'équipement</b>${w.opt.map(t=>`<div class="bib-opt">${trx(t,"option d'équipement")}</div>`).join("")}</div>`:"")
+  +(typeof eqSummaryHtml==="function"?eqSummaryHtml(u):"")
   +(w.ledby&&w.ledby.length?`<div class="bib-row"><b>Peut être mené par</b><br>${E(w.ledby.join(", "))}</div>`:"")+(w.leads&&w.leads.length?`<div class="bib-row"><b>Peut mener</b><br>${E(w.leads.join(", "))}</div>`:"")+(w.transport?`<div class="bib-row"><b>Transport</b>${trx(w.transport,"composition")}</div>`:"")}
  else h+=`<p class="bib-meta">Options d'équipement et restrictions : absentes de cette source.</p>`;return h}
 const FACN={"space-marines":"Space Marines","orks":"Orks"};
@@ -683,6 +684,7 @@ window.BIB={hh,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:
 /*__EQE__*/
 /*__UNI__*/
 /*__CTR__*/
+/*__EQA__*/
 /*__LORE__*/
 /*__PSCAN__*/
 /*__ASSIST__*/

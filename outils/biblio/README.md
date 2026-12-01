@@ -18,3 +18,10 @@
 - **Données** : `data/biblio/*.json` + `manifest.json` (empreintes). Après toute modification : `bump-version.py`. Éviter les conflits : refaire `git pull` avant de relancer un `apply-*.py`.
 - **Crochets de contrôle** (tests) : `BLDAUDIT`, `BLDAUDIT2`, `BLDSP`, `BLDSMOKE`, `BLDTR`, `BLDG`. Tests : `tests/t-*.js <page.html>` (Playwright, hors ligne).
 - **Ajouter des profils d'armes fournis** : déposer le CSV dans `profils-fournis/` puis `apply-profils-fournis.py`.
+
+## L'Administratum : options d'équipement (`eqadm.js`, `centre.js`, `equip.js`)
+- **Où** : L'Administratum → onglet « Recherche » → fiche d'une unité → tiroir « Options d'équipement » → « Corriger les associations et les restrictions » (la même entrée existe depuis la catégorie « Options d'équipement à relier » de l'onglet « À vérifier »). Aucun autre menu, aucun configurateur pour les joueurs.
+- **Source de vérité unique** : `LB().cx.eq[<groupe>]` (même sauvegarde et même historique `cx.hist` que le reste de L'Administratum). Le groupe = fiches ayant exactement le même équipement de base et les mêmes options (`eqGid`) : une correction vaut pour toutes les fiches identiques (autres factions comprises). Contenu : `assoc` (nom lu dans le texte → identifiant d'arme `e|<nom normalisé>`, ou « équipement sans profil »), `names` (noms ajoutés à la main à partir du texte), `rel` (restrictions : `inc`, `req`, `rep`, `exc`, `cnd`, `qty`).
+- **Moteur** : `EQE.model(lib)` demande `eqAdm(lib)` (eqadm.js) ; les noms lus dans le texte sont remplacés par le nom canonique de l'arme choisie (`M.adm`), `EQE.validate/options/figItems` appliquent les restrictions (messages d'erreur avec `adm`), `EQE.names(lib)` liste les noms détectés. `listcheck.js` (contrôle par totaux) lit les mêmes corrections (`lckAdC`, `eqTotalsCheck`). Le texte officiel, les profils, les points et les armes ne sont jamais modifiés ; rien n'est créé automatiquement.
+- **Tests** : `tests/t-eqadm.js` (associations, 6 types de restrictions, historique, fiches identiques, interface, validateur) ; crochet `window.EQADM`.
+

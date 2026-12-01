@@ -93,6 +93,8 @@ function lckEquip(u,lib){/* effectifs d'armes choisis, profils d'une même arme 
  if(c.wq){src="cfg";Object.keys(c.wq).forEach(k=>{if(c.wq[k]>0)raw[k]=c.wq[k]})}
  else String(u.equip||"").split(/[;\n]+/).forEach(x=>{const m=/^\s*(\d+)\s*[x×]\s*(.+?)(?:\s+[—–-]\s+.*)?$/.exec(x);if(m)raw[m[2].trim()]=(raw[m[2].trim()]||0)+(+m[1])});
  const g={};Object.keys(raw).forEach(k=>{const b=lckBase(k);if(!g[b])g[b]={name:k,n:0};g[b].n=Math.max(g[b].n,raw[k])});return{src,g}}
+/* noms du texte reliés par l'administrateur à une arme de la fiche (L'Administratum) */
+const lckAdC=(lib,n)=>{try{const a=typeof eqAdm==="function"?eqAdm(lib):null,c=a&&a.canon(n);return c==null?n:c}catch(_){return n}};
 function lckEquipCheck(u,lib,size,out){
  const {rules,unk}=lckParseOpts(lib),eq=lckEquip(u,lib),nm=lckName(lib);
  const pc=pcOf(lib),paid=((pc&&pc.wg)||[]);
@@ -107,7 +109,8 @@ function lckEquipCheck(u,lib,size,out){
  const loadout=nk(String((lib.wp&&lib.wp.loadout)||""));
  /* règles → composantes connexes (règles partageant une arme de remplacement) : capacité = somme des plafonds */
  const nl=t=>!(loadout&&loadout.includes(nk(t)));
- const R=[];rules.forEach(r=>{const alts=(r.alts||r.to.map(t=>[t])).map(a=>a.filter(nl).map(lckBase)).filter(a=>a.length);if(!alts.length)return;
+ const lbU=n=>lckBase(lckAdC(lib,n));
+ const R=[];rules.forEach(r=>{const alts=(r.alts||r.to.map(t=>[t])).map(a=>a.filter(nl).map(lbU)).filter(a=>a.length);if(!alts.length)return;
   let lim=r.kind==="per"?Math.floor(size/r.per)*r.k:(r.kind==="fix"||r.kind==="add")?r.k:size;if(r.cond){const q=r.cond;const okc=q.m==="more"?size>=q.n:q.m==="fewer"?size<=q.n:size===q.n;if(!okc)lim=0}R.push({r,alts,own:new Set(alts.flat()),lim,soft:!!r.soft})});
  const comp=[];R.forEach(x=>{const hit=comp.filter(c=>[...x.own].some(w=>c.w.has(w)));const m={w:new Set(x.own),lim:x.lim,rs:[x],alts:[...x.alts],soft:x.soft};hit.forEach(c=>{c.w.forEach(w=>m.w.add(w));m.lim+=c.lim;m.soft=m.soft||c.soft;m.rs.push(...c.rs);m.alts.push(...c.alts);comp.splice(comp.indexOf(c),1)});comp.push(m)});
  let issues=0;
@@ -120,7 +123,7 @@ function lckEquipCheck(u,lib,size,out){
   const cite=unk.some(x=>{const z=nk(x);return [...c.w].some(w=>w&&z.includes(w))});
   if(n>c.lim){issues++;out.push({lv:cite||c.soft?"warn":"bad",u:nm,t:(c.lim?"Trop d'armes de remplacement : "+n+" (maximum "+c.lim+")":"Armes de remplacement non permises à "+size+" figurine"+(size>1?"s":"")),d:used.join(" + ")+(c.rs[0].r.kind==="per"?" · Règle : "+c.rs[0].r.k+" pour "+c.rs[0].r.per+" figurines":"")+(cite?" · À vérifier sur la fiche":"")})}});
  /* armes dont le nom n'est reconnu ni dans la fiche ni dans ses options : information seulement (nom personnalisé ou traduit autrement) */
- const inR=new Set();R.forEach(x=>x.own.forEach(w=>inR.add(w)));rules.forEach(r=>r.to.forEach(t=>inR.add(lckBase(t))));
+ const inR=new Set();R.forEach(x=>x.own.forEach(w=>inR.add(w)));rules.forEach(r=>r.to.forEach(t=>inR.add(lbU(t))));
  /* arme de la fiche, mais ni dans l'équipement de base ni dans une option : impossible si toutes les options ont été analysées */
  const loadStem=lckStem(loadout);
  const GEN=new Set(["weapon","weapons","heavy","light","master","crafted","special","issue","twin","combat","close","model","models","each","every","with","equipped"]);
@@ -131,6 +134,7 @@ function lckEquipCheck(u,lib,size,out){
  if(!unk.length)sel.forEach(k=>{const b=lckBase(k);if(known.has(b)&&!inR.has(b)&&!(loadout&&(loadout.includes(b)||loadStem.includes(b)))&&!near(k)&&!near(b)){out.push({lv:"warn",u:nm,t:eq.g[k].name+" : absente de la fiche officielle",d:"À vérifier : certaines fiches omettent des armes"})}});
  const unr=sel.filter(k=>{const b=lckBase(k);return !(known.has(b)||inR.has(b)||(loadout&&loadout.includes(b)))}).map(k=>eq.g[k].name);
  if(unr.length)out.push({lv:"info",u:nm,t:"Nom d'arme non reconnu : "+unr.join(", ")});
+ try{if(typeof eqTotalsCheck=="function")eqTotalsCheck(lib,size,eq.g,out,nm)}catch(_){}
  if(!issues)out.push({lv:"ok",u:nm,t:"Équipement conforme"+(unk.length?" ("+unk.length+" option"+(unk.length>1?"s":"")+" à relire sur la fiche)":"")});
  else if(unk.length)out.push({lv:"info",u:nm,t:unk.length+" option"+(unk.length>1?"s":"")+" non analysable"+(unk.length>1?"s":"")+" : relis la fiche"})}
 /* ----- restrictions d'une optimisation (texte : « X model only ») ----- */
@@ -142,7 +146,7 @@ function lckEnhRestrict(e,bearer){const m=/^\s*([^.:]+?)\s+(?:model|unit)s?\s+on
 function lckEqEntry(e,Q){if(!e.lib)return;const n=(e.u.cfg&&e.u.cfg.size)||+e.u.size||1;
   try{const M=e.u.cfg&&e.u.cfg.figs?EQE.model(e.lib):null;
    if(M&&EQE.compatible(M,n)&&e.u.cfg.figs.length===n){const v=EQE.validate(M,n,e.u.cfg.figs),nm=lckName(e.lib),fn=(i)=>{const f=e.u.cfg.figs[i],same=e.u.cfg.figs.filter(g=>g.t===f.t);return M.types[f.t].name+(same.length>1?" "+(e.u.cfg.figs.slice(0,i+1).filter(g=>g.t===f.t).length):"")};
-    v.errors.forEach(x=>Q.push({lv:"bad",u:nm,t:(x.fig!=null?fn(x.fig)+" : ":"")+x.msg,d:x.rule!=null?"Règle : "+M.rules[x.rule].txt.slice(0,120):""}));
+    v.errors.forEach(x=>Q.push({lv:"bad",u:nm,t:(x.fig!=null?fn(x.fig)+" : ":"")+x.msg,d:x.rule!=null?"Règle : "+M.rules[x.rule].txt.slice(0,120):(x.adm?"Restriction ajoutée dans L'Administratum":"")}));
     if(!v.errors.length)Q.push({lv:"ok",u:nm,t:"Équipement conforme (figurine par figurine)"});
     if(!M.reliable)Q.push({lv:"info",u:nm,t:"Validation partielle",d:M.issues.slice(0,2).join(" · ")});return}}catch(x){}
   try{lckEquipCheck(e.u,e.lib,n,Q)}catch(x){}}
@@ -309,7 +313,7 @@ function lckCfgTryFull(L,c,e,c2){if(!L||!c||!e||!e.lib)return[];const others=(L.
  const before=new Set(lckBadOf(L,[...others,lckTmpUnit(e,c)]).map(x=>x.k));return lckBadOf(L,[...others,lckTmpUnit(e,c2)]).filter(x=>!before.has(x.k))}
 /* armes dont l'autorisation figure dans une option que je n'ai pas pu lire : à confirmer par l'utilisateur */
 function lckUnverif(e,names){const lib=e&&e.lib;if(!lib)return[];const P=lckParseOpts(lib);
- const loadout=nk(String((lib.wp&&lib.wp.loadout)||"")),z=P.unk.map(nk).join(" "),inR=new Set();P.rules.forEach(r=>r.to.forEach(t=>inR.add(lckBase(t))));
+ const loadout=nk(String((lib.wp&&lib.wp.loadout)||"")),z=P.unk.map(nk).join(" "),inR=new Set();P.rules.forEach(r=>r.to.forEach(t=>inR.add(lckBase(lckAdC(lib,t)))));
  const GEN=new Set(["weapon","weapons","heavy","light","master","crafted","special","issue","twin","combat","close","model","models","each","every","with","equipped"]);
  const pool=nk(String((lib.wp&&lib.wp.loadout)||"")+" "+((lib.wp&&lib.wp.opt)||[]).join(" ")).split(" ");
  const near=w=>nk(w).split(" ").filter(x=>x.length>=4&&!GEN.has(x)).some(t=>pool.some(p=>p.length>=4&&(p.includes(t)||t.includes(p))));

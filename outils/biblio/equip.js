@@ -5,6 +5,8 @@
    Le même moteur sert au constructeur, à la vérification de liste et au contrôle final. */
 const EQE=(()=>{
  const K=n=>lckBase(n);
+ /* corrections de l'administrateur (L'Administratum) : associations de noms et restrictions, une seule source (centre.js / eqadm.js) */
+ const ADM=lib=>{try{return typeof eqAdm==="function"?eqAdm(lib):null}catch(_){return null}};
  const NUM={one:1,two:2,three:3,four:4,five:5,six:6};
  const num=x=>{x=String(x||"").toLowerCase();return NUM[x]||(/^\d+$/.test(x)?+x:null)};
  const strip=t=>String(t||"").replace(/\*\*/g,"");
@@ -36,19 +38,19 @@ const EQE=(()=>{
    hit.forEach(t=>{out[t.i]=(out[t.i]||[]).concat(its)})});
   return{base:out,issues}}
  /* ----- règles d'options ----- */
- function parseRules(lib,T){KNOWN=new Set([...(lib.rw||[]),...(lib.mw||[])].map(w=>K(String(w.n).replace(/^➤\s*/,""))));const opt=(lib.wp&&lib.wp.opt)||[],R=[],issues=[];
-  opt.forEach((s0,idx)=>{s0=String(s0||"").trim();if(!s0)return;const lines=s0.split("\n");let f=strip(lines[0]).replace(/\s+/g," ").trim();const rest="\n"+lines.slice(1).join("\n"),inl=f.indexOf(":")>=0?f.slice(f.indexOf(":")+1).trim():"";
-   if(/^none\.?$/i.test(f)||/^\s*\*/.test(f)||/^a model can only/i.test(f)||/ is equipped with:/i.test(f)){if(/^\s*\*/.test(f)&&/cannot|only|more than/i.test(f))issues.push("restriction à relire : "+f.replace(/^\*+\s*/,"").slice(0,90));return}
+ function parseRules(lib,T,adm){KNOWN=new Set([...(lib.rw||[]),...(lib.mw||[])].map(w=>K(String(w.n).replace(/^➤\s*/,""))));if(adm&&adm.known)adm.known.forEach(k=>KNOWN.add(k));const opt=(lib.wp&&lib.wp.opt)||[],R=[],issues=[],issuesX=[];
+  opt.forEach((s0,idx)=>{const iss=m=>{issues.push(m);issuesX.push({msg:m,idx})};s0=String(s0||"").trim();if(!s0)return;const lines=s0.split("\n");let f=strip(lines[0]).replace(/\s+/g," ").trim();const rest="\n"+lines.slice(1).join("\n"),inl=f.indexOf(":")>=0?f.slice(f.indexOf(":")+1).trim():"";
+   if(/^none\.?$/i.test(f)||/^\s*\*/.test(f)||/^a model can only/i.test(f)||/ is equipped with:/i.test(f)){if(/^\s*\*/.test(f)&&/cannot|only|more than/i.test(f))iss("restriction à relire : "+f.replace(/^\*+\s*/,"").slice(0,90));return}
    let cond=null;const cm=/^if this unit contains (only )?(\d+)( or (more|fewer))? models?,\s*(.+)$/i.exec(f);if(cm){cond={n:+cm[2],m:cm[4]?cm[4].toLowerCase():"eq"};f=cm[5]}
    const per=/for (?:every|each) (\d+) models?(?: in this unit)?/i.exec(f);let body=per?f.replace(per[0],"").replace(/^[\s,:]+/,""):f;
-   if(/duplicates|up to (?:two|three|\d+) of the following|cannot be taken on the same|more than/i.test(f)&&!/up to \d+ [A-Za-z’' -]*models/i.test(f)){issues.push("option complexe non prise en charge : "+f.slice(0,100));return}
+   if(/duplicates|up to (?:two|three|\d+) of the following|cannot be taken on the same|more than/i.test(f)&&!/up to \d+ [A-Za-z’' -]*models/i.test(f)){iss("option complexe non prise en charge : "+f.slice(0,100));return}
    let m,subj="",from=null,tail=null,add=false,req=null;
    if((m=/^(.*?)\s+(?:can|may)\s+(?:each\s+)?have\s+(?:their|its|his|her)\s+(.+?)\s+replaced\s+(?:with|by)\s+(.+)$/i.exec(body))){subj=m[1];from=m[2];tail=m[3]}
    else if((m=/^(.*?)\s+(?:can|may)\s+(?:each\s+)?replace\s+(?:their|its|his|her)\s+(.+?)\s+with\s+(.+)$/i.exec(body))){subj=m[1];from=m[2];tail=m[3]}
    else if((m=/^(.*?)(?:’|')s\s+(.+?)\s+(?:can\s+be\s+replaced|can\s+be\s+replaced)\s+(?:with|by)\s+(.+)$/i.exec(body))){subj=m[1];from=m[2];tail=m[3]}
    else if((m=/^(.*?)\s+(?:can|may)\s+(?:also\s+)?be\s+equipped\s+(?:with\s+)?(.+)$/i.exec(body))&&!/\bor can\b/i.test(body)){subj=m[1];tail=m[2];add=true}
    else if((m=/^(.*?)\s+(?:can|may)\s+(?:also\s+)?take\s+(.+)$/i.exec(body))){subj=m[1];tail=m[2];add=true}
-   if(tail==null){issues.push("option non lue : "+f.slice(0,100));return}
+   if(tail==null){iss("option non lue : "+f.slice(0,100));return}
    const rq=/^(.*?)\s+equipped\s+with\s+(.+)$/i.exec(subj);if(rq){subj=rq[1];req=fromNames(rq[2])}
    /* portée */
    const anyN=/\bany numbers? of\b|^all\b|\ball models\b/i.test(subj+" "+body.slice(0,40))&&!/up to/i.test(f);let k=null;const up=/up to (\d+|one|two|three|four|five)\b/i.exec(f);
@@ -61,18 +63,63 @@ const EQE=(()=>{
    if(!sk)types=T.map(t=>t.i);
    else{let h=T.filter(t=>t.k===sk);if(!h.length)h=T.filter(t=>(" "+t.k+" ").includes(" "+sk+" "));if(!h.length)h=T.filter(t=>(" "+sk+" ").includes(" "+t.k+" "));
     if(h.length===1)types=[h[0].i];else if(h.length>1&&T.length===h.length&&0)types=h.map(t=>t.i)}
-   if(!types){issues.push("figurine concernée non identifiée : "+f.slice(0,100));return}
-   const alts=altsOf(tail,inl,rest);if(!alts.length){issues.push("armes proposées non lues : "+f.slice(0,100));return}
+   if(!types){iss("figurine concernée non identifiée : "+f.slice(0,100));return}
+   const alts=altsOf(tail,inl,rest);if(!alts.length){iss("armes proposées non lues : "+f.slice(0,100));return}
    R.push({id:R.length,idx,txt:f,types,kind:per?"per":anyN?"any":"n",k:per?(k||1):k,per:per?+per[1]:null,cond,from:from?fromNames(from):[],req:req||[],alts,add})});
-  return{rules:R,issues}}
+  return{rules:R,issues,issuesX}}
  const cache=new Map();
- function model(lib){if(!lib)return null;const key=lib.id+"|"+((lib.wp&&lib.wp.opt)||[]).length+"|"+(D.man&&D.man.version||"");if(cache.has(key))return cache.get(key);
-  const T=parseTypes(lib);let M={lib,types:T,rules:[],base:{},issues:[],usable:false,reliable:false};
-  if(T.length){const b=parseBase(lib,T),r=parseRules(lib,T);M.base=b.base;M.rules=r.rules;M.issues=[...b.issues,...r.issues];
-   const baseOk=T.every(t=>b.base[t.i]&&b.base[t.i].length);M.usable=baseOk;M.reliable=baseOk&&!M.issues.length;
+ /* noms d'équipement lus dans la fiche (avant toute correction) : base + options */
+ function collectNames(M){const out=new Map();const add=(n,w)=>{if(!n)return;const k=nk(n);let e=out.get(k);if(!e){e={key:k,n,where:[]};out.set(k,e)}e.where.push(w)};
+  Object.keys(M.base||{}).forEach(i=>(M.base[i]||[]).forEach(x=>add(x.n,{t:"base",ty:+i})));
+  (M.rules||[]).forEach(r=>{(r.from||[]).forEach(n=>add(typeof n==="string"?n:n&&n.n,{t:"from",o:r.idx,r:r.id}));(r.req||[]).forEach(n=>add(typeof n==="string"?n:n&&n.n,{t:"req",o:r.idx,r:r.id}));(r.alts||[]).forEach(a=>a.forEach(x=>add(x.n,{t:"alt",o:r.idx,r:r.id})))});
+  return[...out.values()]}
+ function build(lib,adm){
+  const T=parseTypes(lib);let M={lib,types:T,rules:[],base:{},issues:[],issuesX:[],usable:false,reliable:false,names:[]};
+  if(T.length){const b=parseBase(lib,T),r=parseRules(lib,T,adm);M.base=b.base;M.rules=r.rules;M.issues=[...b.issues,...r.issues];M.issuesX=r.issuesX||[];
+   M.names=collectNames(M);
+   /* corrections de l'administrateur : les noms du texte sont remplacés par l'arme existante choisie (identité = nom canonique de l'arme) */
+   if(adm){const cn=n=>{const c=adm.canon(n);return c==null?n:c};
+    Object.keys(M.base).forEach(i=>{M.base[i]=(M.base[i]||[]).map(x=>({n:cn(x.n),q:x.q}))});
+    M.rules.forEach(r=>{r.from=(r.from||[]).map(x=>cn(typeof x==="string"?x:x&&x.n));r.req=(r.req||[]).map(x=>cn(typeof x==="string"?x:x&&x.n));r.alts=r.alts.map(a=>a.map(x=>({n:cn(x.n),q:x.q})))});
+    M.adm={gid:adm.gid,sig:adm.sig,rel:adm.rel||[]}}
+   const baseOk=T.every(t=>M.base[t.i]&&M.base[t.i].length);M.usable=baseOk;M.reliable=baseOk&&!M.issues.length;
    if(!baseOk)M.issues.push("équipement de base incomplet")}
   else M.issues.push("composition de l'unité non lue");
-  cache.set(key,M);return M}
+  return M}
+ function model(lib){if(!lib)return null;const adm=ADM(lib),key=lib.id+"|"+((lib.wp&&lib.wp.opt)||[]).length+"|"+(D.man&&D.man.version||"")+"|"+(adm?adm.sig:"");if(cache.has(key))return cache.get(key);
+  const M=build(lib,adm);if(cache.size>600)cache.clear();cache.set(key,M);return M}
+ /* noms détectés, y compris dans les options que le moteur ne comprend pas (lecture simple du texte, jamais appliquée) */
+ function fbNames(s){const t=String(s||"").replace(/\*\*/g,""),lines=t.split("\n"),f=lines[0].replace(/\s+/g," ").trim(),rest=lines.slice(1),out=[];
+  const push=x=>{x=cleanName(String(x||"").replace(/^\d+\s*[x×]?\s*/,"").replace(/^(?:an?|one|the|up to \d+|up to \w+)\s+/i,""));if(x&&x.length<=60&&/[a-z]/i.test(x)&&!out.includes(x))out.push(x)};
+  rest.forEach(l=>{const m=/^\s*[•■]\s*(.+)$/.exec(l);if(m)m[1].split(/\s+and\s+/i).forEach(push)});
+  const i=f.indexOf(":");if(i>=0)f.slice(i+1).split(/,\s*(?:and\s+|or\s+)?|\s+or\s+/i).forEach(x=>x.split(/\s+and\s+/i).forEach(push));
+  const m2=/(?:replaced?\s+(?:with|by)|equipped\s+with|can\s+take|can\s+have)\s+(.+?)\.?$/i.exec(f);if(m2&&!/following/i.test(m2[1]))m2[1].split(/,\s*(?:and\s+|or\s+)?|\s+or\s+/i).forEach(x=>x.split(/\s+and\s+/i).forEach(push));
+  return out}
+ function names(lib){const M=model(lib);if(!M)return{names:[],unread:[],opts:[]};const adm=ADM(lib);
+  const opts=((lib.wp&&lib.wp.opt)||[]).map((t,i)=>({i,t:String(t||"")}));const covered=new Set(M.rules.map(r=>r.idx));
+  const unread=[];opts.forEach(o=>{if(covered.has(o.i)||!o.t.trim())return;const x=(M.issuesX||[]).find(z=>z.idx===o.i);const f=o.t.split("\n")[0];
+   if(!x&&(/^none\.?$/i.test(f.replace(/\*\*/g,"").trim())||/^\s*\*/.test(f)||/^a model can only/i.test(f)||/ is equipped with:/i.test(f)))return;
+   unread.push({idx:o.i,msg:x?x.msg:"option non lue",names:fbNames(o.t)})});
+  const all=M.names.map(x=>({key:x.key,n:x.n,where:x.where.slice()}));const have=new Set(all.map(x=>x.key));
+  unread.forEach(u=>u.names.forEach(n=>{const k=nk(n);let e=all.find(x=>x.key===k);if(!e){e={key:k,n,where:[]};all.push(e)}e.where.push({t:"txt",o:u.idx})}));
+  if(adm&&adm.names)Object.keys(adm.names).forEach(k=>{const x=adm.names[k];let e=all.find(z=>z.key===k);if(!e){e={key:k,n:x.n,where:[]};all.push(e)}e.man=true;e.where.push({t:"man",o:x.o})});
+  return{names:all,unread,opts,M}}
+ /* restrictions de l'administrateur */
+ const relFind=(items,k)=>items.filter(x=>K(x.n)===k).reduce((s,x)=>s+(x.q||0),0);
+ function relCheck(M,size,final,errors){const rels=(M.adm&&M.adm.rel)||[];if(!rels.length)return;const nm=n=>itemTxt(n),qy=(it,k)=>relFind(it,k),has=(it,k)=>qy(it,k)>0;
+  rels.forEach(r=>{const ak=r.ak||(r.a||[]).map(K),bk=r.bk||(r.b||[]).map(K);
+   if(r.t==="qty"){const tot=final.reduce((s,it)=>s+qy(it,ak[0]),0),lm=v=>v==null||v===""?null:(r.per?Math.floor(size/r.per)*+v:+v),mx=lm(r.max),mn=lm(r.min);
+    if(mx!=null&&tot>mx)errors.push({adm:r.id,msg:"« "+nm(r.a[0])+" » : maximum "+mx+" dans l'unité ("+tot+" prévus)"+(r.per?" pour "+size+" figurines":"")});
+    if(mn!=null&&tot<mn)errors.push({adm:r.id,msg:"« "+nm(r.a[0])+" » : minimum "+mn+" dans l'unité ("+tot+" prévus)"+(r.per?" pour "+size+" figurines":"")});return}
+   final.forEach((it,i)=>{
+    if(r.t==="inc"){if(has(it,ak[0]))bk.forEach((k,j)=>{if(has(it,k))errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » ne peut pas être pris avec « "+nm(r.b[j])+" »"})})}
+    else if(r.t==="req"){if(has(it,ak[0])){const ok=r.any?bk.some(k=>has(it,k)):bk.every(k=>has(it,k));if(!ok)errors.push({fig:i,adm:r.id,msg:r.any?"« "+nm(r.a[0])+" » nécessite l'un de : "+r.b.map(nm).join(", "):"« "+nm(r.a[0])+" » nécessite « "+r.b.filter((n,j)=>!has(it,bk[j])).map(nm).join(" », « ")+" »"})}}
+    else if(r.t==="exc"){const gk=r.gk||[...ak,...bk],gn=r.g||[...r.a,...r.b],pres=gk.map((k,j)=>has(it,k)?j:-1).filter(j=>j>=0);if(pres.length>1)errors.push({fig:i,adm:r.id,msg:"Choix exclusif : « "+nm(gn[pres[0]])+" » et « "+nm(gn[pres[1]])+" » ne peuvent pas être pris ensemble"})}
+    else if(r.t==="cnd"){if(has(it,ak[0])){(r.conds||[]).forEach(c=>{if(c.t==="size"){const ok=c.op==="<="?size<=c.n:size>=c.n;if(!ok)errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » n'est possible que si l'unité compte "+(c.op==="<="?"au plus ":"au moins ")+c.n+" figurines"})}
+      else{const k=K(c.cn||c.w),h=has(it,k);if(c.has?!h:h)errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » n'est possible que si la figurine "+(c.has?"porte":"ne porte pas")+" « "+nm(c.cn||c.w)+" »"})}})}}})})}
+ /* « A remplace B » : l'équipement B disparaît quand A est choisi par une option (jamais d'ajout en plus) */
+ function relReplace(M,items,added){const rels=((M.adm&&M.adm.rel)||[]).filter(r=>r.t==="rep");if(!rels.length)return items;
+  rels.forEach(r=>{const ak=r.ak||(r.a||[]).map(K),bk=r.bk||(r.b||[]).map(K);if(!added.has(ak[0]))return;let n=relFind(items,ak[0]);bk.forEach(k=>{let rm=n;items=items.map(x=>{if(rm>0&&K(x.n)===k){const d=Math.min(rm,x.q);rm-=d;return x.q-d>0?{n:x.n,q:x.q-d}:null}return x}).filter(Boolean)})});return items}
  /* composition pour un effectif donné : types fixes + au plus un type variable */
  function counts(M,size){const T=M.types,fixed=T.filter(t=>t.min===t.max),flex=T.filter(t=>t.min!==t.max);
   const fs=fixed.reduce((a,t)=>a+t.min,0);
@@ -99,15 +146,16 @@ const EQE=(()=>{
  const altTxt=a=>a.map(x=>(()=>{try{return frName(x.n)}catch(_){return x.n}})()+(x.q>1?" ×"+x.q:"")).join(" + ");
  const itemTxt=n=>{try{return frName(n)}catch(_){return n}};
  /* équipement final d'une figurine ; renvoie aussi les erreurs de cette figurine */
- function figItems(M,fig){const err=[];let items=(M.base[fig.t]||[]).map(x=>({n:x.n,q:x.q}));const chosen=[];Object.keys(fig.c||{}).forEach(rid=>{const r=M.rules[+rid];(fig.c[rid]||[]).forEach(ai=>chosen.push({r,ai}))});
+ function figItems(M,fig){const err=[];const added=new Set();let items=(M.base[fig.t]||[]).map(x=>({n:x.n,q:x.q}));const chosen=[];Object.keys(fig.c||{}).forEach(rid=>{const r=M.rules[+rid];(fig.c[rid]||[]).forEach(ai=>chosen.push({r,ai}))});
   const pending=chosen.slice();let prog=true;const have=n=>items.filter(x=>K(x.n)===K(n)).reduce((a,x)=>a+x.q,0);
   while(pending.length&&prog){prog=false;for(let i=0;i<pending.length;i++){const {r,ai}=pending[i];
     if(!r||!r.types.includes(fig.t)||!r.alts[ai]){pending.splice(i,1);err.push({rule:r?r.id:null,msg:"option non applicable à cette figurine"});prog=true;break}
     const need=r.from.concat(r.req||[]);let okk=true;r.from.forEach(n=>{if(have(n)<1)okk=false});(r.req||[]).forEach(n=>{if(have(n)<1)okk=false});
     if(!okk)continue;
     r.from.forEach(n=>{let rm=1;items=items.map(x=>{if(rm&&K(x.n)===K(n)){rm--;return x.q>1?{n:x.n,q:x.q-1}:null}return x}).filter(Boolean)});
-    r.alts[ai].forEach(a=>{const e=items.find(x=>K(x.n)===K(a.n));if(e)e.q+=a.q;else items.push({n:a.n,q:a.q})});pending.splice(i,1);prog=true;break}}
+    r.alts[ai].forEach(a=>{added.add(K(a.n));const e=items.find(x=>K(x.n)===K(a.n));if(e)e.q+=a.q;else items.push({n:a.n,q:a.q})});pending.splice(i,1);prog=true;break}}
   pending.forEach(({r})=>err.push({rule:r.id,msg:"« "+(r.from.map(itemTxt).join(" + ")||"équipement")+" » n'est plus disponible (déjà remplacé ou absent)"}));
+  items=relReplace(M,items,added);
   return{items,err}}
  /* validation complète : erreurs précises (figurine, équipement, règle) */
  function validate(M,size,figs){const errors=[];if(!M||!M.usable)return{errors:[{msg:"équipement non vérifiable pour cette fiche"}],final:[]};
@@ -117,6 +165,7 @@ const EQE=(()=>{
   (figs||[]).forEach((f,i)=>{const fi=figItems(M,f);final.push(fi.items);fi.err.forEach(e=>errors.push({fig:i,rule:e.rule,msg:e.msg}));
    Object.keys(f.c||{}).forEach(rid=>{if((f.c[rid]||[]).length>1)errors.push({fig:i,rule:+rid,msg:"Une seule option à la fois pour « "+((M.rules[+rid]||{from:[]}).from.map(itemTxt).join(" + ")||"cette option")+" »"})});
    Object.keys(f.c||{}).forEach(rid=>{if((f.c[rid]||[]).length){(use[rid]=use[rid]||[]).push(i)}})});
+  relCheck(M,size,final,errors);
   Object.keys(use).forEach(rid=>{const r=M.rules[+rid];if(!r)return;const L=lim(r,size);if(use[rid].length>L)errors.push({rule:r.id,figs:use[rid],fig:use[rid][L],msg:L?"Maximum "+L+" figurine"+(L>1?"s":"")+" pour cette option ("+size+" figurines)":"Option non permise à "+size+" figurine"+(size>1?"s":"")})});
   return{errors,final}}
  /* options offertes à une figurine, avec état et raison */
@@ -145,4 +194,4 @@ const EQE=(()=>{
      for(let j=0;j<figs.length&&n>0;j++){const f=figs[j];if(!r.types.includes(f.t)||(f.c[r.id]||[]).length)continue;
       const t=JSON.parse(JSON.stringify(figs));t[j].c[r.id]=[ai];const v=validate(M,size,t);if(!v.errors.length){figs[j].c[r.id]=[ai];n--}}})});
   return figs}
- return{model,counts,compatible,newFigs,resize,setCount,flexN,tally,validate,options,totals,fromCounts,setAlias,alias:(n,c)=>ALIAS(n,c),figItems,lim,itemTxt,altTxt}})();
+ return{model,names,reset:()=>cache.clear(),rel:relCheck,counts,compatible,newFigs,resize,setCount,flexN,tally,validate,options,totals,fromCounts,setAlias,alias:(n,c)=>ALIAS(n,c),figItems,lim,itemTxt,altTxt}})();
