@@ -507,7 +507,7 @@ function loadCard(en){const x=frItem(en,"équipement de base"),o=ruleLoad(en,twR
 function compCard(list){const rows=list.map(t=>{const x=frItem(t,"composition");return`<span class="bib-chip">${x.html}</span>`}).join("");return`<div class="bib-oc"><div class="bib-ol">${rows}</div></div>`}
 function snapEq(p,u,w){try{const x={id:u.id,n:u.n,loadout:w.loadout||"",opt:(w.opt||[]).slice(),comp:(w.comp||[]).slice()};if(!(x.loadout||x.opt.length||x.comp.length))return;
  if(JSON.stringify(p.eqx)!==JSON.stringify(x)){p.eqx=x;sv()}}catch(_){}}
-function snapAll(){if(!D.ready)return;try{Object.values(S.coll||{}).forEach(m=>{try{const lk=LB().links[m.ref];let u=lk&&D.byId[lk.id];if(!u){const am=autoMatch(m);if(am&&am.level==="ok")u=am.u}if(u)snapEq(m,u,u.wp||{})}catch(_){}})}catch(_){}}
+function snapAll(){if(!D.ready)return;try{Object.values(S.coll||{}).forEach(m=>{try{const lk=LB().links[m.ref];let u=lk&&D.byId[lk.id];if(!u){const am=autoMatch(m);if(am&&am.level==="ok")u=am.u}if(u){snapEq(m,u,u.wp||{});if(m.fromLib&&!(m.mdl||[]).length){const ml=libMdl(u,lk&&lk.prof!=null?lk.prof:null,m.stats);if(ml){m.mdl=ml;sv()}}}}catch(_){}})}catch(_){}}
 window.BIBSNAP=snapAll;
 window.BIBDRW=function(p,force){try{
  if(!p||!p.ref||!S.coll[p.ref])return"";p=S.coll[p.ref];
@@ -567,6 +567,10 @@ const frName=en=>{const r=tName(en);return r.st==="ok"?r.t:(r.prop||r.t)};
 const frAbN=en=>{const r=tAB(en);return r.st==="ok"?r.t:(r.prop||r.t)};
 const frBody=en=>{const r=trDesc(en);return r.st==="ok"?r.t:(r.prop||en)};
 function abLines(a){const name=frAbN(a.n),body=stripMd(frBody(a.d)).split("\n").map(x=>x.trim()).filter(Boolean);return{name,lines:[(name+" "+(body[0]||"")).trim()].concat(body.slice(1))}}
+/* profils de chaque type de figurine (ex. Breaka Boy + Nob) : gardés pour l'affichage de la fiche */
+function libMdl(u,pi,stats){const pr=u.pr||[];if(pr.length<2)return null;const so=q=>{const t={};["M","E","SV","PV","CD","CO"].forEach(k=>{t[k]=statOf(q,k)||""});return t};
+ if(pi==null)pi=Math.max(0,pr.findIndex(p=>nk(p.n)===nk(u.n)));if(!stats)stats=so(profOf(u,pi));
+ return[{n:pr[pi].n,eq:"",st:stats},...pr.map((q,i)=>({q,i})).filter(x=>x.i!==pi).map(x=>({n:x.q.n,eq:"",st:so(profOf(u,x.i))}))]}
 function createFromLib(u){const pi=Math.max(0,u.pr.findIndex(p=>nk(p.n)===nk(u.n))),p=profOf(u,pi),ref="r"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
  const stats={};["M","E","SV","PV","CD","CO"].forEach(k=>{stats[k]=statOf(p,k)||""});
  const wl=[...(u.rw||[]).map(w=>({w,a:wToApp(w,false)})),...(u.mw||[]).map(w=>({w,a:wToApp(w,true)}))].map(x=>Object.assign(x.a,{name:frName(String(x.w.n).replace(/^➤\s*/,""))}));
@@ -574,6 +578,7 @@ function createFromLib(u){const pi=Math.max(0,u.pr.findIndex(p=>nk(p.n)===nk(u.n
  const kw=(u.kw||[]).map(k=>tKW(k).t).filter(Boolean);
  const fac=(S.fac||[]).find(f=>(u.f||[]).some(n=>nk(n)===nk(f.name||"")));
  const m={ref,name:frName(u.n),stats,weapons:wl,equip:wl.map(w=>w.name).join(", "),apt:apt.join(", "),kw:kw.join(", "),fkw:(u._c==="space-marines"&&(u.f||[]).length>1?"Space Marines":(u.f||[]).join(", ")),text,xab:[],mdl:[],pts:u.pts!=null?+u.pts:0,nb:0,subs:[],fromLib:1};
+ {const ml=libMdl(u,pi,stats);if(ml)m.mdl=ml}
  if(fac)m.fac=fac.id;
  S.coll[ref]=m;LB().links[ref]={id:u.id,h:u.h,v:D.man.version,at:Date.now(),prof:pi,applied:["fiche créée depuis la bibliothèque"],stale:false};snapEq(m,u,u.wp||{});sv();return m}
 window.BIBCS=function(q){try{q=String(q||"").trim();if(q.length<2)return"";css();

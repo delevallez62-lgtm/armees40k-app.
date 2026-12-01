@@ -28,4 +28,14 @@ await ev(()=>{const D=BLDSHARE.D;S.coll['rtest']={ref:'rtest',name:'Boyz maison'
 await open('Orks','boyz maison',"Boyz maison").catch(()=>{});
 const t4=await ev(()=>{const c=BLDSTATE.cfg;return{cfg:!!c,subs:c&&(c.subs||[]).map(s=>s.name),fiche:document.querySelector('.bld-fi')?document.querySelector('.bld-fi').innerText.slice(0,160):''}});
 ok('profil d\'accompagnement de la fiche de collection repris à l\'ajout',t4.cfg&&(t4.subs||[]).includes('Nob de la bande')&&/Nob de la bande/.test(t4.fiche),t4);
+// 5. fiche issue d'un import PDF (Boyz + Boss Nob) : les deux profils sont visibles à l'ajout et dans la fiche de la liste
+await ev(()=>{S.coll['rpdf']={ref:'rpdf',name:'Boyz pdf',stats:{M:'6"',E:'5',SV:'5+',PV:'1',CD:'7+',CO:'2'},weapons:[],equip:'',apt:'',kw:'',fkw:'Orks',text:[],xab:[],mdl:[{n:'Boyz',eq:'',st:{M:'6"',E:'5',SV:'5+',PV:'1',CD:'7+',CO:'2'}},{n:'Boss Nob',eq:'',st:{M:'6"',E:'5',SV:'5+',PV:'3',CD:'7+',CO:'2'}}],pts:85,nb:10,subs:[]}});
+await open('Orks','boyz pdf',"Boyz pdf").catch(()=>{});
+const t5=await ev(()=>document.querySelector('.bld-fi')?document.querySelector('.bld-fi').innerText:'');
+ok('fiche issue d\'un import PDF : le Boss Nob est visible à l\'ajout',/Boss Nob/.test(t5)&&!/absent des données/.test(t5),t5.slice(0,200));
+// 6. unité de la bibliothèque à deux profils : visibles aussi dans la fiche de la liste
+await ev(async()=>{S.lists=[];const D=BLDSHARE.D;const u=D.units.find(x=>x.n==='Breaka Boyz');await BLDSHARE.importShared({name:'B',fac:'orks',fmt:'',limit:5000,dets:[],units:[{lib:u.id,size:10,ch:[],qs:[],ex:{},subs:[]}],miss:0});S.cur=S.lists[0].id;BLDSTATE.cfg=null;BLDSTATE.scr='edit';tab='units';draw()});await wait(400);
+await ev(()=>document.querySelector('.hv').click());await wait(400);
+const t6=await ev(()=>document.querySelector('#md .pn').innerText);
+ok('fiche de la liste (unité de la bibliothèque à deux profils) : Breaka Boy et Nob',/Nob/.test(t6)&&/Breaka Boy/i.test(t6),t6.slice(0,300));
 await b.close()})();
