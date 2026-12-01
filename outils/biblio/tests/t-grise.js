@@ -1,0 +1,20 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.addInitScript(()=>{window.__dr=1});
+await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForTimeout(3500);
+const ok=(n,c,x)=>console.log((c?'✅ ':'❌ ')+n,c?'':JSON.stringify(x));const ev=(f,a)=>p.evaluate(f,a),wait=t=>p.waitForTimeout(t);
+await ev(async()=>{await BIB.init();window.__majPop=1;document.querySelectorAll('.ov,.bib-ov,#encov').forEach(e=>e.remove());S.lists=[];const D=BLDSHARE.D;const u=D.units.find(x=>x.n==='Boyz');
+ await BLDSHARE.importShared({name:'O',fac:'orks',fmt:'',limit:5000,dets:[],units:[{lib:u.id,size:10,ch:[],qs:[],ex:{},subs:[]}],miss:0});BLDSTATE.scr='edit';BLDSTATE.step='3';tab='bld';draw()});await wait(400);
+await ev(()=>document.querySelector('[data-bld="edit"]').click());await wait(500);
+await ev(()=>document.querySelector('[data-bld="fig"]').click());await wait(500);
+await ev(()=>document.querySelectorAll('details.bld-dr').forEach(d=>d.open=true));await wait(200);
+const st0=await ev(()=>[...document.querySelectorAll('details.bld-dr')].map(d=>({gone:d.classList.contains('gone'),base:[...d.querySelectorAll('[data-bld="figbase"]')].map(x=>x.disabled)})));
+ok('avant le choix : aucun tiroir grisé',st0.every(x=>!x.gone&&x.base.every(y=>!y)),st0);
+// choisir le gros kikoup' (remplace le Kikoup' kustom ET le Kombi-skorcha)
+await ev(()=>{const x=[...document.querySelectorAll('[data-bld="figo"]')].find(e=>/Gros Kikoup/.test(e.innerText));x.click()});await wait(400);
+await ev(()=>document.querySelectorAll('details.bld-dr').forEach(d=>d.open=true));await wait(200);
+const st1=await ev(()=>[...document.querySelectorAll('details.bld-dr')].map(d=>({txt:d.querySelector('summary').innerText.replace(/\n+/g,' ').slice(0,70),gone:d.classList.contains('gone'),baseOff:[...d.querySelectorAll('[data-bld="figbase"]')].every(x=>x.disabled&&x.classList.contains('off')),altsOff:[...d.querySelectorAll('[data-bld="figo"]')].every(x=>x.disabled&&x.classList.contains('off')),why:!!d.querySelector('.bld-why')})));
+const chosen=st1.find(x=>/Gros Kikoup/.test(x.txt));const others=st1.filter(x=>x!==chosen);
+ok('après le choix du gros kikoup\' : les autres tiroirs de la figurine sont grisés (base + alternatives)',others.length>=2&&others.every(x=>x.gone&&x.baseOff&&x.altsOff&&x.why),st1);
+ok('le tiroir du choix reste actif',chosen&&!chosen.gone,st1);
+await b.close()})();

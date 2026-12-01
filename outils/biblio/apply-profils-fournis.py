@@ -36,6 +36,20 @@ for f in sorted(glob.glob(D+'/profils-fournis/*.csv')):
         key=(u,nk(en),e['k'],e.get('m'))
         if key in seen:continue
         seen.add(key);out.append(e)
+# profils de modèles (stats d'un type de figurine : Boy, Boss Nob…) : ajoutés aux unités quand la bibliothèque n'en a pas
+for f in sorted(glob.glob(D+'/profils-fournis/modeles_*.csv')):
+    for r in csv.DictReader(open(f,encoding='utf-8-sig'),delimiter=';'):
+        if not r.get('modele_nom_en'):continue
+        st={k:r[k].strip() for k in('M','E','SV','PV','CD','CO')}
+        al=[x for x in (r.get('alias') or '').split('|') if x]
+        e={'k':'pr','u':nk(r['unite_nom_source']),'en':r['modele_nom_en'].strip(),'fr':r['modele_nom_fr'].strip(),'al':al,'st':st,'s':r['statut_verification'],'src':r['source']}
+        # écart avec la bibliothèque : signalé, jamais écrasé
+        for lu in lib.get(e['u'],[]):
+            for p in lu.get('pr',[]):
+                if nk(p['n']) in [nk(x) for x in al+[e['en'],e['fr']]]:
+                    d=[k for k in st if str(p.get(k,'')).replace('"','')!=st[k].replace('"','')]
+                    if d:ec.append(f"- {r['unite_nom_source']} · profil « {p['n']} » : bibliothèque ≠ fourni sur {d}")
+        out.append(e)
 json.dump(out,open(D+'/equip-effets.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 os.makedirs(D+'/rapports',exist_ok=True)
 open(D+'/rapports/profils-fournis-ecarts.md','w',encoding='utf8').write("# Profils fournis : écarts avec la bibliothèque\n\n"+("\n".join(ec) if ec else "Aucun écart : tous les profils fournis correspondent à la bibliothèque.")+"\n")

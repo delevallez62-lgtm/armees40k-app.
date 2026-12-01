@@ -220,6 +220,8 @@ function lckRun(L){const out=[],sec=[];const size=lckSize(L),S0=LSZ[size],lim=lc
  /* 3. équipements */
  const Q=[];ent.forEach(e=>lckEqEntry(e,Q));
  {const nd=[...new Set(Q.filter(x=>x.nodet).map(x=>x.nodet))];for(let k=Q.length-1;k>=0;k--)if(Q[k].nodet)Q.splice(k,1);if(nd.length)Q.push({lv:"info",t:nd.length+" unité"+(nd.length>1?"s":"")+" sans équipement détaillé (options non vérifiables) : "+nd.slice(0,6).join(", ")+(nd.length>6?"…":"")+". Choisis leurs armes dans le constructeur pour les contrôler."})}
+ /* données manquantes : stats d'un type de figurine absentes de la bibliothèque (ex. Beast Snagga Boy des Kommandos) */
+ ent.filter(e=>e.top&&e.lib).forEach(e=>{try{const mm=modelsMissing(e.lib);if(mm.length&&(((S.coll[e.u.ref]||{}).mdl||[]).filter(m=>m.st).length<2))Q.push({lv:"warn",u:e.u.name,t:"caractéristiques de « "+mm.join(" / ")+" » absentes de la bibliothèque : valeurs de « "+(((e.lib.pr||[])[0]||{}).n||"")+" » utilisées, à vérifier"})}catch(_){}});
  if(!Q.length)Q.push({lv:"info",t:"Aucun équipement détaillé à vérifier (utilise le constructeur pour choisir les armes de chaque unité)"});
  sec.push({id:"eq",t:"🔧 Équipements et options",items:Q});
  /* 4. préparation tournoi */

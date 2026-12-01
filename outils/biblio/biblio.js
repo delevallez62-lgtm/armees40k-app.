@@ -32,6 +32,10 @@ async function gunzip(b64){const bin=atob(b64),u=new Uint8Array(bin.length);for(
  const rs=new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("gzip")));return rs.text()}
 const D={fr:{},frN:0,ready:false,man:null,chunks:{},units:[],byId:{},dets:[],enh:[],str:[],rules:[],err:null,origin:""};
 const normN=s=>String(s||"").toLowerCase().replace(/’/g,"'").replace(/\[.*?\]/g,"").replace(/[^a-z0-9]/g,"");
+/* profils de modèles fournis (ex. « Boy » des Boyz) : ajoutés seulement s'ils manquent dans la bibliothèque, placés en premier */
+function applyModelPr(u){if(typeof EQFX==="undefined")return;const L=EQFX.filter(x=>x.k==="pr"&&x.u===nk(u.n));if(!L.length)return;u.pr=u.pr||[];const add=[];
+ L.forEach(x=>{const names=[x.en,x.fr,...(x.al||[])].map(nk);if(u.pr.some(p=>names.includes(nk(p.n))))return;add.push(Object.assign({n:x.en,_sup:1},x.st))});
+ if(add.length)u.pr=[...add,...u.pr];u._supPr=add.length||u._supPr||0}
 function index(){KP=null;KPB=false;KPREADY=false;ATC.clear();D.lexB=D.lexB||{};D.frules={};D.units=[];D.dets=[];D.enh=[];D.str=[];D.rules=[];D.byId={};D.fr={};D.frN=0;const ext={};
  Object.entries(D.chunks).forEach(([id,c])=>{
   if(id==="fr"){D.fr=c.tr||{};D.frN=Object.keys(D.fr).length;return}
@@ -39,7 +43,7 @@ function index(){KP=null;KPB=false;KPREADY=false;ATC.clear();D.lexB=D.lexB||{};D
   if(id==="paints"){D.paintsDB=c;return}
   const g=id.replace(/^wp-/,"");
   if(c.frules&&c.frules.length)D.frules[g]=c.frules;
-  (c.units||[]).forEach(u=>{u._c=g;u.src=u.src||"bsdata";D.units.push(u);D.byId[u.id]=u});
+  (c.units||[]).forEach(u=>{u._c=g;u.src=u.src||"bsdata";try{applyModelPr(u)}catch(_){}D.units.push(u);D.byId[u.id]=u});
   if(c.ext)Object.entries(c.ext).forEach(([k,e])=>{(ext[g]=ext[g]||{})[k]=e});
   (c.detachments||[]).forEach(x=>{x._c=g;D.dets.push(x)});(c.enhancements||[]).forEach(x=>{x._c=g;D.enh.push(x)});(c.stratagems||[]).forEach(x=>{x._c=g;D.str.push(x)});(c.rules||[]).forEach(x=>D.rules.push(x))});
  D.units.forEach(u=>{if(!u.wp){const e=(ext[u._c]||{})[normN(u.n)];if(e)u.wp=e}});
@@ -507,7 +511,10 @@ function loadCard(en){const x=frItem(en,"équipement de base"),o=ruleLoad(en,twR
 function compCard(list){const rows=list.map(t=>{const x=frItem(t,"composition");return`<span class="bib-chip">${x.html}</span>`}).join("");return`<div class="bib-oc"><div class="bib-ol">${rows}</div></div>`}
 function snapEq(p,u,w){try{const x={id:u.id,n:u.n,loadout:w.loadout||"",opt:(w.opt||[]).slice(),comp:(w.comp||[]).slice()};if(!(x.loadout||x.opt.length||x.comp.length))return;
  if(JSON.stringify(p.eqx)!==JSON.stringify(x)){p.eqx=x;sv()}}catch(_){}}
-function snapAll(){if(!D.ready)return;try{Object.values(S.coll||{}).forEach(m=>{try{const lk=LB().links[m.ref];let u=lk&&D.byId[lk.id];if(!u){const am=autoMatch(m);if(am&&am.level==="ok")u=am.u}if(u){snapEq(m,u,u.wp||{});if(m.fromLib&&!(m.mdl||[]).length){const ml=libMdl(u,lk&&lk.prof!=null?lk.prof:null,m.stats);if(ml){m.mdl=ml;sv()}}}}catch(_){}})}catch(_){}}
+function snapAll(){if(!D.ready)return;try{Object.values(S.coll||{}).forEach(m=>{try{const lk=LB().links[m.ref];let u=lk&&D.byId[lk.id];if(!u){const am=autoMatch(m);if(am&&am.level==="ok")u=am.u}if(u){snapEq(m,u,u.wp||{});if(m.fromLib&&(u.pr||[]).length>1){const p0=u.pr[0],pick=q=>{const t={};["M","E","SV","PV","CD","CO"].forEach(k=>{t[k]=statOf(q,k)||""});return t},same=(a,b)=>["M","E","SV","PV","CD","CO"].every(k=>String(a[k]||"").replace(/"/g,"")===String(b[k]||"").replace(/"/g,""));
+   /* profil principal ajouté après coup (ex. Boy) : la fiche créée avec l'ancien premier profil est mise à jour si elle n'a pas été modifiée à la main */
+   if(u._supPr&&lk&&m.stats&&u.pr[u._supPr]&&same(m.stats,pick(u.pr[u._supPr]))&&!same(m.stats,pick(p0))){m.stats=pick(p0);lk.prof=0;m.mdl=libMdl(u,0,m.stats);sv()}
+   else if(!(m.mdl||[]).length){const ml=libMdl(u,lk&&lk.prof!=null?lk.prof:null,m.stats);if(ml){m.mdl=ml;sv()}}}}}catch(_){}})}catch(_){}}
 window.BIBSNAP=snapAll;
 window.BIBDRW=function(p,force){try{
  if(!p||!p.ref||!S.coll[p.ref])return"";p=S.coll[p.ref];
