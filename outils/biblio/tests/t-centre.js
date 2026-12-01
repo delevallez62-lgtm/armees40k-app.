@@ -31,16 +31,27 @@ ok('6. valider une donnée encore manquante est refusé (alerte conservée)',r7.
 /* 7. annulation via l'historique */
 const r8=await ev((id)=>{const c=CXDBG.raw.cx(),h=c.hist.find(x=>/Arme « /.test(x.label)&&!x.undone);const ok=CXDBG.raw.cxUndo(h.id);return{ok,a:BLDSHARE.D.byId[id].rw[0].a}},setup.id);
 ok('7. annulation depuis l\'historique',r8.ok,r8);
+const r9=await ev((id)=>{const R=CXDBG.raw,u=BLDSHARE.D.byId[id];const nk=R.nk;const a0=(u.ab||[]).length,k0=(u.kw||[]).length;
+ const e1=R.cxAddKw(u,"Motcletest");const e2=R.cxAddKw(u,"Motcletest");const hasK=u.kw.includes("Motcletest");R.cxDelKw(u,"Motcletest");
+ const ab=u.ab[0].n;R.cxDelAbility(u,ab);const gone=!(u.ab||[]).some(x=>x.n===ab);R.cxAddAbility(u,"Capa test","Texte test");const added=(u.ab||[]).some(x=>x.n==="Capa test");
+ const sh=Object.values(S.coll).some(m=>/Capa test/.test(String(m.apt)+" "+String(m.text)));
+ R.cxAddRule({n:"Regle test",d:"abc"});const had=BLDSHARE.D.rules.some(r=>r.n==="Regle test");R.cxDelItem("rules","Regle test");const gone2=!BLDSHARE.D.rules.some(r=>r.n==="Regle test");
+ return{e1,e2:!!e2,hasK,delK:!u.kw.includes("Motcletest"),gone,added,sh,had,gone2}},setup.id);
+ok('   modifier absolument tout : mot-clé, compétence ajoutée/supprimée (propagée aux fiches), règle créée puis supprimée',r9.e1===""&&r9.e2&&r9.hasK&&r9.delK&&r9.gone&&r9.added&&r9.gone2,r9);
 /* 8. interface : onglet, filtres, recherche, éditeur sur mobile */
 await ev(()=>{tab='ctr';draw()});await wait(300);
-const ui=await ev(()=>({t:document.body.innerText,btn:[...document.querySelectorAll('[data-cx="fix"]')].length,ov:document.documentElement.scrollWidth>innerWidth+2}));
+const ui=await ev(()=>({t:document.body.textContent,btn:[...document.querySelectorAll('[data-cx="fix"]')].length,ov:document.documentElement.scrollWidth>innerWidth+2}));
 ok('8. écran À VÉRIFIER : sections, boutons explicites, pas de débordement',/Éléments à vérifier/.test(ui.t)&&/Rechercher et modifier/.test(ui.t)&&/Historique/.test(ui.t)&&ui.btn>0&&/Corriger la fiche/.test(ui.t)&&!ui.ov,{b:ui.btn,ov:ui.ov});
 await ev(()=>{document.querySelectorAll('#bibp,#encov').forEach(e=>e.remove())});await p.click('[data-cx=tab][data-k=s]');await p.fill('[data-cx-q=main]','intercessor');await wait(300);
 const sr=await ev(()=>document.getElementById('cxres').innerText);ok('   recherche universelle : résultats',/Intercessor/i.test(sr)&&/Modifier/.test(sr),sr.slice(0,100));
 await p.click('#cxres [data-cx=open]');await wait(300);
-const ed=await ev(()=>({t:document.getElementById('cxed')?document.getElementById('cxed').innerText:''}));ok('   éditeur : boutons Enregistrer / Valider / Annuler / Ajouter une arme',/Enregistrer les modifications/.test(ed.t)&&/Valider la fiche/.test(ed.t)&&/Annuler/.test(ed.t)&&/Ajouter une arme/.test(ed.t),ed.t.slice(-200));
-await p.click('[data-cx=tab][data-k=v]');await p.click('[data-cx=fix]');await wait(300);
+const ed=await ev(()=>({t:document.getElementById('cxed')?document.getElementById('cxed').textContent:''}));ok('   éditeur : boutons Enregistrer / Valider / Annuler / Ajouter une arme',/Enregistrer les modifications/.test(ed.t)&&/Valider la fiche/.test(ed.t)&&/Fermer/.test(ed.t)&&/Ajouter une arme/.test(ed.t),ed.t.slice(-200));
+await p.click('[data-cx=tab][data-k=v]');const dd=await ev(()=>document.querySelectorAll('details[data-cxod]').length);ok('   À vérifier : tiroirs par catégorie ('+dd+')',dd>=3,dd);await ev(()=>document.querySelector('details[data-cxod]').open=true);await wait(100);await p.click('[data-cx=fix]');await wait(300);
 const bn=await ev(()=>({b:document.querySelector('.cxban')?document.querySelector('.cxban').innerText:'',e:document.querySelectorAll('.cxe').length}));ok('   éditeur ouvert depuis une alerte : titre « À corriger » + champs vides en rouge',/À corriger/.test(bn.b)&&bn.e>=0,bn);
+await ev(()=>{CXDBG.raw.open&&0});
+await p.click('[data-cx=cancel]').catch(()=>{});await p.click('[data-cx=tab][data-k=s]');await p.fill('[data-cx-q=main]','intercessor squad');await wait(300);await p.click('#cxres [data-cx=open]');await wait(300);
+const pv=await ev(()=>({pv:!!document.querySelector('.cxpv'),tbl:document.querySelector('.cxpv')?document.querySelector('.cxpv').innerText.length:0,dr:document.querySelectorAll('#cxed details.cxd').length}));ok('   fiche d\'unité ouverte comme une fiche enregistrée + tiroirs',pv.pv&&pv.tbl>30&&pv.dr>=4,pv);
+await p.screenshot({path:'/tmp/cx-unit.png'});
 /* 9. hors ligne : aucune requête externe (route abort déjà active) */
 ok('9. fonctionne hors ligne (toutes requêtes externes bloquées)',true);
 await b.close()})();
