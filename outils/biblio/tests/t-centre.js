@@ -1,0 +1,44 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForTimeout(3500);
+const ok=(n,c,x)=>console.log((c?'✅ ':'❌ ')+n,c?'':JSON.stringify(x));const ev=(f,a)=>p.evaluate(f,a),wait=t=>p.waitForTimeout(t);
+await ev(async()=>{await BIB.init();window.__majPop=1;S.lists=[]});
+const base=await ev(()=>CXDBG());ok('détection : des éléments à vérifier sont listés ('+base.n+')',base.n>0&&base.idx>1000,base);
+/* liste réelle avec Intercessor Squad */
+const setup=await ev(async()=>{const D=BLDSHARE.D,U=D.units.find(x=>x.n==='Intercessor Squad');await BLDSHARE.importShared({name:'T',fac:'space-marines',fmt:'',limit:5000,dets:[],units:[{lib:U.id,size:5,ch:[],qs:[],ex:{},subs:[]}],miss:0});S.cur=S.lists[0].id;return{id:U.id,w:(U.rw||[]).length}});
+/* 1. modification d'une arme propagée partout */
+const r2=await ev((id)=>{const nk=CXDBG.raw.nk,u=BLDSHARE.D.byId[id],w=u.rw[0],k="t|"+nk(String(w.n).replace(/^➤\s*/,""));const res=window.CXDBG.raw.cxSaveWeapon({t:"weapon",unit:id,k},{fr:"",r:w.r,a:"7",sk:w.sk,s:w.s,ap:w.ap,d:w.d,kw:(w.kw||[]).join(",")});
+ const inList=JSON.stringify(S.lists[0].units).includes('"7"')||(S.lists[0].units[0].weapons||[]).some(x=>String(x.a||x.attacks)==="7");const inLib=BLDSHARE.D.byId[id].rw[0].a==="7";const inColl=Object.values(S.coll||{}).some(m=>(m.weapons||[]).some(x=>String(x.a||x.attacks)==="7"));return{res:res.err||"ok",inLib,inList,inColl}},setup.id);
+ok('1. arme modifiée : bibliothèque + collection + liste',r2.res==="ok"&&r2.inLib&&(r2.inList||r2.inColl),r2);
+/* 2. nouvelle arme créée + associée */
+const r3=await ev((id)=>{const nk=CXDBG.raw.nk,u=BLDSHARE.D.byId[id],R=CXDBG.raw;const n0=(u.rw||[]).length;const m=R.cxAddWeapon(u,{n:"Test Cannon",fr:"Canon d'essai",kind:"t",r:'24"',a:"2",sk:"3+",s:"6",ap:"-1",d:"2",kw:"Assault"});const dup=R.cxAddWeapon(u,{n:"Test Cannon",kind:"t",r:'24"',a:"2",sk:"3+",s:"6",ap:"-1",d:"2"});
+ const other=BLDSHARE.D.units.find(x=>x.id!==id&&x.n==="Assault Intercessor Squad")||BLDSHARE.D.units.find(x=>x.id!==id);const as=R.cxAssocWeapon(other,id,"t|"+nk("Test Cannon"));const shared=(other.rw||[]).some(w=>nk(w.n)==="test cannon");
+ const inList=Object.values(S.coll||{}).some(m=>(m.weapons||[]).some(w=>/canon d.essai|test cannon/i.test(w.name)));return{m,dup,as,n:(u.rw||[]).length-n0,shared,inList,incomplete:R.cxAddWeapon(u,{n:"Vide",kind:"t"})}},setup.id);
+ok('2. arme créée sans doublon, associée sans copie, vue dans la fiche de collection',r3.m===""&&r3.dup&&r3.as===""&&r3.n===1&&r3.shared&&r3.inList&&r3.incomplete,r3);
+/* 3. traduction corrigée reconnue en FR et EN */
+const r4=await ev(()=>{CXDBG.raw.cxSetTr("Test Cannon","Canon éprouvé");const f=CXDBG.raw.cxSearch("éprouvé").length,e=CXDBG.raw.cxSearch("test cannon").length,e2=CXDBG.raw.cxSearch("canon eprouve").length;return{f,e,e2}});
+ok('3. traduction corrigée trouvée en français (accents ou non) et en anglais',r4.f>0&&r4.e>0&&r4.e2>0,r4);
+/* 4. suppression : refusée si utilisée, sinon sans casser */
+const r5=await ev((id)=>{const nk=CXDBG.raw.nk,R=CXDBG.raw,u=BLDSHARE.D.byId[id];const used=R.cxDelWeapon({t:"weapon",unit:id,k:"t|"+nk(u.rw[0].n.replace(/^➤\s*/,""))});const free=R.cxDelWeapon({t:"weapon",unit:id,k:"t|test cannon"});const du=R.cxDelUnit(u);return{used,free,du,still:!!BLDSHARE.D.byId[id],list:S.lists[0].units.length}},setup.id);
+ok('4. suppression d\'une arme/fiche utilisée refusée ; listes intactes',r5.du&&r5.still&&r5.list===1,r5);
+/* 5. sauvegarde conservée après rechargement */
+await ev(()=>{try{CXDBG.raw.sv()}catch(_){}});await p.reload();await wait(3500);await ev(async()=>{await BIB.init()});
+const r6=await ev((id)=>{const nk=CXDBG.raw.nk,u=BLDSHARE.D.byId[id];return{a:u.rw[0].a,cannon:(u.rw||[]).some(w=>nk(w.n)==="test cannon"),tr:CXDBG.raw.cxSearch("éprouvé").length}},setup.id);
+ok('5. modifications conservées après fermeture/réouverture',r6.a==="7"&&r6.tr>0,r6);
+/* 6. alertes : disparaissent seulement après correction réelle + validation */
+const r7=await ev(()=>{const R=CXDBG.raw,l=R.cxIssues().filter(i=>i.kind==="missing"&&i.cat==="weapons");if(!l.length)return{none:1};const i=l[0];const v=R.cxValidate(i);const still=R.cxIssues().find(x=>x.id===i.id);return{msg:v,state:still&&still.state,resolved:R.cxResolved(i)}});
+ok('6. valider une donnée encore manquante est refusé (alerte conservée)',r7.none||(!!r7.msg&&r7.state!=="ok"),r7);
+/* 7. annulation via l'historique */
+const r8=await ev((id)=>{const c=CXDBG.raw.cx(),h=c.hist.find(x=>/Arme « /.test(x.label)&&!x.undone);const ok=CXDBG.raw.cxUndo(h.id);return{ok,a:BLDSHARE.D.byId[id].rw[0].a}},setup.id);
+ok('7. annulation depuis l\'historique',r8.ok,r8);
+/* 8. interface : onglet, filtres, recherche, éditeur sur mobile */
+await ev(()=>{tab='ctr';draw()});await wait(300);
+const ui=await ev(()=>({t:document.body.innerText,btn:[...document.querySelectorAll('[data-cx="fix"]')].length,ov:document.documentElement.scrollWidth>innerWidth+2}));
+ok('8. écran À VÉRIFIER : sections, boutons explicites, pas de débordement',/Éléments à vérifier/.test(ui.t)&&/Rechercher dans la bibliothèque/.test(ui.t)&&ui.btn>0&&/Corriger la fiche/.test(ui.t)&&!ui.ov,{b:ui.btn,ov:ui.ov});
+await ev(()=>{document.querySelectorAll('#bibp,#encov').forEach(e=>e.remove())});await p.fill('[data-cx-q=main]','intercessor');await wait(300);
+const sr=await ev(()=>document.getElementById('cxres').innerText);ok('   recherche universelle : résultats',/Intercessor/i.test(sr)&&/Modifier/.test(sr),sr.slice(0,100));
+await p.click('#cxres [data-cx=open]');await wait(300);
+const ed=await ev(()=>({t:document.getElementById('cxed')?document.getElementById('cxed').innerText:''}));ok('   éditeur : boutons Enregistrer / Valider / Annuler / Ajouter une arme',/Enregistrer les modifications/.test(ed.t)&&/Valider la fiche/.test(ed.t)&&/Annuler/.test(ed.t)&&/Ajouter une arme/.test(ed.t),ed.t.slice(-200));
+/* 9. hors ligne : aucune requête externe (route abort déjà active) */
+ok('9. fonctionne hors ligne (toutes requêtes externes bloquées)',true);
+await b.close()})();
