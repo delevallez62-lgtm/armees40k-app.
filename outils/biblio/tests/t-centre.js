@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');
 (async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
 await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForTimeout(3500);
-const ok=(n,c,x)=>console.log((c?'✅ ':'❌ ')+n,c?'':JSON.stringify(x));const ev=(f,a)=>p.evaluate(f,a),wait=t=>p.waitForTimeout(t);
+const w0=t=>p.waitForTimeout(t);const ok=(n,c,x)=>console.log((c?'✅ ':'❌ ')+n,c?'':JSON.stringify(x));const ev=(f,a)=>p.evaluate(f,a),wait=t=>p.waitForTimeout(t);
 await ev(async()=>{await BIB.init();window.__majPop=1;S.lists=[]});
 const base=await ev(()=>CXDBG());ok('détection : des éléments à vérifier sont listés ('+base.n+')',base.n>0&&base.idx>1000,base);
 /* liste réelle avec Intercessor Squad */
@@ -41,7 +41,7 @@ ok('   modifier absolument tout : mot-clé, compétence ajoutée/supprimée (pro
 /* 8. interface : onglet, filtres, recherche, éditeur sur mobile */
 await ev(()=>{tab='ctr';draw()});await wait(300);
 const ui=await ev(()=>({t:document.body.textContent,btn:[...document.querySelectorAll('[data-cx="fix"]')].length,ov:document.documentElement.scrollWidth>innerWidth+2}));
-ok('8. écran L'Administratum : sections, boutons explicites, pas de débordement',/Éléments à vérifier/.test(ui.t)&&/Rechercher et modifier/.test(ui.t)&&/Historique/.test(ui.t)&&ui.btn>0&&/Corriger la fiche/.test(ui.t)&&!ui.ov,{b:ui.btn,ov:ui.ov});
+ok('8. écran Administratum : sections, boutons explicites, pas de débordement',/Éléments à vérifier/.test(ui.t)&&/Rechercher et modifier/.test(ui.t)&&/Historique/.test(ui.t)&&ui.btn>0&&/Corriger la fiche/.test(ui.t)&&!ui.ov,{b:ui.btn,ov:ui.ov});
 await ev(()=>{document.querySelectorAll('#bibp,#encov').forEach(e=>e.remove())});await p.click('[data-cx=tab][data-k=s]');await p.fill('[data-cx-q=main]','intercessor');await wait(300);
 const sr=await ev(()=>document.getElementById('cxres').innerText);ok('   recherche universelle : résultats',/Intercessor/i.test(sr)&&/Modifier/.test(sr),sr.slice(0,100));
 await p.click('#cxres [data-cx=open]');await wait(300);
@@ -61,6 +61,26 @@ await p.click('#cxed details[data-cxo=pr] summary');await wait(150);await p.clic
 const op=await ev(()=>[...document.querySelectorAll('#cxed details[data-cxo]')].filter(d=>d.open).map(d=>d.dataset.cxo));
 ok('   tiroirs : en ouvrir un referme les autres',op.length===1&&op[0]==='w',op);
 await p.screenshot({path:'/tmp/cx-unit.png'});
+/* traduction : éditeur libre */
+await ev(()=>{tab='ctr';draw()});await p.click('[data-cx=close]').catch(()=>{});
+const tri=await ev(()=>{const i=CXDBG.raw.cxIssues().find(x=>x.cat==='trans'&&x.ref&&x.ref.t==='tr');return i&&{id:i.id,en:i.ref.en}});
+if(tri){await ev((id)=>{CXDBG.raw.CXS.tab='v';CXDBG.raw.CXS.od.trans=true;draw();CXDBG.raw.CXS.ed=null},tri.id);
+ await ev((id)=>{const b=document.querySelector('[data-cx=fix][data-i="'+id+'"]');if(b)b.click()},tri.id);await w0(300);
+ const hasIn=await ev(()=>!!document.querySelector('#cxed [data-cxf=fr]'));
+ await p.fill('#cxed [data-cxf=fr]','Traduction perso test');await p.click('[data-cx=savetr]');await w0(300);
+ const after=await ev((en)=>({t:CXDBG.raw.tName(en),found:CXDBG.raw.cxSearch('Traduction perso test').length,still:!!CXDBG.raw.cxIssues().find(x=>x.ref&&x.ref.en===en&&x.state!=='ok')}),tri.en);
+ ok('traductions : écrire soi-même le texte, enregistrer, validé partout',hasIn&&after.found>0&&!after.still,{hasIn,after})}
+else ok('traductions : aucune à tester',true);
+/* amélioration : points manquants + profil d'arme lié à une unité d'une armée */
+const en1=await ev(async()=>{const R=CXDBG.raw,D=BLDSHARE.D;const ep=R.cxIssues().filter(i=>i.id.startsWith('ep|'));const e=D.enh.find(x=>x.pts!=null)||D.enh[0];const U=D.units.find(x=>/Captain|Warboss|Chaplain/.test(x.n));
+ S.lists=[];await BLDSHARE.importShared({name:'E',fac:'space-marines',fmt:'',limit:5000,dets:[],units:[{lib:U.id,size:1,ch:[],qs:[],ex:{},subs:[]},{lib:U.id,size:1,ch:[],qs:[],ex:{},subs:[]}],miss:0});
+ const L=S.lists[0];L.units[0].cfg=L.units[0].cfg||{};L.units[0].cfg.enh={id:e.id,name:e.n};
+ const m=R.cxSaveEW('enh',e.id,null,{n:'Relique test',fr:'Relique d\'essai',kind:'m',a:'4',sk:'2+',s:'8',ap:'-3',d:'2',kw:'Anti-Test 4+'});const dup=R.cxSaveEW('enh',e.id,null,{n:'Relique test',kind:'m',a:'4',sk:'2+',s:'8',ap:'-3',d:'2'});const bad=R.cxSaveEW('enh',e.id,null,{n:'Vide',kind:'t'});
+ const w0=(L.units[0].weapons||[]).filter(w=>w._enh).map(w=>w.name+'|'+w.a+'|'+w.range);const w1=(L.units[1].weapons||[]).filter(w=>w._enh).length;
+ const lib=D.byId[U.id];const inLib=[...lib.rw,...lib.mw].some(w=>/Relique/.test(w.n));const inColl=Object.values(S.coll||{}).some(x=>(x.weapons||[]).some(w=>/Relique/.test(w.name)));
+ L.units[0].cfg.enh=null;R.enhApplyAll();const gone=!(L.units[0].weapons||[]).some(w=>w._enh);
+ return{m,dup:!!dup,bad:!!bad,w0,w1,inLib,inColl,gone,ep:ep.length}});
+ok('amélioration : arme liée visible seulement sur l\'unité qui la porte, dans cette armée ('+en1.ep+' améliorations sans points signalées)',en1.m===''&&en1.dup&&en1.bad&&en1.w0.length===1&&en1.w1===0&&!en1.inLib&&!en1.inColl&&en1.gone,en1);
 /* Legends */
 await p.click('[data-cx=close]').catch(()=>{});
 const lg0=await ev(()=>{const D=BLDSHARE.D;const R=CXDBG.raw;return{inUnits:D.units.filter(u=>R.cxIsLeg(u)).length,leg:(D.leg||[]).length,chk:BIBCHKDBG().filter(x=>/legends/i.test(x.n)).length,iss:R.cxIssues().filter(i=>/legends/i.test(i.name+i.sub)).length,srch:R.cxSearch('[Legends]').length}});

@@ -277,13 +277,13 @@ function cfgHtml(){const L=curL(),c=BLD.cfg,e=entryOf(c.key);if(!L||!e)return"";
  h+=`<div class="bld-bar"><div><b>${pv.unk?"≥ ":""}${fmt(pv.total)} pts</b><div class="bib-meta">${pv.unk?pv.unk+" coût à vérifier":"unité + équipements"}</div></div><button class="b p" data-bld="ok" style="flex:1">${c.sub?"Enregistrer le meneur":c.idx!=null?"Enregistrer":"Ajouter à l'armée"}</button></div>`;return h}
 function ensureSheet(e){return e.coll||createFromLib(e.lib)}
 function commitCfg(){const L=curL(),c=BLD.cfg,e=c&&entryOf(c.key);if(!L||!e)return;const m=ensureSheet(e),W=wSel(e,c).map(w=>{const x=Object.assign({},w);delete x.en;return x});
- if(c.sub){const hu=L.units[c.sub.i],s=hu&&(hu.subs||[])[c.sub.j];if(!s)return;s.weapons=W.length?W:(s.weapons||[]);s.size=c.size;s.equip=eqLines(c).join(" ; ")||s.equip||"";s.cfg={lib:e.lib?e.lib.id:null,size:c.size,wq:c.wq,wn:c.wn,wg:c.wg,figs:c.figs||null,enh:c.enh||null,manual:+c.manual||0,eq:eqLines(c)};if(!e.lib)s.pts=+c.manual||0;syncPts(L);applyPts(L);save();BLD.cfg=null;BLD.scr="edit";try{draw()}catch(_){}render();return}
+ if(c.sub){const hu=L.units[c.sub.i],s=hu&&(hu.subs||[])[c.sub.j];if(!s)return;s.weapons=W.length?W:(s.weapons||[]);s.size=c.size;s.equip=eqLines(c).join(" ; ")||s.equip||"";s.cfg={lib:e.lib?e.lib.id:null,size:c.size,wq:c.wq,wn:c.wn,wg:c.wg,figs:c.figs||null,enh:c.enh||null,manual:+c.manual||0,eq:eqLines(c)};if(!e.lib)s.pts=+c.manual||0;try{enhApplyAll()}catch(_){}syncPts(L);applyPts(L);save();BLD.cfg=null;BLD.scr="edit";try{draw()}catch(_){}render();return}
  const old=c.idx!=null?L.units[c.idx]:null,n=old||{ref:m.ref,size:c.size,pts:0,subs:[],man:1};
  if(!old){SH.forEach(f=>{n[f]=clone(m[f])})}
  const imp=old&&!old.cfg;if(imp&&!old.equipOld)old.equipOld=old.equip||"";
  n.weapons=imp?(W.length?W:(n.weapons||[])):(W.length||!(e.coll&&(e.coll.weapons||[]).length)?W:(n.weapons||[]));n.size=c.size;n.equip=eqLines(c).join(" ; ")||n.equip||"";n.subs=c.subs||[];if(imp)n.pm=1;
  n.cfg={lib:e.lib?e.lib.id:null,size:c.size,wq:c.wq,wn:c.wn,wg:c.wg,figs:c.figs||null,enh:c.enh||null,manual:+c.manual||0,eq:eqLines(c)};if(!e.lib)n.pts=+c.manual||0;
- if(!old)L.units.push(n);syncPts(L);applyPts(L);save();BLD.cfg=null;BLD.scr="edit";try{draw()}catch(_){}render()}
+ if(!old)L.units.push(n);try{enhApplyAll()}catch(_){}syncPts(L);applyPts(L);save();BLD.cfg=null;BLD.scr="edit";try{draw()}catch(_){}render()}
 /* ----- meneurs ----- */
 function ldrHtml(){const L=curL(),c=BLD.cfg,e=entryOf(c.key),ul=e&&e.lib,q=nk(BLD.lq||""),K=BLD.ldrKind||"Meneur",isSup=x=>x&&(x.kw||[]).some(k=>/^support$/i.test(k));
  let A=catEntries().filter(x=>(x.lib?(K==="Appui"?isSup(x.lib):isChar(x.lib)):(K==="Appui"?/Appui/.test(x.role):/Personnage|Héros/.test(x.role)))&&(!q||nk(x.name+" "+(x.lib?x.lib.n:"")).includes(q)));
@@ -547,9 +547,9 @@ document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.c
  if(a==="more"){BLD.more=true;render();return}
  if(a==="pick"){openCfg(b.dataset.k,null);return}
  if(a==="edsub"){const hu=L.units[+b.dataset.i],s=hu&&(hu.subs||[])[+b.dataset.j];if(s)openCfg(s.cfg&&s.cfg.lib?"u:"+s.cfg.lib:"c:"+s.ref,+b.dataset.i,+b.dataset.j);return}
- if(a==="delsub"){const hu=L.units[+b.dataset.i],s=hu&&(hu.subs||[])[+b.dataset.j];if(!s)return;ask({t:"Retirer « "+s.name+" » ?",p:"Il ne mène plus « "+hu.name+" ». Sa fiche de collection n'est pas supprimée.",ok:"Retirer",dg:1},()=>{hu.subs.splice(+b.dataset.j,1);syncPts(L);applyPts(L);save();rd()});return}
+ if(a==="delsub"){const hu=L.units[+b.dataset.i],s=hu&&(hu.subs||[])[+b.dataset.j];if(!s)return;ask({t:"Retirer « "+s.name+" » ?",p:"Il ne mène plus « "+hu.name+" ». Sa fiche de collection n'est pas supprimée.",ok:"Retirer",dg:1},()=>{hu.subs.splice(+b.dataset.j,1);try{enhApplyAll()}catch(_){}syncPts(L);applyPts(L);save();rd()});return}
  if(a==="edit"){const u=L.units[+b.dataset.i];if(u)openCfg(u.cfg&&u.cfg.lib?"u:"+u.cfg.lib:"c:"+u.ref,+b.dataset.i);return}
- if(a==="del"){const i=+b.dataset.i,u=L.units[i];if(!u)return;ask({t:"Retirer « "+u.name+" » de l'armée ?",p:"Sa fiche de collection n'est pas supprimée.",ok:"Retirer",dg:1},()=>{L.units.splice(i,1);syncPts(L);applyPts(L);save();rd()});return}
+ if(a==="del"){const i=+b.dataset.i,u=L.units[i];if(!u)return;ask({t:"Retirer « "+u.name+" » de l'armée ?",p:"Sa fiche de collection n'est pas supprimée.",ok:"Retirer",dg:1},()=>{L.units.splice(i,1);try{enhApplyAll()}catch(_){}syncPts(L);applyPts(L);save();rd()});return}
  if(c){
   if(a==="size"||a==="sz"){const o=c.size,n=a==="size"?+b.dataset.v:Math.max(1,Math.min(40,c.size+(+b.dataset.d)));
    if(figMode(c)){const e0=entryOf(c.key),M0=EQE.model(e0.lib),nf=n===o?c.figs:EQE.resize(M0,n,c.figs);

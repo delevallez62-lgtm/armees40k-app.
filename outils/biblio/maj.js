@@ -1,6 +1,7 @@
 /* ---------- mises à jour : détail, propagation, nouvelles fiches, nouveautés, modifications de l'utilisateur ---------- */
 /* Journal de l'application (écrit à la main, plus récent d'abord). id croissant. */
 const APPLOG=[
+ {id:113,d:"2026-12-01",t:"Administratum : traductions libres, fiches complètes, armes liées",s:"« Corriger la fiche » sur une traduction ouvre un champ où tu écris toi-même le texte. Pour les stratagèmes et les améliorations, toutes les informations de l'appli s'affichent, avec les points ou les PC manquants signalés en rouge (les points manquants des améliorations sont maintenant listés). Un bouton « Ajouter un profil d'arme » (distance ou mêlée, caractéristiques, mots-clés, nom) lie des armes à une amélioration : quand tu la donnes à une unité d'une de tes armées, seules ces armes s'ajoutent à sa fiche, dans cette armée uniquement."},
  {id:112,d:"2026-12-01",t:"Lore : menus à volonté et lecture « vieux livre »",s:"Dans Lore, le bouton « ＋ Nouveau menu » crée une rubrique avec titre doré, petite légende et image. En l'ouvrant puis « ✎ Modifier », tu écris des chapitres avec paragraphes, titres, sous-titres et images légendées. Une fois terminé, le menu se lit comme un vieux livre : parchemin, sommaire, chapitres et lettrines. Tout est gardé sur ton appareil."},
  {id:111,d:"2026-12-01",t:"« L'Administratum »",s:"Le menu « À VÉRIFIER » s'appelle désormais L'Administratum (toutes les corrections de la bibliothèque : alertes, recherche et modification, historique)."},
  {id:110,d:"2026-12-01",t:"Accueil épuré",s:"Les quatre panneaux de droite de l'accueil (Outils rapides, Mes armées, Peinture & Hobby, Actus & mises à jour) sont retirés : ils doublaient les tuiles et le menu. Les tuiles passent en pleine largeur."},
@@ -120,7 +121,7 @@ const OVK={units:"units",detachments:"dets",enhancements:"enh",stratagems:"str"}
 function itemOf(key){const i=key.indexOf(":"),kind=key.slice(0,i),id=key.slice(i+1);
  if(kind==="units")return D.byId[id]||null;if(kind==="rules")return D.rules.find(r=>r.n===id)||null;const arr=D[OVK[kind]];return arr?arr.find(x=>x.id===id)||null:null}
 function applyOvr(){try{const ov=LB().ovr||{};Object.keys(ov).forEach(key=>{const it=itemOf(key),o=ov[key];if(!it||!o)return;
-  if(o.pts!=null&&key.indexOf("units:")===0)it.pts=o.pts;
+  if(o.pts!=null&&(key.indexOf("units:")===0||key.indexOf("enhancements:")===0))it.pts=o.pts;
   if(o.stats&&it.pr&&it.pr[0])Object.assign(it.pr[0],o.stats);
   if(o.ab&&it.ab)it.ab.forEach(a=>{const x=o.ab[nk(a.n)];if(x&&x.d!=null)a.d=x.d});
   ["d","when","tg","fx","rs"].forEach(f=>{if(o[f]!=null)it[f]=o[f]});
