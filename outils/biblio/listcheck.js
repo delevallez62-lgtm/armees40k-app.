@@ -293,7 +293,10 @@ function lckTmpUnit(e,cfg){return{name:e.name,ref:(e.coll&&e.coll.ref)||"t"+(e.l
 function lckBadOf(L,units){const L2=Object.assign({},L,{units});const r=lckRun(L2);const o=[];r.sec.forEach(s=>s.items.forEach(i=>{if(i.lv==="bad")o.push({t:lckNorm(i.t),d:i.d,k:(i.u||"")+"|"+lckNorm(i.t)})}));return o}
 /* erreurs apportées par cette unité : liste sans elle ↔ liste avec elle */
 function lckCfgProblems(L,c,e){if(!L||!c||!e||!e.lib)return[];
- const others=(L.units||[]).filter((u,i)=>i!==c.idx);const before=new Set(lckBadOf(L,others).map(x=>x.k));
+ const others=(L.units||[]).filter((u,i)=>i!==c.idx);
+ /* « avant » = la liste telle qu'elle est maintenant (avec l'unité d'origine) : une modification qui ne change rien ne doit rien signaler */
+ const ref=c.idx!=null?(L.units||[]):(L.__full?L.__full.units:others);const before=new Set(lckBadOf(L,others).map(x=>x.k));
+ lckBadOf(L,ref).forEach(x=>{if(/limite|points de detachement/i.test(String(x.t).normalize("NFD").replace(/[\u0300-\u036f]/g,"")))before.add(x.k)});
  return lckBadOf(L,[...others,lckTmpUnit(e,c)]).filter(x=>!before.has(x.k))}
 /* un changement de configuration crée-t-il de nouvelles erreurs ? */
 function lckCfgTry(L,c,e,patch){if(!L||!c||!e||!e.lib)return[];
