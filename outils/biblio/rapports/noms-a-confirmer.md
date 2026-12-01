@@ -1,0 +1,90 @@
+# Noms français encore à confirmer
+
+ 
+85 noms d'unités avec une proposition de traduction non confirmée (après validation automatique des titres conservés).
+
+- Battle Sanctum → **Sanctuaire de Bataille**
+- Beastmaster → **Belluaire**
+- Big Mek Dakkarig → **Mékadakka de Gros Mek**
+- Biovores → **Biovore**
+- Bloodcrushers → **Équarrisseurs**
+- Blue Horrors → **Horreurs Bleues**
+- Captain Titus → **Capitaine Titus**
+- Carnifexes → **Carnifex**
+- Court of the Archon → **Cour de l’Archonte**
+- Crisis Fireknife Battlesuits → **Exo-armures Crisis Fireknife**
+- Crisis Starscythe Battlesuits → **Exo-armures Crisis Starscythe**
+- Cybernetica Datasmith → **Compilateur Cybernétique**
+- Dark Apostle → **Apôtre Noir**
+- Death Jester → **Bouffon Tragique**
+- Deathleaper → **La Mort Subite**
+- Dragon Knights → **Chevaliers Dragons**
+- Ethereal → **Éthéré**
+- Farseer → **Grand Prophète**
+- Farseer Skyrunner → **Grand Prophète Coureur Céleste**
+- Fellgor Beastmen → **Hommes-bêtes Affregors**
+- Firesight Team → **Équipe de Tir Furtive**
+- Forgefiend → **Ferrocentaurus**
+- Guardian Defenders → **Gardiens Défenseurs**
+- Hammerhead Gunship → **Char Hammerhead**
+- Hemlock Wraithfighter → **Chasseur Fantôme Conium**
+- Inner Circle Companions → **Compagnons du Cercle intérieur**
+- Jakhals → **Chakhals**
+- Kapricus Carrier → **Porteur Kapricus**
+- Kroot Farstalkers → **Exorôdeurs Kroots**
+- Kroot Flesh Shaper → **Mentor Dépeceur Kroot**
+- Krootox Riders → **Cavaliers Krootox**
+- Lord of Change → **Duc du Changement**
+- Magnus The Red → **Magnus le Rouge**
+- Mandrakes → **Mandragores**
+- Master Of Possession → **Maître de la Possession**
+- Maulerfiend → **Ferrocerberus**
+- Nemesis Claw → **Griffe Némésis**
+- Night Spinner → **Tisseur de Nuit**
+- Raider → **Saccageur**
+- Ravager → **Ravageur**
+- Raveners → **Rôdeurs**
+- Razorshark Strike Fighter → **Chasseur Razorshark**
+- Razorwing Jetfighter → **Chasseur Stymphale**
+- Reavers → **Écumeurs**
+- Ripper Swarms → **Nuées de Voraces**
+- Shadowseer → **Prophète de l’Ombre**
+- Skorpius Dunerider → **Glisseur Skorpius**
+- Sky Ray Gunship → **Char Sky Ray**
+- Starweaver → **Tisseur Stellaire**
+- Strike Team → **Équipe d’Attaque**
+- Sun Shark Bomber → **Bombardier Sun Shark**
+- Tech-Priest Enginseer → **Technaugure**
+- Tech-priest Enginseer → **Technaugure**
+- The Red Terror → **La Terreur Rouge**
+- The Sanguinor → **Sanguinor**
+- The Visarch → **Le Visarque**
+- The Yncarne → **L’Yncarne**
+- Tidewall Droneport → **Droneport Tidewall**
+- Tidewall Gunrig → **Tourelle Tidewall**
+- Tidewall Shieldline → **Ligne-bouclier Tidewall**
+- Troupe Master → **Coryphée**
+- Tzaangor Enlightened with Fatecaster Greatbows → **Tzaangors Éclairés avec grands arcs scelle-destin**
+- Venomthropes → **Venomthrope**
+- Vibro Cannon Platform → **Plateforme à Canon à Vibrations**
+- Voidraven Bomber → **Bombardier Korvide**
+- Voidweaver → **Tisseur du Néant**
+- War Walkers → **Marcheur de Guerre**
+- Warlock → **Psycharque**
+- Warlock Conclave → **Conclave de Psycharques**
+- Warlock Skyrunners → **Psycharques Coureurs Célestes**
+- Windriders → **Coureurs Mirages**
+- Winged Hive Tyrant → **Tyran des Ruches Ailé**
+- Wracks → **Gorgones**
+- Wraithknight → **Chevalier Fantôme**
+- Wraithknight with Ghostglaive → **Chevalier Fantôme avec Sabre Spectral**
+- Wraithlord → **Seigneur Fantôme**
+- Wyches → **Cérastes**
+- Ynnari Archon → **Archonte Ynnari**
+- Ynnari Incubi → **Incubes Ynnari**
+- Ynnari Kabalite Warriors → **Guerriers Kabalites Ynnari**
+- Ynnari Raider → **Saccageur Ynnari**
+- Ynnari Reavers → **Écumeurs Ynnari**
+- Ynnari Succubus → **Succube Ynnari**
+- Ynnari Venom → **Venom Ynnari**
+- Ynnari Wyches → **Cérastes Ynnari**

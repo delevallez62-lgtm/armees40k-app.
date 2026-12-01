@@ -65,6 +65,7 @@ function uniBlock(m){try{const lb=LB(),lk=lb.links[m.ref],u=lk&&D.byId[lk.id],ls
 const CHK={more:25};
 function chkNames(){const out=[];D.units.forEach(u=>{const t=tName(u.n);if(t.st==="chk"&&t.prop)out.push({u,prop:t.prop});else if(t.prov)out.push({u,prop:t.t})});return out}
 function chkLinks(){const lb=LB(),out=[];Object.values(S.coll||{}).forEach(m=>{if(!m||(m.mrg&&S.coll[m.mrg])||(lb.links[m.ref]&&D.byId[lb.links[m.ref].id]))return;let c=((lb.unc||{})[m.ref]||{}).c;c=c?c.map(id=>D.byId[id]).filter(Boolean):suggest(m).map(x=>x.u).slice(0,4);out.push({m,c,unc:!!((lb.unc||{})[m.ref])})});return out.sort((a,b)=>(b.c.length>0)-(a.c.length>0))}
+window.BIBCHKDBG=()=>chkNames().map(x=>({n:x.u.n,fac:(x.u.f||[]).join(', ').slice(0,30),prop:x.prop,prov:!!tName(x.u.n).prov,st:tName(x.u.n).st,src:tName(x.u.n).src}));
 window.BIBCHKN=()=>{try{return chkNames().length+chkLinks().length}catch(_){return 0}};
 window.BIBCHK=q=>{try{const k=nk(q||""),hit=s=>!k||k.split(" ").every(w=>nk(s).includes(w));let h="";
  const nm=chkNames().filter(x=>hit(x.u.n+" "+x.prop)),lk=chkLinks().filter(x=>hit(x.m.name+" "+x.c.map(y=>y.n).join(" ")));
