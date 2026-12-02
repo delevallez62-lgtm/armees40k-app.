@@ -110,14 +110,16 @@ function eqLevel(M){if(!M||!M.usable)return{lv:"need",why:["composition ou équi
 function eqAnalyse(u){if(!eqHas(u))return null;const N=EQE.names(u);if(!N||!N.M)return null;const d=eqData(u)||{},ent=eqWeapons(u);
  const names=N.names.map(x=>Object.assign({},x,eqStatus(u,x,d,ent)));const P=[];
  names.forEach(x=>{if(x.st==="none")P.push({k:"none",name:x.n,key:x.key});else if(x.st==="maybe")P.push({k:"maybe",name:x.n,key:x.key});else if(x.st==="missing")P.push({k:"missing",name:x.n,key:x.key});else if(x.st==="fxq")P.push({k:"fxchk",name:x.n,key:x.key});else if(x.st==="assoc"&&x.gear)P.push({k:"gearw",name:x.n,key:x.key,w:x.e&&x.e.name})});
- N.unread.forEach(x=>P.push({k:/^restriction/.test(x.msg)?"restr":"unread",idx:x.idx,msg:x.msg}));
+ const sk=new Map(eqSents(u).map(z=>[z.i,z.k])),seenM=d.seen||{},relO=new Set((d.rel||[]).filter(r=>r.o!=null&&r.o!=="").map(r=>+r.o)),
+  unread=N.unread.map(x=>{const k=sk.get(x.idx)||"";return Object.assign({},x,{sk:k,seen:!!((k&&seenM[k])||relO.has(x.idx)),ruled:relO.has(x.idx)})});
+ unread.forEach(x=>{if(!x.seen)P.push({k:/^restriction/.test(x.msg)?"restr":"unread",idx:x.idx,msg:x.msg})});
  eqRelProblems(d,ent,N.M).forEach(x=>P.push(x));
  const commons=eqSharedFor(u);commons.forEach(x=>{if(x.st==="diff"&&!x.forced)P.push({k:"cdiff",sid:x.S.id,msg:"règle commune non appliquée : profil d'arme différent"})});
  (((N.M.adm&&N.M.adm.dead)||[])).forEach(dd=>{const hint=dd.miss.map(w=>names.filter(x=>x.st==="maybe"&&x.e&&lckBase(x.e.name)===lckBase(w)).map(x=>x.n)).flat();P.push({k:"unlinked",rel:dd.id,miss:dd.miss,hint,msg:"cette restriction ne peut pas se déclencher : aucune figurine ne peut porter « "+dd.miss.map(eqDisp).join(" », « ")+" » d'après le texte (nom du texte non relié à l'arme)"+(hint.length?" — un nom incertain pourrait correspondre : « "+hint.join(" », « ")+" », à confirmer":"")})});
  /* fiche non vérifiable figurine par figurine : seules les quantités valables pour toute l'unité sont contrôlées (dans les listes) ; toute autre restriction est enregistrée mais ne s'applique pas */
  if(!N.M.usable){const inert=r=>!(r.t==="qty"&&!(r.ty&&r.ty.length)&&r.sc!=="model");[...(d.rel||[]).filter(r=>!(r.sid&&(cx().eqs||{})[r.sid])),...commons.filter(x=>x.ap).map(x=>x.S)].forEach(r=>{if(inert(r))P.push({k:"inert",rel:r.id,msg:"cette restriction ne peut pas s'appliquer : la fiche n'est pas vérifiable figurine par figurine (seule une quantité valable pour toute l'unité est contrôlée dans les listes)"})})}
  const orphans=eqOrphansFor(u);if(orphans.length)P.push({k:"orphan",msg:"corrections d'une ancienne version du texte de cette fiche"});
- return{u,gid:eqGid(u),M:N.M,opts:N.opts,unread:N.unread,names,ent,d,P,commons,orphans,level:eqLevel(N.M)}}
+ return{u,gid:eqGid(u),M:N.M,opts:N.opts,unread,names,ent,d,P,commons,orphans,level:eqLevel(N.M)}}
 /* analyse mise en cache par groupe de fiches (la liste des alertes ne recalcule que ce qui a changé) */
 const EQIC=new Map();
 function eqFxSuffix(u){try{const R=fxResolve(u);return R.cands.length||R.links.length?"#"+u.id:""}catch(_){return""}}
@@ -171,6 +173,23 @@ function eqSet(u,label,fn,sid,noLocal){const gid=eqGid(u),c=cx(),w=u.wp||{};let 
 function eqAssoc(u,key,name,wid,none){const ent=eqWeapons(u),e=wid?ent.find(x=>x.id===wid):null;if(wid&&!e)return"Cette arme n'existe pas dans la fiche.";
  eqSet(u,none?"« "+name+" » : équipement sans profil":"Association « "+name+" » → « "+(e?e.name:"")+" »",d=>{d.assoc[key]={n:name,w:none?null:wid,none:!!none,at:Date.now()}});return""}
 function eqUnassoc(u,key){const d=eqData(u),a=d&&d.assoc&&d.assoc[key];if(!a)return"";eqSet(u,"Association supprimée : « "+a.n+" »",d=>{delete d.assoc[key]});return""}
+/* « laisser comme ça » : l'administrateur a vu la phrase que HAMMER ne lit pas et décide de ne rien écrire (mémorisé pour cette fiche et ses fiches identiques) */
+function eqSeen(u,idx,on){const sn=eqSents(u).find(z=>z.i===idx);if(!sn)return"Phrase introuvable.";
+ eqSet(u,on?"Phrase laissée telle quelle (option "+(idx+1)+")":"Phrase à revoir (option "+(idx+1)+")",d=>{d.seen=d.seen||{};if(on)d.seen[sn.k]=Date.now();else delete d.seen[sn.k]});return""}
+function eqSeenAll(u,A){const ks=(A.unread||[]).filter(z=>!z.seen&&z.sk);if(!ks.length)return 0;
+ eqSet(u,"Phrases laissées telles quelles ("+ks.length+")",d=>{d.seen=d.seen||{};ks.forEach(z=>{d.seen[z.sk]=Date.now()})});return ks.length}
+/* arme créée à la main pour cette fiche : les fiches au texte identique la reçoivent aussi (référence partagée, sans copie) */
+function eqShareWeapon(u,wname){const c=cx(),refs=((c.w||{})[u.id]||{}).ref||[],wid=refs[refs.length-1];if(!wid)return[];const k=nk(wgk(wname)),done=[];
+ eqTwins(u).forEach(t=>{if([...(t.rw||[]),...(t.mw||[])].some(w=>nk(wgk(cxWn(w)))===k))return;if((((c.w||{})[t.id]||{}).ref||[]).includes(wid))return;
+  cxEdit("Arme « "+wname+" » partagée avec « "+tName(t.n).t+" » (fiche au texte identique)",{unit:t.id,wid},[["cx","w",t.id]],()=>{c.w=c.w||{};c.w[t.id]=c.w[t.id]||{};c.w[t.id].ref=(c.w[t.id].ref||[]).concat([wid])});done.push(t.id)});
+ if(done.length){try{cxReapply(done)}catch(_){}}return done}
+/* après la création (ou la recherche) d'une arme : le nom du texte est relié à cette arme, et les fiches identiques la reçoivent */
+function eqAfterWeapon(u,pre,wname,shared){let msg="";try{EQWM.delete(u);eqTwins(u).forEach(t=>EQWM.delete(t));eqChanged();
+  const k=nk(wgk(wname)),e=eqWeapons(u).find(z=>z.id==="e|"+k);if(!e)return"";
+  const m=eqAssoc(u,pre.key,pre.n,e.id,false);if(m)return m;
+  let n=0;if(!shared){n=eqShareWeapon(u,wname).length}EQWM.delete(u);eqTwins(u).forEach(t=>EQWM.delete(t));eqChanged();
+  msg="✓ C'est noté : « "+String(pre.n).replace(/\*+$/,"")+" » = « "+eqDisp(e.name)+" »."+(n?" La fiche d'arme est aussi ajoutée à "+n+" fiche"+(n>1?"s":"")+" identique"+(n>1?"s":"")+".":"")}catch(err){msg="⚠ "+(err&&err.message||"erreur")}return msg}
+const eqTwinNote=(u,pl)=>{try{const n=eqTwins(u).length;return n?" Elle vaut aussi pour "+n+" fiche"+(n>1?"s":"")+" au texte identique.":(pl?" Elle s'applique partout (configurateur, listes, validateur).":"")}catch(_){return""}};
 /* nom saisi à partir du texte : doit se trouver réellement dans la phrase choisie */
 function eqAddName(u,frag,o){frag=String(frag||"").replace(/\s+/g," ").trim().replace(/^[\s,;:.()]+|[\s,;:.()]+$/g,"");if(!frag)return"Sélectionne un nom dans le texte.";
  const t=String(((u.wp||{}).opt||[])[o]||"").replace(/\*\*/g,"").replace(/\s+/g," ");if(!t||!t.toLowerCase().includes(frag.toLowerCase()))return"Ce nom ne figure pas dans la phrase choisie.";
@@ -254,6 +273,13 @@ function eqCss(){if(document.getElementById("eqcss"))return;const s=document.cre
 .eqtag{font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:700;margin-bottom:5px}.eqh{font-size:17px;line-height:1.3}.eqask{font-size:16px;line-height:1.45;margin:8px 0}.eqquote{font-size:13.5px;line-height:1.45;padding:7px 9px;border-left:3px solid #b8902f;background:#8881;border-radius:4px;margin:8px 0}.eqquote mark{background:#c9a22755;color:inherit;padding:0 2px;border-radius:3px;font-weight:700}
 .eqa{display:flex;flex-direction:column;gap:8px;margin-top:10px}.eqa .b{width:100%;min-height:46px;text-align:left;padding:8px 14px;font-size:15px;line-height:1.25}
 .eqpick .eqch{flex-direction:column}.eqpick .eqch .b{width:100%;justify-content:flex-start;text-align:left;min-height:44px}.eqbig{margin:12px 0}.eqbig>summary{font-size:16px;padding:6px 2px;cursor:pointer}.eqlv{margin:6px 0;font-size:14px}.eqlv.ok{color:#55c46e}.eqlv.warn{color:#e0a030}.eqlv.bad{color:#e05555}.fxmore>summary,.fxmoreopts>summary{cursor:pointer;padding:4px 0}
+.eqsteps{display:flex;gap:6px;margin:6px 0 8px}.eqstp{flex:1;border:1px solid #8886;border-radius:12px;background:transparent;color:inherit;padding:6px 4px;min-height:58px;display:flex;flex-direction:column;align-items:center;gap:1px;font:inherit;cursor:pointer}.eqstp i{font-style:normal;font-weight:700;width:22px;height:22px;line-height:22px;border-radius:50%;background:#8883;text-align:center;font-size:13px}.eqstp span{font-size:13px;font-weight:700}.eqstp small{font-size:11px;opacity:.9}.eqstp.on{border-color:#c9a227;background:#c9a22722}.eqstp.ok small{color:#55c46e}.eqstp.todo small{color:#e0a030}.eqstp.todo i{background:#e0a03055}
+.eqsth{font-size:18px;margin:12px 0 4px}.eqint{font-size:15px;line-height:1.5;margin:6px 0}.eqleg{margin:2px 0 8px}
+.eqg{border:1px solid #8884;border-radius:14px;padding:10px;margin:10px 0}.eqg.todo{border-color:#e0a030aa}.eqgh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.eqg .eqq{margin:10px 0 0;border-radius:10px}.eqg .eqfr{margin-top:4px}
+.eqm{background:#55c46e33;color:inherit;padding:0 2px;border-radius:3px;font-weight:600}.eqm.todo{background:#e0a03066}
+.eqchip{min-height:40px;padding:2px 12px;font-size:14px}.eqchip.on{border-color:#c9a227;background:#c9a22722}
+.eqalt{margin-top:8px;padding-top:8px;border-top:1px dashed #8886}
+.eqnav{position:sticky;bottom:0;background:var(--card,#1b1b20);padding:6px 0;margin-top:14px;z-index:2;border-top:1px solid #8884}.eqnav .b{flex:1;min-height:46px;font-size:16px}
 `;document.head.appendChild(s)}
 function eqSt(ed){return ed.eq=ed.eq||{pick:null,wo:null,sel:null,f:null,msg:"",nin:"",bk:false}}
 const eqPillT=(x,ent)=>{const dn=e=>E(eqDisp(e.name));return x.st==="assoc"&&x.gear?["bad","⚠ Associé à « "+dn(x.e)+" » : un équipement de ce genre (bouclier, étendard, drone…) n'a normalement pas de profil d'arme — vérifie que c'est bien voulu"]:x.st==="assoc"?["ok","✓ Ta réponse : c'est « "+dn(x.e)+" »"]:x.st==="auto"?["ok","✓ Reconnu : « "+dn(x.e)+" »"+(x.prov==="plural"?" (pluriel / singulier)":x.prov==="alias"?" (variante de nom connue)":" (même nom)")]:x.st==="paid"?["ok","✓ Équipement payant connu"]:x.st==="fx"?["ok","✓ Équipement connu (sans profil d'arme)"]:x.st==="nowpn"?["ok","✓ Ta réponse : ce n'est pas une arme"]:x.st==="fxe"?["ok","✓ Équipement sans profil d'arme — effet reconnu : "+E(x.fx.labels.join(" · "))]:x.st==="fxq"?["warn","? Équipement sans profil d'arme — effet à vérifier : "+E(x.fx.labels.join(" · "))+" (rien n'est appliqué tant que tu ne confirmes pas)"]:x.st==="fxk"?["ok","✓ Équipement sans profil d'arme — effet refusé par toi ("+E(x.fx.labels.join(" · "))+") : aucune caractéristique n'est apportée"]:x.st==="fxn"?["ok","✓ Équipement sans profil d'arme — une aptitude de même nom est conservée telle quelle (aucune valeur lisible)"]:x.st==="maybe"?["warn","? Incertain : « "+dn(x.e)+" » proposée (rien n'est appliqué tant que tu ne confirmes pas)"]:x.st==="missing"?["bad","⚠ L'arme choisie n'existe plus dans la fiche"]:x.sentence?["bad","⚠ Non associé — ce texte ressemble à une phrase (ou à plusieurs armes à la fois), pas à un nom d'arme : choisis l'arme toi-même"]:["bad","⚠ Non associé"]};
@@ -262,23 +288,9 @@ function eqTokens(raw){return raw.split(/(\s+)/).filter(x=>x!==""&&!/^\s+$/.test
 function eqTextHtml(u,i,s){const raw=eqOptText(u,i).replace(/\*\*/g,"");if(s.wo!==i)return`<div class="eqt">${E(raw)}</div>`;let k=0;const sel=s.sel&&s.sel.o===i?s.sel:null;
  const html=raw.split(/(\s+)/).map(tok=>{if(!tok)return"";if(/^\s+$/.test(tok))return tok.indexOf("\n")>=0?"<br>":" ";const idx=k++,on=sel&&idx>=Math.min(sel.a,sel.b)&&idx<=Math.max(sel.a,sel.b);return`<span class="eqw${on?" on":""}" data-cx="eqw" data-i="${idx}">${E(tok)}</span>`}).join("");return`<div class="eqt wo">${html}</div>`}
 function eqSelFrag(u,s){if(!s.sel)return"";const t=eqTokens(eqOptText(u,s.sel.o).replace(/\*\*/g,"")),a=Math.min(s.sel.a,s.sel.b),b=Math.max(s.sel.a,s.sel.b);return t.slice(a,b+1).join(" ").replace(/^[\s,;:.()]+|[\s,;:.()]+$/g,"")}
-function eqNameCompact(u,x,A,s){const[cls,txt]=eqPillT(x,A.ent),fr=eqDisp(x.n);let pick="";if(s.pick===x.key)pick=eqNameRow(u,x,A,s,true);
- return`<div class="eqc"><span><b>${E(x.n)}</b>${fr&&fr!==x.n?` <small class="bib-meta">(${E(fr)})</small>`:""}<br><span class="eqs ${cls}">${txt}</span></span><button class="b eqsm" data-cx="eqpick" data-k="${E(x.key)}">Changer</button></div>${pick}`}
 /* « Quelle arme de la fiche ? » : la liste des armes, les plus probables d'abord */
 function eqPickHtml(u,x,A,s){const cs=(x.cands||eqCands(x.n,A.ent)).map(z=>z.e.id),sg=x.e?x.e.id:null,ord=[...A.ent].sort((p,q)=>{const i=cs.indexOf(p.id)>=0||p.id===sg?0:1,j=cs.indexOf(q.id)>=0||q.id===sg?0:1;return i-j||p.name.localeCompare(q.name)}),gear=eqGearWords0(x.n);
- return`<div class="eqgd eqpick">${gear?`<p class="bib-meta">⚠ Un équipement de ce genre (bouclier, étendard, drone…) n'a normalement <b>pas de profil d'arme</b>. Si c'est le cas, réponds « Ce n'est pas une arme » : son effet éventuel (sauvegarde invulnérable…) est géré à part.</p>`:""}<b>Quelle arme de la fiche ?</b><div class="eqch">${ord.map(e=>`<button class="b" data-cx="eqas" data-k="${E(x.key)}" data-e="${E(e.id)}" title="Identifiant de l'arme : ${E(e.id)}">${eqKind(e)} ${E(eqDisp(e.name))}${e.ws.length>1?" <small>("+e.ws.length+" profils)</small>":""}${cs.includes(e.id)||sg===e.id?" ★":""}</button>`).join("")||'<span class="bib-meta">Cette fiche n\'a aucune arme enregistrée.</span>'}</div><div class="cxbt"><button class="b${gear?" p":""}" data-cx="eqnone" data-k="${E(x.key)}">Ce n'est pas une arme</button><button class="b" data-cx="eqpickx">Annuler</button></div><p class="bib-meta">★ = probable. Aucune arme n'est créée ni modifiée.</p></div>`}
-function eqNameRow(u,x,A,s,inner){const[cls,txt]=eqPillT(x,A.ent),fr=eqDisp(x.n),ctx=[...new Set(x.where.map(w=>w.t==="base"?"équipement de base":w.o!=null?"option "+(w.o+1):""))].filter(Boolean).join(" · "),dn=e=>E(eqDisp(e.name));
- let btn="";if(x.st==="none"||x.st==="missing")btn=`<button class="b p" data-cx="eqpick" data-k="${E(x.key)}">Associer une arme</button>`;
- else if(x.st==="maybe")btn=`<button class="b p" data-cx="eqas" data-k="${E(x.key)}" data-e="${E(x.e.id)}">Confirmer « ${dn(x.e)} »</button><button class="b" data-cx="eqpick" data-k="${E(x.key)}">Choisir une autre arme</button>`;
- else if(x.st==="fxq")btn=`<button class="b p" data-cx="eqfxgo" data-k="${E(x.key)}">Examiner l'effet</button><button class="b" data-cx="eqpick" data-k="${E(x.key)}">Associer une arme</button>`;
- else if(x.st==="fxe"||x.st==="fxn"||x.st==="fxk")btn=`<button class="b" data-cx="eqfxgo" data-k="${E(x.key)}">Voir l'effet</button>`;
- else if(x.st==="assoc"&&x.gear)btn=`<button class="b p" data-cx="equn" data-k="${E(x.key)}">Supprimer l'association</button><button class="b" data-cx="eqnone" data-k="${E(x.key)}">Équipement sans profil</button><button class="b" data-cx="eqgk" data-k="${E(x.key)}">Garder cette association</button>`;
- else if(x.st==="assoc"||x.st==="nowpn")btn=`<button class="b" data-cx="eqpick" data-k="${E(x.key)}">Changer ma réponse</button><button class="b" data-cx="equn" data-k="${E(x.key)}">Supprimer ma réponse</button>`;
- else btn=`<button class="b" data-cx="eqpick" data-k="${E(x.key)}">Ce n'est pas la bonne arme…</button>`;
- if(x.man)btn+=`<button class="b" data-cx="eqndel" data-k="${E(x.key)}">Retirer ce nom</button>`;
- let pick=s.pick===x.key?eqPickHtml(u,x,A,s):"";
- if(inner)return pick;
- return`<div class="eqn ${cls}"${s.pick===x.key?' id="eqpk"':""}><div><b>${E(x.n)}</b>${fr&&fr!==x.n?` <small class="bib-meta">(${E(fr)})</small>`:""}${x.man?' <small class="bib-meta">· ajouté par toi</small>':""}</div><div class="bib-meta">${E(ctx)}</div><div class="eqs ${cls}">${txt}</div><div class="cxbt">${btn}</div>${pick}</div>`}
+ return`<div class="eqgd eqpick">${gear?`<p class="bib-meta">⚠ Un équipement de ce genre (bouclier, étendard, drone…) n'a normalement <b>pas de profil d'arme</b>. Si c'est le cas, réponds « Ce n'est pas une arme » : son effet éventuel (sauvegarde invulnérable…) est géré à part.</p>`:""}<b>Quelle arme de la fiche ?</b> <small class="bib-meta">(pour « ${E(eqClean(x.n))} »)</small><div class="eqch">${ord.map(e=>`<button class="b" data-cx="eqas" data-k="${E(x.key)}" data-e="${E(e.id)}" title="Identifiant de l'arme : ${E(e.id)}">${eqKind(e)} ${E(eqDisp(e.name))}${e.ws.length>1?" <small>("+e.ws.length+" profils)</small>":""}${cs.includes(e.id)||sg===e.id?" ★":""}</button>`).join("")||'<span class="bib-meta">Cette fiche n\'a aucune arme enregistrée.</span>'}</div><div class="cxbt"><button class="b${gear?" p":""}" data-cx="eqnone" data-k="${E(x.key)}">Ce n'est pas une arme</button>${x.st==="assoc"||x.st==="nowpn"?`<button class="b" data-cx="equn" data-k="${E(x.key)}">Retirer ma réponse</button>`:""}<button class="b" data-cx="eqpickx">Annuler</button></div><p class="bib-meta">★ = probable. L'arme n'est pas dans la liste ?</p><div class="cxbt"><button class="b" data-cx="eqsrch" data-k="${E(x.key)}">🔎 La chercher dans les autres fiches</button><button class="b" data-cx="eqnewarm" data-k="${E(x.key)}">➕ Créer la fiche de cette arme</button></div></div>`}
 const EQSC={unit:"Cette fiche seulement",model:"Certaines figurines seulement",common:"Partagée avec d'autres fiches"};
 const EQSCH={unit:"S'applique à toutes les figurines de cette fiche (et des fiches au texte identique). C'est le comportement habituel.",model:"Ne vise que les figurines choisies (le sergent, par exemple). Elle n'est contrôlée que si la liste précise l'équipement de chaque figurine : sinon la vérification reste partielle.",common:"Partagée avec les fiches qui ont la même phrase d'option et la même arme (identifiant ET profil vérifiés). Tu choisis plus bas les fiches concernées."};
 const eqFormOf=(r,sc)=>({id:r.id||null,t:r.t,a:(r.a||[])[0]||"",b:(r.b||[]).slice(),any:!!r.any,conds:JSON.parse(JSON.stringify(r.conds||[])),min:r.min==null?"":r.min,max:r.max==null?"":r.max,per:r.per==null?"":r.per,o:r.o==null?"":r.o,note:r.note||"",sc:sc||r.sc||"unit",ty:(r.ty||[]).slice(),sets:(r.sets||[]).map(x=>x.slice()),sid:r.sid||null,exl:[],fcl:[]});
@@ -362,83 +374,133 @@ function eqQuoteOf(u,x){const w=(x.where||[]).find(z=>z.o!=null)||(x.where||[])[
 /* l'outil « touche le premier mot puis le dernier » pour retrouver un nom dans une phrase */
 function eqWoHtml(u,s,o){const sel=eqSelFrag(u,s),has=s.sel&&s.sel.o===o&&sel;
  return`<div class="eqgd eqwoh">${has?`Nom choisi : <b>« ${E(sel)} »</b>`:"Touche le premier mot du nom, puis le dernier mot."}<div class="cxbt"><button class="b p" data-cx="eqwuse"${has?"":" disabled"}>Utiliser ce nom</button><button class="b" data-cx="eqwclr">Effacer</button><button class="b" data-cx="eqwo" data-o="${o}">Fermer</button></div><label class="cxl">Ou écris le nom exactement comme dans le texte<input type="text" id="eqnin" value="${E(s.nin||"")}" autocomplete="off"></label><div class="cxbt"><button class="b" data-cx="eqnadd" data-o="${o}">Ajouter ce nom</button></div></div>`}
+/* ===== parcours guidé : trois étapes (armes → restrictions → équipements) ===== */
+const EQSTEPS=[{n:1,s:"Armes",t:"Les armes de cette figurine"},{n:2,s:"Restrictions",t:"Les restrictions de cette fiche"},{n:3,s:"Équipements",t:"Les équipements de cette fiche"}];
+const eqStepOf=q=>["maybe","none","sentence","missing","gear"].includes(q.k)?1:q.k==="fx"?3:2;
+const eqGrpOf=x=>{const w=(x.where||[]).find(z=>z.o!=null);return w?w.o:"b"};
+const eqClean=n=>String(n==null?"":n).replace(/\*+$/,"").trim();
+const eqGearSts=["nowpn","fx","fxe","fxq","fxn","fxk","paid"];
 /* les questions à poser à l'administrateur, dans l'ordre */
 function eqQuestions(u,A,s){const Q=[],ord=x=>{const w=(x.where||[]).find(z=>z.o!=null);return w?w.o:-1};
  A.names.filter(x=>["none","maybe","missing"].includes(x.st)||(x.st==="assoc"&&x.gear)).sort((a,b)=>ord(a)-ord(b)||a.n.localeCompare(b.n)).forEach(x=>Q.push({k:x.st==="assoc"?"gear":x.st==="missing"?"missing":x.sentence?"sentence":x.st,x}));
- try{fxQuestionCards(u,A,s||{}).forEach(z=>Q.push({k:"fx",c:z.c,html:z.html}))}catch(_){}
- A.unread.filter(z=>/^restriction/.test(z.msg)).forEach(z=>Q.push({k:"restr",z}));
+ A.unread.filter(z=>!z.seen).forEach(z=>Q.push({k:/^restriction/.test(z.msg)?"restr":"unread",z}));
  A.P.filter(p=>["contra","dangling","inert","unlinked","cdiff"].includes(p.k)).forEach(p=>Q.push({k:"rule",p}));
- if((A.orphans||[]).length)Q.push({k:"orphan"});return Q}
+ if((A.orphans||[]).length)Q.push({k:"orphan"});
+ try{fxQuestionCards(u,A,s||{}).forEach(z=>Q.push({k:"fx",c:z.c,html:z.html}))}catch(_){}
+ return Q}
 /* une carte-question */
-function eqQCard(u,A,s,q){if(q.k==="fx")return q.html;
- const x=q.x,key=x?E(x.key):"",fr=x?eqDisp(x.n):"",dn=e=>E(eqDisp(e.name)),qt=x?eqQuoteOf(u,x):null,quote=qt&&qt.html?`<div class="eqquote">Dans ${qt.lab} : « ${qt.html} »</div>`:"",
-  head=x?`<div class="eqh"><b>« ${E(x.n)} »</b>${fr&&fr!==x.n?` <small class="bib-meta">(${E(fr)})</small>`:""}${x.man?' <small class="bib-meta">· ajouté par toi</small>':""}</div>`:"",
+function eqQCard(u,A,s,q,o){o=o||{};if(q.k==="fx")return q.html;
+ const x=q.x,key=x?E(x.key):"",fr=x?eqDisp(x.n):"",dn=e=>E(eqDisp(e.name)),qt=x?eqQuoteOf(u,x):null,quote=!o.inGroup&&qt&&qt.html?`<div class="eqquote">Dans ${qt.lab} : « ${qt.html} »</div>`:"",
+  head=x?`<div class="eqh"><b>« ${E(eqClean(x.n))} »</b>${fr&&eqClean(fr)!==eqClean(x.n)?` <small class="bib-meta">(${E(eqClean(fr))})</small>`:""}${x.man?' <small class="bib-meta">· ajouté par toi</small>':""}</div>`:"",
   picking=!!x&&s.pick===x.key,pk=picking?eqPickHtml(u,x,A,s):"",man=x&&x.man?`<button class="b" data-cx="eqndel" data-k="${key}">Retirer ce nom</button>`:"",
   card=(cls,tag,inner)=>`<div class="eqq ${cls}"${picking?' id="eqpk"':""}><div class="eqtag">${tag}</div>${inner}</div>`,
-  none=`<button class="b" data-cx="eqnone" data-k="${key}">Ce n'est pas une arme (bouclier, étendard…)</button>`;
- if(q.k==="maybe")return card("maybe","Arme à confirmer",head+quote+`<p class="eqask">Est-ce l'arme <b>« ${dn(x.e)} »</b> de cette fiche ?</p><p class="bib-meta">Tant que tu n'as pas répondu, HAMMER n'applique rien : les listes ne vérifient pas cette option.</p><div class="eqa"><button class="b p" data-cx="eqas" data-k="${key}" data-e="${E(x.e.id)}">✔ Oui, c'est cette arme</button><button class="b" data-cx="eqpick" data-k="${key}">✕ Non, c'est une autre arme…</button><button class="b" data-cx="eqnone" data-k="${key}">Ce n'est pas une arme</button>${man}</div>`+pk);
- if(q.k==="none")return card("none","Arme introuvable",head+quote+`<p class="eqask">Aucune arme de la fiche ne porte ce nom. Qu'est-ce que c'est ?</p><p class="bib-meta">Tant que tu n'as pas répondu, les listes ne peuvent pas vérifier cette option.</p><div class="eqa"><button class="b p" data-cx="eqpick" data-k="${key}">C'est une arme de la fiche…</button>${none}${man}</div>`+pk);
- if(q.k==="sentence"){const o=qt?qt.o:null;return card("none","Ce n'est pas un nom d'arme",head+(o!=null&&s.wo===o?eqTextHtml(u,o,s)+eqWoHtml(u,s,o):quote)+`<p class="eqask">HAMMER a pris toute cette phrase pour un nom. Quel est le vrai nom de l'arme ?</p><div class="eqa">${o!=null?`<button class="b p" data-cx="eqwo" data-o="${o}">${s.wo===o?"Fermer l'outil":"Choisir le vrai nom dans la phrase"}</button>`:""}<button class="b" data-cx="eqpick" data-k="${key}">C'est une arme de la fiche…</button>${none}${man}</div>`+pk)}
- if(q.k==="missing")return card("none","Arme disparue",head+`<p class="eqask">L'arme que tu avais choisie pour ce nom n'existe plus dans la fiche. Quelle arme est-ce maintenant ?</p><div class="eqa"><button class="b p" data-cx="eqpick" data-k="${key}">Choisir une autre arme…</button>${none}${man}</div>`+pk);
- if(q.k==="gear")return card("gear","Lien à vérifier",head+`<p class="eqask">Ce nom est relié à l'arme <b>« ${dn(x.e)} »</b>, mais un équipement de ce genre (bouclier, étendard, drone…) n'a normalement pas de profil d'arme. Est-ce voulu ?</p><div class="eqa"><button class="b p" data-cx="equn" data-k="${key}">Non, supprimer ce lien</button><button class="b" data-cx="eqnone" data-k="${key}">C'est un équipement sans profil d'arme</button><button class="b" data-cx="eqgk" data-k="${key}">Oui, garder ce lien</button></div>`);
- if(q.k==="restr"){const o=q.z.idx,t=eqOptText(u,o).replace(/\*\*/g,"").replace(/\s+/g," ").trim();return card("rule","Règle à écrire",`<div class="eqh"><b>Option ${o+1}</b></div><div class="eqquote">« ${E(t.length>200?t.slice(0,190)+" …":t)} »</div><p class="eqask">${E(eqPlainUnread(q.z.msg))} Peux-tu l'écrire ?</p><div class="eqa"><button class="b p" data-cx="eqrnew" data-o="${o}">＋ Écrire cette règle…</button></div>`)}
+  bt=(a,l,p,ex)=>`<button class="b${p?" p":""}" data-cx="${a}" data-k="${key}"${ex||""}>${l}</button>`,
+  three=bt("eqpick","🔗 La relier à une arme existante")+bt("eqnewarm","➕ Créer la fiche de cette arme")+bt("eqnone","🛡 Ce n'est pas une arme (équipement)")+man;
+ if(q.k==="maybe")return card("maybe","Arme à confirmer",head+quote+`<p class="eqask">Est-ce l'arme <b>« ${dn(x.e)} »</b> de cette fiche ?</p><p class="bib-meta">Tant que tu n'as pas répondu, HAMMER n'applique rien : les listes ne vérifient pas cette option.</p><div class="eqa">${bt("eqas","✔ Oui, c'est cette arme",1,` data-e="${E(x.e.id)}"`)}${bt("eqalt","✕ Non, c'est autre chose…")}</div>`+(s.alt===x.key||picking?`<div class="eqa eqalt">${three}</div>`:"")+pk);
+ if(q.k==="none")return card("none","Arme à relier",head+quote+`<p class="eqask">HAMMER ne trouve aucune arme de ce nom sur la fiche. Que veux-tu faire ?</p><p class="bib-meta">Tant que tu n'as pas répondu, les listes ne peuvent pas vérifier cette option.</p><div class="eqa">${three}</div>`+pk);
+ if(q.k==="sentence"){const oo=qt?qt.o:null;return card("none","Ce n'est pas un nom d'arme",head+quote+`<p class="eqask">HAMMER a pris toute cette phrase pour un nom. Quel est le vrai nom de l'arme ?</p><div class="eqa">${oo!=null?`<button class="b p" data-cx="eqwo" data-o="${oo}">${s.wo===oo?"Fermer l'outil":"✎ Choisir le vrai nom dans la phrase"}</button>`:""}${bt("eqpick","🔗 C'est une arme de la fiche…")}${bt("eqnone","🛡 Ce n'est pas une arme (équipement)")}${man}</div>`+pk)}
+ if(q.k==="missing")return card("none","Arme disparue",head+`<p class="eqask">L'arme que tu avais choisie pour ce nom n'existe plus dans la fiche. Que veux-tu faire ?</p><div class="eqa">${three}</div>`+pk);
+ if(q.k==="gear")return card("gear","Lien à vérifier",head+`<p class="eqask">Ce nom est relié à l'arme <b>« ${dn(x.e)} »</b>, mais un équipement de ce genre (bouclier, étendard, drone…) n'a normalement pas de profil d'arme. Est-ce voulu ?</p><div class="eqa">${bt("equn","Non, supprimer ce lien",1)}${bt("eqnone","C'est un équipement sans profil d'arme")}${bt("eqgk","Oui, garder ce lien")}</div>`);
+ if(q.k==="unread"||q.k==="restr"){const z=q.z,oo=z.idx,t=eqOptText(u,oo).replace(/\*\*/g,"").replace(/\s+/g," ").trim(),isR=q.k==="restr",ask=isR?"Cette phrase contient une règle (interdit, obligatoire ou limité) que HAMMER ne sait pas lire. Veux-tu l'écrire ?":eqPlainUnread(z.msg)+" Veux-tu écrire ce qu'elle veut dire ?";
+  const wr=`<button class="b${isR?" p":""}" data-cx="eqrnew" data-o="${oo}">✎ ${isR?"Oui, écrire la règle":"Oui, écrire la règle de cette phrase"}</button>`,lv=`<button class="b${isR?"":" p"}" data-cx="eqseen" data-o="${oo}">✔ Non, la laisser comme ça</button>`;
+  return card(isR?"rule":"info",(isR?"Règle à écrire":"Phrase non lue")+" · option "+(oo+1),`<div class="eqquote">« ${E(t.length>260?t.slice(0,250)+" …":t)} »</div><p class="eqask">${E(ask)}</p><div class="eqa">${isR?wr+lv:lv+wr}</div><p class="bib-meta">Si tu la laisses comme ça, HAMMER ne vérifie pas cette phrase dans les listes. Tu pourras y revenir quand tu veux.</p>`)}
  if(q.k==="rule")return card("rule","Règle à revoir",`<p class="eqask">${E(eqRulePlain(q.p))}</p><div class="eqa"><button class="b p" data-cx="eqadv">Voir mes règles</button></div>`);
  if(q.k==="orphan")return card("rule","Anciennes corrections",eqOrphanHtml(u,A));
  return""}
-/* « À savoir » : ce que HAMMER ne lit pas — rien à répondre */
-function eqInfoCards(u,A,s){const L=A.unread.filter(z=>!/^restriction/.test(z.msg));if(!L.length)return"";
- return`<div class="eqsec">À savoir (${L.length})</div>`+L.map(z=>{const o=z.idx,t=eqOptText(u,o).replace(/\*\*/g,"").replace(/\s+/g," ").trim();
-  return`<div class="eqq info"><div class="eqtag">Phrase non lue · option ${o+1}</div><div class="eqquote">« ${E(t.length>200?t.slice(0,190)+" …":t)} »</div><p class="eqask">${E(eqPlainUnread(z.msg))}</p><p class="bib-meta">Tu n'as rien à répondre. Cette option n'est pas proposée dans le configurateur et les listes ne la vérifient pas.</p><div class="cxbt"><button class="b eqsm" data-cx="eqrnew" data-o="${o}">＋ Écrire une règle pour cette phrase</button></div></div>`}).join("")}
+/* le texte d'une phrase, avec les noms trouvés par HAMMER en couleur (vert : relié ; orange : à régler) */
+function eqHlHtml(raw,names,todo){const nz=t=>String(t).replace(/[’`]/g,"'"),L=nz(raw).toLowerCase(),sp=[];
+ names.slice().sort((a,b)=>eqClean(b.n).length-eqClean(a.n).length).forEach(x=>{const n=nz(eqClean(x.n)).toLowerCase();if(!n)return;let i=L.indexOf(n);while(i>=0&&sp.some(p=>i<p.b&&i+n.length>p.a))i=L.indexOf(n,i+1);if(i>=0)sp.push({a:i,b:i+n.length,t:todo.has(x.key)})});
+ sp.sort((p,q)=>p.a-q.a);let h="",c=0;sp.forEach(p=>{h+=E(raw.slice(c,p.a))+`<mark class="eqm${p.t?" todo":""}">`+E(raw.slice(p.a,p.b))+"</mark>";c=p.b});return h+E(raw.slice(c))}
+/* un nom déjà réglé : une pastille (toucher pour changer) */
+const eqChip=(x,A,s)=>{const gear=eqGearSts.includes(x.st),nm=eqClean(x.n),tg=x.e&&nk(wgk(eqClean(eqDisp(x.e.name))))!==nk(wgk(nm))?" → "+eqDisp(x.e.name):"";
+ return`<button class="b eqchip${s.pick===x.key?" on":""}" data-cx="eqpick" data-k="${E(x.key)}">${gear?"🛡":"✅"} ${E(nm+tg)}</button>`};
+/* une phrase de la fiche (équipement de base ou option) avec ses noms d'armes */
+function eqGroupHtml(u,A,s,g,qmap){const gn=A.names.filter(x=>eqGrpOf(x)===g.key),todo=new Set(gn.filter(x=>qmap.has(x.key)).map(x=>x.key)),okN=gn.filter(x=>!todo.has(x.key)),qN=gn.filter(x=>todo.has(x.key)),
+  raw=String(g.text||"").replace(/\*\*/g,""),un=g.o!=null?A.unread.find(z=>z.idx===g.o):null,wo=g.o!=null&&s.wo===g.o,pickOk=okN.find(x=>x.key===s.pick);let fr="";if(g.o!=null){try{fr=frItem(raw,"option d'équipement").html}catch(_){}}
+ const nn=qN.filter(x=>qmap.get(x.key).k==="none"),st=todo.size?`<span class="eqs warn">🟡 ${todo.size} à régler</span>`:gn.length?`<span class="eqs ok">✅ tout est relié</span>`:`<span class="eqs">aucun nom d'arme</span>`;
+ return`<div class="eqg${todo.size?" todo":""}" id="eqg-${g.key}"><div class="eqgh"><b>${E(g.lab)}</b>${st}</div>${wo?eqTextHtml(u,g.o,s)+eqWoHtml(u,s,g.o):`<div class="eqt">${eqHlHtml(raw,gn,todo)}</div>`}${fr?`<div class="bib-meta eqfr">${fr}</div>`:""}${un&&!un.seen?`<div class="eqs warn">⚠ HAMMER ne comprend pas cette phrase : voir l'étape 2.</div>`:""}`
+  +(okN.length?`<div class="eqch">${okN.map(x=>eqChip(x,A,s)).join("")}</div>`:"")+(pickOk?`<div id="eqpk">${eqPickHtml(u,pickOk,A,s)}</div>`:"")
+  +(nn.length>1?`<div class="cxbt"><button class="b" data-cx="eqnoneall" data-g="${g.key}">🛡 Aucun de ces ${nn.length} noms n'est une arme</button></div>`:"")
+  +qN.map(x=>eqQCard(u,A,s,qmap.get(x.key),{inGroup:true})).join("")
+  +(g.o!=null?`<div class="cxbt"><button class="b eqsm" data-cx="eqwo" data-o="${g.o}">${wo?"Fermer l'outil":"➕ Il manque un nom ? Touche-le dans le texte"}</button></div>`:"")+`</div>`}
+/* étape 1 : les armes */
+function eqStep1(u,A,s,Q){const q1=Q.filter(q=>eqStepOf(q)===1),qmap=new Map(q1.map(q=>[q.x.key,q])),w=u.wp||{},G=[];
+ if(w.loadout)G.push({key:"b",lab:"Équipement de base",text:String(w.loadout),o:null});
+ A.opts.filter(o=>o.t.trim()).forEach(o=>G.push({key:o.i,lab:"Option "+(o.i+1),text:o.t,o:o.i}));
+ const shown=new Set(G.map(g=>g.key)),lost=q1.filter(q=>!shown.has(eqGrpOf(q.x)));
+ return`<p class="eqint">Voici ce que dit la fiche. HAMMER a repéré des noms d'armes dans ces phrases (en couleur). Vérifie qu'ils sont reliés à la bonne arme.</p><p class="bib-meta eqleg"><mark class="eqm">vert</mark> = relié · <mark class="eqm todo">orange</mark> = à régler · ✅ arme · 🛡 équipement (pas une arme). Touche un nom pour le changer.</p>`
+  +G.map(g=>eqGroupHtml(u,A,s,g,qmap)).join("")+lost.map(q=>eqQCard(u,A,s,q)).join("")+(G.length?"":`<p class="bib-meta">Cette fiche n'a pas de phrase d'option.</p>`)}
+/* étape 2 : les restrictions */
+function eqStep2(u,A,s,Q){const q2=Q.filter(q=>eqStepOf(q)===2),un=q2.filter(q=>q.k==="unread"||q.k==="restr"),sn=A.unread.filter(z=>z.seen&&!z.ruled);
+ let h=`<p class="eqint">Une <b>restriction</b> dit ce qui est interdit, obligatoire ou limité (par exemple « pas A avec B »). C'est facultatif : si tu n'en as pas besoin, passe à l'étape suivante.</p>`;
+ if(un.length>1)h+=`<div class="cxbt"><button class="b" data-cx="eqseenall">✔ Laisser toutes ces phrases comme ça (${un.length})</button></div>`;
+ h+=q2.map(q=>eqQCard(u,A,s,q)).join("");
+ if(sn.length)h+=`<details class="eqo" data-eqd="seen"${eqOd(s).seen?" open":""}><summary><b>Phrases laissées comme ça (${sn.length})</b></summary>${sn.map(z=>{const t=eqOptText(u,z.idx).replace(/\*\*/g,"").replace(/\s+/g," ").trim();return`<div class="eqc"><span><small class="bib-meta">Option ${z.idx+1}</small><br>${E(t.length>140?t.slice(0,130)+" …":t)}</span><button class="b eqsm" data-cx="eqseenx" data-o="${z.idx}">Reprendre</button></div>`}).join("")}</details>`;
+ return h+`<div class="eqsec" id="eqrules">Veux-tu ajouter une restriction ?</div>`+eqRestrHtml(u,A,s)}
+/* étape 3 : les équipements */
+function eqStep3(u,A,s,Q){const X=fxCtx(u,A,s);if(X.err)return`<p class="cxer">${E(X.err)}</p>`;const q3=Q.filter(q=>eqStepOf(q)===3),gear=A.names.filter(x=>eqGearSts.includes(x.st)).sort((a,b)=>a.n.localeCompare(b.n));
+ const gs=x=>x.st==="nowpn"?"Tu as répondu : ce n'est pas une arme":x.st==="fx"?"Équipement connu":x.st==="paid"?"Équipement payant connu":x.st==="fxe"?"Effet reconnu : "+E(x.fx.labels.join(" · ")):x.st==="fxq"?"Effet à confirmer ci-dessus : "+E(x.fx.labels.join(" · ")):x.st==="fxk"?"Effet refusé par toi":"Une aptitude de même nom est conservée telle quelle";
+ let h=`<p class="eqint">Un <b>équipement</b> (bouclier, étendard, drone…) n'est pas une arme, mais il peut donner un bonus à celui qui le porte (sauvegarde, mouvement…). HAMMER lit les aptitudes de la fiche pour le deviner, et te demande quand il hésite.</p>`;
+ h+=q3.map(q=>eqQCard(u,A,s,q)).join("");
+ h+=`<div class="eqsec">Équipements de cette fiche (${gear.length})</div>`+(gear.length?gear.map(x=>`<div class="eqc"><span><b>🛡 ${E(eqClean(x.n))}</b>${eqClean(eqDisp(x.n))!==eqClean(x.n)?` <small class="bib-meta">(${E(eqClean(eqDisp(x.n)))})</small>`:""}<br><small class="bib-meta">${gs(x)}</small></span><button class="b eqsm" data-cx="eqfxnew" data-n="${E(eqClean(x.n))}">＋ Créer la fiche d'équipement</button></div>`).join(""):`<p class="bib-meta">Aucun équipement n'est reconnu sur cette fiche. À l'étape 1, réponds « Ce n'est pas une arme » pour un bouclier, un étendard, un drone…</p>`);
+ try{h+=fxUnderHtml(u,A,s)}catch(err){h+=`<p class="cxer">${E(err&&err.message)}</p>`}
+ try{h+=fxAddHtml(u,A,s)}catch(err){h+=`<p class="cxer">${E(err&&err.message)}</p>`}
+ return h}
 function eqLevelLine(A){const L=A.level.lv;return L==="full"?`<p class="eqlv ok">✅ HAMMER lit toutes les options de cette fiche.</p>`:L==="partial"?`<p class="eqlv warn">🟡 HAMMER ne lit pas toutes les options : les listes de cette fiche seront marquées « vérification partielle ».</p>`:`<p class="eqlv bad">❓ HAMMER ne lit pas la composition de cette fiche : dans les listes, seules les quantités sont contrôlées.</p>`}
 /* le texte officiel des options, avec les noms que HAMMER y a trouvés */
-function eqOptBlocks(u,A,s,hideWo){const w=u.wp||{};let h="";
- if(w.loadout)h+=`<details class="eqo"><summary><b>Équipement de base</b></summary><div class="eqt">${E(String(w.loadout).replace(/\*\*/g,""))}</div></details>`;
- const nbyo={};A.names.forEach(x=>x.where.forEach(wh=>{if(wh.o!=null)(nbyo[wh.o]=nbyo[wh.o]||new Map()).set(x.key,x)}));
- return h+(A.opts.filter(o=>o.t.trim()).map(o=>{const un=A.unread.find(z=>z.idx===o.i),names=[...((nbyo[o.i])||new Map()).values()],showWo=s.wo===o.i&&!hideWo.has(o.i);let fr="";try{fr=frItem(o.t,"option d'équipement").html}catch(_){}
-  return`<div class="eqo"><div class="row" style="justify-content:space-between"><b>Option ${o.i+1}</b>${un?`<span class="eqs ${/^restriction/.test(un.msg)?"warn":"bad"}">${/^restriction/.test(un.msg)?"règle à écrire":"phrase non lue"}</span>`:""}</div>${showWo?eqTextHtml(u,o.i,s)+eqWoHtml(u,s,o.i):eqTextHtml(u,o.i,s)}${fr?`<div class="bib-meta" style="margin-top:4px">${fr}</div>`:""}${un?`<div class="bib-meta">${E(eqPlainUnread(un.msg))}</div>`:""}<div class="eqch">${names.map(x=>{const cl=(eqPillT(x,A.ent)[0]);return`<button class="b ${cl}" data-cx="eqpick" data-k="${E(x.key)}">${E(x.n)}</button>`}).join("")}</div><div class="cxbt"><button class="b eqsm" data-cx="eqwo" data-o="${o.i}">Un nom manque ? Touche-le dans le texte</button><button class="b eqsm" data-cx="eqrnew" data-o="${o.i}">＋ Écrire une règle pour cette phrase</button></div></div>`}).join("")||`<p class="bib-meta">Cette fiche n'a pas de phrase d'option.</p>`)}
 /* « Ce que HAMMER a compris » */
-function eqUnderHtml(u,A,s,autoN,admN,hideWo){let h=eqLevelLine(A);
+function eqUnderHtml(u,A,s){let h=eqLevelLine(A);
  h+=`<div class="eqsec">Armes de la fiche (${A.ent.length})</div><div class="eqch">${A.ent.map(e=>`<span class="b" style="pointer-events:none" title="Identifiant de l'arme : ${E(e.id)}">${eqKind(e)} ${E(eqDisp(e.name))}${e.ws.length>1?" <small>("+e.ws.length+" profils)</small>":""}</span>`).join("")||'<span class="bib-meta">Aucune arme dans cette fiche.</span>'}</div>`;
- if(admN.length)h+=`<div class="eqsec">Tes réponses (${admN.length})</div>`+admN.map(x=>eqNameRow(u,x,A,s)).join("");
- if(autoN.length)h+=`<details class="eqo" data-eqo="auto"${s.openAuto||autoN.some(x=>x.key===s.pick)?" open":""}><summary><b>Noms du texte reconnus par HAMMER (${autoN.length})</b></summary>${autoN.map(x=>eqNameCompact(u,x,A,s)).join("")}</details>`;
- try{h+=fxUnderHtml(u,A,s)}catch(err){h+=`<p class="cxer">${E(err&&err.message)}</p>`}
- h+=`<div class="eqsec">Texte officiel des options</div>`+eqOptBlocks(u,A,s,hideWo);return h}
+ const ok=A.names.filter(x=>!(["none","maybe","missing"].includes(x.st)||(x.st==="assoc"&&x.gear))).sort((a,b)=>a.n.localeCompare(b.n)),mine=ok.filter(x=>x.st==="assoc"||x.st==="nowpn"),auto=ok.filter(x=>!(x.st==="assoc"||x.st==="nowpn")),
+  ln=x=>{const[cls,txt]=eqPillT(x,A.ent),fr=eqDisp(x.n);return`<div class="eqc"><span><b>${E(eqClean(x.n))}</b>${fr&&eqClean(fr)!==eqClean(x.n)?` <small class="bib-meta">(${E(eqClean(fr))})</small>`:""}<br><span class="eqs ${cls}">${txt}</span></span></div>`};
+ if(mine.length)h+=`<div class="eqsec">Tes réponses (${mine.length})</div>`+mine.map(ln).join("");
+ if(auto.length)h+=`<details class="eqo" data-eqo="auto"${s.openAuto?" open":""}><summary><b>Noms du texte reconnus par HAMMER (${auto.length})</b></summary>${auto.map(ln).join("")}</details>`;
+ return h+`<p class="bib-meta">Pour changer une réponse, retourne à l'étape 1 et touche le nom.</p>`}
 /* « Réglages avancés » */
-function eqAdvHtml(u,A,s){let h=`<p class="bib-meta">Pour les cas particuliers. Tu peux ignorer cette partie.</p><div class="eqsec" id="eqrules">Règles supplémentaires</div><p class="bib-meta">À utiliser quand le texte officiel ne dit pas assez clairement ce qui est interdit, obligatoire ou limité (par exemple « pas A avec B »).</p>`+eqRestrHtml(u,A,s);
+function eqAdvHtml(u,A,s){let h=`<p class="bib-meta">Pour les cas particuliers. Tu peux ignorer cette partie.</p>`;
  try{h+=fxAdvHtml(u,A,s)}catch(err){h+=`<p class="cxer">${E(err&&err.message)}</p>`}
  h+=`<details class="eqo"><summary><b>Règles déjà lues dans le texte officiel (${A.M.rules.length})</b></summary>${A.M.rules.map(r=>{const fm=(r.from||[]).map(n=>eqDisp(typeof n==="string"?n:n.n)).join(" + ")||"—",al=(r.alts||[]).map(a=>a.map(x=>(x.q>1?x.q+" × ":"")+eqDisp(x.n)).join(" + ")).join(" / ");return`<div class="bib-meta" style="margin:6px 0">• Option ${r.idx+1} : ${r.add?"ajouter":"remplacer « "+E(fm)+" » par"} ${E(al)} ${r.kind==="any"?"(autant que voulu)":r.kind==="per"?"("+r.k+" pour "+r.per+" figurines)":"(jusqu'à "+(r.k||1)+")"}</div>`}).join("")||'<p class="bib-meta">Aucune règle lue.</p>'}</details>`;
  return h+eqHistHtml(u)+eqBackupsHtml(s)}
+/* barre des étapes, bandeau, étapes, navigation */
 function eqPanelHtml(u,ed){eqCss();const s=eqSt(ed),A=eqAnalyse(u);if(!A)return`<p class="bib-meta">Cette fiche n'a pas d'options d'équipement.</p><div class="cxbt"><button class="b" data-cx="eqback">← Retour à la fiche</button></div>`;
- const Q=eqQuestions(u,A,s),tw=eqTwins(u),F=s.fx=s.fx||{f:null,add:null,src:{},cp:null,msg:"",focus:"",go:0},LIM=5,shown=s.more?Q:Q.slice(0,LIM),nq=Q.length,infos=A.unread.filter(z=>!/^restriction/.test(z.msg));
- const byN=sts=>A.names.filter(x=>sts.includes(x.st)).sort((p,q)=>p.n.localeCompare(q.n)),admN=byN(["assoc","nowpn"]).filter(x=>!x.gear),autoN=byN(["auto","paid","fx","fxe","fxn","fxk"]);
- const msg=s.msg||F.msg||"";let h=msg?`<div class="cxok">${E(msg)}</div>`:"";
- h+=nq?`<div class="eqhd warn"><b>🟡 ${nq} question${nq>1?"s":""} pour toi</b><span>Réponds-y une par une : chaque réponse est enregistrée tout de suite.</span></div>`:`<div class="eqhd ok"><b>✅ Tout est clair</b><span>Il n'y a rien à te demander pour cette fiche.${infos.length?" (Voir « À savoir » plus bas.)":""}</span></div>`;
- if(tw.length)h+=`<p class="bib-meta">🔗 Tes réponses valent aussi pour ${tw.length} fiche${tw.length>1?"s":""} au texte identique : ${E(tw.slice(0,4).map(x=>tName(x.n).t+" ("+facLbl(x)+")").join(" · "))}${tw.length>4?"…":""}</p>`;
- h+=`<div id="eqfxq">`+shown.map(q=>eqQCard(u,A,s,q)).join("")+`</div>`;
- if(Q.length>shown.length)h+=`<div class="cxbt"><button class="b" data-cx="eqmoreq">Voir les ${Q.length-shown.length} autres questions</button></div>`;
- h+=eqInfoCards(u,A,s);
- const hideWo=new Set(shown.filter(q=>q.k==="sentence").map(q=>{const t=eqQuoteOf(u,q.x);return t&&t.o}).filter(o=>o!=null)),nE=(()=>{try{return fxResolve(u).cands.filter(fxOn).length}catch(_){return 0}})();
- const forceUnd=autoN.concat(admN).some(x=>x.key===s.pick)||(s.wo!=null&&!hideWo.has(s.wo))||!!(F.f&&!(F.f.id&&Q.some(q=>q.k==="fx"&&q.c.id===F.f.id)))||!!F.cp||!!F.focus,forceAdv=!!s.f||!!s.bk||!!F.add;
- h+=eqDet(s,"und",`<b>Ce que HAMMER a compris</b> <small class="bib-meta">(${A.ent.length} arme${A.ent.length>1?"s":""} · ${autoN.length+admN.length} nom${autoN.length+admN.length>1?"s":""} reconnu${autoN.length+admN.length>1?"s":""}${nE?" · "+nE+" effet"+(nE>1?"s":""):""})</small>`,eqUnderHtml(u,A,s,autoN,admN,hideWo),forceUnd);
- h+=eqDet(s,"adv",`<b>Réglages avancés</b> <small class="bib-meta">(règles supplémentaires, sauvegardes, historique)</small>`,eqAdvHtml(u,A,s),forceAdv);
- return h+`<div class="cxbt" style="margin-top:14px"><button class="b p" data-cx="eqsave">✔ Terminé</button></div><p class="bib-meta">Tout est enregistré au fur et à mesure et appliqué partout (configurateur, listes, validateur). Tu peux annuler un changement dans « Réglages avancés → Historique ».</p>`}
-function eqAfter(a){try{if(a==="eqadv")setTimeout(()=>{const x=document.getElementById("eqrules");x&&x.scrollIntoView({block:"start"})},40)}catch(_){}}
-/* actions */
+ const Q=eqQuestions(u,A,s),tw=eqTwins(u),F=s.fx=s.fx||{f:null,add:null,src:{},cp:null,msg:"",focus:"",go:0},cnt=n=>Q.filter(q=>eqStepOf(q)===n).length,nq=Q.length;
+ if(!s.step)s.step=[1,2,3].find(n=>cnt(n))||1;
+ const st=s.step,all=!!s.all,show=n=>all||st===n,msg=s.msg||F.msg||"";let h=msg?`<div class="cxok">${E(msg)}</div>`:"";
+ h+=`<div class="eqsteps">${EQSTEPS.map(S=>{const c=cnt(S.n);return`<button class="eqstp${st===S.n?" on":""}${c?" todo":" ok"}" data-cx="eqstep" data-n="${S.n}"><i>${S.n}</i><span>${S.s}</span><small>${c?c+" à régler":"✅ clair"}</small></button>`}).join("")}</div>`;
+ h+=nq?`<div class="eqhd warn"><b>🟡 ${nq} chose${nq>1?"s":""} à régler</b><span>Étape ${st} sur 3 : ${EQSTEPS[st-1].t}. Chaque réponse est enregistrée tout de suite.</span></div>`:`<div class="eqhd ok"><b>✅ Tout est clair</b><span>Rien à te demander pour cette fiche. Tu peux quand même changer ce que tu veux.</span></div>`;
+ if(tw.length)h+=`<p class="bib-meta">🔗 Ce que tu règles ici vaut aussi pour ${tw.length} fiche${tw.length>1?"s":""} au texte identique : ${E(tw.slice(0,4).map(x=>tName(x.n).t+" ("+facLbl(x)+")").join(" · "))}${tw.length>4?"…":""}</p>`;
+ const sec=(n,body)=>show(n)?`<section class="eqstep" data-step="${n}"><h3 class="eqsth">${n}. ${EQSTEPS[n-1].t}</h3>${body}</section>`:"";
+ h+=sec(1,eqStep1(u,A,s,Q))+sec(2,eqStep2(u,A,s,Q))+sec(3,eqStep3(u,A,s,Q));
+ h+=`<div class="cxbt eqnav">${!all&&st>1?`<button class="b" data-cx="eqstep" data-n="prev">← Précédent</button>`:""}${!all&&st<3?`<button class="b p" data-cx="eqstep" data-n="next">Suivant →</button>`:`<button class="b p" data-cx="eqsave">✔ Terminé</button>`}</div>`;
+ h+=eqDet(s,"und",`<b>Ce que HAMMER a compris</b> <small class="bib-meta">(pour les curieux)</small>`,eqUnderHtml(u,A,s),false);
+ h+=eqDet(s,"adv",`<b>Réglages avancés</b> <small class="bib-meta">(sauvegardes, historique, règles lues, effets refusés)</small>`,eqAdvHtml(u,A,s),!!s.bk);
+ return h+`<p class="bib-meta">Tout est enregistré au fur et à mesure et appliqué partout : configurateur, listes, validateur, et sur les fiches identiques. Tu peux annuler un changement dans « Réglages avancés → Historique ».</p>`}
+function eqAfter(a){try{const top=()=>{const x=document.querySelector(".cxov:not(.cxov2)");x&&(x.scrollTop=0)};
+ if(a==="eqadv")setTimeout(()=>{const x=document.getElementById("eqrules");x&&x.scrollIntoView({block:"start"})},40);
+ else if(a==="eqstep"||a==="eqnewarm"||a==="eqsrch"||a==="eqback")setTimeout(top,30)}catch(_){}}
 function eqClick(a,b,ed){const u=D.byId[ed.ref.id||ed.ref.unit];if(!u)return;const s=eqSt(ed),d=b.dataset;let m="";s.msg="";ed.err="";
  try{if(a.indexOf("eqfx")!==0)fxFormRead(s)}catch(_){}
  const A=()=>eqAnalyse(u),nameOf=k=>{const x=A().names.find(z=>z.key===k);return x?x.n:k};
  if(a.indexOf("eqfx")===0){m=fxClick(a,b,ed,u,s)}
  else if(a==="eqgk"){m=eqKeepGear(u,d.k);if(!m)s.msg="✓ C'est noté : ce lien est gardé et ne sera plus signalé."}
- else if(a==="eqopen"){ed.sub="eq"}
- else if(a==="eqback"){eqFormRead(s);ed.sub=null;s.f=null;s.pick=null;s.wo=null;s.sel=null}
- else if(a==="eqsave"){const x=A(),n=Object.keys(x.d.assoc||{}).length,r=(x.d.rel||[]).length;ed.note="✓ Options d'équipement : c'est enregistré et appliqué partout (configurateur, listes, validateur).";CXS.msg=ed.note;ed.sub=null;s.f=null;s.pick=null;s.wo=null;s.sel=null}
+ else if(a==="eqopen"){ed.sub="eq";s.step=0;s.all=false}
+ else if(a==="eqback"){eqFormRead(s);ed.sub=null;s.f=null;s.pick=null;s.wo=null;s.sel=null;s.alt=null;s.step=0;s.all=false}
+ else if(a==="eqsave"){const x=A(),left=x?eqQuestions(u,x,s).length:0;ed.note="✓ Options d'équipement : c'est enregistré et appliqué partout (configurateur, listes, validateur)."+(left?" Il reste "+left+" chose"+(left>1?"s":"")+" à régler : tu peux revenir quand tu veux.":"");CXS.msg=ed.note;s.f=null;s.pick=null;s.wo=null;s.sel=null;s.alt=null;s.step=0;s.all=false;if(ed.issue&&ed.ref&&ed.ref.eq&&!ed.back)CXS.ed=null;else ed.sub=null}
+ else if(a==="eqstep"){const c=s.step||1,n=d.n==="next"?Math.min(3,c+1):d.n==="prev"?Math.max(1,c-1):Math.max(1,Math.min(3,+d.n||1));eqFormRead(s);s.step=n;s.pick=null;s.alt=null;s.wo=null;s.sel=null}
+ else if(a==="eqalt"){s.alt=s.alt===d.k?null:d.k}
+ else if(a==="eqnoneall"){const g=d.g==="b"?"b":+d.g,L=A().names.filter(z=>z.st==="none"&&!z.sentence&&eqGrpOf(z)===g);if(!L.length)m="Rien à régler ici.";else{eqSet(u,"Équipements sans profil d'arme : "+L.map(z=>"« "+eqClean(z.n)+" »").join(", "),dd=>{L.forEach(z=>{dd.assoc[z.key]={n:z.n,w:null,none:true,at:Date.now()}})});s.pick=null;s.msg="✓ C'est noté : "+L.length+" noms ne sont pas des armes."+eqTwinNote(u)}}
+ else if(a==="eqseen"){m=eqSeen(u,+d.o,true);if(!m)s.msg="✓ C'est noté : cette phrase est laissée comme elle est. Tu peux la reprendre plus bas."}
+ else if(a==="eqseenx"){m=eqSeen(u,+d.o,false);if(!m){s.msg="✓ La question est revenue.";eqOd(s).seen=true}}
+ else if(a==="eqseenall"){const n=eqSeenAll(u,A());s.msg=n?"✓ C'est noté : "+n+" phrase"+(n>1?"s":"")+" laissée"+(n>1?"s":"")+" comme "+(n>1?"elles sont":"elle est")+".":""}
+ else if(a==="eqnewarm"){const x=A().names.find(z=>z.key===d.k);if(x){ed.sub="addw";ed.ret="eq";ed.pre={key:x.key,n:x.n};ed.kind="t";ed.q="";s.pick=null;s.alt=null}}
+ else if(a==="eqsrch"){const x=A().names.find(z=>z.key===d.k);if(x){ed.sub="assoc";ed.ret="eq";ed.pre={key:x.key,n:x.n};ed.q=eqClean(x.n);s.pick=null;s.alt=null}}
  else if(a==="eqpick"){s.pick=s.pick===d.k?null:d.k}
  else if(a==="eqpickx"){s.pick=null}
- else if(a==="eqadv"){eqOd(s).adv=true}
+ else if(a==="eqadv"){s.step=2}
  else if(a==="eqmoreq"){s.more=true}
  else if(a==="equndo"){if(cxUndo(d.i))s.msg="✓ Modification annulée."}
- else if(a==="eqas"){const nm=nameOf(d.k),w=A().ent.find(z=>z.id===d.e);m=eqAssoc(u,d.k,nm,d.e,false);if(!m){s.pick=null;s.msg="✓ C'est noté : « "+nm+" » = « "+(w?eqDisp(w.name):"")+" »."}}
- else if(a==="eqnone"){const nm=nameOf(d.k);m=eqAssoc(u,d.k,nm,null,true);if(!m){s.pick=null;s.msg="✓ C'est noté : « "+nm+" » n'est pas une arme."}}
+ else if(a==="eqas"){const nm=nameOf(d.k),w=A().ent.find(z=>z.id===d.e);m=eqAssoc(u,d.k,nm,d.e,false);if(!m){s.pick=null;s.alt=null;s.msg="✓ C'est noté : « "+eqClean(nm)+" » = « "+(w?eqDisp(w.name):"")+" »."+eqTwinNote(u)}}
+ else if(a==="eqnone"){const nm=nameOf(d.k);m=eqAssoc(u,d.k,nm,null,true);if(!m){s.pick=null;s.alt=null;s.msg="✓ C'est noté : « "+eqClean(nm)+" » n'est pas une arme. Tu peux lui créer une fiche d'équipement à l'étape 3."+eqTwinNote(u)}}
  else if(a==="equn"){m=eqUnassoc(u,d.k);if(!m)s.msg="✓ Réponse supprimée : la question revient si besoin."}
  else if(a==="eqwo"){s.wo=s.wo===+d.o?null:+d.o;s.sel=null;s.nin=""}
  else if(a==="eqw"){const i=+d.i,o=s.wo;if(!s.sel||s.sel.o!==o||s.sel.a!==s.sel.b)s.sel={o,a:i,b:i};else s.sel.b=i}
@@ -459,7 +521,7 @@ function eqClick(a,b,ed){const u=D.byId[ed.ref.id||ed.ref.unit];if(!u)return;con
  else if(a==="eqfcs"){eqFormRead(s);s.f.conds.push({t:"size",op:">=",n:""})}
  else if(a==="eqfcd"){eqFormRead(s);s.f.conds.splice(+d.i,1)}
  else if(a==="eqfcancel"){s.f=null}
- else if(a==="eqfsave"){eqFormRead(s);const f=s.f,com=f.sc==="common";m=eqSaveRel(u,Object.assign({},f,{a:f.a?[f.a]:[],exclude:com?(f.exl||[]):undefined,force:com?(f.fcl||[]):undefined}));if(m)f.err=m;else{s.msg=com?"✓ Règle commune enregistrée : elle s'applique aux fiches cochées (arme et profil vérifiés) et à celle-ci.":"✓ Règle enregistrée et appliquée partout.";s.f=null}}
+ else if(a==="eqfsave"){eqFormRead(s);const f=s.f,com=f.sc==="common";m=eqSaveRel(u,Object.assign({},f,{a:f.a?[f.a]:[],exclude:com?(f.exl||[]):undefined,force:com?(f.fcl||[]):undefined}));if(m)f.err=m;else{s.msg=com?"✓ Règle commune enregistrée : elle s'applique aux fiches cochées (arme et profil vérifiés) et à celle-ci.":"✓ Restriction enregistrée."+eqTwinNote(u,1);s.f=null}}
  /* règles communes */
  else if(a==="eqcedit"||a==="eqcloc"){const x=(A().commons||[]).find(z=>z.S.id===d.sid);if(x){if(x.st==="diff"&&!x.forced)m="Cette fiche n'applique pas encore cette règle (profil d'arme différent) : approuve-la d'abord.";else{const S=x.S;s.f=Object.assign(eqFormOf(S,a==="eqcedit"?"common":"unit"),{id:null,sid:S.id,o:x.o,exl:(S.ex||[]).slice(),fcl:(S.force||[]).slice()})}}}
  else if(a==="eqcdet"){if(confirm("Détacher cette fiche ? Elle garde son comportement actuel sous forme de copie locale, mais ne suivra plus les changements de la règle commune.")){m=eqDetach(u,d.sid);if(!m)s.msg="✓ Fiche détachée : copie locale conservée."}}

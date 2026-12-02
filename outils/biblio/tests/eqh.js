@@ -33,6 +33,8 @@ exports.admOpen=async function(t,id){
  await t.ev(id=>{document.querySelectorAll('.ov,.bib-ov,#encov,#bibp,#bldm').forEach(e=>e.remove());tab='ctr';draw();CXDBG.raw.cxOpen({t:'unit',id});CXDBG.raw.cxRedraw()},id);await t.wait(300);
  await t.ev(()=>{const d=document.querySelector('#cxed details[data-cxo=eq]');if(d&&!d.open)d.open=true});
  await t.p.click('[data-cx=eqopen]');await t.wait(400);
+ /* les tests voient les trois étapes d'un coup (l'écran réel n'en montre qu'une à la fois) */
+ await t.ev(()=>{try{const e=CXDBG.raw.CXS.ed;if(e&&e.eq){e.eq.all=true;CXDBG.raw.cxRedraw()}}catch(_){}});await t.wait(200);
  await t.ev(()=>{document.querySelectorAll('#cxed details[data-eqd]').forEach(d=>{d.open=true})});await t.wait(150)};
 exports.admText=t=>t.ev(()=>(document.getElementById('cxed')||{innerText:''}).innerText);
 exports.admClose=async t=>{await t.ev(()=>{const b=document.querySelector('[data-cx=eqsave],[data-cx=eqback]');b&&b.click()});await t.wait(150);await t.ev(()=>{const b=document.querySelector('[data-cx=close]');b&&b.click()});await t.wait(150)};

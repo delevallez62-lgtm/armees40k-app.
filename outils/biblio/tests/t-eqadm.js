@@ -136,9 +136,15 @@ const ui1=await ev(()=>({drawer:!!document.querySelector('#cxed details[data-cxo
 ok('4a. la fiche de l\'unité contient la rubrique « Options d\'équipement »',ui1.drawer&&ui1.btn,ui1);
 await p.click('#cxed details[data-cxo=eq] summary');await wait(200);
 await p.click('[data-cx=eqopen]');await wait(400);
-const ui2=await ev(()=>{const t=document.getElementById('cxed');return{sections:['Ce que HAMMER a compris','Réglages avancés','Texte officiel des options','Armes de la fiche','Règles supplémentaires','Règles de cette fiche'].every(s=>t.textContent.includes(s)),noFiche:!t.querySelector('.cxpv .cxst')&&!/ pts/.test(t.textContent.replace(/Restriction|Descriptions/g,'')),actions:/Oui, c'est cette arme|C'est une arme de la fiche|Tout est clair|Changer ma réponse/.test(t.textContent),addRel:/Ajouter une règle/.test(t.textContent),save:/Terminé/.test(t.textContent),ov:document.documentElement.scrollWidth>innerWidth+2}});
-ok('4b. écran simplifié : questions (ou « tout est clair »), ce que HAMMER a compris, réglages avancés, texte officiel, règles — sans figurines ni points ; pas de débordement',ui2.sections&&ui2.noFiche&&ui2.actions&&ui2.addRel&&ui2.save&&!ui2.ov,ui2);
+const ui2=await ev(()=>{const t=document.getElementById('cxed');return{sections:['Armes','Restrictions','Équipements','Ce que HAMMER a compris','Réglages avancés','Armes de la fiche'].every(s=>t.textContent.includes(s)),noFiche:!t.querySelector('.cxpv .cxst')&&!/ pts/.test(t.textContent.replace(/Restriction|Descriptions/g,'')),actions:/Oui, c'est cette arme|La relier à une arme existante|Tout est clair|Laisser/.test(t.textContent)||!!t.querySelector('.eqchip'),nav:!!t.querySelector('[data-cx=eqstep][data-n=next]'),ov:document.documentElement.scrollWidth>innerWidth+2}});
+await p.click('.eqstp[data-n="2"]');await wait(250);
+const ui2b=await ev(()=>({addRel:/ajouter une restriction/i.test(document.getElementById('cxed').textContent)}));
+await p.click('.eqstp[data-n="3"]');await wait(250);
+const ui2c=await ev(()=>({save:/Terminé/.test(document.getElementById('cxed').textContent),addEq:/Créer la fiche d'un équipement/.test(document.getElementById('cxed').textContent)}));
+Object.assign(ui2,ui2b,ui2c);
+ok('4b. écran en trois étapes (armes, restrictions, équipements), « Suivant », ce que HAMMER a compris, réglages avancés — sans figurines ni points ; ajout de restriction (étape 2), création de fiche d\'équipement et « Terminé » (étape 3) ; pas de débordement',ui2.sections&&ui2.noFiche&&ui2.actions&&ui2.nav&&ui2.addRel&&ui2.addEq&&ui2.save&&!ui2.ov,ui2);
 /* répondre à une question depuis l'écran : un nom non reconnu devient « associé » */
+await p.click('.eqstp[data-n="1"]');await wait(250);
 await ev(()=>{document.querySelectorAll('#cxed details[data-eqd]').forEach(d=>{d.open=true})});
 const nm=await ev(()=>{const c=document.querySelector('#cxed .eqq.maybe, #cxed .eqq.none');return c?{name:c.querySelector('.eqh b').textContent.replace(/[«»]/g,'').trim(),key:(c.querySelector('[data-k]')||{dataset:{}}).dataset.k,quick:!!c.querySelector('[data-cx=eqas]')}:null});
 if(nm){if(nm.quick)await p.click('#cxed .eqq [data-cx=eqas] >> nth=0');else{await p.click('#cxed .eqq [data-cx=eqpick] >> nth=0');await wait(300);await p.click('#cxed .eqpick [data-cx=eqas] >> nth=0')}await wait(400);
@@ -146,7 +152,7 @@ if(nm){if(nm.quick)await p.click('#cxed .eqq [data-cx=eqas] >> nth=0');else{awai
  ok('4c. répondre à la question depuis l\'écran : le nom passe à « associé » (« '+nm.name+' ») et le message « C\'est noté » s\'affiche',ui3.st==='assoc'&&ui3.msg,ui3)}
 else console.log('⚠ aucune question de nom dans cette fiche');
 /* ajouter une restriction depuis l'interface */
-await p.click('.cxbt > [data-cx=eqrnew]:not([data-o])');await wait(300);
+await p.click('.eqstp[data-n="2"]');await wait(250);await p.click('.cxbt > [data-cx=eqrnew]:not([data-o])');await wait(300);
 const ents=await ev(()=>[...document.querySelectorAll('#eqf select[data-cxf=a] option')].map(o=>o.value).filter(Boolean));
 await ev((v)=>{const s=document.querySelector('#eqf select[data-cxf=a]');s.value=v[0];},ents);
 await ev((v)=>{const c=[...document.querySelectorAll('#eqf [data-cxf^="b:"]')].find(x=>x.dataset.cxf!=='b:'+v[0]);if(c)c.checked=true},ents);
@@ -161,7 +167,7 @@ await p.click('[data-cx=eqrdel] >> nth=0');await wait(400);
 const ui6=await ev(()=>document.querySelectorAll('#cxed .eqr').length);
 ok('4f. supprimer une restriction',ui6===0,ui6);
 /* retour à la recherche : une autre unité */
-await p.click('[data-cx=eqsave]');await wait(200);await p.click('[data-cx=close]');await wait(200);
+await p.click('.eqstp[data-n="3"]');await wait(250);await p.click('[data-cx=eqsave]');await wait(200);await p.click('[data-cx=close]');await wait(200);
 await p.fill('[data-cx-q=main]','Boyz');await wait(300);await p.click('#cxres [data-cx=open]');await wait(400);
 const ui7=await ev(()=>!!document.querySelector('#cxed details[data-cxo=eq]'));
 ok('4g. retour à la recherche puis autre unité : même outil disponible',ui7);

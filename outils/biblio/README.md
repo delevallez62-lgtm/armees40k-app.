@@ -55,3 +55,6 @@ Un équipement sans profil d'arme (bouclier, étendard, drone, heaume…) peut a
 - **Autres écrans** : tiroir de la fiche = un état + un bouton ; liste « À vérifier » : « Options d'équipement : questions » (« 2 armes à confirmer · 1 phrase non lue »).
 - **Test** : `tests/t-eqUI.js` (cartes, réponses, absence de jargon, hauteur d'écran, boutons ≥ 44 px, limite de 5 cartes, tiroir, alertes) ; les autres tests `t-eq*` / `t-fx*` ont été mis à jour pour les nouveaux libellés.
 
+
+### Parcours guidé en 3 étapes (v361)
+`eqPanelHtml` (eqadm.js) affiche une étape à la fois (`s.step` 1 armes, 2 phrases non lues + restrictions, 3 équipements/effets) avec barre `.eqstp` et navigation collante `.eqnav`. Les questions viennent de `eqQuestions` / `eqQCard`. Une phrase « laissée comme ça » est mémorisée dans `cx.eq[gid].seen[clé]` (réversible). Une arme créée ou reliée est partagée avec les fiches identiques (`eqTwins`, `eqShareWeapon`, `eqAfterWeapon`) ; les effets confirmés, refusés, modifiés ou créés sont recopiés sur ces mêmes fiches (`fxSpread`, `fxSpreadManual`), jamais sur d'autres unités. Tests : `t-eqUI.js` (parcours complet), `eqh.js` met `ed.eq.all=true` pour afficher les 3 étapes d'un coup.

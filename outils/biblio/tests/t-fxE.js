@@ -10,33 +10,33 @@ const eff=ids=>t.ev(ids=>{const F=window.FXE;return ids.map(id=>{const u=BLDSHAR
 /* E0. départ : les cinq fiches portent le même équipement, le même texte d'aptitude : même effet reconnu, mais chacune pour elle-même */
 const e0=await eff([Cold.id,Crisis.id,Enf.id,CB.id,Xv9.id]);
 t.ok('E0. départ : les 5 fiches reconnaissent chacune « shield generator » → sauvegarde invulnérable 4+ (détection propre à chaque fiche)',e0.every(x=>x==='Sauvegarde invulnérable 4+[auto]'),e0);
-/* E1. une correction sur une fiche ne modifie aucune autre fiche (même équipement, même texte) */
+/* E1. une correction vaut pour la fiche et sa fiche IDENTIQUE (même texte d'options), jamais pour les autres fiches (même équipement, même texte d'aptitude mais options différentes) */
 await H.fxOpen(t,Crisis.id);
 await H.fxAct(t,'eqfxed','shield generator');
 await H.fxSet(t,'v',5);await H.fxClickCx(t,'eqfxsv');
 const e1=await eff([Cold.id,Crisis.id,Enf.id,CB.id,Xv9.id]);
 const fx1=await H.fxData(t);
-t.ok('E1. effet corrigé à 5+ sur « Commander In Crisis Battlesuit » : les 4 autres fiches restent à 4+ (aucune propagation automatique)',e1[1]==='Sauvegarde invulnérable 5+[ok+rec]'&&[0,2,3,4].every(i=>e1[i]==='Sauvegarde invulnérable 4+[auto]'),e1);
-t.ok('E1b. une seule fiche a un enregistrement local (celle qui a été corrigée), même pour des fiches au texte d\'options identique',Object.keys(fx1).length===1&&Object.keys(fx1)[0]===Crisis.id,Object.keys(fx1));
+t.ok('E1. effet corrigé à 5+ sur « Commander In Crisis Battlesuit » : sa fiche identique (Enforcer) passe aussi à 5+, les 3 autres fiches restent à 4+',e1[1]==='Sauvegarde invulnérable 5+[ok+rec]'&&e1[2]==='Sauvegarde invulnérable 5+[ok+rec]'&&[0,3,4].every(i=>e1[i]==='Sauvegarde invulnérable 4+[auto]'),e1);
+t.ok('E1b. deux enregistrements locaux : la fiche corrigée et sa fiche identique (copie, avec la fiche d\'origine) ; aucune autre fiche n\'en reçoit',Object.keys(fx1).sort().join()===[Crisis.id,Enf.id].sort().join()&&Object.values(fx1[Enf.id].d)[0].by==='copie'&&Object.values(fx1[Enf.id].d)[0].from.unit===Crisis.id,Object.keys(fx1));
 /* E2. réutilisation volontaire : la fiche source porte une décision (valeur corrigée à 5+) ; liste vérifiée, rien de coché d'avance */
 await H.fxOpen(t,Crisis.id);
 await H.fxAct(t,'eqfxcp','shield generator');
 const l2=await t.ev(()=>[...document.querySelectorAll('#cxed [data-fxcp]')].map(i=>({id:i.dataset.fxcp,dis:i.disabled,on:i.checked,txt:i.parentElement.innerText.replace(/\s+/g,' ')})));
-t.ok('E2. la liste contient les 4 autres fiches qui ont le même équipement, le même texte d\'aptitude et la même valeur détectée ; AUCUNE n\'est cochée d\'avance',l2.length===4&&l2.every(x=>!x.on&&!x.dis&&/compatible/.test(x.txt))&&[Cold,Enf,CB,Xv9].every(x=>l2.some(y=>y.id===x.id)),l2);
+t.ok('E2. la liste contient les 4 autres fiches (même équipement, même texte d\'aptitude) : 3 compatibles, dont aucune n\'est cochée d\'avance, et la fiche identique « déjà identique »',l2.length===4&&l2.filter(x=>!x.dis).every(x=>!x.on&&/compatible/.test(x.txt))&&l2.filter(x=>!x.dis).length===3&&l2.find(x=>x.id===Enf.id).dis&&[Cold,Enf,CB,Xv9].every(x=>l2.some(y=>y.id===x.id)),l2);
 await t.p.click('[data-cx=eqfxcpgo]');await t.wait(300);
 const e2err=await t.ev(()=>(document.querySelector('#cxed .cxer')||{textContent:''}).textContent);
-t.ok('E2b. copier sans rien cocher ne fait rien (message) : aucun enregistrement n\'est créé',/Coche au moins une fiche/.test(e2err)&&Object.keys(await H.fxData(t)).length===1,e2err);
+t.ok('E2b. copier sans rien cocher ne fait rien (message) : aucun enregistrement n\'est créé',/Coche au moins une fiche/.test(e2err)&&Object.keys(await H.fxData(t)).length===2,e2err);
 /* E3. copie vers UNE seule fiche cochée : Xv9 reçoit l'effet (5+), les autres rien */
 await t.ev(id=>{const i=document.querySelector('#cxed [data-fxcp="'+id+'"]');i.checked=true},Xv9.id);
 await t.p.click('[data-cx=eqfxcpgo]');await t.wait(400);
 const fx3=await H.fxData(t),msg3=await t.ev(()=>(document.querySelector('#cxed .cxok')||{textContent:''}).textContent);
 const rec=fx3[Xv9.id]&&Object.values(fx3[Xv9.id].d)[0];
 t.ok('E3. copie volontaire sur « Xv9 Hazard Battlesuits » seulement : enregistrement local « copie » (valeur 5+) avec la fiche d\'origine ; les autres fiches n\'ont rien reçu',
- /copié sur 1 fiche/.test(msg3)&&rec&&rec.by==='copie'&&rec.st==='ok'&&rec.a.v===5&&rec.from&&rec.from.unit===Crisis.id&&Object.keys(fx3).sort().join()===[Crisis.id,Xv9.id].sort().join(),{msg3,rec:rec&&{by:rec.by,v:rec.a&&rec.a.v,from:rec.from},ids:Object.keys(fx3)});
+ /copié sur 1 fiche/.test(msg3)&&rec&&rec.by==='copie'&&rec.st==='ok'&&rec.a.v===5&&rec.from&&rec.from.unit===Crisis.id&&Object.keys(fx3).sort().join()===[Crisis.id,Enf.id,Xv9.id].sort().join(),{msg3,rec:rec&&{by:rec.by,v:rec.a&&rec.a.v,from:rec.from},ids:Object.keys(fx3)});
 const bk=await t.ev(()=>{const b=(CXDBG.raw.cx().eqbak||[])[0];return b?b.reason:''});
 t.ok('E3b. une sauvegarde automatique est faite avant la copie',/avant (réutilisation|modification)/.test(bk),bk);
 const e3=await eff([Cold.id,Crisis.id,Enf.id,CB.id,Xv9.id]);
-t.ok('E3c. états après copie : Xv9 et Crisis à 5+ (décisions locales), les trois autres inchangées à 4+ (détection automatique)',e3[4]==='Sauvegarde invulnérable 5+[ok+rec]'&&e3[1]==='Sauvegarde invulnérable 5+[ok+rec]'&&[0,2,3].every(i=>e3[i]==='Sauvegarde invulnérable 4+[auto]'),e3);
+t.ok('E3c. états après copie : Xv9, Crisis et Enforcer à 5+ (décisions locales), les deux autres inchangées à 4+ (détection automatique)',e3[4]==='Sauvegarde invulnérable 5+[ok+rec]'&&e3[1]==='Sauvegarde invulnérable 5+[ok+rec]'&&e3[2]==='Sauvegarde invulnérable 5+[ok+rec]'&&[0,3].every(i=>e3[i]==='Sauvegarde invulnérable 4+[auto]'),e3);
 await H.fxOpen(t,Xv9.id);
 const cx9=await H.fxCards(t);
 t.ok('E3d. la fiche Xv9 l\'indique clairement : « Confirmé (repris d\'une autre fiche vérifiée) » et la fiche d\'origine',cx9.some(c=>/shield generator/i.test(c.eq)&&/repris d'une autre fiche/.test(c.st)&&/Repris de : /.test(c.txt)),cx9.map(c=>c.st+' | '+c.txt.slice(0,160)));

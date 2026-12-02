@@ -20,8 +20,8 @@ t.ok('A1d. aucune caractéristique native n\'est inventée pour cette fiche (pas
 /* A2. Administratum : section « Détection des effets d'équipement » */
 await H.fxOpen(t,U.id);
 const sec=await H.fxSection(t),cards=await H.fxCards(t);
-t.ok('A2. section « Effets d\'équipement détectés » : équipement détecté, aptitude, caractéristique identifiée, niveau de confiance, état de validation',
- /Effets d'équipement détectés/.test(sec)&&cards.length===1&&cards[0].eq==='Combat Shield'&&/Sauvegarde invulnérable 5\+/.test(cards[0].label)&&/Reconnu automatiquement/.test(cards[0].st)&&/confiance élevée/.test(cards[0].st)&&/Aptitude : « Combat Shield »/.test(cards[0].txt),cards);
+t.ok('A2. section « Effets retenus pour cette fiche » : équipement détecté, aptitude, caractéristique identifiée, niveau de confiance, état de validation',
+ /Effets retenus pour cette fiche/.test(sec)&&cards.length===1&&cards[0].eq==='Combat Shield'&&/Sauvegarde invulnérable 5\+/.test(cards[0].label)&&/Reconnu automatiquement/.test(cards[0].st)&&/confiance élevée/.test(cards[0].st)&&/Aptitude : « Combat Shield »/.test(cards[0].txt),cards);
 t.ok('A2b. actions proposées : modifier la caractéristique, modifier la condition, supprimer l\'association, réutiliser sur d\'autres fiches, texte source',
  ['eqfxed','eqfxsup','eqfxcp'].every(a=>cards[0].btn.includes(a))&&/Texte source/.test(cards[0].txt)&&/Condition d'activation/.test(cards[0].all),cards[0]);
 await t.p.click('#cxed details[data-fxo] summary');await t.wait(250);

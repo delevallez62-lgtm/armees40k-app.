@@ -75,7 +75,7 @@ const f5b=await t.ev(id=>{const A=window.EQADM,E=BIBLCK.eqe(),u=BLDSHARE.D.byId[
 t.ok('F5d. après confirmation du nom incertain : la restriction devient effective (elle se déclenche), plus aucune alerte « inapplicable »',!f5b.m&&f5b.dead===0&&f5b.errs.some(e=>/maximum 0/.test(e))&&f5b.P===0,f5b);
 /* F6. l'écran de correction s'affiche sans erreur pour un échantillon de 250 fiches de toute la bibliothèque (avec ou sans composition lue, avec ou sans options comprises) */
 const f6=await t.ev(()=>{const D=BLDSHARE.D,ids=D.units.filter(u=>u.wp&&((u.wp.opt||[]).length||u.wp.loadout)).map(u=>u.id),step=Math.max(1,Math.floor(ids.length/250)),out={n:0,err:[],noSections:0,usable:0,partial:0};
- for(let i=0;i<ids.length;i+=step){const id=ids[i];try{tab='ctr';draw();CXDBG.raw.cxOpen({t:'unit',id});CXDBG.raw.CXS.ed.sub='eq';CXDBG.raw.cxRedraw();const e=document.getElementById('cxed'),txt=e?e.textContent:'';out.n++;
+ for(let i=0;i<ids.length;i+=step){const id=ids[i];try{tab='ctr';draw();CXDBG.raw.cxOpen({t:'unit',id});CXDBG.raw.CXS.ed.sub='eq';CXDBG.raw.CXS.ed.eq={all:true};CXDBG.raw.cxRedraw();const e=document.getElementById('cxed'),txt=e?e.textContent:'';out.n++;
    if(!/HAMMER lit toutes les options|HAMMER ne lit pas/.test(txt)||!/Ce que HAMMER a compris/.test(txt)||!/Réglages avancés/.test(txt)||!/Règles partagées avec d'autres fiches/.test(txt)||!/Sauvegardes et export/.test(txt))out.noSections++;if(/HAMMER lit toutes les options/.test(txt))out.usable++;if(/HAMMER ne lit pas toutes les options/.test(txt))out.partial++}
   catch(e){out.err.push(id+': '+String(e&&e.message).slice(0,100))}}
  return out});
