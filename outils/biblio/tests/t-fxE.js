@@ -39,7 +39,7 @@ const e3=await eff([Cold.id,Crisis.id,Enf.id,CB.id,Xv9.id]);
 t.ok('E3c. états après copie : Xv9 et Crisis à 5+ (décisions locales), les trois autres inchangées à 4+ (détection automatique)',e3[4]==='Sauvegarde invulnérable 5+[ok+rec]'&&e3[1]==='Sauvegarde invulnérable 5+[ok+rec]'&&[0,2,3].every(i=>e3[i]==='Sauvegarde invulnérable 4+[auto]'),e3);
 await H.fxOpen(t,Xv9.id);
 const cx9=await H.fxCards(t);
-t.ok('E3d. la fiche Xv9 l\'indique clairement : « Validé (repris d\'une autre fiche vérifiée) » et la fiche d\'origine',cx9.some(c=>/shield generator/i.test(c.eq)&&/repris d'une autre fiche/.test(c.st)&&/Repris de : /.test(c.txt)),cx9.map(c=>c.st+' | '+c.txt.slice(0,160)));
+t.ok('E3d. la fiche Xv9 l\'indique clairement : « Confirmé (repris d\'une autre fiche vérifiée) » et la fiche d\'origine',cx9.some(c=>/shield generator/i.test(c.eq)&&/repris d'une autre fiche/.test(c.st)&&/Repris de : /.test(c.txt)),cx9.map(c=>c.st+' | '+c.txt.slice(0,160)));
 /* E4. la copie est modifiable séparément : corriger Xv9 ne touche pas la fiche d'origine */
 await H.fxAct(t,'eqfxed','shield generator');await H.fxSet(t,'v',6);await H.fxClickCx(t,'eqfxsv');
 const e4=await eff([Crisis.id,Xv9.id]);
@@ -65,7 +65,7 @@ await H.fxOpen(t,Wd.id);
 await H.fxAct(t,'eqfxcp','Vexilla');
 const l4b=await t.ev(()=>[...document.querySelectorAll('#cxed [data-fxcp]')].map(i=>({id:i.dataset.fxcp,dis:i.disabled,txt:i.parentElement.innerText.replace(/\s+/g,' ')})));
 const sg=l4b.find(x=>x.id===Sg.id);
-t.ok('E4e. une association refusée sur « Sentinel Guard Sodality » n\'est pas écrasée : la fiche est listée « association refusée » et ne peut pas être cochée',sg&&sg.dis&&/refusée sur cette fiche/.test(sg.txt),sg);
+t.ok('E4e. une association refusée sur « Sentinel Guard Sodality » n\'est pas écrasée : la fiche est listée « effet refusé » et ne peut pas être cochée',sg&&sg.dis&&/refusé sur cette fiche/.test(sg.txt),sg);
 /* E5. même nom d'équipement ≠ même équipement : « Storm Shield » */
 const DV=(await byName('Deathwatch Veterans','space-marines'))[0],TA=(await byName('Terminator Assault Squad','space-marines'))[0],TC=(await byName('Thunderwolf Cavalry','space-marines'))[0];
 await H.fxOpen(t,DV.id);

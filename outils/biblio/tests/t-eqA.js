@@ -21,7 +21,7 @@ t.ok('A2b. option 2 : le Sergent remplace Chainsword par Power Fist, Power Weapo
 /* A3. restriction créée dans L'Administratum (écran réel) : « Hand Flamer » incompatible avec « Thunder Hammer » */
 await H.admOpen(t,U.id);
 const txt0=await H.admText(t);
-t.ok('A3a. écran de correction : niveau de vérification, armes de la fiche, règles communes et restrictions visibles',/Vérification complète possible/.test(txt0)&&/Armes enregistrées dans la fiche \(7\)/.test(txt0)&&/Règles communes appliquées à cette fiche/.test(txt0)&&/Restrictions entre les armes — propres à cette fiche \(0\)/.test(txt0),txt0.slice(0,400));
+t.ok('A3a. écran simplifié : « Tout est clair », puis, dans les sections dépliées, niveau de lecture, armes de la fiche, règles partagées et règles de la fiche',/Tout est clair/.test(txt0)&&/HAMMER lit toutes les options/.test(txt0)&&/Armes de la fiche \(7\)/.test(txt0)&&/Règles partagées avec d'autres fiches/.test(txt0)&&/Règles de cette fiche \(0\)/.test(txt0),txt0.slice(0,400));
 const r3=await H.uiRel(t,{t:'inc',a:'e|hand flamer',b:['e|thunder hammer'],sc:'unit'});
 const a3=await t.ev(id=>{const u=BLDSHARE.D.byId[id],A=window.EQADM,d=A.data(u),M=BIBLCK.eqe().model(u);return{rels:(d&&d.rel||[]).map(r=>[r.t,r.a,r.b,r.sc||'unit']),adm:(M.adm&&M.adm.rel||[]).map(r=>[r.t,r.origin])}},U.id);
 t.ok('A3. la restriction est enregistrée (portée « cette fiche ») et lue par le moteur',!r3.err&&a3.rels.length===1&&a3.rels[0][0]==='inc'&&a3.adm.length===1&&a3.adm[0][1]==='local',{r3,a3});

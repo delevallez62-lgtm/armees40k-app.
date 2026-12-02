@@ -229,10 +229,10 @@ function fxCheckAtom(a){const k=a.k,v=+a.v;if(!["inv","fnp","dmgred","stat","wpn
 function fxConfirm(u,id){const c=fxCand(u,id);if(!c)return"Effet introuvable.";const m=fxCheckAtom(c.a);if(m)return m;
  fxWrite(u,"Effet d'équipement confirmé : « "+c.eq.n+" » → "+fxLabel(c.a),d=>{d[id]=Object.assign(fxSnap(c),{st:"ok",by:c.rec&&c.rec.by==="copie"?"copie":"admin",from:c.rec&&c.rec.from||null})});return""}
 function fxRefuse(u,id){const c=fxCand(u,id);if(!c)return"Effet introuvable.";
- fxWrite(u,"Association refusée : « "+c.eq.n+" » ↔ aptitude « "+c.ab.n+" » ("+fxLabel(c.a)+")",d=>{d[id]=Object.assign(fxSnap(c),{st:"ko",by:"admin"})});return""}
+ fxWrite(u,"Effet d'équipement refusé : « "+c.eq.n+" » → "+fxLabel(c.a)+" (aptitude « "+c.ab.n+" »)",d=>{d[id]=Object.assign(fxSnap(c),{st:"ko",by:"admin"})});return""}
 /* supprime la décision enregistrée : l'effet revient à ce que dit la détection automatique (ou disparaît s'il avait été ajouté à la main) */
 function fxDelete(u,id){const c=fxCand(u,id);if(!c||!c.rec)return"Aucune décision enregistrée pour cet effet.";
- fxWrite(u,"Association supprimée : « "+c.eq.n+" » → "+fxLabel(c.a),d=>{delete d[id]});return""}
+ fxWrite(u,"Effet d'équipement retiré : « "+c.eq.n+" » → "+fxLabel(c.a),d=>{delete d[id]});return""}
 /* formulaire → effet : variation exprimée « améliore / dégrade de N » (le sens d'une caractéristique dépend d'elle : Svg et Cd sont meilleurs plus bas) */
 function fxAtomOf(f){const [k,s]=String(f.kk||"").split(":"),n=+f.v,a={k,op:"set",v:n,sc:f.sc||"bearer",q:String(f.q||"").trim()};
  if(k==="stat"){a.s=s;if(f.op==="imp"||f.op==="deg"){const dir=FXST[s]?FXST[s][2]:1;a.op="add";a.v=(f.op==="imp"?1:-1)*dir*Math.abs(n)}}
@@ -255,7 +255,7 @@ function fxAssoc(u,eqName,abName){const ab=(u.ab||[]).find(x=>x.n===abName),R=fx
 function fxCreate(u,f){const R=fxResolve(u),e=R.eqs.find(x=>x.n===f.eq);if(!e)return"Choisis l'équipement.";const ab=(u.ab||[]).find(x=>x.n===f.ab);if(!ab)return"Choisis l'aptitude qui décrit cet effet : elle sert de texte source.";
  const a=fxAtomOf(f),m=fxCheckAtom(a);if(m)return m;
  const dup=R.cands.find(c=>c.eq.key===e.key&&c.a.k===a.k&&(c.a.s||"")===(a.s||"")&&(c.a.w||"")===(a.w||"")&&c.a.op===a.op&&c.a.v===a.v&&(c.a.q||"")===(a.q||"")&&c.a.sc===a.sc);
- if(dup)return dup.st==="ko"?"Cette association a été refusée : rétablis-la dans « Associations refusées ».":"Cet effet existe déjà pour cet équipement (voir plus haut) : il ne peut pas être compté deux fois.";
+ if(dup)return dup.st==="ko"?"Cet effet a été refusé : rétablis-le dans « Effets refusés ».":"Cet effet existe déjà pour cet équipement (voir plus haut) : il ne peut pas être compté deux fois.";
  fxWrite(u,"Effet d'équipement ajouté : « "+e.n+" » → "+fxLabel(a),d=>{const id="m"+fxHash(e.key+"|"+fxKey(ab.n)+"|"+a.k+":"+(a.s||"")+":"+Date.now().toString(36));
   d[id]={id,st:"ok",by:"manuel",eq:{n:e.n,k:e.k,key:e.key},ab:{n:ab.n,d:String(ab.d||""),h:fxTH(ab.d)},a,cond:fxCondOf(f),ty:(f.ty||[]).slice(),note:String(f.note||"").trim(),at:Date.now()}});return""}
 /* ---------- réutilisation volontaire sur d'autres fiches : seulement après vérification de la compatibilité ---------- */
@@ -277,7 +277,7 @@ const FXCONF=c=>c>=.9?["h","élevée"]:c>=.7?["h","bonne"]:c>=.55?["m","moyenne"
 const FXKINDS=[["inv","Sauvegarde invulnérable"],["fnp","Insensible à la douleur (Feel No Pain)"],["dmgred","Réduction de dégâts"]].concat(Object.keys(FXST).map(s=>["stat:"+s,FXST[s][0]+" (profil de la figurine)"]),[["wpn:A","Armes du porteur : Attaques"],["wpn:F","Armes du porteur : Force"],["wpn:PA","Armes du porteur : PA"],["wpn:D","Armes du porteur : Dégâts"],["wpn:CT","Armes de tir : CT"],["wpn:CC","Armes de mêlée : CC"],["oth","Autre effet (décrit en quelques mots)"]]);
 const fxDisp=n=>{try{return eqDisp(n)}catch(_){return n}};
 const fxAbFr=n=>{try{return tAB(n).t||n}catch(_){return n}};
-function fxStTxt(c){return c.st==="ko"?["bad","Refusé"]:c.st==="chk"?["warn","À vérifier"]:c.st==="ok"?["ok",c.by==="copie"?"Validé (repris d'une autre fiche vérifiée)":c.by==="manuel"?"Ajouté par toi":(c.rec&&c.rec.edited?"Validé et modifié":"Validé")]:["ok","Reconnu automatiquement"]}
+function fxStTxt(c){return c.st==="ko"?["bad","Refusé"]:c.st==="chk"?["warn","À confirmer"]:c.st==="ok"?["ok",c.by==="copie"?"Confirmé (repris d'une autre fiche vérifiée)":c.by==="manuel"?"Ajouté par toi":(c.rec&&c.rec.edited?"Confirmé et modifié":"Confirmé")]:["ok","Reconnu automatiquement"]}
 function fxCondText(c,M){const p=[],cd=c.cond;if(cd){if(cd.with&&cd.with.length)p.push("porté avec « "+cd.with.map(fxDisp).join(" », « ")+" »");if(cd.without&&cd.without.length)p.push("sans « "+cd.without.map(fxDisp).join(" », « ")+" »");if(cd.size&&cd.size.n)p.push("unité de "+cd.size.n+" figurine"+(cd.size.n>1?"s":"")+(cd.size.op==="<="?" ou moins":" ou plus"))}
  if(c.ty&&c.ty.length){const nm=k=>{const t=M&&(M.types||[]).find(x=>x.k===k);return t?t.name:k};p.push("figurines : "+c.ty.map(nm).join(", "))}return p.join(" · ")}
 const fxScopeTxt=a=>a.sc==="unit"?"toute l'unité (le porteur et les figurines de son unité)":a.sc==="led"?"l'unité dirigée par le porteur (sans effet sur cette fiche)":"la figurine qui porte l'équipement";
@@ -291,70 +291,82 @@ function fxFormRead(s){const F=s.fx,f=F&&(F.f||F.add);if(!f||!document.getElemen
  const zo=q("zop"),zn=q("zn");if(zo&&zn)f.size=zn.value!==""&&+zn.value>0?{op:zo.value,n:+zn.value}:null}
 function fxFormHtml(u,R,M,f,isNew){const o=(v,l,sel)=>`<option value="${E(v)}"${sel?" selected":""}>${E(l)}</option>`,kind=f.kk||"inv",stat=kind==="stat"||/^stat:/.test(kind),wp=/^wpn:/.test(kind),needOp=stat||wp,eqsAll=R.eqs,others=eqsAll.filter(e=>!f.eq||e.n!==f.eq);
  const cb=(pre,list,sel)=>list.map(n=>`<label class="fxck"><input type="checkbox" data-fxf="${pre}${E(n)}"${sel.some(z=>fxBase(z)===fxBase(n))?" checked":""}><span>${E(fxDisp(n))}</span></label>`).join("")||'<span class="bib-meta">Aucun autre équipement dans cette fiche.</span>';
- const types=(M&&M.types)||[],showAbs=(u.ab||[]).filter(a=>a&&a.n);
+ const types=(M&&M.types)||[],showAbs=(u.ab||[]).filter(a=>a&&a.n),moreOpen=!!f.sec||!!((f.with||[]).length||(f.without||[]).length||f.size||(f.ty||[]).length||f.q||f.note);
  return`<div class="fxf" id="fxf">`+(f.err?`<div class="cxer">${E(f.err)}</div>`:"")
- +(isNew?`<label>Équipement qui apporte l'effet<select data-fxf="eq">${o("","— choisir —",!f.eq)}${eqsAll.map(e=>o(e.n,fxDisp(e.n)+(fxDisp(e.n)!==e.n?" ("+e.n+")":""),f.eq===e.n)).join("")}</select></label><label>Aptitude de la fiche qui décrit l'effet (texte source)<select data-fxf="ab">${o("","— choisir —",!f.ab)}${showAbs.map(a=>o(a.n,fxAbFr(a.n)+(fxAbFr(a.n)!==a.n?" ("+a.n+")":""),f.ab===a.n)).join("")}</select></label><div class="cxbt"><button class="b" data-cx="eqfxrd">Lire la valeur dans le texte de l'aptitude</button></div><p class="bib-meta">La valeur est lue dans le texte quand il l'écrit explicitement ; rien n'est inventé. Tu peux aussi la saisir toi-même ci-dessous.</p>`:"")
- +`<label>Caractéristique apportée<select data-fxf="kk" data-cx-chg="eqfxkind">${FXKINDS.map(([v,l])=>o(v,l,v===kind||(v==="inv"&&!kind))).join("")}</select></label>`
+ +(isNew?`<p class="eqask">Quel équipement apporte cet effet, et quelle aptitude de la fiche le décrit ?</p><label>Équipement<select data-fxf="eq">${o("","— choisir —",!f.eq)}${eqsAll.map(e=>o(e.n,fxDisp(e.n)+(fxDisp(e.n)!==e.n?" ("+e.n+")":""),f.eq===e.n)).join("")}</select></label><label>Aptitude qui décrit l'effet (texte source)<select data-fxf="ab">${o("","— choisir —",!f.ab)}${showAbs.map(a=>o(a.n,fxAbFr(a.n)+(fxAbFr(a.n)!==a.n?" ("+a.n+")":""),f.ab===a.n)).join("")}</select></label><div class="cxbt"><button class="b" data-cx="eqfxrd">Lire la valeur dans le texte de l'aptitude</button></div><p class="bib-meta">La valeur est lue dans le texte quand il l'écrit clairement ; rien n'est inventé. Tu peux aussi la saisir toi-même.</p>`:"")
+ +`<label>Ce que l'équipement apporte<select data-fxf="kk" data-cx-chg="eqfxkind">${FXKINDS.map(([v,l])=>o(v,l,v===kind||(v==="inv"&&!kind))).join("")}</select></label>`
  +(kind==="oth"?`<label>Description de l'effet<input type="text" data-fxf="txt" value="${E(f.txt||"")}" autocomplete="off"></label>`:`<div class="fxrow">${needOp?`<label>Effet<select data-fxf="op">${o("set","Valeur fixée",f.op==="set")}${o("imp","Améliore de",f.op==="imp")}${o("deg","Dégrade de",f.op==="deg")}</select></label>`:""}<label>Valeur${kind==="inv"||kind==="fnp"||f.op==="set"&&(kind==="stat:SV"||kind==="stat:CD")?" (ex. 5 pour 5+)":""}<input type="number" inputmode="numeric" data-fxf="v" value="${E(f.v)}" min="0" max="40"></label></div>`)
  +(wp&&kind!=="wpn:CT"&&kind!=="wpn:CC"?`<label>Armes concernées<select data-fxf="w">${o("all","Toutes les armes du porteur",f.w==="all")}${o("melee","Armes de mêlée",f.w==="melee")}${o("ranged","Armes de tir",f.w==="ranged")}</select></label>`:"")
+ +`<label>Pour qui ?<select data-fxf="sc">${o("bearer","Le modèle qui porte l'équipement",f.sc==="bearer")}${o("unit","Toute l'unité du porteur",f.sc==="unit")}${f.sc==="led"?o("led","L'unité dirigée (sans effet sur cette fiche)",true):""}</select></label>`
+ +`<details class="eqo fxmoreopts" data-fxmo="1"${moreOpen?" open":""}><summary><b>Plus d'options</b> <small class="bib-meta">(condition, précision, note)</small></summary>`
  +`<label>Précision du texte (facultatif, ex. « ranged attacks » : l'effet ne vaut que contre cela)<input type="text" data-fxf="q" value="${E(f.q||"")}" autocomplete="off"></label>`
- +`<label>S'applique à<select data-fxf="sc">${o("bearer","La figurine qui porte l'équipement",f.sc==="bearer")}${o("unit","Toute l'unité du porteur",f.sc==="unit")}${f.sc==="led"?o("led","L'unité dirigée (sans effet sur cette fiche)",true):""}</select></label>`
  +`<div class="eqsec" style="margin-top:10px" id="fxcond">Condition d'activation</div><p class="bib-meta">Sans condition, l'effet est actif dès que l'équipement est porté.</p>`
- +`<label>Actif seulement si la figurine porte aussi :</label><div class="fxcb">${cb("with:",others.map(e=>e.n),f.with||[])}</div>`
- +`<label>Inactif si la figurine porte :</label><div class="fxcb">${cb("without:",others.map(e=>e.n),f.without||[])}</div>`
+ +`<label>Actif seulement si le modèle porte aussi :</label><div class="fxcb">${cb("with:",others.map(e=>e.n),f.with||[])}</div>`
+ +`<label>Inactif si le modèle porte :</label><div class="fxcb">${cb("without:",others.map(e=>e.n),f.without||[])}</div>`
  +`<div class="fxrow"><label>Taille de l'unité<select data-fxf="zop">${o(">=","au moins",!f.size||f.size.op===">=")}${o("<=","au plus",f.size&&f.size.op==="<=")}</select></label><label>Nombre de figurines<input type="number" inputmode="numeric" data-fxf="zn" value="${f.size&&f.size.n?E(f.size.n):""}" min="0" placeholder="aucune"></label></div>`
  +(types.length>1?`<label>Figurines concernées (aucune cochée = toutes) :</label><div class="fxcb">${types.map(t=>`<label class="fxck"><input type="checkbox" data-fxf="ty:${E(t.k)}"${(f.ty||[]).includes(t.k)?" checked":""}><span>${E(t.name)}</span></label>`).join("")}</div>`:"")
- +`<label>Note (facultatif)<input type="text" data-fxf="note" value="${E(f.note||"")}" autocomplete="off"></label>`
- +`<div class="cxbt"><button class="b p" data-cx="${isNew?"eqfxnsv":"eqfxsv"}">✔ Enregistrer l'effet</button><button class="b" data-cx="eqfxcn">Annuler</button></div></div>`}
-/* une fiche d'effet */
-function fxCardHtml(u,c,F,R,M){const[cls,st]=fxStTxt(c),[cc,ct]=FXCONF(c.conf||0),f=F.f&&F.f.id===c.id?F.f:null,cnd=fxCondText(c,M),open=!!F.src[c.id],hl=F.focus&&F.focus===c.eq.key;
- const why=[].concat(c.tier>1||c.st==="chk"?[c.why]:[],c.why2||[]).filter(Boolean),act=fxOn(c),by=c.by==="manuel"||c.orphan;
+ +`<label>Note (facultatif)<input type="text" data-fxf="note" value="${E(f.note||"")}" autocomplete="off"></label></details>`
+ +`<div class="cxbt"><button class="b p" data-cx="${isNew?"eqfxnsv":"eqfxsv"}">✔ Enregistrer</button><button class="b" data-cx="eqfxcn">Annuler</button></div></div>`}
+/* un effet « à confirmer » : une question claire, trois réponses */
+function fxQCardHtml(u,c,F,R,M){const f=F.f&&F.f.id===c.id?F.f:null,fr=fxDisp(c.eq.n),why=(c.why2||[]).filter(Boolean),lab=fxLabel(c.a),hl=F.focus&&F.focus===c.eq.key,open=!!F.src[c.id],raw=String((c.det&&c.det.raw)||c.a.raw||c.ab.d||"").replace(/\*\*/g,"").replace(/\s+/g," ").trim();
+ const q=c.a.sc==="unit"?`Toute l'unité du porteur obtient-elle <span class="fxv">${E(lab)}</span> quand cet équipement est porté ?`:c.a.sc==="led"?`Quand un chef porte cet équipement, l'unité qu'il dirige obtient-elle <span class="fxv">${E(lab)}</span> ?`:`Un modèle qui porte cet équipement obtient-il <span class="fxv">${E(lab)}</span> ?`;
+ let h=`<div class="fxc eqq fx${hl?" hl":""}" data-fxid="${E(c.id)}"><div class="eqtag">Effet d'équipement à confirmer</div><div class="fxh eqh"><b>${E(c.eq.n)}</b>${fr!==c.eq.n?` <small class="bib-meta">(${E(fr)})</small>`:""}</div>`
+  +`<div class="eqquote">L'aptitude « ${E(c.ab.n)} » dit : « ${E(raw.length>200?raw.slice(0,190)+" …":raw)} »</div>`
+  +`<p class="eqask">${q}</p>`
+  +(why.length?`<p class="bib-meta">Pourquoi je demande : ${E(why.join(" · "))}.</p>`:"")
+  +(!fxReach(u,c)?'<p class="bib-meta" style="color:#e0a030"><b>⚠ Cet équipement ne peut pas encore être choisi dans le configurateur</b> (le texte de l\'option qui le propose n\'est pas lu par HAMMER). Ta réponse sera gardée et servira dès que ce sera possible.</p>':"");
+ if(f)return h+fxFormHtml(u,R,M,f,false)+"</div>";
+ const bt=(a,l,p)=>`<button class="b${p?" p":""}" data-cx="${a}" data-id="${E(c.id)}">${l}</button>`;
+ h+=`<div class="eqa">${bt("eqfxcf","✔ Oui, c'est bien ça","p")}${bt("eqfxrf","✕ Non")}${bt("eqfxed","✎ Oui, mais corriger…")}</div><details data-fxo="${E(c.id)}"${open?" open":""}><summary>📖 Voir le texte complet de l'aptitude</summary>${fxSrcHtml(c)}</details>`;
+ return h+"</div>"}
+/* un effet retenu (reconnu, confirmé, ajouté) ou refusé */
+function fxCardHtml(u,c,F,R,M){if(c.st==="chk")return fxQCardHtml(u,c,F,R,M);
+ const[cls,st]=fxStTxt(c),[cc,ct]=FXCONF(c.conf||0),f=F.f&&F.f.id===c.id?F.f:null,cnd=fxCondText(c,M),open=!!F.src[c.id],hl=F.focus&&F.focus===c.eq.key;
+ const why=[].concat(c.tier>1?[c.why]:[],c.why2||[]).filter(Boolean);
  let h=`<div class="fxc ${cls==="ok"?"ok":cls==="warn"?"warn":"bad"}${hl?" hl":""}" data-fxid="${E(c.id)}"><div class="fxh"><b>${E(c.eq.n)}</b>${fxDisp(c.eq.n)!==c.eq.n?` <small class="bib-meta">(${E(fxDisp(c.eq.n))})</small>`:""} <span class="bib-meta">→</span> <span class="fxv">${E(fxLabel(c.a))}</span></div>`
-  +`<div class="eqs ${cls}">${c.st==="ok"||c.st==="auto"?"✓":c.st==="chk"?"?":"✕"} ${E(st)}${c.by==="manuel"?"":`<span class="fxcf ${cc}">confiance ${ct}</span>`}</div>`
-  +`<div class="bib-meta">Aptitude : « ${E(c.ab.n)} »${why.length?" · "+E(why.join(" · ")):""}<br>S'applique à : ${E(fxScopeTxt(c.a))}${cnd?"<br>Condition : "+E(cnd):""}${c.note?"<br>Note : "+E(c.note):""}${c.srcChanged?'<br><b style="color:#e0a030">Le texte de l\'aptitude a changé depuis la validation : relis-le.</b>':""}${c.rec&&c.rec.from&&c.rec.from.unit?"<br>Repris de : "+E((D.byId[c.rec.from.unit]?tName(D.byId[c.rec.from.unit].n).t:"une autre fiche")):""}${c.dup>0?"<br>"+(c.dup+1)+" aptitudes identiques portent ce texte : une seule est comptée.":""}${c.st!=="ko"&&!fxReach(u,c)?'<br><b style="color:#e0a030">⚠ Aucune figurine ne peut porter cet équipement dans le configurateur : le texte de l\'option qui le propose n\'est pas compris par l\'appli (voir « Options non comprises »). L\'effet s\'appliquera dès que l\'option sera sélectionnable.</b>':""}</div>`;
+  +`<div class="eqs ${cls}">${c.st==="ok"||c.st==="auto"?"✓":"✕"} ${E(st)}${c.by==="manuel"?"":`<span class="fxcf ${cc}">confiance ${ct}</span>`}</div>`
+  +`<div class="bib-meta">Aptitude : « ${E(c.ab.n)} »${why.length?" · "+E(why.join(" · ")):""}${c.a.sc==="unit"||c.a.sc==="led"?"<br>Vaut pour : "+E(fxScopeTxt(c.a)):""}${cnd?"<br>Condition : "+E(cnd):""}${c.note?"<br>Note : "+E(c.note):""}${c.srcChanged?'<br><b style="color:#e0a030">Le texte de l\'aptitude a changé depuis ta confirmation : relis-le.</b>':""}${c.rec&&c.rec.from&&c.rec.from.unit?"<br>Repris de : "+E((D.byId[c.rec.from.unit]?tName(D.byId[c.rec.from.unit].n).t:"une autre fiche")):""}${c.dup>0?"<br>"+(c.dup+1)+" aptitudes identiques portent ce texte : une seule est comptée.":""}${c.st!=="ko"&&!fxReach(u,c)?'<br><b style="color:#e0a030">⚠ Cet équipement ne peut pas encore être choisi dans le configurateur (le texte de l\'option qui le propose n\'est pas lu par HAMMER). L\'effet servira dès que ce sera possible.</b>':""}</div>`;
  if(f)return h+fxFormHtml(u,R,M,f,false)+"</div>";
  h+=`<details data-fxo="${E(c.id)}"${open?" open":""}><summary>📖 Texte source</summary>${fxSrcHtml(c)}</details>`;
  const bt=(a,l,p)=>`<button class="b${p?" p":""}" data-cx="${a}" data-id="${E(c.id)}">${l}</button>`;
- h+=`<div class="cxbt">`+(c.st==="chk"?bt("eqfxcf","✔ Confirmer","p")+bt("eqfxrf","✕ Refuser")+bt("eqfxed","✎ Modifier"):c.st==="ko"?bt("eqfxdl","↩ Rétablir (revenir à la détection)"):(bt("eqfxed","✎ Modifier la caractéristique")+`<button class="b" data-cx="eqfxed" data-id="${E(c.id)}" data-sec="cond">⚙ Modifier la condition</button>`+bt("eqfxsup","🗑 Supprimer l'association")+(c.rec&&!c.orphan?bt("eqfxdl","↩ Annuler ma décision (revenir à la détection)"):"")+bt("eqfxcp","⧉ Réutiliser sur d'autres fiches")))+`</div>`;
+ h+=c.st==="ko"?`<div class="cxbt">${bt("eqfxdl","↩ Rétablir")}</div>`
+  :`<div class="cxbt">${bt("eqfxed","✎ Modifier")}${bt("eqfxsup","🗑 Supprimer")}</div><details class="eqo fxmore"><summary>Plus…</summary><div class="cxbt"><button class="b" data-cx="eqfxed" data-id="${E(c.id)}" data-sec="cond">⚙ Condition d'activation</button>${bt("eqfxcp","⧉ Réutiliser sur d'autres fiches")}${c.rec&&!c.orphan?bt("eqfxdl","↩ Annuler ma décision"):""}</div></details>`;
  if(F.cp&&F.cp.id===c.id)h+=fxCopyHtml(u,c,F);
  return h+"</div>"}
 /* réutilisation volontaire sur d'autres fiches : liste vérifiée, rien de coché d'avance */
-function fxCopyHtml(u,c,F){const T=F.cp.t||[],ok=T.filter(x=>x.st==="ok"),lab={ok:"compatible",diff:"texte ou valeur différent : non copiable",ko:"association refusée sur cette fiche",done:"déjà identique",none:"équipement présent mais aucune aptitude correspondante"};
+function fxCopyHtml(u,c,F){const T=F.cp.t||[],ok=T.filter(x=>x.st==="ok"),lab={ok:"compatible",diff:"texte ou valeur différent : non copiable",ko:"effet refusé sur cette fiche",done:"déjà identique",none:"équipement présent mais aucune aptitude correspondante"};
  return`<div class="eqgd" id="fxcp"><b>Réutiliser cet effet sur d'autres fiches</b><p class="bib-meta">Rien n'est copié automatiquement. Seules les fiches qui ont <b>le même équipement</b> et <b>exactement le même texte d'aptitude</b> peuvent le recevoir ; chaque copie est enregistrée sur la fiche concernée, sauvegardée avant et annulable.</p>`
  +(T.length?`<div class="eqcl">${T.map(x=>`<label class="fxck"><input type="checkbox" data-fxcp="${E(x.u.id)}"${x.st==="ok"?"":" disabled"}${F.cp.sel&&F.cp.sel.includes(x.u.id)?" checked":""}><span>${E(tName(x.u.n).t)} <small class="bib-meta">(${E(facLbl(x.u))}) — ${lab[x.st]||x.st}</small></span></label>`).join("")}</div>`:'<p class="bib-meta">Aucune autre fiche ne porte cet équipement.</p>')
  +`<div class="cxbt"><button class="b p" data-cx="eqfxcpgo"${ok.length?"":" disabled"}>Copier sur les fiches cochées</button><button class="b" data-cx="eqfxcpx">Fermer</button></div></div>`}
-/* section complète */
-function fxPanelHtml(u,A,s){fxCss();const F=s.fx=s.fx||{f:null,add:null,src:{},cp:null,msg:"",focus:"",go:0};let R;try{R=fxResolve(u)}catch(e){return`<div class="eqsec" id="eqfx">Détection des effets d'équipement</div><p class="cxer">${E(e&&e.message)}</p>`}
- const M=A&&A.M,cs=R.cands,chk=cs.filter(c=>c.st==="chk"),act=cs.filter(fxOn),ko=cs.filter(c=>c.st==="ko");
- let h=`<div class="eqsec" id="eqfx">Détection des effets d'équipement (${act.length+chk.length})</div><p class="bib-meta">Certains équipements (bouclier, étendard…) n'ont pas de profil d'arme mais apportent une caractéristique par une aptitude de la fiche. HAMMER rapproche les équipements des options et les aptitudes <b>de cette fiche</b> et lit la valeur écrite dans le texte. Ce n'est jamais une arme : l'effet n'existe que tant que l'équipement est porté, ne remplace jamais une caractéristique native plus favorable, et le profil d'origine n'est jamais modifié. Chaque décision vaut pour cette fiche seulement.</p>`;
- if(F.msg)h+=`<div class="cxok">${E(F.msg)}</div>`;
- h+=`<div class="fxsum"><span>✅ ${act.length} reconnu${act.length>1?"s":""} et exploitable${act.length>1?"s":""}</span><span>🟡 ${chk.length} à vérifier (validation manuelle)</span><span>⚪ ${R.eqNone.length} équipement${R.eqNone.length>1?"s":""} sans correspondance (aptitudes conservées telles quelles)</span>${ko.length?`<span>⛔ ${ko.length} refusé${ko.length>1?"s":""}</span>`:""}</div>`;
- if(chk.length)h+=`<div class="eqsec" style="margin-top:8px">À vérifier (${chk.length})</div><p class="bib-meta">Rien n'est appliqué dans le configurateur tant que tu ne confirmes pas.</p>`+chk.map(c=>fxCardHtml(u,c,F,R,M)).join("");
- if(act.length)h+=`<div class="eqsec" style="margin-top:8px">Effets actifs (${act.length})</div>`+act.map(c=>fxCardHtml(u,c,F,R,M)).join("");
- if(!chk.length&&!act.length)h+=`<p class="bib-meta">Aucun effet d'équipement reconnu dans cette fiche : les aptitudes restent indépendantes, rien n'est ajouté au configurateur.</p>`;
- if(ko.length)h+=`<details class="eqo" data-fxo="_ko"${F.src._ko?" open":""}><summary><b>Associations refusées (${ko.length})</b></summary>${ko.map(c=>fxCardHtml(u,c,F,R,M)).join("")}</details>`;
- /* caractéristiques natives : toujours actives, jamais liées à un équipement */
+/* ---------- morceaux de l'écran « Options d'équipement » ---------- */
+function fxCtx(u,A,s){fxCss();const F=s.fx=s.fx||{f:null,add:null,src:{},cp:null,msg:"",focus:"",go:0};let R;try{R=fxResolve(u)}catch(e){return{err:e&&e.message}}const cs=R.cands;return{F,R,M:A&&A.M,chk:cs.filter(c=>c.st==="chk"),act:cs.filter(fxOn),ko:cs.filter(c=>c.st==="ko")}}
+/* les effets à confirmer : une carte-question chacun */
+function fxQuestionCards(u,A,s){const X=fxCtx(u,A,s);if(X.err)return[];return X.chk.map(c=>({c,html:fxQCardHtml(u,c,X.F,X.R,X.M)}))}
+/* les effets retenus pour cette fiche */
+function fxUnderHtml(u,A,s){const X=fxCtx(u,A,s);if(X.err)return`<p class="cxer">${E(X.err)}</p>`;
+ return`<div class="eqsec" id="eqfx">Effets d'équipement détectés (${X.act.length})</div><p class="bib-meta">Un équipement sans profil d'arme (bouclier, étendard…) peut apporter une caractéristique grâce à une aptitude de la fiche. Voici ce que HAMMER a retenu pour cette fiche : ce n'est jamais une arme, et ça ne vaut que pour cette fiche.</p>`+(X.act.length?X.act.map(c=>fxCardHtml(u,c,X.F,X.R,X.M)).join(""):`<p class="bib-meta">Aucun effet d'équipement retenu pour cette fiche.</p>`)}
+/* les autres réglages : refusés, caractéristiques natives, aptitudes sans équipement, ajout à la main */
+function fxAdvHtml(u,A,s){const X=fxCtx(u,A,s);if(X.err)return"";const{F,R,M,ko}=X;let h=`<div class="eqsec">Effets d'équipement : autres réglages</div>`;
+ if(ko.length)h+=`<details class="eqo" data-fxo="_ko"${F.src._ko?" open":""}><summary><b>Effets refusés (${ko.length})</b></summary>${ko.map(c=>fxCardHtml(u,c,F,R,M)).join("")}</details>`;
  const nat=[];(u.pr||[]).forEach(p=>{const m=/^(\d)\s*\+?\s*(\*)?/.exec(String(p.inv==null?"":p.inv).trim());if(m&&+m[1]>=2&&+m[1]<=6)nat.push(fxLabel({k:"inv",v:+m[1]})+(m[2]?"*":"")+" — profil de « "+tName(p.n).t+" »")});
  R.natives.forEach(x=>nat.push(fxLabel({k:x.k,v:x.v})+" — aptitude « "+x.ab+" »"));
  if(nat.length)h+=`<details class="eqo" data-fxo="_nat"${F.src._nat?" open":""}><summary><b>Caractéristiques natives (${nat.length})</b></summary><p class="bib-meta">Toujours actives : elles ne dépendent d'aucun équipement et ne sont jamais retirées quand un équipement l'est.</p>${nat.map(t=>`<div class="fxc nat"><div class="fxh">${E(t)}</div></div>`).join("")}</details>`;
- /* sans correspondance : aptitudes conservées telles quelles */
  const nn=[];if(R.links.length)nn.push(`<p class="bib-meta"><b>Aptitude de même nom qu'un équipement, sans valeur lisible :</b> ${E(R.links.map(l=>"« "+l.eq.n+" » ↔ « "+l.ab.n+" »").join(" · "))}. Conservée telle quelle ; tu peux ajouter l'effet toi-même.</p>`);
  if(R.eqNone.length)nn.push(`<p class="bib-meta"><b>Équipements sans effet trouvé (${R.eqNone.length}) :</b> ${E(R.eqNone.map(e=>fxDisp(e.n)).join(" · "))}</p>`);
  if(R.abGear&&R.abGear.length)nn.push(`<p class="bib-meta"><b>Aptitudes d'équipement à valeur lisible mais sans équipement correspondant dans les options (${R.abGear.length}) :</b> ${E(R.abGear.map(a=>"« "+fxAbFr(a.n)+" » ("+a.labels.join(", ")+")").join(" · "))}. Conservées telles quelles : jamais traitées comme caractéristiques natives, et sans effet tant qu'aucun équipement ne les porte.</p>`);
  const gn=new Set((R.abGear||[]).map(a=>a.n)),oth=R.abOther.filter(a=>!gn.has(a.n));
  if(oth.length)nn.push(`<p class="bib-meta"><b>Aptitudes conservées telles quelles, sans équipement correspondant (${oth.length}) :</b> ${E(oth.map(a=>fxAbFr(a.n)).join(" · "))}</p>`);
  if(nn.length)h+=`<details class="eqo" data-fxo="_nn"${F.src._nn?" open":""}><summary><b>Sans correspondance (conservés indépendamment)</b></summary>${nn.join("")}</details>`;
- /* ajout manuel */
  if(F.add)h+=`<div class="eqsec" style="margin-top:8px">Ajouter un effet à la main</div>`+fxFormHtml(u,R,M,F.add,true);
- else h+=`<div class="cxbt"><button class="b" data-cx="eqfxadd">＋ Relier une aptitude à un équipement</button></div>`;
+ else h+=`<div class="cxbt"><button class="b" data-cx="eqfxadd">＋ Ajouter un effet à la main</button></div>`;
  return h}
 /* actions : toutes les actions de la section commencent par « eqfx » (l'Administratum les transmet à eqClick → fxClick) */
 function fxClick(a,b,ed,u,s){const F=s.fx=s.fx||{f:null,add:null,src:{},cp:null,msg:"",focus:"",go:0},d=b.dataset;let m="";F.msg="";
  const id=d.id,c=id?fxCand(u,id):null,rd=()=>fxFormRead(s);
  if(a==="eqfxcf"){m=fxConfirm(u,id);if(!m)F.msg="✓ Effet confirmé : il est maintenant pris en compte dans le configurateur."}
- else if(a==="eqfxrf"){m=fxRefuse(u,id);if(!m)F.msg="✓ Association refusée : l'aptitude reste indépendante. Tu peux la rétablir dans « Associations refusées »."}
+ else if(a==="eqfxrf"){m=fxRefuse(u,id);if(!m)F.msg="✓ Effet refusé : l'aptitude reste indépendante. Tu peux le rétablir dans « Effets refusés »."}
  else if(a==="eqfxdl"){m=fxDelete(u,id);if(!m)F.msg="✓ Décision retirée : l'effet revient à ce que HAMMER détecte tout seul."}
- else if(a==="eqfxsup"){if(!c)m="Effet introuvable.";else if(confirm("Supprimer cette association ? L'effet « "+fxLabel(c.a)+" » ne sera plus apporté par « "+c.eq.n+" ». Tu pourras la rétablir dans « Associations refusées ».")){m=c.rec&&(c.rec.by==="manuel"||c.orphan)?fxDelete(u,id):fxRefuse(u,id);if(!m)F.msg="✓ Association supprimée (annulable dans l'historique)."}}
+ else if(a==="eqfxsup"){if(!c)m="Effet introuvable.";else if(confirm("Supprimer cet effet ? « "+c.eq.n+" » n'apportera plus « "+fxLabel(c.a)+" ». Tu pourras le rétablir dans « Effets refusés ».")){m=c.rec&&(c.rec.by==="manuel"||c.orphan)?fxDelete(u,id):fxRefuse(u,id);if(!m)F.msg="✓ Effet supprimé (annulable dans l'historique)."}}
  else if(a==="eqfxed"){if(!c)m="Effet introuvable.";else{F.f=Object.assign(fxFormOf(c),{err:"",sec:d.sec||""});F.add=null;F.cp=null;if(d.sec==="cond")F.go="fxcond"}}
  else if(a==="eqfxsv"){rd();m=fxEditSave(u,F.f);if(m){F.f.err=m;m=""}else{F.msg="✓ Effet modifié et enregistré.";F.f=null}}
  else if(a==="eqfxcn"){F.f=null;F.add=null}
@@ -364,11 +376,12 @@ function fxClick(a,b,ed,u,s){const F=s.fx=s.fx||{f:null,add:null,src:{},cp:null,
  else if(a==="eqfxcp"){if(F.cp&&F.cp.id===id)F.cp=null;else{F.cp={id,sel:[],t:fxCopyTargets(u,id)};F.f=null}}
  else if(a==="eqfxcpx"){F.cp=null}
  else if(a==="eqfxcpgo"){const ids=[...document.querySelectorAll("[data-fxcp]:checked")].map(i=>i.dataset.fxcp);if(!ids.length)m="Coche au moins une fiche.";else if(confirm("Copier cet effet sur "+ids.length+" fiche"+(ids.length>1?"s":"")+" ? Une sauvegarde est faite avant.")){const r=fxCopy(u,F.cp.id,ids);if(r.err)m=r.err;else{F.msg="✓ Effet copié sur "+r.n+" fiche"+(r.n>1?"s":"")+" (chacune reste modifiable séparément).";F.cp.t=fxCopyTargets(u,F.cp.id);F.cp.sel=[]}}else{F.cp.sel=ids}}
- else if(a==="eqfxgo"){F.focus=d.k||"";F.go="eqfx"}
+ else if(a==="eqfxgo"){F.focus=d.k||"";F.go="eqfx";try{eqOd(s).und=true}catch(_){}}
  return m}
 document.addEventListener("toggle",e=>{const d=e.target;if(!d||!d.dataset||d.dataset.fxo===undefined)return;try{const ed=CXS&&CXS.ed;if(ed&&ed.eq){const F=ed.eq.fx=ed.eq.fx||{f:null,add:null,src:{},cp:null,msg:"",focus:"",go:0};F.src[d.dataset.fxo]=d.open}}catch(_){}},true);
+document.addEventListener("toggle",e=>{const d=e.target;if(!d||!d.dataset||d.dataset.fxmo===undefined)return;try{const ed=CXS&&CXS.ed,F=ed&&ed.eq&&ed.eq.fx,f=F&&(F.f||F.add);if(f)f.sec=d.open?"open":""}catch(_){}},true);
 document.addEventListener("change",e=>{const t=e.target;if(!t||!t.dataset||t.dataset.cxChg!=="eqfxkind")return;try{const ed=CXS&&CXS.ed,s=ed&&ed.eq,F=s&&s.fx;if(!F)return;fxFormRead(s);const f=F.f||F.add;if(f){f.err="";if(!/^(stat|wpn):/.test(f.kk)&&f.op!=="set")f.op="set";cxRedraw()}}catch(_){}},true);
 /* après une action de la section : fait défiler jusqu'à l'endroit utile */
-function fxAfter(a){try{const ed=CXS&&CXS.ed,F=ed&&ed.eq&&ed.eq.fx;if(!F)return;const go=F.go;F.go=0;setTimeout(()=>{let x=null;if(go==="fxcond")x=document.getElementById("fxcond");else if(go==="fxf")x=document.getElementById("fxf");else if(go==="eqfx")x=document.querySelector("#cxed .fxc.hl")||document.getElementById("eqfx");else if(a==="eqfxcp")x=document.getElementById("fxcp");else if(/^eqfx(?:ed|add|rd)$/.test(a))x=document.getElementById("fxf");else if(/^eqfx(?:sv|nsv)$/.test(a)&&F.msg)x=document.getElementById("eqfx");x&&x.scrollIntoView({block:"center"})},40)}catch(_){}}
+function fxAfter(a){try{const ed=CXS&&CXS.ed,F=ed&&ed.eq&&ed.eq.fx;if(!F)return;const go=F.go;F.go=0;setTimeout(()=>{let x=null;if(go==="fxcond")x=document.getElementById("fxcond");else if(go==="fxf")x=document.getElementById("fxf");else if(go==="eqfx")x=document.querySelector("#cxed .fxc.hl")||document.querySelector("#cxed .fxc.eqq")||document.getElementById("eqfx");else if(a==="eqfxcp")x=document.getElementById("fxcp");else if(/^eqfx(?:ed|add|rd)$/.test(a))x=document.getElementById("fxf");else if(/^eqfx(?:sv|nsv)$/.test(a)&&F.msg)x=document.getElementById("eqfx");x&&x.scrollIntoView({block:"center"})},40)}catch(_){}}
 /* crochet de test */
-window.FXE={detect:fxDetect,resolve:fxResolve,figure:fxFigure,extract:fxExtract,label:fxLabel,key:fxKey,match:fxMatch,itemInfo:fxItemInfo,nameInfo:fxNameInfo,changed:fxChanged,confirm:fxConfirm,refuse:fxRefuse,del:fxDelete,editSave:fxEditSave,assoc:fxAssoc,create:fxCreate,copyTargets:fxCopyTargets,copy:fxCopy,formOf:fxFormOf,checkAtom:fxCheckAtom,rec:fxRec,panel:fxPanelHtml,click:fxClick,reach:fxReach,block:fxBlockHtml,itemHtml:fxItemHtml,after:fxAfter,gearWords:fxGearWords,base:fxBase};
+window.FXE={detect:fxDetect,resolve:fxResolve,figure:fxFigure,extract:fxExtract,label:fxLabel,key:fxKey,match:fxMatch,itemInfo:fxItemInfo,nameInfo:fxNameInfo,changed:fxChanged,confirm:fxConfirm,refuse:fxRefuse,del:fxDelete,editSave:fxEditSave,assoc:fxAssoc,create:fxCreate,copyTargets:fxCopyTargets,copy:fxCopy,formOf:fxFormOf,checkAtom:fxCheckAtom,rec:fxRec,panel:fxUnderHtml,questions:fxQuestionCards,adv:fxAdvHtml,click:fxClick,reach:fxReach,block:fxBlockHtml,itemHtml:fxItemHtml,after:fxAfter,gearWords:fxGearWords,base:fxBase};

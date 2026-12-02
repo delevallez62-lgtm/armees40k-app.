@@ -31,8 +31,8 @@ t.ok('G3. association erronée « Combat Shield → Heavy Bolt Pistol » : signa
 t.ok('G3b. l\'effet du bouclier ne passe pas par cette association : un Sergent qui porte seulement le pistolet bolter lourd n\'a AUCUNE sauvegarde invulnérable',g3.cells===0&&g3.active===0,g3);
 await H.admOpen(t,V.id);
 const txt=await H.admText(t);
-t.ok('G3c. Administratum : bandeau « association entre un équipement sans profil (bouclier, étendard…) et une arme : à vérifier » et boutons Supprimer / Équipement sans profil / Garder',
- /association entre un équipement sans profil \(bouclier, étendard…\) et une arme : à vérifier/.test(txt)&&/Supprimer l'association/.test(txt)&&/Équipement sans profil/.test(txt)&&/Garder cette association/.test(txt),txt.slice(0,300));
+t.ok('G3c. Administratum : une carte « Lien à vérifier » pose la question (« Est-ce voulu ? ») avec trois réponses : supprimer ce lien / équipement sans profil d\'arme / garder',
+ /Lien à vérifier/i.test(txt)&&/Est-ce voulu/.test(txt)&&/supprimer ce lien/.test(txt)&&/équipement sans profil d'arme/.test(txt)&&/garder ce lien/.test(txt),txt.slice(0,400));
 await t.p.click('[data-cx=equn]');await t.wait(300);
 const g3b=await t.ev(id=>{const u=BLDSHARE.D.byId[id],A=window.EQADM,an=A.analyse(u),x=an.names.find(n=>/combat shield/i.test(n.n));return{st:x.st,P:an.P.map(p=>p.k)}},V.id);
 t.ok('G3d. « Supprimer l\'association » : le nom retrouve son état « effet reconnu » et l\'alerte disparaît',g3b.st==='fxe'&&!g3b.P.includes('gearw'),g3b);
@@ -49,7 +49,7 @@ await H.admOpen(t,V.id);
 await t.ev(()=>{const b=[...document.querySelectorAll('#cxed [data-cx=eqfxgo]')][0];b&&b.click()});await t.wait(200);
 await t.ev(()=>{const d=document.querySelector('#cxed details[data-eqo=auto]');d&&(d.open=true)});await t.wait(150);
 await t.ev(()=>{const b=document.querySelector('#cxed [data-cx=eqpick][data-k="combat shield"]');b&&b.click()});await t.wait(300);
-const g5=await t.ev(()=>{const p=[...document.querySelectorAll('#cxed .eqgd')].find(d=>/Choisis l'arme existante/.test(d.textContent));return p?{txt:p.innerText.replace(/\s+/g,' '),stars:[...p.querySelectorAll('.eqch .b')].filter(b=>/★/.test(b.textContent)).length,none:!!p.querySelector('[data-cx=eqnone]'),first:(p.querySelector('.cxbt .b')||{textContent:''}).textContent}:null});
-t.ok('G5. sélecteur d\'arme pour « Combat Shield » : avertissement « pas de profil d\'arme », bouton « Équipement sans profil » proposé en premier, aucune arme marquée ★',g5&&/pas de profil d'arme/.test(g5.txt)&&g5.none&&/Équipement sans profil/.test(g5.first)&&g5.stars===0,g5);
+const g5=await t.ev(()=>{const p=[...document.querySelectorAll('#cxed .eqgd')].find(d=>/Quelle arme de la fiche/.test(d.textContent));return p?{txt:p.innerText.replace(/\s+/g,' '),stars:[...p.querySelectorAll('.eqch .b')].filter(b=>/★/.test(b.textContent)).length,none:!!p.querySelector('[data-cx=eqnone]'),first:(p.querySelector('.cxbt .b')||{textContent:''}).textContent}:null});
+t.ok('G5. sélecteur d\'arme pour « Combat Shield » : avertissement « pas de profil d\'arme », bouton « Ce n\'est pas une arme » proposé en premier, aucune arme marquée ★',g5&&/pas de profil d'arme/.test(g5.txt)&&g5.none&&/Ce n'est pas une arme/.test(g5.first)&&g5.stars===0,g5);
 /* G6. aucune donnée de fiche modifiée */
 await t.end()})();

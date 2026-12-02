@@ -40,7 +40,7 @@ const s1=await H.fig(t);
 t.ok('H6b. la sélection fonctionne malgré des données d\'effets illisibles (équipement ajouté, aucune exception)',s1.carry.some(c=>/bouclier de combat/i.test(c.n)),s1.carry.map(c=>c.n));
 await H.fxOpen(t,V.id);
 const sec=await H.fxSection(t);
-t.ok('H6c. l\'Administratum s\'ouvre aussi (section d\'effets lisible, pas de plantage)',/Détection des effets d'équipement/.test(sec),sec.slice(0,120));
+t.ok('H6c. l\'Administratum s\'ouvre aussi (section d\'effets lisible, pas de plantage)',/Effets d'équipement détectés/.test(sec),sec.slice(0,120));
 const dg1=await H.dataDigest(t),dd=H.diff(dg0,dg1);
 t.ok('H7. aucune donnée de fiche modifiée par toutes ces opérations',dd.length===0,dd.slice(0,5));
 await t.end()})();

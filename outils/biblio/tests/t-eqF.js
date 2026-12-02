@@ -42,17 +42,17 @@ t.ok('F2b. confirmer substitue l\'arme choisie (rien d\'autre : aucune restricti
 const AK=await t.ev(()=>{const D=BLDSHARE.D,A=window.EQADM,u=D.units.filter(x=>x.n==='Acastus Knight Porphyrion').find(x=>A.analyse(x));return{id:u.id,fac:u._c,sz:A.sz(u)}});
 await H.admOpen(t,AK.id);
 const tx=await H.admText(t);
-t.ok('F3. « 2 Acastus autocannons » est présenté comme INCERTAIN avec le rappel que rien n\'est appliqué avant confirmation',/2 Acastus autocannons/.test(tx)&&/Incertain/.test(tx)&&/rien n'est appliqué tant que tu ne confirmes pas/.test(tx),tx.slice(tx.indexOf('Noms à relier'),tx.indexOf('Noms à relier')+400));
+t.ok('F3. « 2 Acastus autocannons » est posé comme une QUESTION (« Est-ce l\'arme … ? ») avec la phrase du texte et le rappel que rien n\'est appliqué avant ta réponse',/2 Acastus autocannons/.test(tx)&&/Arme à confirmer/i.test(tx)&&/Est-ce l'arme/.test(tx)&&/n'applique rien/.test(tx),tx.slice(0,500));
 await t.p.click('[data-cx=eqas]');await t.wait(400);
 const af=await t.ev(id=>{const A=window.EQADM,u=BLDSHARE.D.byId[id],an=A.analyse(u),x=an.names.find(z=>/2 acastus autocannons/i.test(z.n));return{st:x&&x.st,e:x&&x.e&&x.e.name,hist:A.hist().filter(h=>h.ref&&h.ref.eq===A.gid(u)).length}},AK.id);
-t.ok('F3b. confirmation depuis l\'écran : association enregistrée (« Associé à … »), historisée',af.st==='assoc'&&/Acastus autocannon/i.test(af.e||'')&&af.hist>=1,af);
+t.ok('F3b. confirmation depuis l\'écran : réponse enregistrée (« Ta réponse : c\'est … »), historisée',af.st==='assoc'&&/Acastus autocannon/i.test(af.e||'')&&af.hist>=1,af);
 await t.ev(()=>{const b=document.querySelector('[data-cx=equndo]');b&&b.click()});await t.wait(400);
 const un=await t.ev(id=>{const A=window.EQADM,u=BLDSHARE.D.byId[id],x=A.analyse(u).names.find(z=>/2 acastus autocannons/i.test(z.n));return x&&x.st},AK.id);
 t.ok('F3c. annulation depuis l\'historique : le nom redevient incertain',un==='maybe',un);
 const BS=await t.ev(()=>{const D=BLDSHARE.D,A=window.EQADM,u=D.units.filter(x=>x.n==='Battle Sisters Squad').find(x=>A.analyse(x));return{id:u.id}});
 await H.admOpen(t,BS.id);
-const sx=await t.ev(()=>{const rows=[...document.querySelectorAll('#cxed .eqn')].filter(r=>/simulacrum imperialis|can be equipped/i.test(r.innerText));return rows.map(r=>({txt:r.innerText.slice(0,260),confirm:!!r.querySelector('[data-cx=eqas]'),assoc:!!r.querySelector('[data-cx=eqpick]')}))});
-t.ok('F3d. « boltgun can be equipped with 1 simulacrum imperialis » (une phrase, pas une arme) : signalé « ressemble à une phrase entière », aucun bouton de confirmation rapide, seulement le choix manuel',sx.length>=1&&sx.every(r=>/ressemble à une phrase/.test(r.txt)&&!r.confirm&&r.assoc),sx);
+const sx=await t.ev(()=>{const rows=[...document.querySelectorAll('#cxed .eqq.none')].filter(r=>/simulacrum imperialis|can be equipped/i.test(r.innerText));return rows.map(r=>({txt:r.innerText.slice(0,260),confirm:!!r.querySelector('[data-cx=eqas]'),assoc:!!r.querySelector('[data-cx=eqpick]')}))});
+t.ok('F3d. « boltgun can be equipped with 1 simulacrum imperialis » (une phrase, pas une arme) : la carte dit « Ce n\'est pas un nom d\'arme », aucun bouton de confirmation rapide, seulement le choix manuel',sx.length>=1&&sx.every(r=>/Ce n'est pas un nom d'arme/i.test(r.txt)&&!r.confirm&&r.assoc),sx);
 
 /* F4. aucune arme ni règle n'est inventée : tout ce qui n'existe pas dans la fiche est refusé */
 const f4=await t.ev(id=>{const A=window.EQADM,u=BLDSHARE.D.byId[id],ent=A.weapons(u),sig=JSON.stringify([u.rw,u.mw,u.wp,u.pts]),an=A.analyse(u);const nm=an.names[0];
@@ -67,7 +67,7 @@ const rr=await H.uiRel(t,{t:'qty',a:'e|astartes chainsword',max:0,sc:'unit'});
 const txt5=await H.admText(t);
 const f5=await t.ev(id=>{const A=window.EQADM,E=BIBLCK.eqe(),u=BLDSHARE.D.byId[id],sz=A.sz(u),M=E.model(u),f=E.newFigs(M,sz),an=A.analyse(u),v=E.verify(u,sz,f);return{errs:E.validate(M,sz,f).errors.length,dead:(M.adm.dead||[]).length,reliable:M.reliable,state:v.state,why:v.why.join(' | '),P:an.P.filter(x=>x.k==='unlinked').map(x=>x.msg),level:an.level.lv,st:BIBLCK.unitStatus({ref:'x',name:u.n,size:sz,pts:0,cfg:{lib:u.id,size:sz,figs:f,wq:{},wn:{},wg:{}},subs:[]})}},CJ.id);
 t.ok('F5. restriction « maximum 0 » sur une arme dont le nom du texte n\'est qu\'incertain : elle est enregistrée mais NE SE DÉCLENCHE PAS (aucune erreur) — et c\'est dit : fiche « partielle », restriction signalée avec le nom incertain à confirmer',!rr.err&&f5a.maybe&&f5a.base==='full'&&f5.errs===0&&f5.dead===1&&f5.reliable===false&&f5.state==='partial'&&/inapplicable/.test(f5.why)&&f5.P.length===1&&/Chainsword/.test(f5.P[0])&&f5.level==='partial'&&f5.st.v==='partial',{f5a,f5,rr:rr.err});
-t.ok('F5b. l\'écran de la fiche affiche l\'alerte sur la restriction et dans « À vérifier »',/ne peut pas se déclencher/.test(txt5)&&/restriction qui ne peut pas se déclencher/.test(txt5)&&/Vérification partielle/.test(txt5),txt5.slice(0,600));
+t.ok('F5b. l\'écran de la fiche pose la question sur la règle (« Une de tes règles ne peut pas se déclencher ») et annonce la vérification partielle',/Une de tes règles ne peut pas se déclencher/.test(txt5)&&/vérification partielle/.test(txt5),txt5.slice(0,600));
 await H.openFig(t,CJ,0);const hd=await H.figState(t);
 t.ok('F5c. configurateur : l\'équipement n\'est pas présenté comme « conforme » mais « vérification partielle »',/partielle/.test(hd.head)&&!/conforme/.test(hd.head),hd.head);
 const f5b=await t.ev(id=>{const A=window.EQADM,E=BIBLCK.eqe(),u=BLDSHARE.D.byId[id],sz=A.sz(u),nm=A.analyse(u).names.find(x=>x.n==='Chainsword');const m=A.assoc(u,nm.key,nm.n,nm.e.id,false);const M=E.model(u),f=E.newFigs(M,sz);
@@ -75,8 +75,8 @@ const f5b=await t.ev(id=>{const A=window.EQADM,E=BIBLCK.eqe(),u=BLDSHARE.D.byId[
 t.ok('F5d. après confirmation du nom incertain : la restriction devient effective (elle se déclenche), plus aucune alerte « inapplicable »',!f5b.m&&f5b.dead===0&&f5b.errs.some(e=>/maximum 0/.test(e))&&f5b.P===0,f5b);
 /* F6. l'écran de correction s'affiche sans erreur pour un échantillon de 250 fiches de toute la bibliothèque (avec ou sans composition lue, avec ou sans options comprises) */
 const f6=await t.ev(()=>{const D=BLDSHARE.D,ids=D.units.filter(u=>u.wp&&((u.wp.opt||[]).length||u.wp.loadout)).map(u=>u.id),step=Math.max(1,Math.floor(ids.length/250)),out={n:0,err:[],noSections:0,usable:0,partial:0};
- for(let i=0;i<ids.length;i+=step){const id=ids[i];try{tab='ctr';draw();CXDBG.raw.cxOpen({t:'unit',id});CXDBG.raw.CXS.ed.sub='eq';CXDBG.raw.cxRedraw();const e=document.getElementById('cxed'),txt=e?e.innerText:'';out.n++;
-   if(!/Vérification (complète possible|partielle)|Information supplémentaire nécessaire/.test(txt)||!/Règles communes appliquées/.test(txt)||!/Sauvegardes et export/.test(txt))out.noSections++;if(/Vérification complète possible/.test(txt))out.usable++;if(/Vérification partielle/.test(txt))out.partial++}
+ for(let i=0;i<ids.length;i+=step){const id=ids[i];try{tab='ctr';draw();CXDBG.raw.cxOpen({t:'unit',id});CXDBG.raw.CXS.ed.sub='eq';CXDBG.raw.cxRedraw();const e=document.getElementById('cxed'),txt=e?e.textContent:'';out.n++;
+   if(!/HAMMER lit toutes les options|HAMMER ne lit pas/.test(txt)||!/Ce que HAMMER a compris/.test(txt)||!/Réglages avancés/.test(txt)||!/Règles partagées avec d'autres fiches/.test(txt)||!/Sauvegardes et export/.test(txt))out.noSections++;if(/HAMMER lit toutes les options/.test(txt))out.usable++;if(/HAMMER ne lit pas toutes les options/.test(txt))out.partial++}
   catch(e){out.err.push(id+': '+String(e&&e.message).slice(0,100))}}
  return out});
 t.ok('F6. écran de correction : '+f6.n+' fiches échantillonnées s\'affichent sans erreur, avec niveau de vérification ('+f6.usable+' complète, '+f6.partial+' partielle), règles communes et sauvegardes',f6.n>=200&&f6.err.length===0&&f6.noSections===0,f6);

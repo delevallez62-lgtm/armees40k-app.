@@ -81,7 +81,7 @@ t.ok('D3b. relations lues par le moteur : A et son jumeau en ont 3 (commune + pr
 /* D4. modification depuis B (écran réel) : la correction se répercute sur A, C et le jumeau */
 await H.admOpen(t,B.id);
 const txtB=await H.admText(t);
-t.ok('D4a. l\'écran de B montre la règle commune, son origine, le nombre de fiches concernées et les actions',/Règle commune/.test(txtB)&&/Concerne \d+ fiches? sur \d+/.test(txtB)&&/Modifier pour toutes les fiches concernées/.test(txtB)&&/Détacher cette fiche/.test(txtB)&&/Créée depuis « Char de Combat Leman Russ/.test(txtB),txtB.slice(txtB.indexOf('Règles communes'),txtB.indexOf('Règles communes')+700));
+t.ok('D4a. l\'écran de B montre la règle commune, son origine, le nombre de fiches concernées et les actions',/Partagée/.test(txtB)&&/Concerne \d+ fiches? sur \d+/.test(txtB)&&/Modifier pour toutes les fiches concernées/.test(txtB)&&/Détacher cette fiche/.test(txtB)&&/Créée depuis « Char de Combat Leman Russ/.test(txtB),txtB.slice(txtB.indexOf('Règles communes'),txtB.indexOf('Règles communes')+700));
 await t.p.click('[data-cx=eqcedit]');await t.wait(300);
 await t.p.selectOption('#eqf select[data-cxf="a"]',ST);
 await t.p.click('#eqf [data-cx=eqfsave]');await t.wait(450);

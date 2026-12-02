@@ -15,7 +15,7 @@ t.ok('C1b. natives toujours actives : sauvegarde invulnérable 4+ (profil), Inse
 /* C2. Administratum */
 await H.fxOpen(t,C.id);
 const sec=await H.fxSection(t),cards=await H.fxCards(t);
-t.ok('C2. Administratum : aucune carte d\'effet (rien n\'est rattaché à un équipement), les natives sont listées comme « toujours actives, jamais liées à un équipement »',cards.length===0&&/Aucun effet d'équipement reconnu/.test(sec),{cards:cards.length,sec:sec.slice(0,300)});
+t.ok('C2. Administratum : aucune carte d\'effet (rien n\'est rattaché à un équipement), les natives sont listées comme « toujours actives, jamais liées à un équipement »',cards.length===0&&/Aucun effet d'équipement retenu/.test(sec),{cards:cards.length,sec:sec.slice(0,300)});
 await t.ev(()=>{const d=document.querySelector('#cxed details[data-fxo="_nat"]');d&&(d.open=true)});await t.wait(200);
 const nat=await t.ev(()=>{const d=document.querySelector('#cxed details[data-fxo="_nat"]');return d?d.innerText:''});
 t.ok('C2b. natives : Sauvegarde invulnérable 4+ (profil), Insensible à la douleur 5+ (aptitude), Réduction de dégâts 1 (aptitude)',/Caractéristiques natives \(3\)/.test(nat)&&/Sauvegarde invulnérable 4\+ — profil/.test(nat)&&/Insensible à la douleur 5\+ — aptitude/.test(nat)&&/Réduction de dégâts 1 — aptitude/.test(nat)&&/Toujours actives/.test(nat),nat.slice(0,400));
@@ -46,7 +46,7 @@ const bad=await t.ev(()=>({err:(document.querySelector('#fxf .cxer')||{textConte
 t.ok('C5b. une valeur impossible (9+) est refusée avec un message ; rien n\'est modifié',bad.form&&/2\+ à 6\+/.test(bad.err),bad);
 await H.fxSet(t,'v',6);await H.fxClickCx(t,'eqfxsv');
 const cs2=await H.fxCards(t);
-t.ok('C5c. valeur corrigée à 6+ : l\'effet est enregistré comme « Validé et modifié »',cs2.length===1&&/Sauvegarde invulnérable 6\+/.test(cs2[0].label)&&/Validé et modifié/.test(cs2[0].st),cs2);
+t.ok('C5c. valeur corrigée à 6+ : l\'effet est enregistré comme « Confirmé et modifié »',cs2.length===1&&/Sauvegarde invulnérable 6\+/.test(cs2[0].label)&&/Confirmé et modifié/.test(cs2[0].st),cs2);
 await H.openFig(t,S,fi,'edit');
 const sh2=await H.alt(t,'invulnérable \\d\\+');await H.pick(t,sh2.r,sh2.a);
 const sd=await H.fig(t);

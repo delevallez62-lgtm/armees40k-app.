@@ -58,7 +58,7 @@ await H.fxAct(t,'eqfxed','Brute Shield','cond');
 await t.ev(()=>{const i=document.querySelector('#fxf [data-fxf="without:Bullgryn maul"]');i.checked=true});
 await H.fxClickCx(t,'eqfxsv');
 const c5=await H.fxCards(t);
-t.ok('D5. condition enregistrée : « sans Bullgryn maul » (texte français affiché), état « Validé et modifié »',c5.some(c=>/Brute Shield/i.test(c.eq)&&/Condition : sans/.test(c.txt)&&/Validé et modifié/.test(c.st)),c5.filter(c=>/Brute/i.test(c.eq)).map(c=>c.txt));
+t.ok('D5. condition enregistrée : « sans Bullgryn maul » (texte français affiché), état « Confirmé et modifié »',c5.some(c=>/Brute Shield/i.test(c.eq)&&/Condition : sans/.test(c.txt)&&/Confirmé et modifié/.test(c.st)),c5.filter(c=>/Brute/i.test(c.eq)).map(c=>c.txt));
 await H.openFig(t,O,0,'edit');
 await H.pick(t,1,0);
 const s6=await H.fig(t);

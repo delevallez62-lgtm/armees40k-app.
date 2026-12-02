@@ -59,7 +59,7 @@ const w5=await t.ev(id=>{const A=window.EQADM,u=BLDSHARE.D.byId[id];return A.wea
 const snapB5=await H.digest(t,3);
 await H.admOpen(t,L5.id);
 const txt5=await H.admText(t);
-t.ok('E5a. l\'écran de la fiche montre sa restriction existante (« Restrictions entre les armes — propres à cette fiche (1) »)',/propres à cette fiche \(1\)/.test(txt5)&&/ne peut pas être portée avec/.test(txt5),txt5.slice(txt5.indexOf('Restrictions entre'),txt5.indexOf('Restrictions entre')+300));
+t.ok('E5a. l\'écran de la fiche montre sa règle existante (« Règles de cette fiche (1) »)',/Règles de cette fiche \(1\)/.test(txt5)&&/ne peut pas être portée avec/.test(txt5),txt5.slice(txt5.indexOf('Règles de cette fiche'),txt5.indexOf('Règles de cette fiche')+300));
 const r5=await H.uiRel(t,{t:'qty',a:w5[2],max:1,sc:'unit'});
 const aft5=await t.ev(g=>{const d=CXDBG.raw.cx().eq[g];return{rel:d.rel.map(r=>JSON.stringify(r)),ids:d.ids,assoc:JSON.stringify(d.assoc)}},g5);
 t.ok('E5. nouvelle restriction ajoutée depuis l\'écran : l\'ancienne est conservée à l\'identique (même identifiant, même contenu) et la nouvelle s\'ajoute',!r5.err&&aft5.rel.length===2&&aft5.rel[0]===before5&&aft5.rel[1]!==before5,{r5:r5.err,n:aft5.rel.length,same:aft5.rel[0]===before5});
@@ -98,7 +98,7 @@ const L7=gen.byK[2][0];
 const o7=await t.ev(id=>{const D=BLDSHARE.D,A=window.EQADM,u=D.byId[id],g0=A.gid(u),rec=JSON.stringify(CXDBG.raw.cx().eq[g0]);window.__orig=u;const i=D.units.indexOf(u),nu=JSON.parse(JSON.stringify(u));nu.wp.opt=nu.wp.opt.concat(['None']);D.units[i]=nu;D.byId[id]=nu;
  const g1=A.gid(nu),M=BIBLCK.eqe().model(nu),an=A.analyse(nu);const h=CXDBG.raw.cx().hist;h.push({id:'tmp',ref:{},label:'',at:0});const iss=CXDBG.raw.cxIssues().filter(x=>x.cat==='equip'&&x.ref&&x.ref.id===id);h.pop();
  return{g0,g1,changed:g0!==g1,rec,kept:JSON.stringify(CXDBG.raw.cx().eq[g0])===rec,applied:!!(M.adm&&M.adm.rel.length),orph:A.orphans().filter(o=>o.gid===g0).length,P:an.P.filter(x=>x.k==='orphan').length,iss:iss.map(x=>x.title)}},L7.id);
-t.ok('E7. le texte officiel de la fiche change (mise à jour de la bibliothèque) : les corrections ne sont plus appliquées automatiquement, mais elles sont CONSERVÉES intactes et signalées dans L\'Administratum',o7.changed&&o7.kept&&!o7.applied&&o7.orph===1&&o7.P===1&&o7.iss.some(x=>/ancienne version/.test(x)),o7);
+t.ok('E7. le texte officiel de la fiche change (mise à jour de la bibliothèque) : les corrections ne sont plus appliquées automatiquement, mais elles sont CONSERVÉES intactes et signalées dans L\'Administratum',o7.changed&&o7.kept&&!o7.applied&&o7.orph===1&&o7.P===1&&o7.iss.some(x=>/anciennes corrections/.test(x)),o7);
 await H.admOpen(t,L7.id);const txt7=await H.admText(t);
 t.ok('E7b. l\'écran de la fiche propose « Rattacher à la version actuelle » avec l\'ancien texte',/Corrections d'une ancienne version du texte/.test(txt7)&&/Rattacher à la version actuelle/.test(txt7),txt7.slice(0,300));
 await t.p.click('[data-cx=eqreat]');await t.wait(450);

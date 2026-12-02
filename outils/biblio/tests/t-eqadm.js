@@ -132,22 +132,21 @@ await ev(()=>{tab='ctr';draw()});await wait(300);
 await p.click('[data-cx=tab][data-k=s]');await wait(150);
 await p.fill('[data-cx-q=main]','Baneblade');await wait(300);
 await p.click('#cxres [data-cx=open]');await wait(400);
-const ui1=await ev(()=>({drawer:!!document.querySelector('#cxed details[data-cxo=eq]'),btn:/Corriger les associations et les restrictions/.test(document.getElementById('cxed').textContent)}));
+const ui1=await ev(()=>({drawer:!!document.querySelector('#cxed details[data-cxo=eq]'),btn:/Répondre aux questions|Voir les options d'équipement/.test(document.getElementById('cxed').textContent)}));
 ok('4a. la fiche de l\'unité contient la rubrique « Options d\'équipement »',ui1.drawer&&ui1.btn,ui1);
 await p.click('#cxed details[data-cxo=eq] summary');await wait(200);
 await p.click('[data-cx=eqopen]');await wait(400);
-const ui2=await ev(()=>{const t=document.getElementById('cxed');return{sections:['Texte original des options d\'équipement','Armes enregistrées dans la fiche','Noms à relier','Restrictions entre les armes'].every(s=>t.textContent.includes(s)),noFiche:!t.querySelector('.cxpv .cxst')&&!/ pts/.test(t.textContent.replace(/Restriction|Descriptions/g,'')),actions:/Associer une arme|Modifier l'association|Confirmer/.test(t.textContent),addRel:/Ajouter une restriction/.test(t.textContent),save:/Enregistrer les modifications/.test(t.textContent),ov:document.documentElement.scrollWidth>innerWidth+2}});
-ok('4b. mode correction : texte original, armes de la fiche, associations, restrictions — sans figurines ni points ; pas de débordement',ui2.sections&&ui2.noFiche&&ui2.actions&&ui2.addRel&&ui2.save&&!ui2.ov,ui2);
-/* associer un nom non reconnu depuis l'interface */
-const nm=await ev(()=>{const rows=[...document.querySelectorAll('#cxed .eqn')];const r=rows.find(x=>/Non associé|Incertain/.test(x.textContent));return r?r.querySelector('b').textContent:null});
-if(nm){await p.click('#cxed .eqn:has-text("'+nm.replace(/"/g,'')+'") [data-cx=eqpick], #cxed .eqn:has-text("'+nm.replace(/"/g,'')+'") [data-cx=eqas]');await wait(300);
- const hasPick=await ev(()=>!!document.querySelector('#cxed .eqgd [data-cx=eqas]'));
- if(hasPick){await p.click('#cxed .eqgd [data-cx=eqas] >> nth=0');await wait(400)}else await wait(100);
- const ui3=await ev(n=>{const rows=[...document.querySelectorAll('#cxed .eqn')];const r=rows.find(x=>x.querySelector('b').textContent===n);return{state:r?r.querySelector('.eqs').textContent:'',msg:/Association enregistrée/.test(document.getElementById('cxed').textContent)}},nm);
- ok('4c. association depuis l\'écran : le nom passe à « associé » (« '+nm+' » → '+ui3.state+')',/Associé/.test(ui3.state),ui3)}
-else console.log('⚠ aucun nom à associer dans cette fiche');
+const ui2=await ev(()=>{const t=document.getElementById('cxed');return{sections:['Ce que HAMMER a compris','Réglages avancés','Texte officiel des options','Armes de la fiche','Règles supplémentaires','Règles de cette fiche'].every(s=>t.textContent.includes(s)),noFiche:!t.querySelector('.cxpv .cxst')&&!/ pts/.test(t.textContent.replace(/Restriction|Descriptions/g,'')),actions:/Oui, c'est cette arme|C'est une arme de la fiche|Tout est clair|Changer ma réponse/.test(t.textContent),addRel:/Ajouter une règle/.test(t.textContent),save:/Terminé/.test(t.textContent),ov:document.documentElement.scrollWidth>innerWidth+2}});
+ok('4b. écran simplifié : questions (ou « tout est clair »), ce que HAMMER a compris, réglages avancés, texte officiel, règles — sans figurines ni points ; pas de débordement',ui2.sections&&ui2.noFiche&&ui2.actions&&ui2.addRel&&ui2.save&&!ui2.ov,ui2);
+/* répondre à une question depuis l'écran : un nom non reconnu devient « associé » */
+await ev(()=>{document.querySelectorAll('#cxed details[data-eqd]').forEach(d=>{d.open=true})});
+const nm=await ev(()=>{const c=document.querySelector('#cxed .eqq.maybe, #cxed .eqq.none');return c?{name:c.querySelector('.eqh b').textContent.replace(/[«»]/g,'').trim(),key:(c.querySelector('[data-k]')||{dataset:{}}).dataset.k,quick:!!c.querySelector('[data-cx=eqas]')}:null});
+if(nm){if(nm.quick)await p.click('#cxed .eqq [data-cx=eqas] >> nth=0');else{await p.click('#cxed .eqq [data-cx=eqpick] >> nth=0');await wait(300);await p.click('#cxed .eqpick [data-cx=eqas] >> nth=0')}await wait(400);
+ const ui3=await ev(k=>{const A=window.EQADM,u=BLDSHARE.D.byId[CXDBG.raw.CXS.ed.ref.id],x=A.analyse(u).names.find(z=>z.key===k);return{st:x&&x.st,msg:/C'est noté/.test(document.getElementById('cxed').textContent)}},nm.key);
+ ok('4c. répondre à la question depuis l\'écran : le nom passe à « associé » (« '+nm.name+' ») et le message « C\'est noté » s\'affiche',ui3.st==='assoc'&&ui3.msg,ui3)}
+else console.log('⚠ aucune question de nom dans cette fiche');
 /* ajouter une restriction depuis l'interface */
-await p.click('[data-cx=eqrnew]');await wait(300);
+await p.click('.cxbt > [data-cx=eqrnew]:not([data-o])');await wait(300);
 const ents=await ev(()=>[...document.querySelectorAll('#eqf select[data-cxf=a] option')].map(o=>o.value).filter(Boolean));
 await ev((v)=>{const s=document.querySelector('#eqf select[data-cxf=a]');s.value=v[0];},ents);
 await ev((v)=>{const c=[...document.querySelectorAll('#eqf [data-cxf^="b:"]')].find(x=>x.dataset.cxf!=='b:'+v[0]);if(c)c.checked=true},ents);
@@ -155,22 +154,22 @@ await p.click('[data-cx=eqfsave]');await wait(400);
 const ui4=await ev(()=>({rel:[...document.querySelectorAll('#cxed .eqr')].map(x=>x.textContent).join(' | ').slice(0,200),n:document.querySelectorAll('#cxed .eqr').length}));
 ok('4d. restriction ajoutée depuis l\'écran (incompatible) puis listée avec Modifier / Supprimer',ui4.n>=1&&/ne peut pas être portée avec/.test(ui4.rel),ui4);
 await p.click('[data-cx=eqredit] >> nth=0');await wait(300);
-const ui5=await ev(()=>!!document.querySelector('#eqf')&&/Modifier la restriction/.test(document.getElementById('eqf').textContent));
+const ui5=await ev(()=>!!document.querySelector('#eqf')&&/Modifier la règle/.test(document.getElementById('eqf').textContent));
 await p.click('[data-cx=eqfcancel]');await wait(200);
 ok('4e. modifier une restriction rouvre le formulaire prérempli',ui5);
 await p.click('[data-cx=eqrdel] >> nth=0');await wait(400);
 const ui6=await ev(()=>document.querySelectorAll('#cxed .eqr').length);
 ok('4f. supprimer une restriction',ui6===0,ui6);
 /* retour à la recherche : une autre unité */
-await p.click('[data-cx=eqback]');await wait(200);await p.click('[data-cx=close]');await wait(200);
+await p.click('[data-cx=eqsave]');await wait(200);await p.click('[data-cx=close]');await wait(200);
 await p.fill('[data-cx-q=main]','Boyz');await wait(300);await p.click('#cxres [data-cx=open]');await wait(400);
 const ui7=await ev(()=>!!document.querySelector('#cxed details[data-cxo=eq]'));
 ok('4g. retour à la recherche puis autre unité : même outil disponible',ui7);
 
 /* ---- 4h. alertes de L'Administratum : fiches dont les options ne sont pas reconnues ---- */
-await p.click('[data-cx=eqback]').catch(()=>{});await p.click('[data-cx=close]').catch(()=>{});await wait(200);
+await p.click('[data-cx=eqsave]').catch(()=>{});await p.click('[data-cx=close]').catch(()=>{});await wait(200);
 const iss=await ev(()=>{const t0=performance.now();CXDBG.raw.cxIssues();const ms=Math.round(performance.now()-t0);const l=CXDBG.raw.cxIssues().filter(i=>i.cat==='equip');return{ms,n:l.length,first:l[0]&&{id:l[0].id,name:l[0].name,title:l[0].title,ref:l[0].ref}}});
-ok('4h. une catégorie « Options d\'équipement à relier » liste les fiches à corriger ('+iss.n+' lignes, '+iss.ms+' ms)',iss.n>20&&!!iss.first&&iss.first.ref.eq===1,iss);
+ok('4h. une catégorie « Options d\'équipement : questions » liste les fiches à corriger ('+iss.n+' lignes, '+iss.ms+' ms)',iss.n>20&&!!iss.first&&iss.first.ref.eq===1,iss);
 await p.click('[data-cx=tab][data-k=v]');await wait(200);await ev(()=>{CXDBG.raw.CXS.od.equip=true;draw()});await wait(200);
 await ev(()=>{const b=document.querySelector('details[data-cxod=equip] [data-cx=fix]');b&&b.click()});await wait(400);
 const fx=await ev(()=>({t:(document.querySelector('#cxed b')||{}).textContent||'',eq:!!document.querySelector('#cxed .eqsec')}));
@@ -188,6 +187,7 @@ ok('4j. restriction visant une arme absente de la fiche : signalée et ignorée 
 /* ---- 5. sélection d'un nom dans le texte (mots touchés) et nom écrit à la main ---- */
 await p.click('[data-cx=tab][data-k=s]');await wait(150);await p.fill('[data-cx-q=main]','Boyz');await wait(300);await p.click('#cxres [data-cx=open]');await wait(400);
 await ev(()=>{const d=document.querySelector('#cxed details[data-cxo=eq]');if(d&&!d.open)d.open=true});await wait(150);await p.click('[data-cx=eqopen]');await wait(300);
+await ev(()=>{document.querySelectorAll('#cxed details[data-eqd]').forEach(d=>{d.open=true})});await wait(150);
 await p.click('[data-cx=eqwo] >> nth=0');await wait(300);
 const nw=await ev(()=>document.querySelectorAll('#cxed .eqw').length);
 await p.click('#cxed .eqw >> nth=3');await wait(100);await p.click('#cxed .eqw >> nth=4');await wait(150);
