@@ -81,7 +81,13 @@ const EQE=(()=>{
    if(adm){const cn=n=>{const c=adm.canon(n);return c==null?n:c};
     Object.keys(M.base).forEach(i=>{M.base[i]=(M.base[i]||[]).map(x=>({n:cn(x.n),q:x.q}))});
     M.rules.forEach(r=>{r.from=(r.from||[]).map(x=>cn(typeof x==="string"?x:x&&x.n));r.req=(r.req||[]).map(x=>cn(typeof x==="string"?x:x&&x.n));r.alts=r.alts.map(a=>a.map(x=>({n:cn(x.n),q:x.q})))});
-    M.adm={gid:adm.gid,sig:adm.sig,rel:adm.rel||[]}}
+    M.adm={gid:adm.gid,sig:adm.sig,rel:adm.rel||[]};
+    /* restriction inapplicable : une arme dont AUCUN nom du texte (équipement de base, remplacements, ajouts) ne correspond, après les associations, ne peut jamais être portée :
+       la restriction ne se déclenchera pas. Elle est signalée (la fiche passe en « vérification partielle ») au lieu d'être présentée comme fonctionnelle. */
+    const reach=new Set();Object.keys(M.base).forEach(i=>(M.base[i]||[]).forEach(x=>reach.add(K(x.n))));
+    M.rules.forEach(r=>{(r.from||[]).forEach(n=>reach.add(K(n)));(r.req||[]).forEach(n=>reach.add(K(n)));r.alts.forEach(a=>a.forEach(x=>reach.add(K(x.n))))});
+    const dead=[];M.adm.rel.forEach(r=>{const ws=[...(r.a||[]),...(r.b||[]),...(r.conds||[]).filter(c=>c.t==="w").map(c=>c.cn||c.w),...((r.sets||[]).flat())],miss=[...new Set(ws.filter(w=>w&&!reach.has(K(w))))];if(miss.length)dead.push({id:r.id,t:r.t,miss})});
+    M.adm.dead=dead;dead.forEach(d=>M.issues.push("restriction ajoutée dans L'Administratum inapplicable : aucune figurine ne peut porter « "+d.miss.map(n=>itemTxt(n)).join(" », « ")+" » d'après le texte (nom du texte non relié à l'arme)"))}
    const baseOk=T.every(t=>M.base[t.i]&&M.base[t.i].length);M.usable=baseOk;M.reliable=baseOk&&!M.issues.length;
    if(!baseOk)M.issues.push("équipement de base incomplet")}
   else M.issues.push("composition de l'unité non lue");
@@ -106,20 +112,28 @@ const EQE=(()=>{
   return{names:all,unread,opts,M}}
  /* restrictions de l'administrateur */
  const relFind=(items,k)=>items.filter(x=>K(x.n)===k).reduce((s,x)=>s+(x.q||0),0);
- function relCheck(M,size,final,errors){const rels=(M.adm&&M.adm.rel)||[];if(!rels.length)return;const nm=n=>itemTxt(n),qy=(it,k)=>relFind(it,k),has=(it,k)=>qy(it,k)>0;
-  rels.forEach(r=>{const ak=r.ak||(r.a||[]).map(K),bk=r.bk||(r.b||[]).map(K);
-   if(r.t==="qty"){const tot=final.reduce((s,it)=>s+qy(it,ak[0]),0),lm=v=>v==null||v===""?null:(r.per?Math.floor(size/r.per)*+v:+v),mx=lm(r.max),mn=lm(r.min);
-    if(mx!=null&&tot>mx)errors.push({adm:r.id,msg:"« "+nm(r.a[0])+" » : maximum "+mx+" dans l'unité ("+tot+" prévus)"+(r.per?" pour "+size+" figurines":"")});
-    if(mn!=null&&tot<mn)errors.push({adm:r.id,msg:"« "+nm(r.a[0])+" » : minimum "+mn+" dans l'unité ("+tot+" prévus)"+(r.per?" pour "+size+" figurines":"")});return}
-   final.forEach((it,i)=>{
-    if(r.t==="inc"){if(has(it,ak[0]))bk.forEach((k,j)=>{if(has(it,k))errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » ne peut pas être pris avec « "+nm(r.b[j])+" »"})})}
-    else if(r.t==="req"){if(has(it,ak[0])){const ok=r.any?bk.some(k=>has(it,k)):bk.every(k=>has(it,k));if(!ok)errors.push({fig:i,adm:r.id,msg:r.any?"« "+nm(r.a[0])+" » nécessite l'un de : "+r.b.map(nm).join(", "):"« "+nm(r.a[0])+" » nécessite « "+r.b.filter((n,j)=>!has(it,bk[j])).map(nm).join(" », « ")+" »"})}}
-    else if(r.t==="exc"){const gk=r.gk||[...ak,...bk],gn=r.g||[...r.a,...r.b],pres=gk.map((k,j)=>has(it,k)?j:-1).filter(j=>j>=0);if(pres.length>1)errors.push({fig:i,adm:r.id,msg:"Choix exclusif : « "+nm(gn[pres[0]])+" » et « "+nm(gn[pres[1]])+" » ne peuvent pas être pris ensemble"})}
-    else if(r.t==="cnd"){if(has(it,ak[0])){(r.conds||[]).forEach(c=>{if(c.t==="size"){const ok=c.op==="<="?size<=c.n:size>=c.n;if(!ok)errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » n'est possible que si l'unité compte "+(c.op==="<="?"au plus ":"au moins ")+c.n+" figurines"})}
-      else{const k=K(c.cn||c.w),h=has(it,k);if(c.has?!h:h)errors.push({fig:i,adm:r.id,msg:"« "+nm(r.a[0])+" » n'est possible que si la figurine "+(c.has?"porte":"ne porte pas")+" « "+nm(c.cn||c.w)+" »"})}})}}})})}
+ /* restrictions de l'administrateur (L'Administratum) : contrôle d'une configuration figurine par figurine.
+    Une restriction peut être limitée à certains types de figurine (r.ty : sergent, chef…) ; sans équipement détaillé (figs absent) elle n'est pas contrôlable et n'est jamais comptée comme vérifiée. */
+ function relCheck(M,size,final,errors,figs){const rels=(M.adm&&M.adm.rel)||[];if(!rels.length)return;const nm=n=>itemTxt(n),qy=(it,k)=>relFind(it,k),has=(it,k)=>qy(it,k)>0;
+  const tyOn=r=>!!(r.ty&&r.ty.length),tyOk=(r,i)=>{if(!tyOn(r))return true;const f=figs&&figs[i],t=f&&M.types[f.t];return !!t&&r.ty.includes(t.k)};
+  rels.forEach(r=>{if(tyOn(r)&&!figs)return;const ak=(r.a||[]).map(K),bk=(r.b||[]).map(K),E0=m=>({adm:r.id,sc:r.sc||null,msg:m});
+   if(r.t==="qty"){const tot=final.reduce((s,it,i)=>tyOk(r,i)?s+qy(it,ak[0]):s,0),lm=v=>v==null||v===""?null:(r.per?Math.floor(size/r.per)*+v:+v),mx=lm(r.max),mn=lm(r.min),who=tyOn(r)?" (figurines concernées)":" dans l'unité";
+    if(mx!=null&&tot>mx)errors.push(E0("« "+nm(r.a[0])+" » : maximum "+mx+who+" ("+tot+" prévus)"+(r.per?" pour "+size+" figurines":"")));
+    if(mn!=null&&tot<mn)errors.push(E0("« "+nm(r.a[0])+" » : minimum "+mn+who+" ("+tot+" prévus)"+(r.per?" pour "+size+" figurines":"")));return}
+   final.forEach((it,i)=>{if(!tyOk(r,i))return;const W=m=>Object.assign(E0(m),{fig:i});
+    if(r.t==="inc"){if(has(it,ak[0]))bk.forEach((k,j)=>{if(has(it,k))errors.push(W("« "+nm(r.a[0])+" » ne peut pas être pris avec « "+nm(r.b[j])+" »"))})}
+    else if(r.t==="req"){if(has(it,ak[0])){const ok=r.any?bk.some(k=>has(it,k)):bk.every(k=>has(it,k));if(!ok)errors.push(W(r.any?"« "+nm(r.a[0])+" » nécessite l'un de : "+r.b.map(nm).join(", "):"« "+nm(r.a[0])+" » nécessite « "+r.b.filter((n,j)=>!has(it,bk[j])).map(nm).join(" », « ")+" »"))}}
+    else if(r.t==="exc"){const gn=r.g||[...r.a,...r.b],gk=gn.map(K),pres=gk.map((k,j)=>has(it,k)?j:-1).filter(j=>j>=0);if(pres.length>1)errors.push(W("Choix exclusif : « "+nm(gn[pres[0]])+" » et « "+nm(gn[pres[1]])+" » ne peuvent pas être pris ensemble"))}
+    else if(r.t==="cnd"){if(has(it,ak[0])){(r.conds||[]).forEach(c=>{if(c.t==="size"){const ok=c.op==="<="?size<=c.n:size>=c.n;if(!ok)errors.push(W("« "+nm(r.a[0])+" » n'est possible que si l'unité compte "+(c.op==="<="?"au plus ":"au moins ")+c.n+" figurines"))}
+      else{const k=K(c.cn||c.w),h=has(it,k);if(c.has?!h:h)errors.push(W("« "+nm(r.a[0])+" » n'est possible que si la figurine "+(c.has?"porte":"ne porte pas")+" « "+nm(c.cn||c.w)+" »"))}})}}
+    /* combinaison interdite : la figurine ne peut pas porter TOUTES ces armes ensemble (même si chaque paire reste permise) */
+    else if(r.t==="fbd"){const gn=r.g||[...r.a,...r.b],gk=gn.map(K);if(gk.length>1&&gk.every(k=>has(it,k)))errors.push(W("La combinaison « "+gn.map(nm).join(" » + « ")+" » n'est pas permise"))}
+    /* combinaisons autorisées : parmi ces armes, la figurine ne peut porter que l'une des combinaisons listées (ou aucune) */
+    else if(r.t==="alw"){const sets=(r.sets||[]).map(s=>s.map(K)),uk=[...new Set(sets.flat())],pres=uk.filter(k=>has(it,k));
+     if(pres.length&&!sets.some(s=>s.length===pres.length&&s.every(k=>pres.includes(k)))){const nmOf=k=>{for(const s of r.sets||[])for(const n of s)if(K(n)===k)return n;return k};errors.push(W("Combinaison non autorisée : « "+pres.map(k=>nm(nmOf(k))).join(" » + « ")+" » (permises : "+(r.sets||[]).map(s=>s.map(nm).join(" + ")).join(" ; ")+")"))}}})})}
  /* « A remplace B » : l'équipement B disparaît quand A est choisi par une option (jamais d'ajout en plus) */
- function relReplace(M,items,added){const rels=((M.adm&&M.adm.rel)||[]).filter(r=>r.t==="rep");if(!rels.length)return items;
-  rels.forEach(r=>{const ak=r.ak||(r.a||[]).map(K),bk=r.bk||(r.b||[]).map(K);if(!added.has(ak[0]))return;let n=relFind(items,ak[0]);bk.forEach(k=>{let rm=n;items=items.map(x=>{if(rm>0&&K(x.n)===k){const d=Math.min(rm,x.q);rm-=d;return x.q-d>0?{n:x.n,q:x.q-d}:null}return x}).filter(Boolean)})});return items}
+ function relReplace(M,items,added,fig){const rels=((M.adm&&M.adm.rel)||[]).filter(r=>r.t==="rep");if(!rels.length)return items;
+  rels.forEach(r=>{if(r.ty&&r.ty.length){const t=fig&&M.types[fig.t];if(!t||!r.ty.includes(t.k))return}const ak=(r.a||[]).map(K),bk=(r.b||[]).map(K);if(!added.has(ak[0]))return;let n=relFind(items,ak[0]);bk.forEach(k=>{let rm=n;items=items.map(x=>{if(rm>0&&K(x.n)===k){const d=Math.min(rm,x.q);rm-=d;return x.q-d>0?{n:x.n,q:x.q-d}:null}return x}).filter(Boolean)})});return items}
  /* composition pour un effectif donné : types fixes + au plus un type variable */
  function counts(M,size){const T=M.types,fixed=T.filter(t=>t.min===t.max),flex=T.filter(t=>t.min!==t.max);
   const fs=fixed.reduce((a,t)=>a+t.min,0);
@@ -155,7 +169,7 @@ const EQE=(()=>{
     r.from.forEach(n=>{let rm=1;items=items.map(x=>{if(rm&&K(x.n)===K(n)){rm--;return x.q>1?{n:x.n,q:x.q-1}:null}return x}).filter(Boolean)});
     r.alts[ai].forEach(a=>{added.add(K(a.n));const e=items.find(x=>K(x.n)===K(a.n));if(e)e.q+=a.q;else items.push({n:a.n,q:a.q})});pending.splice(i,1);prog=true;break}}
   pending.forEach(({r})=>err.push({rule:r.id,msg:"« "+(r.from.map(itemTxt).join(" + ")||"équipement")+" » n'est plus disponible (déjà remplacé ou absent)"}));
-  items=relReplace(M,items,added);
+  items=relReplace(M,items,added,fig);
   return{items,err}}
  /* validation complète : erreurs précises (figurine, équipement, règle) */
  function validate(M,size,figs){const errors=[];if(!M||!M.usable)return{errors:[{msg:"équipement non vérifiable pour cette fiche"}],final:[]};
@@ -165,9 +179,19 @@ const EQE=(()=>{
   (figs||[]).forEach((f,i)=>{const fi=figItems(M,f);final.push(fi.items);fi.err.forEach(e=>errors.push({fig:i,rule:e.rule,msg:e.msg}));
    Object.keys(f.c||{}).forEach(rid=>{if((f.c[rid]||[]).length>1)errors.push({fig:i,rule:+rid,msg:"Une seule option à la fois pour « "+((M.rules[+rid]||{from:[]}).from.map(itemTxt).join(" + ")||"cette option")+" »"})});
    Object.keys(f.c||{}).forEach(rid=>{if((f.c[rid]||[]).length){(use[rid]=use[rid]||[]).push(i)}})});
-  relCheck(M,size,final,errors);
+  relCheck(M,size,final,errors,figs);
   Object.keys(use).forEach(rid=>{const r=M.rules[+rid];if(!r)return;const L=lim(r,size);if(use[rid].length>L)errors.push({rule:r.id,figs:use[rid],fig:use[rid][L],msg:L?"Maximum "+L+" figurine"+(L>1?"s":"")+" pour cette option ("+size+" figurines)":"Option non permise à "+size+" figurine"+(size>1?"s":"")})});
   return{errors,final}}
+ /* état de vérification d'une configuration : jamais de « validée » pour ce que le moteur ne peut pas contrôler
+    full = entièrement vérifiée · partial = aucune erreur, mais une partie des règles n'est pas contrôlable · bad = invalide · need = information supplémentaire nécessaire */
+ function verify(lib,size,figs){const M=model(lib);
+  if(!M)return{state:"need",why:["fiche non liée à la bibliothèque"]};
+  if(!M.usable)return{state:"need",M,why:["composition ou équipement de base non lus : la fiche n'est pas vérifiable figurine par figurine"].concat((M.issues||[]).slice(0,2))};
+  if(!counts(M,size))return{state:"need",M,why:["effectif "+size+" non prévu pour cette composition"]};
+  if(!figs||figs.length!==size)return{state:"need",M,why:["équipement non détaillé figurine par figurine"]};
+  const v=validate(M,size,figs);if(v.errors.length)return{state:"bad",M,errors:v.errors,why:v.errors.slice(0,3).map(e=>e.msg)};
+  if(!M.reliable)return{state:"partial",M,why:(M.issues||[]).slice(0,4)};
+  return{state:"full",M,why:[]}}
  /* options offertes à une figurine, avec état et raison */
  function options(M,size,figs,i){const f=figs[i],out=[];const base=validate(M,size,figs).errors.map(e=>e.msg+"|"+(e.fig!=null?e.fig:""));
   M.rules.forEach(r=>{if(!r.types.includes(f.t))return;const cur=(f.c[r.id]||[]);const alts=r.alts.map((a,ai)=>{
@@ -194,4 +218,4 @@ const EQE=(()=>{
      for(let j=0;j<figs.length&&n>0;j++){const f=figs[j];if(!r.types.includes(f.t)||(f.c[r.id]||[]).length)continue;
       const t=JSON.parse(JSON.stringify(figs));t[j].c[r.id]=[ai];const v=validate(M,size,t);if(!v.errors.length){figs[j].c[r.id]=[ai];n--}}})});
   return figs}
- return{model,names,reset:()=>cache.clear(),rel:relCheck,counts,compatible,newFigs,resize,setCount,flexN,tally,validate,options,totals,fromCounts,setAlias,alias:(n,c)=>ALIAS(n,c),figItems,lim,itemTxt,altTxt}})();
+ return{model,names,verify,reset:()=>cache.clear(),rel:relCheck,counts,compatible,newFigs,resize,setCount,flexN,tally,validate,options,totals,fromCounts,setAlias,alias:(n,c)=>ALIAS(n,c),figItems,lim,itemTxt,altTxt}})();

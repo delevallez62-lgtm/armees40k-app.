@@ -134,8 +134,10 @@ function lckEquipCheck(u,lib,size,out){
  if(!unk.length)sel.forEach(k=>{const b=lckBase(k);if(known.has(b)&&!inR.has(b)&&!(loadout&&(loadout.includes(b)||loadStem.includes(b)))&&!near(k)&&!near(b)){out.push({lv:"warn",u:nm,t:eq.g[k].name+" : absente de la fiche officielle",d:"À vérifier : certaines fiches omettent des armes"})}});
  const unr=sel.filter(k=>{const b=lckBase(k);return !(known.has(b)||inR.has(b)||(loadout&&loadout.includes(b)))}).map(k=>eq.g[k].name);
  if(unr.length)out.push({lv:"info",u:nm,t:"Nom d'arme non reconnu : "+unr.join(", ")});
- try{if(typeof eqTotalsCheck=="function")eqTotalsCheck(lib,size,eq.g,out,nm)}catch(_){}
- if(!issues)out.push({lv:"ok",u:nm,t:"Équipement conforme"+(unk.length?" ("+unk.length+" option"+(unk.length>1?"s":"")+" à relire sur la fiche)":"")});
+ const n0=out.length;let tc={unchecked:[],checked:0};try{if(typeof eqTotalsCheck=="function")tc=eqTotalsCheck(lib,size,eq.g,out,nm)||tc}catch(_){}
+ const adminBad=out.slice(n0).filter(x=>x.lv==="bad").length;
+ /* sans équipement détaillé figurine par figurine, on ne contrôle que les quantités : on ne prétend jamais vérifier les incompatibilités individuelles */
+ if(!issues&&!adminBad)out.push({lv:"part",v:"partial",u:nm,t:"Aucune erreur sur les quantités — vérification partielle",d:"Équipement non détaillé figurine par figurine : les incompatibilités et restrictions individuelles ne peuvent pas être contrôlées"+(unk.length?" · "+unk.length+" option"+(unk.length>1?"s":"")+" à relire sur la fiche":"")+(tc.unchecked.length?" · restrictions de L'Administratum non contrôlables : "+tc.unchecked.slice(0,3).join(" ; "):"")});
  else if(unk.length)out.push({lv:"info",u:nm,t:unk.length+" option"+(unk.length>1?"s":"")+" non analysable"+(unk.length>1?"s":"")+" : relis la fiche"})}
 /* ----- restrictions d'une optimisation (texte : « X model only ») ----- */
 function lckEnhRestrict(e,bearer){const m=/^\s*([^.:]+?)\s+(?:model|unit)s?\s+only\b/i.exec(String(e.d||"").replace(/\*\*/g,""));if(!m)return null;
@@ -147,8 +149,8 @@ function lckEqEntry(e,Q){if(!e.lib)return;const n=(e.u.cfg&&e.u.cfg.size)||+e.u.
   try{const M=e.u.cfg&&e.u.cfg.figs?EQE.model(e.lib):null;
    if(M&&EQE.compatible(M,n)&&e.u.cfg.figs.length===n){const v=EQE.validate(M,n,e.u.cfg.figs),nm=lckName(e.lib),fn=(i)=>{const f=e.u.cfg.figs[i],same=e.u.cfg.figs.filter(g=>g.t===f.t);return M.types[f.t].name+(same.length>1?" "+(e.u.cfg.figs.slice(0,i+1).filter(g=>g.t===f.t).length):"")};
     v.errors.forEach(x=>Q.push({lv:"bad",u:nm,t:(x.fig!=null?fn(x.fig)+" : ":"")+x.msg,d:x.rule!=null?"Règle : "+M.rules[x.rule].txt.slice(0,120):(x.adm?"Restriction ajoutée dans L'Administratum":"")}));
-    if(!v.errors.length)Q.push({lv:"ok",u:nm,t:"Équipement conforme (figurine par figurine)"});
-    if(!M.reliable)Q.push({lv:"info",u:nm,t:"Validation partielle",d:M.issues.slice(0,2).join(" · ")});return}}catch(x){}
+    if(!v.errors.length){if(M.reliable)Q.push({lv:"ok",v:"full",u:nm,t:"Équipement conforme (figurine par figurine)"});
+     else Q.push({lv:"part",v:"partial",u:nm,t:"Aucune erreur — vérification partielle",d:"Une partie des règles de la fiche n'est pas comprise par l'appli : "+M.issues.slice(0,2).join(" · ")})}return}}catch(x){}
   try{lckEquipCheck(e.u,e.lib,n,Q)}catch(x){}}
 /* ----- contrôle complet ----- */
 function lckRun(L){const out=[],sec=[];const size=lckSize(L),S0=LSZ[size],lim=lckLim(L,size),b=L.bld||{};
@@ -223,7 +225,7 @@ function lckRun(L){const out=[],sec=[];const size=lckSize(L),S0=LSZ[size],lim=lc
  sec.push({id:"comp",t:"📋 Composition (règles V11)",items:C,warlord:chars.map(e=>({v:e.i+"."+(e.j==null?"":e.j),n:e.u.name,sel:wl===e.i+"."+(e.j==null?"":e.j)}))});
  /* 3. équipements */
  const Q=[];ent.forEach(e=>lckEqEntry(e,Q));
- {const nd=[...new Set(Q.filter(x=>x.nodet).map(x=>x.nodet))];for(let k=Q.length-1;k>=0;k--)if(Q[k].nodet)Q.splice(k,1);if(nd.length)Q.push({lv:"info",t:nd.length+" unité"+(nd.length>1?"s":"")+" sans équipement détaillé (options non vérifiables) : "+nd.slice(0,6).join(", ")+(nd.length>6?"…":"")+". Choisis leurs armes dans le constructeur pour les contrôler."})}
+ {const nd=[...new Set(Q.filter(x=>x.nodet).map(x=>x.nodet))];for(let k=Q.length-1;k>=0;k--)if(Q[k].nodet)Q.splice(k,1);if(nd.length)Q.push({lv:"need",v:"need",t:nd.length+" unité"+(nd.length>1?"s":"")+" sans équipement détaillé (options non vérifiables) : "+nd.slice(0,6).join(", ")+(nd.length>6?"…":"")+". Choisis leurs armes dans le constructeur pour les contrôler."})}
  /* données manquantes : stats d'un type de figurine absentes de la bibliothèque (ex. Beast Snagga Boy des Kommandos) */
  ent.filter(e=>e.top&&e.lib).forEach(e=>{try{const mm=modelsMissing(e.lib);if(mm.length&&(((S.coll[e.u.ref]||{}).mdl||[]).filter(m=>m.st).length<2))Q.push({lv:"warn",u:e.u.name,t:"caractéristiques de « "+mm.join(" / ")+" » absentes de la bibliothèque : valeurs de « "+(((e.lib.pr||[])[0]||{}).n||"")+" » utilisées, à vérifier"})}catch(_){}});
  if(!Q.length)Q.push({lv:"info",t:"Aucun équipement détaillé à vérifier (utilise le constructeur pour choisir les armes de chaque unité)"});
@@ -237,7 +239,7 @@ function lckRun(L){const out=[],sec=[];const size=lckSize(L),S0=LSZ[size],lim=lc
  T.push({lv:"info",t:"Selon l'événement",d:"Liste en anglais, Forge World, alliés : voir le pack du tournoi"});
  sec.push({id:"tour",t:"🏆 Préparation tournoi",items:T});
  sec.forEach(s=>{const m=new Map();s.items.forEach(i=>{const k=i.lv+"|"+(i.u||"")+"|"+i.t;if(m.has(k))m.get(k).n++;else m.set(k,Object.assign({n:1},i))});s.items=[...m.values()].map(i=>{if(i.n>1)i.t+=" (×"+i.n+")";return i})});
- const cnts={bad:0,warn:0,ok:0,info:0};sec.forEach(s=>s.items.forEach(i=>cnts[i.lv]=(cnts[i.lv]||0)+1));
+ const cnts={bad:0,warn:0,ok:0,info:0,part:0,need:0};sec.forEach(s=>s.items.forEach(i=>cnts[i.lv]=(cnts[i.lv]||0)+1));
  return{sec,counts:cnts,size,lim,total}}
 /* ----- liste au format « soumission » ----- */
 function lckText(L){const r=lckRun(L),S0=LSZ[r.size],b=L.bld||{},R=calc(L),ds=detsOf(L);const o=[];
@@ -262,19 +264,21 @@ function lckCss(){if(document.getElementById("lckcss"))return;const s=document.c
 #lchk .it{display:flex;gap:8px;padding:6px 0;border-top:1px solid var(--bd);font-size:14px;line-height:1.35}#lchk .it i{font-style:normal;flex:none;width:20px}
 #lchk .it.bad{color:#ff9d9d}#lchk .it.warn{color:#ffd37a}#lchk .it.ok{color:#9be6bd}#lchk .it.info{color:var(--mu)}#lchk .it small{display:block;color:var(--mu)}
 #lchk table{width:100%;border-collapse:collapse;font-size:12.5px;margin:8px 0}#lchk td,#lchk th{padding:4px 3px;border-bottom:1px solid var(--bd);text-align:right}#lchk td:first-child,#lchk th:first-child{text-align:left}
-#lchk .vd{font-size:18px;font-weight:800;padding:10px 12px;border-radius:12px;margin:10px 0}#lchk .vd.ok{background:#17402c;color:#b9f1d2}#lchk .vd.warn{background:#5a4416;color:#ffe3a6}#lchk .vd.bad{background:#5a2323;color:#ffd0d0}#lchk h4{margin:12px 0 2px}#lchk .ct{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}#lchk select{width:100%;margin:4px 0}#lchk .src{font-size:12px;color:var(--mu);margin-top:8px}#lchk .src a{color:var(--ac)}`;document.head.appendChild(s)}
-const lckIc={bad:"❌",warn:"⚠️",ok:"✅",info:"ℹ️"};
+#lchk .vd{font-size:18px;font-weight:800;padding:10px 12px;border-radius:12px;margin:10px 0}#lchk .vd.ok{background:#17402c;color:#b9f1d2}#lchk .vd.warn{background:#5a4416;color:#ffe3a6}#lchk .vd.bad{background:#5a2323;color:#ffd0d0}#lchk .vd.part{background:#5a4416;color:#ffe3a6;border:1px dashed #d9a93a}#lchk .it.part,#lchk .it.need{color:#ffd37a}#lchk h4{margin:12px 0 2px}#lchk .ct{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}#lchk select{width:100%;margin:4px 0}#lchk .src{font-size:12px;color:var(--mu);margin-top:8px}#lchk .src a{color:var(--ac)}`;document.head.appendChild(s)}
+const lckIc={bad:"❌",warn:"⚠️",ok:"✅",info:"ℹ️",part:"🟡",need:"❓"};
 function lckHtml(L){const r=lckRun(L),S0=LSZ[r.size];const all=[];r.sec.forEach(s=>s.items.forEach(x=>all.push(Object.assign({sec:s.id},x))));
- const bad=all.filter(x=>x.lv==="bad"),warn=all.filter(x=>x.lv==="warn"),okk=all.filter(x=>x.lv==="ok"),info=all.filter(x=>x.lv==="info"&&x.sec!=="tour");
+ const bad=all.filter(x=>x.lv==="bad"),warn=all.filter(x=>x.lv==="warn"),okk=all.filter(x=>x.lv==="ok"),info=all.filter(x=>x.lv==="info"&&x.sec!=="tour"),part=all.filter(x=>x.lv==="part"),need=all.filter(x=>x.lv==="need");
  const it=x=>`<div class="it ${x.lv}"><i>${lckIc[x.lv]||""}</i><span><b>${x.u?E(x.u)+" — ":""}${E(x.t)}</b>${x.d?`<small>${E(x.d)}</small>`:""}</span></div>`;
  const comp=r.sec.find(s=>s.id==="comp"),pts=r.sec.find(s=>s.id==="pts"),tour=r.sec.find(s=>s.id==="tour");
  let h=`<div class="pp"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3>Vérifier la liste</h3><button class="b" data-lck="close" aria-label="Fermer">✕</button></div>
  <div class="mu" style="margin-top:2px"><b>${E(L.name)}</b> · ${fmt(r.total)} / ${fmt(r.lim)} pts</div>
  <div class="ct">${Object.keys(LSZ).map(k=>`<button class="b${r.size===k?" p":""}" data-lck="size" data-v="${k}">${LSZ[k].n} ${fmt(LSZ[k].pts)}</button>`).join("")}</div>
  <div class="mu" style="font-size:12px">${S0.dp} points de détachement · ${S0.enh} optimisations · ${S0.unit} exemplaires par fiche (×2 Ligne/Transport, 1 Héros épique)</div>
- <div class="vd ${bad.length?"bad":warn.length?"warn":"ok"}">${bad.length?"❌ "+bad.length+" erreur"+(bad.length>1?"s":"")+" à corriger":warn.length?"⚠️ Aucune erreur · "+warn.length+" point"+(warn.length>1?"s":"")+" à vérifier":"✅ Liste conforme"}</div>`;
+ <div class="vd ${bad.length?"bad":warn.length?"warn":need.length||part.length?"part":"ok"}">${bad.length?"❌ "+bad.length+" erreur"+(bad.length>1?"s":"")+" à corriger":warn.length?"⚠️ Aucune erreur · "+warn.length+" point"+(warn.length>1?"s":"")+" à vérifier":need.length?"❓ Aucune erreur trouvée · information supplémentaire nécessaire : équipement à vérifier":part.length?"🟡 Aucune erreur détectée · vérification partielle ("+part.length+" unité"+(part.length>1?"s":"")+" à vérifier)":"✅ Liste conforme"}</div>`;
  if(bad.length)h+=`<h4>À corriger</h4>`+bad.map(it).join("");
  if(warn.length)h+=`<h4>À vérifier</h4>`+warn.map(it).join("");
+ if(need.length)h+=`<h4>❓ Information supplémentaire nécessaire</h4>`+need.map(it).join("");
+ if(part.length)h+=`<h4>🟡 Vérification partielle</h4>`+part.map(it).join("");
  if(comp&&comp.warlord&&comp.warlord.length)h+=`<label class="mu" style="display:block;margin-top:10px">Seigneur de guerre<select data-lck="wl"><option value="">— à choisir —</option>${comp.warlord.map(w=>`<option value="${E(w.v)}"${w.sel?" selected":""}>${E(w.n)}</option>`).join("")}</select></label>`;
  h+=`<details><summary>💰 Détail des points</summary><div class="w"><table><tr><th>Unité</th><th>Fig.</th><th>Base</th><th>Équip.</th><th>Optim.</th><th>Meneur</th><th>Total</th></tr>${(pts.table||[]).map(t=>`<tr><td>${E(t.n)}</td><td>${t.sz}</td><td>${t.base}</td><td>${t.eq||"·"}</td><td>${t.en||"·"}</td><td>${t.sub||"·"}</td><td><b>${t.tot}</b></td></tr>`).join("")}<tr><td colspan="6"><b>Total</b></td><td><b>${fmt(r.total)}</b></td></tr></table></div></details>`;
  if(okk.length)h+=`<details><summary>✅ Conforme (${okk.length})</summary>${okk.map(it).join("")}</details>`;
@@ -322,13 +326,14 @@ function lckPop(o){lckCss();let p=document.getElementById("lckpop");if(p)p.remov
  p.innerHTML=`<div class="pk"><h3>${E(o.t)}</h3>${o.p?`<p class="mu" style="margin:6px 0">${E(o.p)}</p>`:""}<ul>${(o.items||[]).map(x=>`<li><b>${E(x.t||x)}</b>${x.d?`<small>${E(x.d)}</small>`:""}</li>`).join("")}</ul><div class="ct">${(o.buttons||[]).map(b=>`<button class="b${b.cls?" "+b.cls:""}" data-lckp="${b.k}">${E(b.l)}</button>`).join("")}</div></div>`;
  document.body.appendChild(p);p.addEventListener("click",ev=>{const b=ev.target.closest("[data-lckp]");if(!b)return;ev.preventDefault();ev.stopPropagation();p.remove();if(o.cb)o.cb(b.dataset.lckp)},true)}
 (function(){const c=document.createElement("style");c.id="lckpopcss";c.textContent=`#lckpop{position:fixed;inset:0;z-index:130;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}#lckpop .pk{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:16px;padding:16px;width:min(420px,100%);max-height:86vh;overflow:auto}#lckpop h3{margin:0}#lckpop ul{padding-left:18px;margin:8px 0}#lckpop li{margin:6px 0;line-height:1.35}#lckpop small{display:block;color:var(--mu)}#lckpop .ct{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}#lckpop .ct .b{flex:1;min-height:44px}`;document.head.appendChild(c)})();
-/* statut d'équipement d'une unité de la liste : ok | bad | warn | na (fiche non liée / non vérifiable) */
-function lckUnitStatus(u){const lib=lckLib(u);if(!lib)return{s:"na",t:"Fiche non liée à la bibliothèque : équipement non vérifiable"};
- const Q=[];lckEqEntry({u,lib},Q);const bad=Q.filter(x=>x.lv==="bad"),warn=Q.filter(x=>x.lv==="warn");
- const has=u.cfg&&u.cfg.figs;
- if(bad.length)return{s:"bad",t:bad[0].t};if(warn.length)return{s:"warn",t:warn[0].t};
- const M=(()=>{try{return EQE.model(lib)}catch(_){return null}})();
- if(has&&M&&M.reliable)return{s:"ok",t:"Équipement conforme"};
- if(has)return{s:"ok",t:"Équipement conforme (validation partielle)"};
- return{s:"warn",t:"Équipement non configuré : ouvre ⚙ pour le régler"}}
+/* état de vérification de l'équipement d'une unité de la liste (jamais « validé » pour ce qui n'a pas pu être contrôlé) :
+   v = full (entièrement vérifiée figurine par figurine) · partial (partiellement vérifiée) · bad (invalide) · need (information supplémentaire nécessaire)
+   s = ok | part | bad | warn | need | na : icône et couleur de la carte de l'armée */
+function lckUnitStatus(u){const lib=lckLib(u);if(!lib)return{s:"na",v:"need",t:"Fiche non liée à la bibliothèque : équipement non vérifiable",why:["fiche non liée à la bibliothèque"]};
+ const Q=[];lckEqEntry({u,lib},Q);const bad=Q.filter(x=>x.lv==="bad"),warn=Q.filter(x=>x.lv==="warn"),part=Q.find(x=>x.lv==="part"),full=Q.find(x=>x.v==="full");
+ if(bad.length)return{s:"bad",v:"bad",t:bad[0].t,why:bad.slice(0,3).map(x=>x.t)};
+ if(warn.length)return{s:"warn",v:"need",t:warn[0].t,why:warn.slice(0,3).map(x=>x.t)};
+ if(full)return{s:"ok",v:"full",t:"Équipement conforme : entièrement vérifié figurine par figurine",why:[]};
+ if(part)return{s:"part",v:"partial",t:part.t+(part.d?" — "+part.d:""),why:[part.d||part.t]};
+ return{s:"need",v:"need",t:"Équipement non détaillé : ouvre ⚙ pour choisir les armes de chaque figurine (sinon rien n'est vérifié)",why:["équipement non configuré"]}}
 window.BIBLCK={unitStatus:lckUnitStatus,lib:lckLib,eqe:()=>EQE,run:lckRun,text:lckText,open:lckOpen,parseOpts:lckParseOpts,cfgProblems:lckCfgProblems,cfgTry:lckCfgTry,cfgTryFull:lckCfgTryFull,unverif:lckUnverif,pop:lckPop};
