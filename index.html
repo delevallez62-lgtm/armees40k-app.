@@ -8772,6 +8772,7 @@ window.BIB={hh,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:
 /* ---------- mises à jour : détail, propagation, nouvelles fiches, nouveautés, modifications de l'utilisateur ---------- */
 /* Journal de l'application (écrit à la main, plus récent d'abord). id croissant. */
 const APPLOG=[
+ {id:123,d:"2026-12-03",t:"Flèche de retour et traducteur inclus dans l'application",s:"Une petite flèche ← apparaît en haut à gauche de chaque fenêtre (fiche d'unité ouverte depuis la liste d'armée, sélecteurs, bibliothèque, Administratum…) : elle te ramène à l'écran d'où tu viens. Sur les écrans principaux, la flèche de l'en-tête revient à l'écran précédent (liste ouverte → Mes listes). Dans l'application Android, le traducteur local est maintenant inclus : il s'installe tout seul au premier lancement, sans Internet (sauf si tu le supprimes toi-même)."},
  {id:122,d:"2026-12-03",t:"Traducteur local hors ligne (facultatif)",s:"Dans L'Administratum, tiroir « Traducteur local » : tu peux télécharger (≈ 40 Mo, une seule fois) un vrai traducteur anglais → français qui tourne sur ton téléphone, sans Internet ensuite. Il propose la traduction d'une phrase entière dans les éditeurs de règles, d'aptitudes, de stratagèmes et d'améliorations : tu vois l'anglais, la proposition, un statut (à vérifier / incertaine) et la liste des contrôles (quantités, négations, jusqu'à / chaque / peut / doit, termes du glossaire). Tu choisis Valider, Modifier ou Refuser. Rien n'est remplacé sans ton accord, les anciennes versions restent récupérables, aucune phrase ne quitte ton appareil, et tu peux désactiver ou supprimer le modèle à tout moment."},
  {id:121,d:"2026-12-03",t:"Règles d'armée V11, fiches Space Marines / Necrons / Orks, Administratum par armée",s:"Le contrôle de liste applique maintenant les règles V11 des Space Marines : un seul Chapitre par armée, pas de Psyker ni de Gladiator/Impulsor/Repulsor chez les Black Templars, pas de Scouts ni de Terminators chez les Deathwatch (500 pts au plus en soutien). Une optimisation réservée (« WARBOSS model only »…) est refusée sur une autre figurine ; une optimisation « Upgrade » peut aller sur 3 unités non-PERSONNAGE et ne compte que pour un choix. Les fiches Space Marines, Necrons et Orks sont presque toutes vérifiées deux fois (texte + BSData) : Captain, Lieutenant, Bladeguard, Vanguard, Gladiator, Wulfen, Boyz, Tankbustas… Les armes « Relic » ne disparaissent plus. Un choix que BSData n'autorise qu'en groupe (« tous les boucliers ou aucun ») ne bloque plus l'option : l'erreur reste affichée tant que l'unité n'est pas complète. Dans L'Administratum, nouvel onglet « Par armée » : choisis ton armée, ses fiches sont classées par rôle avec l'état de leurs options (🟢 vérifiée, 🟡 texte seul, 🟠 partielle, 🔴 non vérifiable) ; « À vérifier » se filtre aussi par armée. Les nouvelles capacités venues de BSData sont traduites en français."},
  {id:120,d:"2026-12-03",t:"BSData : options d'équipement, restrictions strictes et fiches complétées",s:"La bibliothèque croise maintenant Wahapedia ET BSData (wh40k-11e), mis à jour chaque jour par GitHub sans IA. Quand le texte d'une option n'est pas compris, l'option est lue dans BSData : elle devient sélectionnable dans le Constructeur (badge BSData). Toutes les règles d'équipement de BSData sont contrôlées strictement : limites par figurine et par unité, « par tranche de 5 figurines », armes qui s'excluent, armes obligatoires, messages d'erreur. Une fiche n'est contrôlée que si son équipement d'origine est reconnu sans erreur, pour ne jamais bloquer une configuration de base. Les profils de figurines, aptitudes et fiches qui manquaient sont ajoutés (marqués BSData), sans rien remplacer. Tout reste affiché en français ; à l'intérieur, l'appli relie les armes par leur nom anglais."},
@@ -12246,7 +12247,10 @@ const NMTF=[
  }
 ];
 const NM={bad:{},base:"https://raw.githubusercontent.com/delevallez62-lgtm/armees40k-app./main/data/nmt/",eng:null,engP:null,prog:null,ab:null,err:"",sel:{},ver:"Mozilla Translations en→fr (base-memory) + bergamot-translator 0.4.9"};
-const NMB=()=>(window.NMT_BASE||NM.base);
+const NMHOST="app.armees40k.local";
+/* Application Android : le modèle est embarqué dans l'APK (fichiers servis localement, sans Internet) */
+const nmLocal=()=>{try{return !NM.remote&&(location.host===NMHOST||!!window.NMT_LOCAL)}catch(_){return false}};
+const NMB=()=>(window.NMT_BASE||(nmLocal()?"https://"+NMHOST+"/nmt/":NM.base));
 /* ----- stockage local (IndexedDB) ----- */
 let NMDB=null;
 const nmIdb=()=>NMDB||(NMDB=new Promise((ok,ko)=>{try{const r=indexedDB.open("hammer-nmt",1);r.onupgradeneeded=()=>{const d=r.result;["f","p"].forEach(n=>d.createObjectStore(n))};r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)}catch(e){ko(e)}}));
@@ -12279,9 +12283,11 @@ async function nmFetchFile(f,onB,sig){const url=NMB()+f.path,CH=2097152,have=(aw
  const sha=await nmSha(all.buffer);
  if(sha!==f.sha){for(let j=0;j<i;j++)await nmDel("p",f.k+"|"+j);throw new Error("Contrôle d'intégrité refusé pour « "+f.k+" » (fichier altéré ou incomplet) : il a été jeté, relance le téléchargement.")}
  await nmPut("f",f.k,{buf:all.buffer,size:total,sha,at:Date.now(),v:NM.ver});delete NM.bad[f.k];for(let j=0;j<i;j++)await nmDel("p",f.k+"|"+j)}
-async function nmInstall(onProg){if(NM.ab)return{err:"Téléchargement déjà en cours."};NM.ab=new AbortController();NM.err="";const st=await nmStatus();let base=0;const pend=NMTF.filter(f=>!(st.files.find(x=>x.k===f.k)||{}).ok),tot=pend.reduce((a,f)=>a+f.size,0);
+async function nmInstall(onProg,_retry){if(NM.ab)return{err:"Téléchargement déjà en cours."};NM.ab=new AbortController();NM.err="";const st=await nmStatus();let base=0;const pend=NMTF.filter(f=>!(st.files.find(x=>x.k===f.k)||{}).ok),tot=pend.reduce((a,f)=>a+f.size,0);
  try{for(const f of pend){await nmFetchFile(f,d=>{NM.prog={done:base+d,total:tot,file:f.k};onProg&&onProg(NM.prog)},NM.ab.signal);base+=f.size}NM.prog=null;NM.eng=null;NM.engP=null;return{ok:true}}
- catch(e){NM.err=e&&e.name==="AbortError"?"":String(e&&e.message||e);return{err:NM.err,aborted:!!(e&&e.name==="AbortError")}}
+ catch(e){NM.err=e&&e.name==="AbortError"?"":String(e&&e.message||e);
+  if(!_retry&&nmLocal()&&!window.NMT_BASE&&/\((404|0)\)/.test(NM.err)){NM.ab=null;NM.remote=true;return nmInstall(onProg,true)}/* ancienne appli sans modèle embarqué : on le télécharge sur GitHub */
+  return{err:NM.err,aborted:!!(e&&e.name==="AbortError")}}
  finally{NM.ab=null}}
 const nmPause=()=>{try{NM.ab&&NM.ab.abort()}catch(_){}};
 async function nmVerify(){const out=[];for(const f of NMTF){const r=await nmGet("f",f.k).catch(()=>null);if(!r){out.push({k:f.k,ok:false,why:"absent"});continue}const sha=await nmSha(r.buf),ok=sha===f.sha&&r.buf.byteLength===f.size;if(ok)delete NM.bad[f.k];else NM.bad[f.k]=1;out.push({k:f.k,ok,why:ok?"":"empreinte différente"})}return out}
@@ -12417,7 +12423,7 @@ const nmSync=async()=>{try{NM.inst=(await nmStatus()).state==="installed"}catch(
 const nmQ=s=>`<div class="nmq">${E(s)}</div>`;
 async function nmCard(){nmCss();const st=await nmStatus(),on=nmOn(),pr=NM.prog;
  const lab={absent:"Non installé",partial:"Téléchargement interrompu (reprise possible)",download:"Téléchargement en cours…",installed:"Installé",error:"Erreur"}[st.state];
- let h=`<div class="nmt" id="nmtcard"><h5>🧠 Traducteur local (facultatif)</h5><p class="bib-meta">Traduit des phrases entières anglais → français <b>sur ton téléphone</b>, sans Internet une fois installé. Aucune phrase n'est envoyée nulle part. Il ne fait que <b>proposer</b> : tu valides, modifies ou refuses.</p>
+ let h=`<div class="nmt" id="nmtcard"><h5>🧠 Traducteur local (facultatif)</h5><p class="bib-meta">Traduit des phrases entières anglais → français <b>sur ton téléphone</b>, sans Internet une fois installé. Aucune phrase n'est envoyée nulle part. Il ne fait que <b>proposer</b> : tu valides, modifies ou refuses.</p>${nmLocal()?`<p class="bib-meta">📦 Le modèle est <b>inclus dans l'application</b> : il s'installe tout seul au premier lancement, sans Internet.</p>`:""}
  <div class="bib-meta">Modèle : ${E(NM.ver)}<br>Taille : ${nmMB(st.total)} (modèle + moteur) · Licence MPL-2.0<br>État : <b>${E(lab)}</b>${st.state==="installed"?" · "+nmMB(st.bytes)+" sur l'appareil":""}</div>`;
  if(pr)h+=`<div class="nmbar"><i style="width:${Math.round(100*pr.done/Math.max(1,pr.total))}%"></i></div><div class="bib-meta">${nmMB(pr.done)} / ${nmMB(pr.total)} (${E(pr.file)})</div>`;
  if(st.err)h+=`<div class="cxer">⚠ ${E(st.err)}</div>`;
@@ -12425,7 +12431,7 @@ async function nmCard(){nmCss();const st=await nmStatus(),on=nmOn(),pr=NM.prog;
  h+=`<div class="nmb">`;
  if(st.state==="download")h+=`<button class="b" data-nmt="pause">⏸ Mettre en pause</button>`;
  else if(st.state==="installed")h+=`<button class="b" data-nmt="verify">🔍 Vérifier l'intégrité</button><button class="b" data-nmt="del">🗑 Supprimer le modèle</button>`;
- else h+=`<button class="b p" data-nmt="install">⬇ ${st.state==="partial"?"Reprendre le téléchargement":"Télécharger le modèle ("+nmMB(st.total)+")"}</button>`;
+ else h+=`<button class="b p" data-nmt="install">⬇ ${st.state==="partial"?"Reprendre le téléchargement":(nmLocal()?"Installer le modèle (inclus dans l'application)":"Télécharger le modèle ("+nmMB(st.total)+")")}</button>`;
  if(st.state==="partial"||st.state==="error"&&st.files.some(f=>f.part))h+=`<button class="b" data-nmt="del">Effacer le téléchargement partiel</button>`;
  h+=`</div><label class="dtog" style="margin-top:8px"><input type="checkbox" data-nmt="on" ${on?"checked":""}> Utiliser le traducteur local pour proposer des traductions</label></div>`;return h}
 async function nmCardRender(){await nmSync();const c=document.getElementById("nmtcard");if(!c)return;const w=document.createElement("div");w.innerHTML=await nmCard();c.replaceWith(w.firstElementChild)}
@@ -12462,11 +12468,11 @@ async function nmRun(k){const m=TXM[k];if(!m)return;const s=NMS[k]=NMS[k]||{};s.
  s.busy=false;nmRender(k)}
 /* actions (clics délégués) */
 document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.closest("[data-nmt]");if(!b||b.tagName==="INPUT")return;const a=b.dataset.nmt,k=b.dataset.k;e.preventDefault();e.stopPropagation();
- if(a==="install"){NM.msg="";const r0=await nmInstall(()=>{const c=document.getElementById("nmtcard");if(!c)return;const p=NM.prog;if(!p)return;const bar=c.querySelector(".nmbar i");if(bar)bar.style.width=Math.round(100*p.done/Math.max(1,p.total))+"%";else nmCardRender()});
+ if(a==="install"){NM.msg="";try{delete LB().nmtNoAuto;sv()}catch(_){}const r0=await nmInstall(()=>{const c=document.getElementById("nmtcard");if(!c)return;const p=NM.prog;if(!p)return;const bar=c.querySelector(".nmbar i");if(bar)bar.style.width=Math.round(100*p.done/Math.max(1,p.total))+"%";else nmCardRender()});
   NM.msg=r0.ok?"✓ Modèle installé et vérifié.":r0.aborted?"Téléchargement mis en pause : tu peux le reprendre.":"";await nmCardRender();return}
  if(a==="pause"){nmPause();return}
  if(a==="verify"){const r=await nmVerify();NM.msg=r.every(x=>x.ok)?"✓ Les "+r.length+" fichiers sont intacts (SHA-256 conforme).":"⚠ Fichier(s) altéré(s) : "+r.filter(x=>!x.ok).map(x=>x.k+" ("+x.why+")").join(", ")+". Supprime le modèle puis réinstalle-le.";await nmCardRender();return}
- if(a==="del"){const go=()=>nmRemove().then(()=>{NM.msg="Modèle supprimé. Tes traductions validées sont conservées.";return nmCardRender()});if(typeof ask==="function")ask({t:"Supprimer le modèle du traducteur ?",p:"Les fichiers du modèle seront effacés de l'appareil (≈ "+nmMB(NMTF.reduce((a,f)=>a+f.size,0))+"). Tes traductions déjà validées ne sont PAS touchées. Tu pourras le télécharger de nouveau.",ok:"Supprimer"},()=>go());else go();return}
+ if(a==="del"){const go=()=>nmRemove().then(()=>{try{LB().nmtNoAuto=true;sv()}catch(_){}NM.msg="Modèle supprimé. Tes traductions validées sont conservées.";return nmCardRender()});if(typeof ask==="function")ask({t:"Supprimer le modèle du traducteur ?",p:"Les fichiers du modèle seront effacés de l'appareil (≈ "+nmMB(NMTF.reduce((a,f)=>a+f.size,0))+"). Tes traductions déjà validées ne sont PAS touchées. Tu pourras le télécharger de nouveau.",ok:"Supprimer"},()=>go());else go();return}
  if(!k||!TXM[k])return;const s=NMS[k]=NMS[k]||{};
  if(a==="prop"){nmRun(k);return}
  if(a==="edit"){const ta=document.querySelector('[data-nmf="'+k+'"]');s.edit=true;nmRender(k);return}
@@ -12479,7 +12485,76 @@ document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.c
  else if(a==="back"){nmRestorePrev(TXM[k].en,+b.dataset.i);try{refreshOpen();CXI=null}catch(_){}nmRender(k)}},true);
 document.addEventListener("change",e=>{const c=e.target;if(c&&c.dataset&&c.dataset.nmt==="on"){nmSetOn(c.checked);try{cxRedraw&&cxRedraw()}catch(_){}try{refreshOpen()}catch(_){}}});
 document.addEventListener("input",e=>{const t=e.target;if(t&&t.dataset&&t.dataset.nmf){const s=NMS[t.dataset.nmf];if(s)s.txt=t.value}});
-window.NMT={status:nmStatus,install:nmInstall,pause:nmPause,verify:nmVerify,remove:nmRemove,engine:nmEngine,raw:nmRaw,propose:nmPropose,checks:nmChecks,protect:nmProtect,restore:nmRestore,statusOf:nmStatusOf,validate:nmValidate,refuse:nmRefuse,restorePrev:nmRestorePrev,on:nmOn,setOn:nmSetOn,card:nmCard,block:nmBlock,files:NMTF,state:NM,hash:hh,cfg:NM};
+/* installation automatique dans l'application Android (le modèle est dans l'APK) : une seule fois, en arrière-plan, sauf si tu l'as supprimé toi-même */
+async function nmAuto(n){n=n||0;if(!nmLocal()||NM.autoDone)return;let lb;try{lb=LB()}catch(_){}
+ if(!lb||!lb.tm){if(n<8)setTimeout(()=>nmAuto(n+1),3000);return}
+ if(lb.nmtNoAuto||lb.nmtOff){NM.autoDone=true;return}
+ const st=await nmStatus();if(st.state==="installed"||st.state==="download"){NM.autoDone=true;return}
+ NM.autoDone=true;const r=await nmInstall();await nmSync();try{nmCardRender()}catch(_){}
+ if(r&&r.ok){try{toast("🧠 Traducteur local installé")}catch(_){}}}
+setTimeout(()=>{nmAuto().catch(()=>{})},3500);
+window.NMT={auto:nmAuto,local:nmLocal,status:nmStatus,install:nmInstall,pause:nmPause,verify:nmVerify,remove:nmRemove,engine:nmEngine,raw:nmRaw,propose:nmPropose,checks:nmChecks,protect:nmProtect,restore:nmRestore,statusOf:nmStatusOf,validate:nmValidate,refuse:nmRefuse,restorePrev:nmRestorePrev,on:nmOn,setOn:nmSetOn,card:nmCard,block:nmBlock,files:NMTF,state:NM,hash:hh,cfg:NM};
+
+/* ===== Retour : une petite flèche « ← » pour revenir à l'écran précédent, sur chaque fenêtre et chaque écran =====
+   1) fenêtres (fiche d'unité, bibliothèque, éditeurs de l'Administratum, sélecteurs…) : la flèche est en haut à gauche de la barre de titre
+      et fait la même chose que la croix ✕ (la fenêtre se ferme : on retrouve l'écran dessous, par exemple la liste d'armée) ;
+   2) écrans : une flèche dans l'en-tête de l'appli revient à l'écran d'où l'on vient (liste ouverte → Mes listes, etc.).
+   Rien n'est supprimé : les croix, les boutons « Retour » existants et la touche retour d'Android continuent de fonctionner. */
+(function(){
+if(window.__RET)return;window.__RET=1;
+const CLOSE='[data-act=close],[data-act=pkx],[data-act=wpx],[data-cx=close],[data-bib=x],[data-bib=popx],[data-trn=close],[data-uni=close],[data-bld=shx],[data-x=c],[data-enc=close],.cx';
+const ROOT='.ov,.bib-ov,#hpov,#encov,.cxov';
+const HEAD='.mb,.bib-top,.top,.cxpn>.row:first-child';
+const st=document.createElement("style");st.id="retcss";
+st.textContent=`.bkb{min-width:44px;min-height:44px;padding:0 8px;font-size:22px;line-height:1;border-radius:12px;flex:none;margin-right:8px;font-weight:700}
+.bib-top .bkb,.top .bkb{margin-right:10px}
+#bkh{display:none;flex:none;min-width:42px;height:42px;margin:0 6px 0 0;padding:0;border:1px solid rgba(255,255,255,.28);border-radius:12px;background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:24px;line-height:1;cursor:pointer;align-self:center;touch-action:manipulation}
+#bkh.on{display:block}#bkh:active{transform:scale(.94)}`;
+document.head.appendChild(st);
+const isBack=el=>/^\s*(←|⬅|‹)|retour/i.test((el.innerText||el.textContent||"")+" "+(el.getAttribute("aria-label")||""));
+function scan(){
+ document.querySelectorAll(ROOT).forEach(r=>{
+  if(r.closest("#dg")||r.classList.contains("tt-ov")||r.classList.contains("lo-ov"))return;
+  const h=r.querySelector(HEAD);if(!h||h.querySelector("[data-bk]"))return;
+  const btns=[...h.querySelectorAll("button,[role=button]")];
+  if(btns.some(isBack))return;
+  const c=h.querySelector(CLOSE)||btns.find(b=>/^\s*✕/.test(b.innerText||""));
+  if(!c)return;
+  const b=document.createElement("button");b.type="button";b.className="b bkb";b.dataset.bk="1";b.setAttribute("aria-label","Retour");b.title="Retour";b.textContent="←";
+  h.insertBefore(b,h.firstChild)})}
+/* ----- écrans : historique des écrans visités ----- */
+const HIST=[];let last=null;
+const TOP=["home"];
+const DEEP={units:"lists",dets:"lists",strats:"lists",opti:"lists",dets0:"lists",strats0:"lists"};
+const cur=()=>{try{return tab}catch(_){return null}};
+function track(){const t=cur();if(t==null)return;if(last!=null&&t!==last){if(HIST[HIST.length-1]!==last)HIST.push(last);while(HIST.length>25)HIST.shift()}last=t}
+function overlayOpen(){return[...document.querySelectorAll(ROOT)].some(r=>!r.closest("#dg")&&r.offsetParent!==null||getComputedStyle(r).position==="fixed"&&r.children.length)}
+function inner(){/* un écran à étapes qui a déjà son propre bouton de retour */
+ const t=cur();if(t==="bld"){return document.querySelector("[data-bld=figback],[data-bld=back]")}return null}
+function target(){const t=cur();if(DEEP[t])return DEEP[t];
+ for(let i=HIST.length-1;i>=0;i--){if(HIST[i]!==t)return HIST[i]}
+ return t&&t!=="home"?"home":null}
+function btn(){let b=document.getElementById("bkh");if(!b){const h=document.querySelector("header");if(!h)return null;b=document.createElement("button");b.id="bkh";b.type="button";b.setAttribute("aria-label","Retour à l'écran précédent");b.title="Retour";b.textContent="←";h.insertBefore(b,h.firstChild)}return b}
+function sync(){track();const b=btn();if(!b)return;const gm=["play","pst","bat"].includes(cur())||(document.querySelector("header.hpl")!==null);/* mode jeu : barre compacte avec son propre bouton de sortie */
+ const show=!gm&&!overlayOpen()&&(!!inner()||!!target());b.classList.toggle("on",show)}
+function go(){const t=cur();const i=inner();if(i){i.click();return}
+ const to=target();if(!to)return;
+ /* retire de l'historique tout ce qui est après la destination */
+ const k=HIST.lastIndexOf(to);if(k>=0)HIST.length=k;
+ try{tab=to}catch(_){return}
+ last=to;try{draw()}catch(_){}
+ try{window.scrollTo(0,0)}catch(_){}sync()}
+document.addEventListener("click",e=>{const x=e.target.closest&&e.target.closest("[data-bk],#bkh");if(!x)return;
+ e.preventDefault();e.stopPropagation();
+ if(x.id==="bkh"){go();return}
+ const h=x.closest(HEAD),c=h&&(h.querySelector(CLOSE)||[...h.querySelectorAll("button")].find(b=>b!==x&&/^\s*✕/.test(b.innerText||"")));
+ if(c)c.click()},true);
+let pend=false;
+const mo=new MutationObserver(()=>{if(pend)return;pend=true;Promise.resolve().then(()=>{pend=false;try{scan();sync()}catch(_){}})});
+function start(){mo.observe(document.body,{childList:true,subtree:true});scan();sync()}
+if(document.body)start();else document.addEventListener("DOMContentLoaded",start);
+window.RETOUR={scan,sync,go,hist:HIST,target,state:()=>({tab:cur(),hist:HIST.slice(),target:target(),inner:!!inner()})};
+})();
 
 /* ===== LORE : espace narratif personnel (Histoire en tiroirs, Personnages, Organisations, Couleurs et Héraldique) ===== */
 /* Données 100 % locales à cette installation : textes dans S.lore (stockage local de l'appli), images dans une base locale séparée (IndexedDB « hammer-lore »). Aucun contenu prérempli. */

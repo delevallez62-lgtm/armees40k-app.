@@ -82,3 +82,9 @@ Un équipement sans profil d'arme (bouclier, étendard, drone, heaume…) peut a
 **Tests** : `t-nmt1.js` (modèle, hors ligne, redémarrage, corruption, interruption), `t-nmt2.js` (68 phrases réelles + contrôles de sens, résultats dans `nmt-resultats.json`), `t-nmt3.js` (interface), `t-nmt4.js` (Administratum).
 
 **Test à faire sur téléphone (Android 10)** : 1) installer l'APK ; 2) Administratum → Traducteur local → Télécharger (en Wi-Fi) ; 3) passer en mode avion ; 4) ouvrir une règle, « Proposer une traduction » ; 5) fermer l'appli, la rouvrir, vérifier que le modèle est toujours « installé » ; 6) noter le temps de la première phrase.
+
+## Flèche de retour (v364)
+`retour.js` : une flèche ← est ajoutée automatiquement dans la barre de titre de chaque fenêtre (même action que la croix ✕, sans doublon avec un « ← Retour » existant) et, dans l'en-tête de l'appli, une flèche d'écran à écran (historique des écrans ; liste ouverte → Mes listes). Masquée en mode jeu (barre compacte avec sa propre sortie). Test : `tests/t-retour.js`.
+
+## Application Android : traducteur embarqué (APK 2.6)
+Les fichiers du modèle sont dans `android/assets/nmt/` (copiés depuis `data/nmt/` au moment de la construction, non compressés dans l'APK ; pas stockés dans le dépôt). `MainActivity` les sert sous `https://app.armees40k.local/nmt/` avec prise en charge de l'en-tête `Range`. Au premier lancement, la page installe le modèle toute seule depuis l'APK (vérification SHA-256), sauf si le traducteur est désactivé ou si tu l'as supprimé toi-même. Test (simulé sur ordinateur) : `tests/t-nmt5.js`. Reconstruction : `android/build.sh` (copier d'abord `data/nmt` dans `android/assets/nmt`).

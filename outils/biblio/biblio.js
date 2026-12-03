@@ -691,6 +691,7 @@ window.BIB={hh,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:
 /*__EQA__*/
 /*__FXE__*/
 /*__NMT__*/
+/*__BACK__*/
 /*__LORE__*/
 /*__PSCAN__*/
 /*__ASSIST__*/

@@ -83,6 +83,32 @@ public class MainActivity extends Activity {
                 String path = u.getPath();
                 if (path == null || path.equals("/")) path = "/index.html";
                 try {
+                    // Fichiers volumineux (modèle du traducteur) : le téléchargement par morceaux (en-tête Range) reçoit un 206
+                    String rg = r.getRequestHeaders() == null ? null : r.getRequestHeaders().get("Range");
+                    if (rg != null && !path.equals("/index.html")) {
+                        java.util.regex.Matcher rm = java.util.regex.Pattern.compile("bytes=(\\d+)-(\\d*)").matcher(rg.trim());
+                        if (rm.matches()) {
+                            String an = path.substring(1);
+                            long total = -1;
+                            try (android.content.res.AssetFileDescriptor fd = getAssets().openFd(an)) { total = fd.getLength(); } catch (Exception ignored) {}
+                            if (total < 0) { InputStream c = getAssets().open(an); byte[] cb = new byte[65536]; int cn; total = 0; while ((cn = c.read(cb)) > 0) total += cn; c.close(); }
+                            long a0 = Long.parseLong(rm.group(1));
+                            long b0 = rm.group(2).isEmpty() ? total - 1 : Math.min(total - 1, Long.parseLong(rm.group(2)));
+                            if (a0 > b0 || a0 >= total) return new WebResourceResponse("text/plain", "utf-8", 416, "Range Not Satisfiable", null, null);
+                            InputStream rin = getAssets().open(an);
+                            long sk = a0; while (sk > 0) { long z = rin.skip(sk); if (z <= 0) break; sk -= z; }
+                            byte[] part = new byte[(int) (b0 - a0 + 1)]; int got = 0;
+                            while (got < part.length) { int z = rin.read(part, got, part.length - got); if (z < 0) break; got += z; }
+                            rin.close();
+                            Map<String, String> h2 = new HashMap<>();
+                            h2.put("Access-Control-Allow-Origin", "*");
+                            h2.put("Cache-Control", "no-cache");
+                            h2.put("Accept-Ranges", "bytes");
+                            h2.put("Content-Range", "bytes " + a0 + "-" + b0 + "/" + total);
+                            h2.put("Content-Length", String.valueOf(got));
+                            return new WebResourceResponse(mime(path), "utf-8", 206, "Partial Content", h2, new java.io.ByteArrayInputStream(part, 0, got));
+                        }
+                    }
                     File upd = new File(getFilesDir(), "index.html");
                     InputStream in = path.equals("/index.html") && upd.exists()
                         ? new FileInputStream(upd) : getAssets().open(path.substring(1));
@@ -227,6 +253,7 @@ public class MainActivity extends Activity {
         if (p.endsWith(".webp")) return "image/webp";
         if (p.endsWith(".jpg") || p.endsWith(".jpeg")) return "image/jpeg";
         if (p.endsWith(".gz")) return "application/gzip";
+        if (p.endsWith(".wasm")) return "application/wasm";
         return "application/octet-stream";
     }
 

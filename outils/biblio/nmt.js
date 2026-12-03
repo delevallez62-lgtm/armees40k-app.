@@ -5,7 +5,10 @@
    L'utilisateur valide, modifie ou refuse. Les noms (unités, armes…) ne passent pas par le moteur. */
 const NMTF=/*__NMTF__*/[];
 const NM={bad:{},base:"https://raw.githubusercontent.com/delevallez62-lgtm/armees40k-app./main/data/nmt/",eng:null,engP:null,prog:null,ab:null,err:"",sel:{},ver:"Mozilla Translations en→fr (base-memory) + bergamot-translator 0.4.9"};
-const NMB=()=>(window.NMT_BASE||NM.base);
+const NMHOST="app.armees40k.local";
+/* Application Android : le modèle est embarqué dans l'APK (fichiers servis localement, sans Internet) */
+const nmLocal=()=>{try{return !NM.remote&&(location.host===NMHOST||!!window.NMT_LOCAL)}catch(_){return false}};
+const NMB=()=>(window.NMT_BASE||(nmLocal()?"https://"+NMHOST+"/nmt/":NM.base));
 /* ----- stockage local (IndexedDB) ----- */
 let NMDB=null;
 const nmIdb=()=>NMDB||(NMDB=new Promise((ok,ko)=>{try{const r=indexedDB.open("hammer-nmt",1);r.onupgradeneeded=()=>{const d=r.result;["f","p"].forEach(n=>d.createObjectStore(n))};r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)}catch(e){ko(e)}}));
@@ -38,9 +41,11 @@ async function nmFetchFile(f,onB,sig){const url=NMB()+f.path,CH=2097152,have=(aw
  const sha=await nmSha(all.buffer);
  if(sha!==f.sha){for(let j=0;j<i;j++)await nmDel("p",f.k+"|"+j);throw new Error("Contrôle d'intégrité refusé pour « "+f.k+" » (fichier altéré ou incomplet) : il a été jeté, relance le téléchargement.")}
  await nmPut("f",f.k,{buf:all.buffer,size:total,sha,at:Date.now(),v:NM.ver});delete NM.bad[f.k];for(let j=0;j<i;j++)await nmDel("p",f.k+"|"+j)}
-async function nmInstall(onProg){if(NM.ab)return{err:"Téléchargement déjà en cours."};NM.ab=new AbortController();NM.err="";const st=await nmStatus();let base=0;const pend=NMTF.filter(f=>!(st.files.find(x=>x.k===f.k)||{}).ok),tot=pend.reduce((a,f)=>a+f.size,0);
+async function nmInstall(onProg,_retry){if(NM.ab)return{err:"Téléchargement déjà en cours."};NM.ab=new AbortController();NM.err="";const st=await nmStatus();let base=0;const pend=NMTF.filter(f=>!(st.files.find(x=>x.k===f.k)||{}).ok),tot=pend.reduce((a,f)=>a+f.size,0);
  try{for(const f of pend){await nmFetchFile(f,d=>{NM.prog={done:base+d,total:tot,file:f.k};onProg&&onProg(NM.prog)},NM.ab.signal);base+=f.size}NM.prog=null;NM.eng=null;NM.engP=null;return{ok:true}}
- catch(e){NM.err=e&&e.name==="AbortError"?"":String(e&&e.message||e);return{err:NM.err,aborted:!!(e&&e.name==="AbortError")}}
+ catch(e){NM.err=e&&e.name==="AbortError"?"":String(e&&e.message||e);
+  if(!_retry&&nmLocal()&&!window.NMT_BASE&&/\((404|0)\)/.test(NM.err)){NM.ab=null;NM.remote=true;return nmInstall(onProg,true)}/* ancienne appli sans modèle embarqué : on le télécharge sur GitHub */
+  return{err:NM.err,aborted:!!(e&&e.name==="AbortError")}}
  finally{NM.ab=null}}
 const nmPause=()=>{try{NM.ab&&NM.ab.abort()}catch(_){}};
 async function nmVerify(){const out=[];for(const f of NMTF){const r=await nmGet("f",f.k).catch(()=>null);if(!r){out.push({k:f.k,ok:false,why:"absent"});continue}const sha=await nmSha(r.buf),ok=sha===f.sha&&r.buf.byteLength===f.size;if(ok)delete NM.bad[f.k];else NM.bad[f.k]=1;out.push({k:f.k,ok,why:ok?"":"empreinte différente"})}return out}
@@ -176,7 +181,7 @@ const nmSync=async()=>{try{NM.inst=(await nmStatus()).state==="installed"}catch(
 const nmQ=s=>`<div class="nmq">${E(s)}</div>`;
 async function nmCard(){nmCss();const st=await nmStatus(),on=nmOn(),pr=NM.prog;
  const lab={absent:"Non installé",partial:"Téléchargement interrompu (reprise possible)",download:"Téléchargement en cours…",installed:"Installé",error:"Erreur"}[st.state];
- let h=`<div class="nmt" id="nmtcard"><h5>🧠 Traducteur local (facultatif)</h5><p class="bib-meta">Traduit des phrases entières anglais → français <b>sur ton téléphone</b>, sans Internet une fois installé. Aucune phrase n'est envoyée nulle part. Il ne fait que <b>proposer</b> : tu valides, modifies ou refuses.</p>
+ let h=`<div class="nmt" id="nmtcard"><h5>🧠 Traducteur local (facultatif)</h5><p class="bib-meta">Traduit des phrases entières anglais → français <b>sur ton téléphone</b>, sans Internet une fois installé. Aucune phrase n'est envoyée nulle part. Il ne fait que <b>proposer</b> : tu valides, modifies ou refuses.</p>${nmLocal()?`<p class="bib-meta">📦 Le modèle est <b>inclus dans l'application</b> : il s'installe tout seul au premier lancement, sans Internet.</p>`:""}
  <div class="bib-meta">Modèle : ${E(NM.ver)}<br>Taille : ${nmMB(st.total)} (modèle + moteur) · Licence MPL-2.0<br>État : <b>${E(lab)}</b>${st.state==="installed"?" · "+nmMB(st.bytes)+" sur l'appareil":""}</div>`;
  if(pr)h+=`<div class="nmbar"><i style="width:${Math.round(100*pr.done/Math.max(1,pr.total))}%"></i></div><div class="bib-meta">${nmMB(pr.done)} / ${nmMB(pr.total)} (${E(pr.file)})</div>`;
  if(st.err)h+=`<div class="cxer">⚠ ${E(st.err)}</div>`;
@@ -184,7 +189,7 @@ async function nmCard(){nmCss();const st=await nmStatus(),on=nmOn(),pr=NM.prog;
  h+=`<div class="nmb">`;
  if(st.state==="download")h+=`<button class="b" data-nmt="pause">⏸ Mettre en pause</button>`;
  else if(st.state==="installed")h+=`<button class="b" data-nmt="verify">🔍 Vérifier l'intégrité</button><button class="b" data-nmt="del">🗑 Supprimer le modèle</button>`;
- else h+=`<button class="b p" data-nmt="install">⬇ ${st.state==="partial"?"Reprendre le téléchargement":"Télécharger le modèle ("+nmMB(st.total)+")"}</button>`;
+ else h+=`<button class="b p" data-nmt="install">⬇ ${st.state==="partial"?"Reprendre le téléchargement":(nmLocal()?"Installer le modèle (inclus dans l'application)":"Télécharger le modèle ("+nmMB(st.total)+")")}</button>`;
  if(st.state==="partial"||st.state==="error"&&st.files.some(f=>f.part))h+=`<button class="b" data-nmt="del">Effacer le téléchargement partiel</button>`;
  h+=`</div><label class="dtog" style="margin-top:8px"><input type="checkbox" data-nmt="on" ${on?"checked":""}> Utiliser le traducteur local pour proposer des traductions</label></div>`;return h}
 async function nmCardRender(){await nmSync();const c=document.getElementById("nmtcard");if(!c)return;const w=document.createElement("div");w.innerHTML=await nmCard();c.replaceWith(w.firstElementChild)}
@@ -221,11 +226,11 @@ async function nmRun(k){const m=TXM[k];if(!m)return;const s=NMS[k]=NMS[k]||{};s.
  s.busy=false;nmRender(k)}
 /* actions (clics délégués) */
 document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.closest("[data-nmt]");if(!b||b.tagName==="INPUT")return;const a=b.dataset.nmt,k=b.dataset.k;e.preventDefault();e.stopPropagation();
- if(a==="install"){NM.msg="";const r0=await nmInstall(()=>{const c=document.getElementById("nmtcard");if(!c)return;const p=NM.prog;if(!p)return;const bar=c.querySelector(".nmbar i");if(bar)bar.style.width=Math.round(100*p.done/Math.max(1,p.total))+"%";else nmCardRender()});
+ if(a==="install"){NM.msg="";try{delete LB().nmtNoAuto;sv()}catch(_){}const r0=await nmInstall(()=>{const c=document.getElementById("nmtcard");if(!c)return;const p=NM.prog;if(!p)return;const bar=c.querySelector(".nmbar i");if(bar)bar.style.width=Math.round(100*p.done/Math.max(1,p.total))+"%";else nmCardRender()});
   NM.msg=r0.ok?"✓ Modèle installé et vérifié.":r0.aborted?"Téléchargement mis en pause : tu peux le reprendre.":"";await nmCardRender();return}
  if(a==="pause"){nmPause();return}
  if(a==="verify"){const r=await nmVerify();NM.msg=r.every(x=>x.ok)?"✓ Les "+r.length+" fichiers sont intacts (SHA-256 conforme).":"⚠ Fichier(s) altéré(s) : "+r.filter(x=>!x.ok).map(x=>x.k+" ("+x.why+")").join(", ")+". Supprime le modèle puis réinstalle-le.";await nmCardRender();return}
- if(a==="del"){const go=()=>nmRemove().then(()=>{NM.msg="Modèle supprimé. Tes traductions validées sont conservées.";return nmCardRender()});if(typeof ask==="function")ask({t:"Supprimer le modèle du traducteur ?",p:"Les fichiers du modèle seront effacés de l'appareil (≈ "+nmMB(NMTF.reduce((a,f)=>a+f.size,0))+"). Tes traductions déjà validées ne sont PAS touchées. Tu pourras le télécharger de nouveau.",ok:"Supprimer"},()=>go());else go();return}
+ if(a==="del"){const go=()=>nmRemove().then(()=>{try{LB().nmtNoAuto=true;sv()}catch(_){}NM.msg="Modèle supprimé. Tes traductions validées sont conservées.";return nmCardRender()});if(typeof ask==="function")ask({t:"Supprimer le modèle du traducteur ?",p:"Les fichiers du modèle seront effacés de l'appareil (≈ "+nmMB(NMTF.reduce((a,f)=>a+f.size,0))+"). Tes traductions déjà validées ne sont PAS touchées. Tu pourras le télécharger de nouveau.",ok:"Supprimer"},()=>go());else go();return}
  if(!k||!TXM[k])return;const s=NMS[k]=NMS[k]||{};
  if(a==="prop"){nmRun(k);return}
  if(a==="edit"){const ta=document.querySelector('[data-nmf="'+k+'"]');s.edit=true;nmRender(k);return}
@@ -238,4 +243,12 @@ document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.c
  else if(a==="back"){nmRestorePrev(TXM[k].en,+b.dataset.i);try{refreshOpen();CXI=null}catch(_){}nmRender(k)}},true);
 document.addEventListener("change",e=>{const c=e.target;if(c&&c.dataset&&c.dataset.nmt==="on"){nmSetOn(c.checked);try{cxRedraw&&cxRedraw()}catch(_){}try{refreshOpen()}catch(_){}}});
 document.addEventListener("input",e=>{const t=e.target;if(t&&t.dataset&&t.dataset.nmf){const s=NMS[t.dataset.nmf];if(s)s.txt=t.value}});
-window.NMT={status:nmStatus,install:nmInstall,pause:nmPause,verify:nmVerify,remove:nmRemove,engine:nmEngine,raw:nmRaw,propose:nmPropose,checks:nmChecks,protect:nmProtect,restore:nmRestore,statusOf:nmStatusOf,validate:nmValidate,refuse:nmRefuse,restorePrev:nmRestorePrev,on:nmOn,setOn:nmSetOn,card:nmCard,block:nmBlock,files:NMTF,state:NM,hash:hh,cfg:NM};
+/* installation automatique dans l'application Android (le modèle est dans l'APK) : une seule fois, en arrière-plan, sauf si tu l'as supprimé toi-même */
+async function nmAuto(n){n=n||0;if(!nmLocal()||NM.autoDone)return;let lb;try{lb=LB()}catch(_){}
+ if(!lb||!lb.tm){if(n<8)setTimeout(()=>nmAuto(n+1),3000);return}
+ if(lb.nmtNoAuto||lb.nmtOff){NM.autoDone=true;return}
+ const st=await nmStatus();if(st.state==="installed"||st.state==="download"){NM.autoDone=true;return}
+ NM.autoDone=true;const r=await nmInstall();await nmSync();try{nmCardRender()}catch(_){}
+ if(r&&r.ok){try{toast("🧠 Traducteur local installé")}catch(_){}}}
+setTimeout(()=>{nmAuto().catch(()=>{})},3500);
+window.NMT={auto:nmAuto,local:nmLocal,status:nmStatus,install:nmInstall,pause:nmPause,verify:nmVerify,remove:nmRemove,engine:nmEngine,raw:nmRaw,propose:nmPropose,checks:nmChecks,protect:nmProtect,restore:nmRestore,statusOf:nmStatusOf,validate:nmValidate,refuse:nmRefuse,restorePrev:nmRestorePrev,on:nmOn,setOn:nmSetOn,card:nmCard,block:nmBlock,files:NMTF,state:NM,hash:hh,cfg:NM};
