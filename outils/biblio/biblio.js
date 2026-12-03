@@ -501,6 +501,7 @@ function frItem(en,kind){en=String(en||"");const isName=/^nom/.test(kind||""),r=
  if(r.st==="ok")return{html:md2(show?en:r.t),st:"ok",k,sure:true};
  if(r.st==="chk"&&r.prop)return{html:md2(show?en:r.prop),st:"chk",k,sure:false,prop:true};
  return{html:md2(en),st:"no",k,sure:false}}
+const autoLn=(x,en,kind)=>x.st==="no"&&window.NMT&&NMT.autoHtml&&stripMd(en).split(/\s+/).length>3?`<div class="bib-meta" style="margin-top:3px">${NMT.autoHtml(en,kind)}</div>`:"";
 function itemHtml(en,kind){const x=frItem(en,kind);
  const tag=x.st==="ok"?"":x.st==="chk"?` <button class="bib-warn" data-bibdr="en" data-k="${x.k}" title="Traduction à vérifier : voir l'anglais">⚠ ${BD.en[x.k]?"FR":"EN"}</button>${BD.en[x.k]?"":` <button class="bib-warn ok" data-bibtr="ok" data-k="${x.k}" title="Valider cette traduction">✔</button>`}`:` <span class="bib-st no" title="Non traduit : texte original anglais">⚪ EN</span>`;
  const au=x.st==="no"&&window.NMT&&NMT.autoHtml&&stripMd(en).split(/\s+/).length>3?`<div class="bib-meta" style="margin-top:3px">${NMT.autoHtml(en,kind)}</div>`:"";
@@ -509,10 +510,10 @@ function itemHtml(en,kind){const x=frItem(en,kind);
 const chip=i=>`<span class="bib-chip">${i.n?E(i.n)+" × ":""}${E(i.name)}</span>`;
 function actions(k,sure){return sure?"":`<div class="bib-oa">⚠ à vérifier · <button class="bib-warn" data-bibdr="en" data-k="${k}">${BD.en[k]?"FR":"EN"}</button> <button class="bib-warn ok" data-bibdr-ok="1" data-bibtr="ok" data-k="${k}">✔</button></div>`}
 function optCard(en){const x=frItem(en,"option d'équipement"),o=ruleOpt(en,twRule);
- if(BD.enAll||BD.en[x.k]||!o||x.st==="ok")return`<div class="bib-oc"><div>${x.html}</div>${actions(x.k,x.st==="ok")}</div>`;
+ if(BD.enAll||BD.en[x.k]||!o||x.st==="ok")return`<div class="bib-oc"><div>${x.html}</div>${autoLn(x,en,"option d'équipement")}${actions(x.k,x.st==="ok")}</div>`;
  return`<div class="bib-oc"><div class="bib-oh">${o.mode==="replace"?"🔁 Remplacement":"➕ Ajout d'équipement"}</div><div class="bib-ol"><span class="bib-ot">Qui</span> <span style="flex:1;min-width:0">${E(o.who)}</span></div>${o.old.length?`<div class="bib-ol"><span class="bib-ot">Retire</span> ${o.old.map(n=>`<span class="bib-chip">${E(n)}</span>`).join("")}</div>`:""}<div class="bib-ol"><span class="bib-ot">${o.mode==="replace"?(o.oneOf?"Par, au choix":"Par"):(o.oneOf?"Au choix":"Reçoit")}</span> ${o.choices.map(chip).join("")}</div>${actions(x.k,false)}<details class="bib-meta" style="margin-top:4px"><summary>Texte complet</summary><div style="white-space:pre-wrap">${E(en)}</div></details></div>`}
 function loadCard(en){const x=frItem(en,"équipement de base"),o=ruleLoad(en,twRule);
- if(BD.enAll||BD.en[x.k]||!o||x.st==="ok")return`<div class="bib-oc"><div>${x.html}</div>${actions(x.k,x.st==="ok")}</div>`;
+ if(BD.enAll||BD.en[x.k]||!o||x.st==="ok")return`<div class="bib-oc"><div>${x.html}</div>${autoLn(x,en,"équipement de base")}${actions(x.k,x.st==="ok")}</div>`;
  return`<div class="bib-oc">${o.map(b=>`<div class="bib-ol"><span class="bib-ot">${E(b.who)}</span> ${b.items.map(chip).join("")}</div>`).join("")}${actions(x.k,false)}</div>`}
 function compCard(list){const rows=list.map(t=>{const x=frItem(t,"composition");return`<span class="bib-chip">${x.html}</span>`}).join("");return`<div class="bib-oc"><div class="bib-ol">${rows}</div></div>`}
 function snapEq(p,u,w){try{const x={id:u.id,n:u.n,loadout:w.loadout||"",opt:(w.opt||[]).slice(),comp:(w.comp||[]).slice()};if(!(x.loadout||x.opt.length||x.comp.length))return;
@@ -533,8 +534,8 @@ window.BIBDRW=function(p,force){try{
  const ownH=own?`<h4>Mes notes d'équipement</h4><p style="white-space:pre-wrap">${E(own)}</p>`:"";
  if(!w&&!own)return stub("Pas de version anglaise liée. Ouvre « Modifier » pour la lier ou pour écrire toi-même les options et restrictions.",false);
  w=w||{};
- const loadout=w.loadout?`<h4>Équipement de base</h4><p>${frItem(w.loadout,"équipement de base").html}</p>`:"";
- const opts=(w.opt&&w.opt.length)?`<h4>Options d'équipement et restrictions</h4><ul style="margin:4px 0;padding-left:18px">${w.opt.map(o=>`<li style="margin:6px 0">${frItem(o,"option d'équipement").html}</li>`).join("")}</ul>`:(w.loadout||am?`<h4>Options d'équipement et restrictions</h4><p class="bib-meta">Aucune option listée pour cette unité.</p>`:"");
+ const loadout=w.loadout?`<h4>Équipement de base</h4><p>${frItem(w.loadout,"équipement de base").html}</p>${autoLn(frItem(w.loadout,"équipement de base"),w.loadout,"équipement de base")}`:"";
+ const opts=(w.opt&&w.opt.length)?`<h4>Options d'équipement et restrictions</h4><ul style="margin:4px 0;padding-left:18px">${w.opt.map(o=>`<li style="margin:6px 0">${frItem(o,"option d'équipement").html}${autoLn(frItem(o,"option d'équipement"),o,"option d'équipement")}</li>`).join("")}</ul>`:(w.loadout||am?`<h4>Options d'équipement et restrictions</h4><p class="bib-meta">Aucune option listée pour cette unité.</p>`:"");
  return`<details class="bib-dr eq" data-bibref="${E(ref)}" ${BD.open[ref]||force?"open":""}><summary>🧰 Options d'équipement ${warn?'<span class="bib-warn">⚠</span>':""}</summary><div class="bib-drb">${loadout}${opts}${ownH}</div></details>`}catch(e){try{console.error("BIBDRW",e)}catch(_){}return`<details class="bib-dr eq" open><summary>🧰 Options d'équipement <span class="bib-warn">⚠</span></summary><div class="bib-drb"><p class="bib-meta">Affichage impossible pour cette fiche.</p></div></details>`}};
 const eqo=m=>`<label>Options d'équipement et restrictions (texte libre, affiché dans le tiroir de la fiche)<textarea data-p="eqo" rows="4" placeholder="ex. Peut remplacer son canon par…">${E(m.eqo||"")}</textarea></label>`;
 window.BIBLNKP=function(m){try{if(!m||!m.ref||!S.coll[m.ref])return"";css();
