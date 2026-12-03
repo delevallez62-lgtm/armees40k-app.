@@ -94,3 +94,6 @@ Une barre de caractéristiques par profil différent (Boyz + Nob…) sur la cart
 
 ## Administratum en français + mobile (v368)
 `NMT.autoHtml(en,kind)` (nmt.js) : français immédiat si validé, sinon proposition automatique « à vérifier » non enregistrée, sinon aide en français. Utilisé dans eqadm.js, effets.js, centre.js. `mobile.js` : filet CSS anti-débordement (≤700 px). Tests : `t-adfr.js`, `t-mob.js`.
+
+## Administratum : fenêtres + masquage (v369)
+Fiche d'unité : sections `details.cxwin` (id, pr, w, ab, kw, eq) ; visibles seulement si `NEED[k]>0`, ou en mode « tout » (`ed.all`, recherche manuelle, bouton `showall`). Ouvertes, elles passent plein écran (CSS `.cxwin[open]`) avec « ← Retour à la fiche ». `CXHIDE()` masque les traductions déjà confirmées (nmBlock). Tests : `t-adwin.js` ; les anciens tests posent `window.__cxall=1` (eqh.js).

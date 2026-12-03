@@ -2,7 +2,7 @@
 const {chromium}=require('playwright');
 exports.start=async function(file){
  const b=await chromium.launch(),ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
- await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();
+ await ctx.addInitScript(()=>{window.__cxall=1});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();
  p.on('pageerror',e=>console.log('ERR',e.message));p.on('dialog',d=>d.accept());
  const t={b,p,ctx,res:{pass:0,fail:0},ev:(f,a)=>p.evaluate(f,a),wait:ms=>p.waitForTimeout(ms)};
  /* ouvre (ou change de) version de l'appli ; le stockage local (données de l'utilisateur) est conservé d'une version à l'autre */

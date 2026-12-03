@@ -194,7 +194,7 @@ async function nmCard(){nmCss();const st=await nmStatus(),on=nmOn(),pr=NM.prog;
  h+=`</div><label class="dtog" style="margin-top:8px"><input type="checkbox" data-nmt="on" ${on?"checked":""}> Utiliser le traducteur local pour proposer des traductions</label></div>`;return h}
 async function nmCardRender(){await nmSync();const c=document.getElementById("nmtcard");if(!c)return;const w=document.createElement("div");w.innerHTML=await nmCard();c.replaceWith(w.firstElementChild)}
 /* bloc de traduction d'un texte anglais (un par texte) */
-function nmBlock(en,label,opt){en=String(en||"");try{const kk=hh(en);if(TXM[kk]){TXM[kk].nl=label;TXM[kk].no=opt}}catch(_){}if(!nmOn()||!stripMd(en).trim())return"";if(opt&&opt.needInst&&!NM.inst)return"";nmCss();const k=hh(en),lb=LB();TXM[k]={en,name:false};const t=trDesc(en),s=NMS[k]||{};
+function nmBlock(en,label,opt){en=String(en||"");try{const kk=hh(en);if(TXM[kk]){TXM[kk].nl=label;TXM[kk].no=opt}}catch(_){}if(!nmOn()||!stripMd(en).trim())return"";try{if(window.CXHIDE&&CXHIDE()&&trDesc(en).st==="ok")return""}catch(_){}if(opt&&opt.needInst&&!NM.inst)return"";nmCss();const k=hh(en),lb=LB();TXM[k]={en,name:false};const t=trDesc(en),s=NMS[k]||{};
  const isName=opt&&opt.name||stripMd(en).split(/\s+/).length<=3&&!/[.:;]/.test(en);
  let h=`<div class="nmt" id="nmt-${k}" data-nk="${k}"><h5>🧠 ${E(label||"Traduction du texte")}</h5>`;
  if(isName)return h+`<p class="bib-meta">Les noms (unités, armes, équipements, aptitudes…) ne passent pas par le traducteur automatique : utilise le champ « Nom français » et le glossaire.</p></div>`;

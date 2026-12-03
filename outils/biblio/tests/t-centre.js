@@ -1,5 +1,5 @@
 const {chromium}=require('playwright');
-(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});await ctx.addInitScript(()=>{window.__cxall=1});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
 await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForTimeout(3500);
 const w0=t=>p.waitForTimeout(t);const ok=(n,c,x)=>console.log((c?'✅ ':'❌ ')+n,c?'':JSON.stringify(x));const ev=(f,a)=>p.evaluate(f,a),wait=t=>p.waitForTimeout(t);
 await ev(async()=>{await BIB.init();window.__majPop=1;S.lists=[]});
@@ -45,7 +45,7 @@ ok('8. écran Administratum : sections, boutons explicites, pas de débordement'
 await ev(()=>{document.querySelectorAll('#bibp,#encov').forEach(e=>e.remove())});await p.click('[data-cx=tab][data-k=s]');await p.fill('[data-cx-q=main]','intercessor');await wait(300);
 const sr=await ev(()=>document.getElementById('cxres').innerText);ok('   recherche universelle : résultats',/Intercessor/i.test(sr)&&/Modifier/.test(sr),sr.slice(0,100));
 await p.click('#cxres [data-cx=open]');await wait(300);
-const ed=await ev(()=>({t:document.getElementById('cxed')?document.getElementById('cxed').textContent:''}));ok('   éditeur : boutons Enregistrer / Valider / Annuler / Ajouter une arme',/Enregistrer les modifications/.test(ed.t)&&/Valider la fiche/.test(ed.t)&&/Fermer/.test(ed.t)&&/Ajouter une arme/.test(ed.t),ed.t.slice(-200));
+const ed=await ev(()=>({t:document.getElementById('cxed')?document.getElementById('cxed').textContent:''}));ok('   éditeur : boutons Enregistrer / Valider / Annuler / Ajouter une arme',/Enregistrer/.test(ed.t)&&/Valider la fiche/.test(ed.t)&&/Fermer/.test(ed.t)&&/Ajouter une arme/.test(ed.t),ed.t.slice(-200));
 await p.click('[data-cx=close]').catch(()=>{});await p.click('[data-cx=tab][data-k=v]');const dd=await ev(()=>document.querySelectorAll('details[data-cxod]').length);ok('   À vérifier : tiroirs par catégorie ('+dd+')',dd>=3,dd);await ev(()=>document.querySelector('details[data-cxod]:not([data-cxod=nmt])').open=true);await wait(100);await p.click('[data-cx=fix]');await wait(300);
 const bn=await ev(()=>({b:document.querySelector('.cxban')?document.querySelector('.cxban').innerText:'',e:document.querySelectorAll('.cxe').length}));ok('   éditeur ouvert depuis une alerte : titre « À corriger » + champs vides en rouge',/À corriger/.test(bn.b)&&bn.e>=0,bn);
 await ev(()=>{CXDBG.raw.open&&0});

@@ -167,7 +167,7 @@ await p.click('[data-cx=eqrdel] >> nth=0');await wait(400);
 const ui6=await ev(()=>document.querySelectorAll('#cxed .eqr').length);
 ok('4f. supprimer une restriction',ui6===0,ui6);
 /* retour à la recherche : une autre unité */
-await p.click('.eqstp[data-n="3"]');await wait(250);await p.click('[data-cx=eqsave]');await wait(200);await p.click('[data-cx=close]');await wait(200);
+await p.click('.eqstp[data-n="3"]');await wait(250);await p.click('[data-cx=eqsave]');await wait(200);await ev(()=>document.querySelectorAll('.cxwin[open]').forEach(d=>d.open=false));await wait(200);await p.click('[data-cx=close]');await wait(200);
 await p.fill('[data-cx-q=main]','Boyz');await wait(300);await p.click('#cxres [data-cx=open]');await wait(400);
 const ui7=await ev(()=>!!document.querySelector('#cxed details[data-cxo=eq]'));
 ok('4g. retour à la recherche puis autre unité : même outil disponible',ui7);
