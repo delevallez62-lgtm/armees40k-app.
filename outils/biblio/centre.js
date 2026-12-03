@@ -3,7 +3,7 @@
    enregistrée à part (LB().cx, LB().ovr, LB().tr), ré-appliquée sur D à chaque chargement ; les fiches de collection et les listes
    qui en dépendent sont mises à jour par les mêmes fonctions que les mises à jour de la bibliothèque (pushUnitToSheet / pushSheetToLists).
    Rien n'est inventé : une alerte ne disparaît que si la donnée est réellement renseignée, puis validée par l'utilisateur. */
-const CXS={o:{},od:{},tab:"v",v:"a",cat:"",kind:"",done:false,more:25,q:"",qs:"",ed:null,msg:"",hist:false,qmore:30};
+const CXS={fac:"",af:"all",aq:"",o:{},od:{},tab:"v",v:"a",cat:"",kind:"",done:false,more:25,q:"",qs:"",ed:null,msg:"",hist:false,qmore:30};
 function cx(){const lb=LB();if(!lb.cx)lb.cx={v:1};const c=lb.cx;["st","w","wl","pr","ab","comp","del","trk","kw","ew","eq","eqs","fx"].forEach(k=>{if(!c[k])c[k]={}});["hist","rules","strs","eqbak"].forEach(k=>{if(!c[k])c[k]=[]});return c}
 const cxRaw=w=>String(w==null?"":w).replace(/"/g,"").trim();
 const cxWn=w=>String(w.n||"").replace(/^➤\s*/,"").trim();
@@ -302,13 +302,39 @@ function cxEditor(){const e=CXS.ed;if(!e)return"";const r=e.ref,bt=(a,t,cls,x)=>
  else h+=`<p class="bib-meta">Cet élément est un simple libellé : son nom français se corrige depuis la recherche de traduction.</p><div class="cxbt">${bt("cancel","Fermer")}</div>`;
  return h+"</div></div>"+cxFeHtml()}
 function cxIssueHtml(i){const st=i.state,r=cxResolved(i)&&st!=="ok";return`<div class="card cxi p${i.pr}"><div class="row" style="justify-content:space-between;gap:6px"><b>${E(i.name)}</b><span class="bib-st">${CXST[st]}</span></div><div class="bib-meta">${E(CAT[i.cat])} · ${E(i.sub||"")} · Priorité ${PRIO[i.pr]}</div><div style="margin-top:4px">${E(i.title)}</div><div class="bib-meta">${E(i.why)}</div>${r?'<div class="cxok">✓ Donnée renseignée : tu peux valider.</div>':""}<div class="cxbt"><button class="b p" data-cx="fix" data-i="${E(i.id)}">${i.cat==="equip"?"Ouvrir la fiche":"Corriger la fiche"}</button><button class="b" data-cx="vi" data-i="${E(i.id)}">Valider la fiche</button></div></div>`}
+/* ----- classement par armée ----- */
+const cxFacOf=(u,k)=>!k||(String(k).startsWith("sm:")?u._c==="space-marines"&&(u.f||[]).includes(k.slice(3)):u._c===k);
+function cxIssueUnit(i){const r=i.ref||{};const id=r.unit||(r.t==="unit"?r.id:null);return id?D.byId[id]:null}
+/* état des options d'équipement d'une fiche : double vérification (texte + BSData), une source, partielle, non vérifiable */
+function cxEqState(u){if(!u.wp)return{k:"none",i:"⚪",t:"Pas de données d'équipement"};let M=null;try{M=EQE.model(u)}catch(_){}
+ if(!M||!M.usable)return{k:"bad",i:"🔴",t:"Équipement non vérifiable"};const opts=((u.wp.opt||[]).length);let st="none";try{st=((window.BSD&&BSD.status(u))||{}).st||"none"}catch(_){}
+ if((M.issues||[]).length)return{k:"part",i:"🟠",t:"Partielle : "+M.issues.length+" phrase(s) à lire"};
+ if(st==="on")return{k:"ok2",i:"🟢",t:opts?"Double vérification (texte + BSData)":"Équipement fixe, vérifié par BSData"};
+ return opts?{k:"ok1",i:"🟡",t:"Vérifiée par le texte seulement"}:{k:"fix",i:"🟢",t:"Équipement fixe"}}
+function cxFacSel(){const fl=facList(),mine=[...new Set((S.lists||[]).map(l=>l.bld&&l.bld.fac).filter(Boolean))];
+ const nm=k=>(fl.find(x=>x[0]===k)||[k,k])[1];
+ return`<label class="cxl">Armée<select data-cx-sel="fac"><option value="">— Toutes les armées —</option>${mine.length?`<optgroup label="Mes armées">${mine.map(k=>`<option value="${E(k)}"${CXS.fac===k?" selected":""}>${E(nm(k))}</option>`).join("")}</optgroup>`:""}<optgroup label="Toutes">${fl.map(([k,n,c])=>`<option value="${E(k)}"${CXS.fac===k&&!mine.includes(k)?" selected":""}>${E(n)} (${c})</option>`).join("")}</optgroup></select></label>`}
+function cxArmyHtml(){let h=`<h3 style="margin:10px 0 6px">Fiches par armée</h3><p class="bib-meta">Choisis une armée : toutes ses fiches sont classées par rôle, avec l'état de leurs options d'équipement. Touche une fiche pour l'ouvrir, puis « Options d'équipement » pour choisir ou corriger ses armes et ses restrictions.</p><div class="card">${cxFacSel()}`;
+ if(!CXS.fac)return h+`<p class="bib-meta">Choisis d'abord une armée.</p></div>`;
+ const all=D.units.filter(u=>cxFacOf(u,CXS.fac)&&!(cx().del||{})[u.id]);const rows=all.map(u=>({u,s:cxEqState(u),n:tName(u.n).t,role:(typeof roleOf==="function"?roleOf(u):"Autre")}));
+ const cnt={};rows.forEach(x=>cnt[x.s.k]=(cnt[x.s.k]||0)+1);const todo=x=>x.s.k==="part"||x.s.k==="bad"||x.s.k==="ok1"||x.s.k==="none";
+ const chip=(k,l,n)=>`<button class="b ${CXS.af===k?"on":""}" data-cx="af" data-k="${k}">${l}${n!=null?" ("+n+")":""}</button>`;
+ h+=`<div class="cxch">${chip("all","Toutes",rows.length)}${chip("todo","À compléter",rows.filter(todo).length)}${chip("ok","Vérifiées",rows.filter(x=>!todo(x)).length)}</div>
+ <label class="cxl">Filtrer par nom<input data-cx-q="army" value="${E(CXS.aq)}" autocomplete="off"></label>
+ <p class="bib-meta">🟢 ${(cnt.ok2||0)+(cnt.fix||0)} vérifiées · 🟡 ${cnt.ok1||0} texte seul · 🟠 ${cnt.part||0} partielles · 🔴 ${cnt.bad||0} non vérifiables · ⚪ ${cnt.none||0} sans données</p></div><div id="cxarmy">${cxArmyList(rows,todo)}</div>`;
+ return h}
+function cxArmyList(rows,todo){const q=nk(CXS.aq||"");let l=rows.filter(x=>(CXS.af==="all"||(CXS.af==="todo"?todo(x):!todo(x)))&&(!q||nk(x.n).includes(q)||nk(x.u.n).includes(q)));
+ if(!l.length)return`<div class="card"><p class="bib-meta">Aucune fiche avec ce filtre.</p></div>`;
+ const roles=[...new Set(l.map(x=>x.role))].sort((a,b)=>a.localeCompare(b));
+ return roles.map(rl=>{const g=l.filter(x=>x.role===rl).sort((a,b)=>a.n.localeCompare(b.n));return`<details class="card cxd" open><summary><b>${E(rl)}</b> <span class="bib-st">${g.length}</span></summary>`+g.map(x=>`<div class="row" data-cx="open" data-r="${cxEnc({t:"unit",id:x.u.id})}" style="justify-content:space-between;gap:6px;padding:8px 0;border-bottom:1px solid #8883;cursor:pointer;min-height:44px"><span><b>${E(x.n)}</b>${nk(x.n)!==nk(x.u.n)?` <small class="bib-meta">(${E(x.u.n)})</small>`:""}<br><small class="bib-meta">${x.s.i} ${E(x.s.t)}</small></span><span class="bib-st">Ouvrir</span></div>`).join("")+`</details>`}).join("")}
 function cxView(){cxCss();if(!D.ready&&!D.err)init();const all=cxIssues(),cnt={todo:0,prog:0,ok:0};all.forEach(i=>cnt[i.state]++);
- let list=all.filter(i=>(!CXS.cat||i.cat===CXS.cat)&&(!CXS.kind||i.kind===CXS.kind)&&(CXS.v==="all"||(CXS.v==="a"?i.state!=="ok":i.state===CXS.v))).sort((a,b)=>a.pr-b.pr||a.name.localeCompare(b.name));
+ let list=all.filter(i=>(!CXS.fac||(()=>{const u=cxIssueUnit(i);return !!u&&cxFacOf(u,CXS.fac)})())&&(!CXS.cat||i.cat===CXS.cat)&&(!CXS.kind||i.kind===CXS.kind)&&(CXS.v==="all"||(CXS.v==="a"?i.state!=="ok":i.state===CXS.v))).sort((a,b)=>a.pr-b.pr||a.name.localeCompare(b.name));
  const chip=(a,k,l,on)=>`<button class="b ${on?"on":""}" data-cx="${a}" data-k="${k}">${l}</button>`;
  let h=`<div class="card"><b>🔎 L'Administratum</b><p class="bib-meta">Ici tu retrouves ce qui manque ou paraît douteux dans la bibliothèque, et tu le corriges. Rien n'est jamais inventé : une alerte disparaît quand la donnée est vraiment renseignée et que tu la valides.</p>${CXS.msg?`<div class="cxok">${E(CXS.msg)}</div>`:""}</div>`+cxEditor();
- const tb=(k,l)=>`<button class="b ${CXS.tab===k?"on":""}" data-cx="tab" data-k="${k}">${l}</button>`;h+=`<div class="cxch">${tb("v","⚠ À vérifier ("+(cnt.todo+cnt.prog)+")")}${tb("s","🔎 Recherche")}${tb("h","🕘 Historique")}</div>`;
+ const tb=(k,l)=>`<button class="b ${CXS.tab===k?"on":""}" data-cx="tab" data-k="${k}">${l}</button>`;h+=`<div class="cxch">${tb("v","⚠ À vérifier ("+(cnt.todo+cnt.prog)+")")}${tb("a","🗂 Par armée")}${tb("s","🔎 Recherche")}${tb("h","🕘 Historique")}</div>`;
+ if(CXS.tab==="a")h+=cxArmyHtml();
  if(CXS.tab==="v"){
- h+=`<h3 style="margin:10px 0 6px">Éléments à vérifier (${cnt.todo+cnt.prog} à traiter · ${cnt.ok} validés)</h3><div class="cxch">${chip("v","a","À traiter",CXS.v==="a")}${chip("v","todo","À vérifier",CXS.v==="todo")}${chip("v","prog","En cours",CXS.v==="prog")}${chip("v","ok","Validés",CXS.v==="ok")}${chip("v","all","Tout",CXS.v==="all")}</div><div class="cxch">${chip("kind","","Tous types",!CXS.kind)}${Object.keys(KND).map(k=>chip("kind",k,E(KND[k]),CXS.kind===k)).join("")}</div>`;
+ h+=`<h3 style="margin:10px 0 6px">Éléments à vérifier (${cnt.todo+cnt.prog} à traiter · ${cnt.ok} validés)</h3><div class="cxch">${chip("v","a","À traiter",CXS.v==="a")}${chip("v","todo","À vérifier",CXS.v==="todo")}${chip("v","prog","En cours",CXS.v==="prog")}${chip("v","ok","Validés",CXS.v==="ok")}${chip("v","all","Tout",CXS.v==="all")}</div><div class="card" style="padding:8px 12px">${cxFacSel()}</div><div class="cxch">${chip("kind","","Tous types",!CXS.kind)}${Object.keys(KND).map(k=>chip("kind",k,E(KND[k]),CXS.kind===k)).join("")}</div>`;
  if(!list.length)h+=`<div class="card"><p class="bib-meta">Rien à afficher avec ce filtre. 🎉</p></div>`;
  Object.keys(CAT).forEach(k=>{const g=list.filter(i=>i.cat===k);if(!g.length)return;const n=CXS.od["m"+k]||25;h+=`<details class="card cxd" data-cxod="${k}" ${CXS.od[k]?"open":""}><summary><b>${E(CAT[k])}</b> <span class="bib-st">${g.length}</span></summary>`+g.slice(0,n).map(cxIssueHtml).join("")+(g.length>n?`<button class="b" data-cx="more" data-k="${k}">Afficher la suite (${g.length-n} restants)</button>`:"")+`</details>`});
  }
@@ -322,7 +348,10 @@ if(CXS.tab==="h")h+=`<div class="card"><b>🕘 Historique des modifications (${c
 function cxResHtml(){const q=CXS.q;if(nk(q).length<2)return'<p class="bib-meta">Tape au moins 2 lettres.</p>';const l=cxSearch(q);if(!l.length)return'<p class="bib-meta">Aucun résultat. Tu peux créer la donnée avec les boutons ci-dessous.</p>';return l.slice(0,CXS.qmore).map(x=>`<div class="row" data-cx="open" data-r="${cxEnc(x.ref)}" style="justify-content:space-between;gap:6px;padding:6px 0;border-bottom:1px solid #8883;cursor:pointer"><span><b>${E(x.fr||x.en)}</b>${nk(x.fr)!==nk(x.en)?` <small class="bib-meta">(${E(x.en)})</small>`:""}<br><small class="bib-meta">${CXKI[x.t]||x.t} · ${E(x.sub)}</small></span><button class="b" data-cx="open" data-r="${cxEnc(x.ref)}">Modifier</button></div>`).join("")+(l.length>CXS.qmore?`<button class="b" data-cx="qmore">Afficher la suite (${l.length-CXS.qmore})</button>`:"")}
 function cxOpen(ref,back){CXS.ed={ref,back:back||null,title:"Modifier",sub:null,err:""};const u=ref.unit?D.byId[ref.unit]:(ref.t==="unit"?D.byId[ref.id]:null);if(ref.t==="unit"&&u)CXS.ed.title="Fiche « "+tName(u.n).t+" »";else if(ref.t==="weapon"){const w=(u&&[...(u.rw||[]),...(u.mw||[])].find(x=>cxWk(x,"t")===ref.k||cxWk(x,"m")===ref.k));CXS.ed.title="Fiche de l'arme : "+(w&&cxWn(w)?tName(cxWn(w)).t:"arme sans nom")}else if(ref.t==="ability")CXS.ed.title="Fiche de la compétence : "+tAB(ref.n).t;else if(ref.t==="newrule")CXS.ed.title="Nouvelle règle";else if(ref.t==="newstrat")CXS.ed.title="Nouveau stratagème";else CXS.ed.title="Modifier : "+(CXKI[ref.t]||"")}
 function cxDone(res,back){if(res&&res.err){CXS.ed.err=res.err;return false}const r=(res&&res.r)||{sheets:0,lists:0};CXS.msg="✓ Enregistré"+(r.sheets||r.lists?" · "+r.sheets+" fiche(s) de collection et "+r.lists+" liste(s) mises à jour":"")+".";CXS.ed=back!==false&&CXS.ed&&CXS.ed.back?CXS.ed.back:null;return true}
-document.addEventListener("input",e=>{const q=e.target&&e.target.dataset&&e.target.dataset.cxQ;if(!q)return;if(q==="main"){CXS.q=e.target.value;CXS.qmore=30;const r=document.getElementById("cxres");if(r)r.innerHTML=cxResHtml()}else if(q==="assoc"&&CXS.ed){CXS.ed.q=e.target.value;const f=cxRd();clearTimeout(cxResT);cxResT=setTimeout(()=>{cxRedraw();setTimeout(()=>{const i=document.querySelector("[data-cx-q=assoc]");if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}},0)},350)}});
+document.addEventListener("change",e=>{const t=e.target;if(!t||!t.dataset||t.dataset.cxSel!=="fac")return;CXS.fac=t.value;CXS.more=25;try{localStorage.setItem("cxFac",CXS.fac)}catch(_){}cxRedraw()});
+try{CXS.fac=localStorage.getItem("cxFac")||""}catch(_){}
+document.addEventListener("input",e=>{const q=e.target&&e.target.dataset&&e.target.dataset.cxQ;if(!q)return;
+ if(q==="army"){CXS.aq=e.target.value;const el=document.getElementById("cxarmy");if(el){const rows=D.units.filter(u=>cxFacOf(u,CXS.fac)&&!(cx().del||{})[u.id]).map(u=>({u,s:cxEqState(u),n:tName(u.n).t,role:(typeof roleOf==="function"?roleOf(u):"Autre")}));el.innerHTML=cxArmyList(rows,x=>x.s.k==="part"||x.s.k==="bad"||x.s.k==="ok1"||x.s.k==="none")}return}if(q==="main"){CXS.q=e.target.value;CXS.qmore=30;const r=document.getElementById("cxres");if(r)r.innerHTML=cxResHtml()}else if(q==="assoc"&&CXS.ed){CXS.ed.q=e.target.value;const f=cxRd();clearTimeout(cxResT);cxResT=setTimeout(()=>{cxRedraw();setTimeout(()=>{const i=document.querySelector("[data-cx-q=assoc]");if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}},0)},350)}});
 let cxResT=0;
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-cx]");if(!b)return;e.preventDefault();e.stopPropagation();const a=b.dataset.cx,ed=CXS.ed,r=b.dataset.r?cxDec(b.dataset.r):null;let ok=true;
  try{
@@ -351,6 +380,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
  else if(a==="savea"){cxDone(cxSaveAbility(ed.ref,cxRd()))}
  else if(a==="savekw"){const f=cxRd().fr;if(isBlank(f))ed.err="Écris le nom français.";else{cxSetTr(ed.ref.id,f,"Mot-clé « "+ed.ref.id+" »");CXS.msg="✓ Enregistré.";CXS.ed=null}}
  else if(a==="tab"){CXS.tab=b.dataset.k}
+ else if(a==="af"){CXS.af=b.dataset.k}
  else if(a==="delp"){const m=cxDelProfile(D.byId[ed.ref.id],b.dataset.n);if(m)ed.err=m;else CXS.msg="✓ Profil supprimé."}
  else if(a==="dela"){cxDelAbility(D.byId[ed.ref.id],b.dataset.n);CXS.msg="✓ Compétence supprimée."}
  else if(a==="delkw"){cxDelKw(D.byId[ed.ref.id],b.dataset.n);CXS.msg="✓ Mot-clé retiré."}

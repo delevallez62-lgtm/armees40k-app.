@@ -145,14 +145,15 @@ const BSD=(()=>{
     (N.k||[]).forEach(k=>{if(k.u)return;let n;if(k.s==="parent")n=mine.reduce((a,x)=>a+x.cnt,0);else if(k.s==="self")return;else{const sc=scopeOf(ctx,k.s);if(!sc)return;n=count(sc,N.y==="g"?N.i:N.i,true);if(N.l&&N.y!=="g")n=Math.max(n,count(sc,N.l,true))}
      const v=value(ctx,N,k);if(!isFinite(v))return;const model=up(P,y=>y.n.y==="m");
      if(k.y==="max"&&n>v){const key="max|"+N.i+"|"+(k.s==="parent"?P.n.i:k.s);if(seen.has(key+n))return;seen.add(key+n);
-      out.push({bsd:1,msg:N.y==="g"?gname(N,model)+" : "+(v<=0?"aucun choix permis":"au plus "+v+" choix")+" ("+n+" pris)":(v<=0?"« "+tr(N.n)+" » n'est pas permis ici":"« "+tr(N.n)+" » : maximum "+v+(k.s==="parent"&&model&&N.y!=="m"?" par figurine":k.s==="parent"?"":" dans l'unité")+" ("+n+" prévus)")})}
+      /* « souple » : interdiction posée par une condition (« tous ou aucun », choix exclusif) : signalée, mais ne verrouille pas l'option dans le configurateur */
+      out.push({bsd:1,soft:v<=0&&+k.v>0?1:0,msg:N.y==="g"?gname(N,model)+" : "+(v<=0?"aucun choix permis":"au plus "+v+" choix")+" ("+n+" pris)":(v<=0?"« "+tr(N.n)+" » n'est pas permis ici":"« "+tr(N.n)+" » : maximum "+v+(k.s==="parent"&&model&&N.y!=="m"?" par figurine":k.s==="parent"?"":" dans l'unité")+" ("+n+" prévus)")})}
      if(k.y==="min"&&n<v){const key="min|"+N.i+"|"+P.n.i;if(seen.has(key))return;seen.add(key);
-      out.push({bsd:1,msg:N.y==="g"?gname(N,model)+" : au moins "+v+" choix ("+n+" pris)":"« "+tr(N.n)+" » : minimum "+v+(k.s==="parent"&&model&&N.y!=="m"?" par figurine":"")+" ("+n+" prévus)"})}})});
+      out.push({bsd:1,soft:1,msg:N.y==="g"?gname(N,model)+" : au moins "+v+" choix ("+n+" pris)":"« "+tr(N.n)+" » : minimum "+v+(k.s==="parent"&&model&&N.y!=="m"?" par figurine":"")+" ("+n+" prévus)"})}})});
    /* messages d'erreur de BSData */
-   P.kids.forEach(x=>{(x.n.m||[]).forEach(m=>{if(m.f!=="e")return;if(tree(x,m.cd)!==true)return;const t=String(m.v||"").replace(/\{this\}/g,x.n.n);const key="e|"+t;if(seen.has(key))return;seen.add(key);out.push({bsd:1,msg:trMsg(t)})})});
+   P.kids.forEach(x=>{(x.n.m||[]).forEach(m=>{if(m.f!=="e")return;if(tree(x,m.cd)!==true)return;const t=String(m.v||"").replace(/\{this\}/g,x.n.n);const key="e|"+t;if(seen.has(key))return;seen.add(key);out.push({bsd:1,soft:1,msg:trMsg(t)})})});
    P.kids.forEach(visit)};
   /* erreurs portées par la racine elle-même */
-  (root.n.m||[]).forEach(m=>{if(m.f==="e"&&tree(root,m.cd)===true)out.push({bsd:1,msg:trMsg(String(m.v||"").replace(/\{this\}/g,root.n.n))})});
+  (root.n.m||[]).forEach(m=>{if(m.f==="e"&&tree(root,m.cd)===true)out.push({bsd:1,soft:1,msg:trMsg(String(m.v||"").replace(/\{this\}/g,root.n.n))})});
   visit(root);return out}
  /* messages BSData les plus fréquents, en français ; noms traduits quand c'est possible */
  function trMsg(t){let m;
@@ -233,8 +234,9 @@ const BSD=(()=>{
  function apply(){const b=data();if(!b||typeof D==="undefined"||!D.units)return 0;index();UCACHE.clear();CAL.clear();let n=0;
   /* nombre de fiches DIFFÉRENTES qui ont cette aptitude (une règle partagée par beaucoup de fiches est générique) */
   const fq=new Map();(b.u||[]).forEach(u=>(u.ab||[]).forEach(a=>{const k=NK(a.n);if(!fq.has(k))fq.set(k,new Set());fq.get(k).add(NK(u.n))}));const freq=new Map([...fq].map(([k,v])=>[k,v.size]));
-  const have=new Set();
+  const have=new Set();const CAT=new Map();/* catalogue BSData → faction de l'appli (_c) et liste de factions (f) les plus fréquentes */
   D.units.forEach(lib=>{const u=unitOf(lib);if(!u)return;have.add(u);
+   {let m=CAT.get(u.c);if(!m)CAT.set(u.c,m=new Map());const k=lib._c+"\u0001"+JSON.stringify(lib.f||[]);m.set(k,(m.get(k)||0)+1)}
    /* fiche sans données Wahapedia (composition, équipement, options) : lues dans BSData */
    if(!lib.wp&&!/\[crucible\]/i.test(lib.n)&&!/\[legends\]/i.test(u.n)){try{const L=bsdLib(u);if(L&&L.wp&&L.wp.comp.length&&L.wp.loadout){lib.wp=Object.assign({},L.wp,{id:"bsd-"+lib.id,_bsd:1});n++}}catch(_){}}
    /* profils de figurines absents (caractéristiques différentes de tous les profils existants) */
@@ -248,7 +250,10 @@ const BSD=(()=>{
   /* fiches absentes de la bibliothèque (hors « Crucible ») : ajoutées avec leur composition et leur équipement lus dans BSData */
   const add=[];  const byN=new Map();D.units.forEach(l=>{const k=NK(l.n);if(!byN.has(k))byN.set(k,[]);byN.get(k).push(l)});
   (b.u||[]).forEach(u=>{if(/\[crucible\]/i.test(u.n))return;const fw=facW(u.c);if((byN.get(NK(u.n))||[]).some(l=>(l.f||[]).some(f=>fw.some(w=>facW(f).includes(w)))))return;
-   const lib=bsdLib(u);if(!lib)return;add.push(lib);n++});
+   const lib=bsdLib(u);if(!lib)return;
+   /* même faction que les autres fiches de ce catalogue (ex. Tactical Squad → Space Marines, tous Chapitres) */
+   const m=CAT.get(u.c);if(m&&m.size){const [k]=[...m].sort((a,b)=>b[1]-a[1])[0];const i=k.indexOf("\u0001");lib._c=k.slice(0,i);try{const f=JSON.parse(k.slice(i+1));if(f.length)lib.f=f}catch(_){}}else return;
+   add.push(lib);n++});
   /* ajout en une fois : l'index des noms d'armes (lckIdx) dépend du nombre de fiches, il ne doit pas être recalculé à chaque ajout */
   add.forEach(lib=>{D.units.push(lib);D.byId[lib.id]=lib});
   D.bsdN=n;return n}

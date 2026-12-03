@@ -33,6 +33,12 @@ def strings(ch):
             if d.get('ab'):add(d['ab']['name'],'nom de capacité',3);add(d['ab']['description'],'règle de détachement',5)
             for x in d.get('abx',[]):add(x['name'],'nom de capacité',3);add(x['description'],'règle de détachement',5)
         for e in c.get('enhancements',[]):add(e['n'],'nom d\'amélioration',2);add(e['d'],'texte d\'amélioration',5)
+        if cid=='bsd':
+            for u in c.get('u',[]):
+                add(u.get('n'),'nom d\'unité',1)
+                for a in u.get('ab',[]):add(a.get('n'),'nom de capacité',3);add(a.get('d'),'texte de capacité',6)
+                for p in u.get('pr',[]):add(p.get('n'),'nom de profil',2)
+                for w in u.get('w',[]):add(w.get('n'),'nom d\'arme',2)
         for s in c.get('stratagems',[]):
             add(s['n'],'nom de stratagème',2)
             for k in ('when','tg','fx','rs'):add(s.get(k),'stratagème : '+{'when':'quand','tg':'cible','fx':'effet','rs':'restrictions'}[k],5)

@@ -591,10 +591,11 @@ document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.c
    const v=EQE.validate(M,c.size,nf);if(v.errors.length>before){BIBLCK.pop({t:"Retour impossible",items:v.errors.slice(0,3).map(x=>({t:x.msg})),buttons:[{k:"ok",l:"Compris",cls:"p"}]});return}
    c.figs=nf;figSync(c,e);render();return}
   if(a==="figo"||a==="figall"){const e=entryOf(c.key),M=EQE.model(e.lib),r=+b.dataset.r,ai=+b.dataset.a,idx=BLD.fig||0,nf=JSON.parse(JSON.stringify(c.figs));
-   const before=EQE.validate(M,c.size,c.figs).errors.length;
+   /* erreurs « souples » de BSData (minimum, « tous ou aucun ») : ne bloquent pas un choix, elles restent signalées sur la fiche */
+   const hard=v=>v.errors.filter(x=>!x.soft).length,before=hard(EQE.validate(M,c.size,c.figs));
    if(a==="figo"){const cur=((nf[idx].c||{})[r]||[]).includes(ai);nf[idx].c=nf[idx].c||{};nf[idx].c[r]=cur?[]:[ai]}
-   else{const R=M.rules[r];nf.forEach((f,j)=>{if(!R.types.includes(f.t)||((f.c||{})[r]||[]).includes(ai))return;const t=JSON.parse(JSON.stringify(nf));t[j].c=t[j].c||{};t[j].c[r]=[ai];if(EQE.validate(M,c.size,t).errors.length<=before){nf[j].c=nf[j].c||{};nf[j].c[r]=[ai]}})}
-   const v=EQE.validate(M,c.size,nf);if(v.errors.length>before){BIBLCK.pop({t:"Option impossible",items:v.errors.slice(0,3).map(x=>({t:x.msg})),buttons:[{k:"ok",l:"Compris",cls:"p"}]});return}
+   else{const R=M.rules[r];nf.forEach((f,j)=>{if(!R.types.includes(f.t)||((f.c||{})[r]||[]).includes(ai))return;const t=JSON.parse(JSON.stringify(nf));t[j].c=t[j].c||{};t[j].c[r]=[ai];if(hard(EQE.validate(M,c.size,t))<=before){nf[j].c=nf[j].c||{};nf[j].c[r]=[ai]}})}
+   const v=EQE.validate(M,c.size,nf);if(hard(v)>before){BIBLCK.pop({t:"Option impossible",items:v.errors.filter(x=>!x.soft).slice(0,3).map(x=>({t:x.msg})),buttons:[{k:"ok",l:"Compris",cls:"p"}]});return}
    c.figs=nf;figSync(c,e);render();return}
   if(a==="wq"){const k=b.dataset.k,e=entryOf(c.key),g=e&&wgroups(weaponsOf(e)).find(x=>x.name===k),names=g?g.ws.map(w=>w.name):[k];
    const cur=Math.max(0,...names.map(n=>c.wq[n]||0)),nv=Math.max(0,Math.min(c.size,cur+(+b.dataset.d)));

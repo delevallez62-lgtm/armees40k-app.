@@ -200,7 +200,8 @@ const EQE=(()=>{
  function options(M,size,figs,i){const f=figs[i],out=[];const base=validate(M,size,figs).errors.map(e=>e.msg+"|"+(e.fig!=null?e.fig:""));
   M.rules.forEach(r=>{if(!r.types.includes(f.t))return;const cur=(f.c[r.id]||[]);const alts=r.alts.map((a,ai)=>{
     const sel=cur.includes(ai);const test=figs.map((g,j)=>j===i?{t:g.t,c:Object.assign({},g.c,{[r.id]:sel?[]:[ai]})}:g);
-    const v=validate(M,size,test);const nw=v.errors.filter(e=>!base.includes(e.msg+"|"+(e.fig!=null?e.fig:"")));
+    const v=validate(M,size,test);/* une erreur BSData « souple » (minimum, « tous ou aucun ») se corrige par les choix suivants : elle ne verrouille pas l'option */
+    const nw=v.errors.filter(e=>!e.soft&&!base.includes(e.msg+"|"+(e.fig!=null?e.fig:""))).sort((a,b)=>(a.bsd?1:0)-(b.bsd?1:0));
     return{ai,txt:altTxt(a),sel,ok:sel||!nw.length,why:sel?"":(nw[0]?nw[0].msg:"")}});
    out.push({rule:r,alts,cur,from:r.from.map(itemTxt).join(" + "),cap:lim(r,size)})});
   return out}

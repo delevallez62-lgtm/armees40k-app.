@@ -20,6 +20,8 @@ await open('Orks','breaka',"Breaka Boyz");
 const t2=await ev(()=>document.querySelector('.bld-fi')?document.querySelector('.bld-fi').innerText:'');
 ok('unité à deux profils (Breaka Boy + Nob) : les deux profils sont visibles',/Nob/.test(t2)&&(t2.match(/\bM\b/g)||[]).length>=2,t2.slice(0,200));
 // 3. profil de modèle absent des données : signalé
+/* le profil « Warbiker » est maintenant complété par BSData : on le retire pour simuler un profil absent */
+await ev(()=>{BLDSHARE.D.units.filter(x=>x.n==='Warbikers').forEach(u=>{u.pr=(u.pr||[]).filter(p=>!p._bsd)});return 1});
 await open('Orks','warbiker',"Motards");
 const t3=await ev(()=>document.querySelector('.bld-fi')?document.querySelector('.bld-fi').innerText:'');
 ok('profil manquant dans les données (Warbikers) : signalé, pas masqué',/absent des données/.test(t3),t3.slice(0,200));
