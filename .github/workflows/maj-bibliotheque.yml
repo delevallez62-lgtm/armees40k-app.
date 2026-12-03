@@ -1,5 +1,5 @@
 name: Mise à jour de la bibliothèque V11
-# Récupère chaque jour les nouveautés de Wahapedia (11e) et de warhammer-oracle, puis publie data/biblio.
+# Récupère chaque jour les nouveautés de Wahapedia (11e), de warhammer-oracle et de BSData (wh40k-11e), puis publie data/biblio.
 # Aucune IA : les nouveaux textes restent en anglais (« non traduit ») jusqu'à ce qu'une traduction soit ajoutée.
 on:
   schedule:
@@ -55,6 +55,11 @@ jobs:
           if [ "$ok" = 1 ]; then python3 outils/biblio/build-paints.py /tmp/wh data/biblio || echo "Catalogue de peintures ignoré cette fois (données incomplètes) : on garde l'ancien"; else echo "Catalogue de peintures indisponible : on garde l'ancien"; fi
       - name: Lexique appris (traduction apprenante)
         run: python3 outils/biblio/build-lexicon.py data/biblio
+      - name: BSData wh40k-11e (options d'équipement, restrictions, fiches manquantes — lecture seule, aucun code exécuté)
+        run: |
+          if git clone --depth 1 https://github.com/BSData/wh40k-11e /tmp/bsdata || { rm -rf /tmp/bsdata; git clone --depth 1 https://github.com/momper14/wh40k-11e /tmp/bsdata; }; then
+            python3 outils/biblio/build-bsdata.py /tmp/bsdata data/biblio "$(git -C /tmp/bsdata log -1 --format=%H)" "$(git -C /tmp/bsdata log -1 --format=%ad --date=short)" || echo "BSData illisible cette fois : on garde l'ancien bloc"
+          else echo "BSData indisponible : on garde l'ancien bloc"; fi
       - name: Contrôler avant publication
         run: python3 outils/biblio/check-maj.py data/biblio /tmp/ancien-manifest.json
       - name: Vérifier les points par nombre de figurines (comparaison avec Wahapedia)

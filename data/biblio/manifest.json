@@ -2,7 +2,7 @@
  "schema": 1,
  "game": "wh40k-11e",
  "rules": "V11",
- "version": "11e-2026-11-12-7cb6104+pa6ab33d+wp2026-12-01+fr14616.53c151",
+ "version": "11e-2026-11-12-7cb6104+pa6ab33d+wp2026-12-01+bsf015101+fr14616.53c151",
  "generated": "2026-12-02",
  "source": {
   "units": "BSData/wh40k-11e (communauté), via gregario/warhammer-oracle (MIT)",
@@ -26,6 +26,11 @@
    "source": "WarHub/warhub-catalog (MIT)",
    "version": "2026.11.27",
    "synchronised": "2026-11-28"
+  },
+  "bsdata": {
+   "repo": "BSData/wh40k-11e (communauté)",
+   "commit": "f015101",
+   "date": "2026-11-11"
   }
  },
  "notice": "Données communautaires non officielles. Warhammer 40,000 et ses règles sont la propriété de Games Workshop.",
@@ -430,6 +435,16 @@
    "bytes": 95715,
    "counts": {
     "words": 3226
+   }
+  },
+  {
+   "id": "bsd",
+   "file": "bsd.json",
+   "sha1": "3ce579d209b60c3c90b28245a036c4f0917412a8",
+   "bytes": 5197425,
+   "counts": {
+    "units": 0,
+    "bsd": 1585
    }
   }
  ]

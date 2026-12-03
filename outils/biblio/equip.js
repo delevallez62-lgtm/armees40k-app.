@@ -88,6 +88,8 @@ const EQE=(()=>{
     M.rules.forEach(r=>{(r.from||[]).forEach(n=>reach.add(K(n)));(r.req||[]).forEach(n=>reach.add(K(n)));r.alts.forEach(a=>a.forEach(x=>reach.add(K(x.n))))});
     const dead=[];M.adm.rel.forEach(r=>{const ws=[...(r.a||[]),...(r.b||[]),...(r.conds||[]).filter(c=>c.t==="w").map(c=>c.cn||c.w),...((r.sets||[]).flat())],miss=[...new Set(ws.filter(w=>w&&!reach.has(K(w))))];if(miss.length)dead.push({id:r.id,t:r.t,miss})});
     M.adm.dead=dead;dead.forEach(d=>M.issues.push("restriction ajoutée dans L'Administratum inapplicable : aucune figurine ne peut porter « "+d.miss.map(n=>itemTxt(n)).join(" », « ")+" » d'après le texte (nom du texte non relié à l'arme)"))}
+   /* options que le texte ne permet pas de lire : complétées par BSData (bsdata.js), toujours en noms anglais */
+   try{if(typeof bsdRules==="function"){bsdRules(lib,M);const R=M.rules.filter(r=>r.bsd);if(R.length)collectNames({rules:R}).forEach(x=>{const e=M.names.find(z=>z.key===x.key);if(e)e.where.push(...x.where);else M.names.push(x)})}}catch(_){}
    const baseOk=T.every(t=>M.base[t.i]&&M.base[t.i].length);M.usable=baseOk;M.reliable=baseOk&&!M.issues.length;
    if(!baseOk)M.issues.push("équipement de base incomplet")}
   else M.issues.push("composition de l'unité non lue");
@@ -180,6 +182,8 @@ const EQE=(()=>{
    Object.keys(f.c||{}).forEach(rid=>{if((f.c[rid]||[]).length>1)errors.push({fig:i,rule:+rid,msg:"Une seule option à la fois pour « "+((M.rules[+rid]||{from:[]}).from.map(itemTxt).join(" + ")||"cette option")+" »"})});
    Object.keys(f.c||{}).forEach(rid=>{if((f.c[rid]||[]).length){(use[rid]=use[rid]||[]).push(i)}})});
   relCheck(M,size,final,errors,figs);
+  /* restrictions BSData (limites, « par tranche de N », conditions, messages) : contrôle strict quand la fiche est reconnue */
+  try{if(typeof bsdCheck==="function")bsdCheck(M,size,final,errors,figs)}catch(_){}
   Object.keys(use).forEach(rid=>{const r=M.rules[+rid];if(!r)return;const L=lim(r,size);if(use[rid].length>L)errors.push({rule:r.id,figs:use[rid],fig:use[rid][L],msg:L?"Maximum "+L+" figurine"+(L>1?"s":"")+" pour cette option ("+size+" figurines)":"Option non permise à "+size+" figurine"+(size>1?"s":"")})});
   return{errors,final}}
  /* état de vérification d'une configuration : jamais de « validée » pour ce que le moteur ne peut pas contrôler
@@ -218,4 +222,4 @@ const EQE=(()=>{
      for(let j=0;j<figs.length&&n>0;j++){const f=figs[j];if(!r.types.includes(f.t)||(f.c[r.id]||[]).length)continue;
       const t=JSON.parse(JSON.stringify(figs));t[j].c[r.id]=[ai];const v=validate(M,size,t);if(!v.errors.length){figs[j].c[r.id]=[ai];n--}}})});
   return figs}
- return{model,names,verify,reset:()=>cache.clear(),rel:relCheck,counts,compatible,newFigs,resize,setCount,flexN,tally,validate,options,totals,fromCounts,setAlias,alias:(n,c)=>ALIAS(n,c),figItems,lim,itemTxt,altTxt}})();
+ return{fbNames,model,names,verify,reset:()=>cache.clear(),rel:relCheck,counts,compatible,newFigs,resize,setCount,flexN,tally,validate,options,totals,fromCounts,setAlias,alias:(n,c)=>ALIAS(n,c),figItems,lim,itemTxt,altTxt}})();

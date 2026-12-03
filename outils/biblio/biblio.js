@@ -41,12 +41,15 @@ function index(){KP=null;KPB=false;KPREADY=false;ATC.clear();D.lexB=D.lexB||{};D
   if(id==="fr"){D.fr=c.tr||{};D.frN=Object.keys(D.fr).length;return}
   if(id==="lex"){D.lexB=c.words||{};return}
   if(id==="paints"){D.paintsDB=c;return}
+  if(id==="bsd"){D.bsd=c;return}
   const g=id.replace(/^wp-/,"");
   if(c.frules&&c.frules.length)D.frules[g]=c.frules;
   (c.units||[]).forEach(u=>{u._c=g;u.src=u.src||"bsdata";try{applyModelPr(u)}catch(_){}D.units.push(u);D.byId[u.id]=u});
   if(c.ext)Object.entries(c.ext).forEach(([k,e])=>{(ext[g]=ext[g]||{})[k]=e});
   (c.detachments||[]).forEach(x=>{x._c=g;D.dets.push(x)});(c.enhancements||[]).forEach(x=>{x._c=g;D.enh.push(x)});(c.stratagems||[]).forEach(x=>{x._c=g;D.str.push(x)});(c.rules||[]).forEach(x=>D.rules.push(x))});
  D.units.forEach(u=>{if(!u.wp){const e=(ext[u._c]||{})[normN(u.n)];if(e)u.wp=e}});
+ /* BSData : profils, aptitudes et fiches absents (bsdata.js), jamais en remplacement de l'existant */
+ try{if(typeof bsdApply==="function")bsdApply()}catch(_){}
  D.units.forEach(u=>{if(u.ab)u.ab=u.ab.filter(a=>!/^\s*templar vows\b/i.test(a.n))});
  /* armes en double dans les données source (même nom, mêmes caractéristiques, ex. Flamestorm Gauntlets des Aggressors) : une seule ligne */
  D.units.forEach(u=>["rw","mw"].forEach(k=>{if(!Array.isArray(u[k]))return;const seen=new Set();u[k]=u[k].filter(w=>{const key=[w.n,w.r,w.a,w.sk,w.s,w.ap,w.d,JSON.stringify((w.kw||[]).slice().sort())].join("|").toLowerCase();if(seen.has(key))return false;seen.add(key);return true})}));

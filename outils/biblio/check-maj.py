@@ -12,6 +12,11 @@ for c in man['chunks']:
     assert hashlib.sha1(raw).hexdigest()==c['sha1'],'empreinte incorrecte : '+c['id']
     body=json.loads(raw.decode('utf8'))
     if c['id']=='fr':continue
+    if c['id']=='bsd':
+        n=len(body.get('u',[]));o=(oc.get('bsd',{}).get('counts') or {}).get('bsd')
+        assert n>500,'bloc BSData presque vide'
+        if o and n<0.9*o:raise SystemExit('refusé : BSData a %d fiches au lieu de %d'%(n,o))
+        continue
     n=len(body.get('units',[]));o=(oc.get(c['id'],{}).get('counts') or {}).get('units')
     if o and n<0.9*o:raise SystemExit('refusé : %s a %d unités au lieu de %d'%(c['id'],n,o))
 print('contrôle ok',man['version'])
