@@ -10255,12 +10255,15 @@ const EQE=(()=>{
  /* ----- types de figurines (composition) ----- */
  function parseTypes(lib){const comp=(lib.wp&&lib.wp.comp)||[];const T=[];
   comp.forEach((c,i)=>{const m=/^(\d+)(?:\s*-\s*(\d+))?\s+(.+?)(?:\s+models?)?$/i.exec(strip(c).trim());if(!m)return;
-   T.push({i:T.length,name:m[3].trim(),k:nk(m[3]),min:+m[1],max:m[2]?+m[2]:+m[1]})});return T}
+   /* « Szarekh – EPIC HERO » : le mot-clé en capitales après le tiret ne fait pas partie du nom */
+   const nm=m[3].trim().replace(/\s+[–-]\s+[A-Z][A-Z '’]+$/,"").trim();T.push({i:T.length,name:nm,k:nk(nm),min:+m[1],max:m[2]?+m[2]:+m[1]})});return T}
  /* ----- équipement de base de chaque type ----- */
  function parseBase(lib,T){const out={},issues=[];const txt=strip((lib.wp&&lib.wp.loadout)||"");
-  txt.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean).forEach(par=>{const m=/^(.*?)\s+(?:is|are)\s+equipped\s+with:?\s*(.*)$/is.exec(par);if(!m){issues.push("équipement de base non lu : "+par.slice(0,60));return}
+  txt.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean).forEach(par=>{/* note de bas de fiche en italique (« *This model’s … weapon has three separate … profiles* ») : pas un équipement */
+   if(/^\*/.test(par))return;const m=/^(.*?)\s+(?:is|are)\s+equipped\s+with:?\s*(.*)$/is.exec(par);if(!m){issues.push("équipement de base non lu : "+par.slice(0,60));return}
    const subj=m[1].replace(/^(?:every|each|the|this|all)\s+/i,"").trim(),its=itemsOf(m[2]);const sk=nk(subj);
-   let hit;if(!sk||/^(?:model|models|unit)$/.test(sk))hit=T;else{hit=T.filter(t=>t.k===sk);if(!hit.length)hit=T.filter(t=>(" "+t.k+" ").includes(" "+sk+" ")||(" "+sk+" ").includes(" "+t.k+" "))}
+   const sg=s=>s.split(" ").map(w=>w.length>3?w.replace(/s$/,""):w).join(" ");
+   let hit;if(!sk||/^(?:model|models|unit)$/.test(sk))hit=T;else{hit=T.filter(t=>t.k===sk);if(!hit.length)hit=T.filter(t=>(" "+t.k+" ").includes(" "+sk+" ")||(" "+sk+" ").includes(" "+t.k+" "));if(!hit.length)hit=T.filter(t=>sg(t.k)===sg(sk))}
    if(!hit.length){issues.push("type inconnu dans l'équipement de base : "+subj);return}
    if(hit.length>1&&sk&&!/^(?:model|models|unit)$/.test(sk)&&hit.some(t=>t.k===sk))hit=hit.filter(t=>t.k===sk);
    hit.forEach(t=>{out[t.i]=(out[t.i]||[]).concat(its)})});
