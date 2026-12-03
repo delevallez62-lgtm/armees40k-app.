@@ -9,10 +9,10 @@ const r=await p.evaluate(()=>{const E=BIBLCK.eqe(),D=BLDSHARE.D,A=window.EQADM,C
  const lockedCount=(u,M,sz)=>{const f=E.newFigs(M,sz);if(!f)return 0;let n=0;f.forEach((g,i)=>{if(i>0&&f[i-1].t===g.t)return;E.options(M,sz,f,i).forEach(o=>o.alts.forEach(a=>{if(!a.ok&&!a.sel)n++}))});return n};
  for(const u of D.units){if(!u.wp||!((u.wp.opt||[]).length||u.wp.loadout))continue;let an;try{an=A.analyse(u)}catch(e){res.errors.push([u.n,String(e&&e.message)]);continue}if(!an||!an.M.usable)continue;const sz=A.sz(u);if(!sz||!E.counts(an.M,sz))continue;res.units++;
   const maybe=an.names.filter(x=>x.st==='maybe');
-  const s0=sig(u),e0=E.validate(an.M,sz,E.newFigs(an.M,sz)).errors.length,l0=lockedCount(u,an.M,sz),rules0=an.M.rules.length,H0=new Set(A.hist().map(h=>h.id));const undoNew=()=>A.hist().filter(h=>h.ref&&h.ref.eq&&!h.undone&&!H0.has(h.id)).forEach(h=>A.undo(h.id));
+  const s0=sig(u),e0=E.validate(an.M,sz,E.newFigs(an.M,sz)).errors.length,l0=lockedCount(u,an.M,sz),rules0=an.M.rules.filter(r=>!r.bsd).length,H0=new Set(A.hist().map(h=>h.id));const undoNew=()=>A.hist().filter(h=>h.ref&&h.ref.eq&&!h.undone&&!H0.has(h.id)).forEach(h=>A.undo(h.id));
   if(maybe.length){res.withMaybe++;try{maybe.forEach(x=>{const m=A.assoc(u,x.key,x.n,x.e.id,false);if(m)res.errors.push([u.n,m]);else res.assoc++});
     const M1=E.model(u),e1=E.validate(M1,sz,E.newFigs(M1,sz)).errors.length,l1=lockedCount(u,M1,sz),an1=A.analyse(u);
-    if(!M1.usable||e1>e0)res.broke.push([u.n,e0,e1]);if(M1.rules.length!==rules0)res.struct.push([u.n,rules0,M1.rules.length]);if(an1.P.filter(x=>x.k==='maybe').length)res.notRestored.push([u.n,'maybe restant']);
+    if(!M1.usable||e1>e0)res.broke.push([u.n,e0,e1]);if(M1.rules.filter(r=>!r.bsd).length!==rules0)res.struct.push([u.n,rules0,M1.rules.length]);if(an1.P.filter(x=>x.k==='maybe').length)res.notRestored.push([u.n,'maybe restant']);
     if(l1<l0){res.unlocked+=l0-l1;res.unlockedUnits++}
     if(sig(u)!==s0)res.weaponsChanged++;
     /* tout annuler */

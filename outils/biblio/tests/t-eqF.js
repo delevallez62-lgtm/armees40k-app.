@@ -49,10 +49,13 @@ t.ok('F3b. confirmation depuis l\'écran : réponse enregistrée (« Ta réponse
 await t.ev(()=>{const b=document.querySelector('[data-cx=equndo]');b&&b.click()});await t.wait(400);
 const un=await t.ev(id=>{const A=window.EQADM,u=BLDSHARE.D.byId[id],x=A.analyse(u).names.find(z=>/2 acastus autocannons/i.test(z.n));return x&&x.st},AK.id);
 t.ok('F3c. annulation depuis l\'historique : le nom redevient incertain',un==='maybe',un);
+/* scénario « phrase lue comme un nom » : BSData (qui lit cette phrase) est coupé le temps du test */
+await t.ev(()=>{window.BSD&&BSD._off(true)});
 const BS=await t.ev(()=>{const D=BLDSHARE.D,A=window.EQADM,u=D.units.filter(x=>x.n==='Battle Sisters Squad').find(x=>A.analyse(x));return{id:u.id}});
 await H.admOpen(t,BS.id);
 const sx=await t.ev(()=>{const rows=[...document.querySelectorAll('#cxed .eqq.none')].filter(r=>/simulacrum imperialis|can be equipped/i.test(r.innerText));return rows.map(r=>({txt:r.innerText.slice(0,260),confirm:!!r.querySelector('[data-cx=eqas]'),assoc:!!r.querySelector('[data-cx=eqpick]')}))});
 t.ok('F3d. « boltgun can be equipped with 1 simulacrum imperialis » (une phrase, pas une arme) : la carte dit « Ce n\'est pas un nom d\'arme », aucun bouton de confirmation rapide, seulement le choix manuel',sx.length>=1&&sx.every(r=>/Ce n'est pas un nom d'arme/i.test(r.txt)&&!r.confirm&&r.assoc),sx);
+await t.ev(()=>{window.BSD&&BSD._off(false)});
 
 /* F4. aucune arme ni règle n'est inventée : tout ce qui n'existe pas dans la fiche est refusé */
 const f4=await t.ev(id=>{const A=window.EQADM,u=BLDSHARE.D.byId[id],ent=A.weapons(u),sig=JSON.stringify([u.rw,u.mw,u.wp,u.pts]),an=A.analyse(u);const nm=an.names[0];

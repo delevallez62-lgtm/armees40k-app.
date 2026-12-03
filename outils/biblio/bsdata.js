@@ -171,7 +171,7 @@ const BSD=(()=>{
   let h=T.filter(t=>t.k===pre||NK(t.name)===pre);if(!h.length)h=T.filter(t=>{const a=NK(t.name);return a.includes(pre)||pre.includes(a)||a.replace(/s$/,"")===pre.replace(/s$/,"")});
   if(!h.length&&from.length)h=T.filter(t=>from.every(n=>(M.base[t.i]||[]).some(x=>KB(x.n)===KB(n))));
   return h.length?h.map(t=>t.i):(T.length===1?[0]:null)}
- function rules(lib,M){try{const b=data();if(!b||!M||!M.types||!M.types.length)return;const u=unitOf(lib);if(!u)return;
+ function rules(lib,M){try{if(OFF)return;const b=data();if(!b||!M||!M.types||!M.types.length)return;const u=unitOf(lib);if(!u)return;
   const opts=(lib.wp&&lib.wp.opt)||[];const covered=new Set((M.rules||[]).map(r=>r.idx));const bsdOnly=!opts.length&&lib.src==="bsd";
   const targets=[];opts.forEach((t,idx)=>{if(covered.has(idx)||!String(t||"").trim())return;const f=String(t).split("\n")[0].replace(/\*\*/g,"").trim();if(/^none\.?$/i.test(f)||/^\s*\*/.test(f)||/^a model can only/i.test(f)||/ is equipped with:/i.test(f))return;
    let names=[];try{names=EQE.fbNames(t)}catch(_){}const full=String(t).replace(/\*\*/g,"");targets.push({idx,t:f,keys:new Set(names.map(KB)),sk:" "+KB(full.replace(/\n/g," "))+" "})});
@@ -217,8 +217,11 @@ const BSD=(()=>{
    (u.ab||[]).forEach(a=>{const k=NK(a.n);if(!k||!String(a.d||"").trim()||SKIPAB.test(a.n)||((freq.get(k)||0)>=4&&!/^invulnerable save/i.test(a.n)))return;
     if(an.some(x=>x===k||(x.length>5&&(x.includes(k)||k.includes(x)))||lev(x,k)<=2))return;abs.push({n:a.n,d:a.d,src:"BSData",_bsd:1});an.push(k);n++})});
   /* fiches absentes de la bibliothèque (hors « Crucible ») : ajoutées avec leur composition et leur équipement lus dans BSData */
-  (b.u||[]).forEach(u=>{if(/\[crucible\]/i.test(u.n))return;if(D.units.some(l=>NK(l.n)===NK(u.n)&&(l.f||[]).some(f=>facW(u.c).some(w=>facW(f).includes(w)))))return;
-   const lib=bsdLib(u);if(!lib)return;D.units.push(lib);D.byId[lib.id]=lib;n++});
+  const add=[];  const byN=new Map();D.units.forEach(l=>{const k=NK(l.n);if(!byN.has(k))byN.set(k,[]);byN.get(k).push(l)});
+  (b.u||[]).forEach(u=>{if(/\[crucible\]/i.test(u.n))return;const fw=facW(u.c);if((byN.get(NK(u.n))||[]).some(l=>(l.f||[]).some(f=>fw.some(w=>facW(f).includes(w)))))return;
+   const lib=bsdLib(u);if(!lib)return;add.push(lib);n++});
+  /* ajout en une fois : l'index des noms d'armes (lckIdx) dépend du nombre de fiches, il ne doit pas être recalculé à chaque ajout */
+  add.forEach(lib=>{D.units.push(lib);D.byId[lib.id]=lib});
   D.bsdN=n;return n}
  function lev(a,b){if(a===b)return 0;if(Math.abs(a.length-b.length)>2)return 9;const d=[];for(let i=0;i<=a.length;i++){d[i]=[i];for(let j=1;j<=b.length;j++)d[i][j]=i?Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1)):j}return d[a.length][b.length]}
  /* fiche de bibliothèque construite depuis BSData : composition et équipement de base lus dans l'arbre */

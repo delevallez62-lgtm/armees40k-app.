@@ -115,11 +115,13 @@ await t.ev(([a,b])=>{const F=window.FXE,u=BLDSHARE.D.byId[a],c=F.resolve(u).cand
 const af=await t.ev(([a,b])=>{const f=id=>window.FXE.resolve(BLDSHARE.D.byId[id]).cands.filter(c=>/shield generator/i.test(c.eq.n)).map(c=>c.st+(c.rec?'+rec:'+c.rec.by:''));return{a:f(a),b:f(b)}},[CC.id,CE.id]);
 t.ok('U14d. après « Oui » sur une fiche : la fiche identique reçoit la même décision (copiée ou déjà reconnue à l\'identique)',af.a.every(x=>/rec:admin/.test(x))&&af.b.every(x=>/rec:copie|^auto$/.test(x)),af);
 /* U15. phrase prise pour un nom : l'outil « touche les mots » s'ouvre dans la phrase */
+await t.ev(()=>{window.BSD&&BSD._off(true)});/* BSData lit cette phrase : coupé le temps du scénario */
 await open(BS.id);const u15=await panel(),sent=u15.cards.find(c=>/Ce n'est pas un nom d'arme/i.test(c.tag));
 t.ok('U15. phrase entière prise pour un nom : « Ce n\'est pas un nom d\'arme », avec « Choisir le vrai nom dans la phrase »',!!sent&&sent.btns.some(b=>/Choisir le vrai nom/.test(b.t)),sent);
 if(sent){await t.p.click('.eqq [data-cx=eqwo] >> nth=0');await t.wait(300);
  const w15=await t.ev(()=>({words:document.querySelectorAll('.eqg .eqw').length,tool:!!document.querySelector('.eqg .eqwoh')}));
  t.ok('U15b. l\'outil s\'ouvre dans la phrase : les mots sont touchables, « Utiliser ce nom » / « Ajouter ce nom »',w15.words>5&&w15.tool,w15)}
+await t.ev(()=>{window.BSD&&BSD._off(false)});
 /* U16. la fiche d'unité et la liste : mots simples, un bouton « Ouvrir la fiche » */
 await t.ev(id=>{document.querySelectorAll('.ov,.bib-ov').forEach(e=>e.remove());tab='ctr';draw();CXDBG.raw.cxOpen({t:'unit',id});CXDBG.raw.cxRedraw()},AC.id);await t.wait(300);
 const d16=await t.ev(()=>{const d=document.querySelector('#cxed details[data-cxo=eq]');d.open=true;return{txt:d.innerText.replace(/\s+/g,' '),btn:!!d.querySelector('[data-cx=eqopen]'),raw:!!d.querySelector('.eqt')}});
