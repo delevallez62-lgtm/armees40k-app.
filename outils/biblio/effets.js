@@ -291,7 +291,7 @@ function fxCondText(c,M){const p=[],cd=c.cond;if(cd){if(cd.with&&cd.with.length)
  if(c.ty&&c.ty.length){const nm=k=>{const t=M&&(M.types||[]).find(x=>x.k===k);return t?t.name:k};p.push("figurines : "+c.ty.map(nm).join(", "))}return p.join(" · ")}
 const fxScopeTxt=a=>a.sc==="unit"?"toute l'unité (le porteur et les figurines de son unité)":a.sc==="led"?"l'unité dirigée par le porteur (sans effet sur cette fiche)":"la figurine qui porte l'équipement";
 /* texte source de l'aptitude (original + traduction connue) */
-function fxSrcHtml(c){let fr="";try{fr=frItem(c.ab.d,"description de l'aptitude").html}catch(_){}
+function fxSrcHtml(c){let fr="";try{fr=(window.NMT&&NMT.autoHtml?NMT.autoHtml(c.ab.d,"description de l'aptitude"):frItem(c.ab.d,"description de l'aptitude").html)}catch(_){}
  return`<div class="eqt"><b>Aptitude « ${E(c.ab.n)} »</b>${fxAbFr(c.ab.n)!==c.ab.n?" <small>("+E(fxAbFr(c.ab.n))+")</small>":""}\n${E(String(c.ab.d||"").replace(/\*\*/g,""))||"(texte vide)"}</div>${fr&&String(c.ab.d||"").trim()?`<div class="bib-meta" style="margin-top:4px">${fr}</div>`:""}${(c.det&&c.det.raw)||c.a.raw?`<p class="bib-meta">Phrase lue : « ${E((c.det&&c.det.raw)||c.a.raw)} »</p>`:""}`}
 const fxFormNew=()=>({id:null,eq:"",ab:"",kk:"inv",op:"set",v:"",w:"all",q:"",sc:"bearer",txt:"",with:[],without:[],size:null,ty:[],note:"",err:"",sec:""});
 function fxFormRead(s){const F=s.fx,f=F&&(F.f||F.add);if(!f||!document.getElementById("fxf"))return;const q=n=>document.querySelector('#fxf [data-fxf="'+n+'"]'),qa=p=>[...document.querySelectorAll('#fxf [data-fxf^="'+p+'"]')];
@@ -320,7 +320,7 @@ function fxFormHtml(u,R,M,f,isNew){const o=(v,l,sel)=>`<option value="${E(v)}"${
 function fxQCardHtml(u,c,F,R,M){const f=F.f&&F.f.id===c.id?F.f:null,fr=fxDisp(c.eq.n),why=(c.why2||[]).filter(Boolean),lab=fxLabel(c.a),hl=F.focus&&F.focus===c.eq.key,open=!!F.src[c.id],raw=String((c.det&&c.det.raw)||c.a.raw||c.ab.d||"").replace(/\*\*/g,"").replace(/\s+/g," ").trim();
  const q=c.a.sc==="unit"?`Toute l'unité du porteur obtient-elle <span class="fxv">${E(lab)}</span> quand cet équipement est porté ?`:c.a.sc==="led"?`Quand un chef porte cet équipement, l'unité qu'il dirige obtient-elle <span class="fxv">${E(lab)}</span> ?`:`Un modèle qui porte cet équipement obtient-il <span class="fxv">${E(lab)}</span> ?`;
  let h=`<div class="fxc eqq fx${hl?" hl":""}" data-fxid="${E(c.id)}"><div class="eqtag">Effet d'équipement à confirmer</div><div class="fxh eqh"><b>${E(c.eq.n)}</b>${fr!==c.eq.n?` <small class="bib-meta">(${E(fr)})</small>`:""}</div>`
-  +`<div class="eqquote">L'aptitude « ${E(c.ab.n)} » dit : « ${E(raw.length>200?raw.slice(0,190)+" …":raw)} »</div>`
+  +`<div class="eqquote">L'aptitude « ${E(c.ab.n)} » dit : « ${E(raw.length>200?raw.slice(0,190)+" …":raw)} »</div>`+(window.NMT&&NMT.autoHtml&&raw?`<div class="bib-meta">${NMT.autoHtml(raw.slice(0,400),"description de l'aptitude")}</div>`:"")
   +`<p class="eqask">${q}</p>`
   +(why.length?`<p class="bib-meta">Pourquoi je demande : ${E(why.join(" · "))}.</p>`:"")
   +(!fxReach(u,c)?'<p class="bib-meta" style="color:#e0a030"><b>⚠ Cet équipement ne peut pas encore être choisi dans le configurateur</b> (le texte de l\'option qui le propose n\'est pas lu par HAMMER). Ta réponse sera gardée et servira dès que ce sera possible.</p>':"");

@@ -503,7 +503,8 @@ function frItem(en,kind){en=String(en||"");const isName=/^nom/.test(kind||""),r=
  return{html:md2(en),st:"no",k,sure:false}}
 function itemHtml(en,kind){const x=frItem(en,kind);
  const tag=x.st==="ok"?"":x.st==="chk"?` <button class="bib-warn" data-bibdr="en" data-k="${x.k}" title="Traduction à vérifier : voir l'anglais">⚠ ${BD.en[x.k]?"FR":"EN"}</button>${BD.en[x.k]?"":` <button class="bib-warn ok" data-bibtr="ok" data-k="${x.k}" title="Valider cette traduction">✔</button>`}`:` <span class="bib-st no" title="Non traduit : texte original anglais">⚪ EN</span>`;
- return`<div class="bib-opt">${x.html}${tag}</div>`}
+ const au=x.st==="no"&&window.NMT&&NMT.autoHtml&&stripMd(en).split(/\s+/).length>3?`<div class="bib-meta" style="margin-top:3px">${NMT.autoHtml(en,kind)}</div>`:"";
+ return`<div class="bib-opt">${x.html}${tag}${au}</div>`}
 
 const chip=i=>`<span class="bib-chip">${i.n?E(i.n)+" × ":""}${E(i.name)}</span>`;
 function actions(k,sure){return sure?"":`<div class="bib-oa">⚠ à vérifier · <button class="bib-warn" data-bibdr="en" data-k="${k}">${BD.en[k]?"FR":"EN"}</button> <button class="bib-warn ok" data-bibdr-ok="1" data-bibtr="ok" data-k="${k}">✔</button></div>`}
@@ -692,6 +693,8 @@ window.BIB={hh,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:
 /*__FXE__*/
 /*__NMT__*/
 /*__BACK__*/
+/*__PROF__*/
+/*__MOB__*/
 /*__LORE__*/
 /*__PSCAN__*/
 /*__ASSIST__*/

@@ -8590,7 +8590,8 @@ function frItem(en,kind){en=String(en||"");const isName=/^nom/.test(kind||""),r=
  return{html:md2(en),st:"no",k,sure:false}}
 function itemHtml(en,kind){const x=frItem(en,kind);
  const tag=x.st==="ok"?"":x.st==="chk"?` <button class="bib-warn" data-bibdr="en" data-k="${x.k}" title="Traduction à vérifier : voir l'anglais">⚠ ${BD.en[x.k]?"FR":"EN"}</button>${BD.en[x.k]?"":` <button class="bib-warn ok" data-bibtr="ok" data-k="${x.k}" title="Valider cette traduction">✔</button>`}`:` <span class="bib-st no" title="Non traduit : texte original anglais">⚪ EN</span>`;
- return`<div class="bib-opt">${x.html}${tag}</div>`}
+ const au=x.st==="no"&&window.NMT&&NMT.autoHtml&&stripMd(en).split(/\s+/).length>3?`<div class="bib-meta" style="margin-top:3px">${NMT.autoHtml(en,kind)}</div>`:"";
+ return`<div class="bib-opt">${x.html}${tag}${au}</div>`}
 
 const chip=i=>`<span class="bib-chip">${i.n?E(i.n)+" × ":""}${E(i.name)}</span>`;
 function actions(k,sure){return sure?"":`<div class="bib-oa">⚠ à vérifier · <button class="bib-warn" data-bibdr="en" data-k="${k}">${BD.en[k]?"FR":"EN"}</button> <button class="bib-warn ok" data-bibdr-ok="1" data-bibtr="ok" data-k="${k}">✔</button></div>`}
@@ -8772,6 +8773,8 @@ window.BIB={hh,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:
 /* ---------- mises à jour : détail, propagation, nouvelles fiches, nouveautés, modifications de l'utilisateur ---------- */
 /* Journal de l'application (écrit à la main, plus récent d'abord). id croissant. */
 const APPLOG=[
+ {id:125,d:"2026-12-03",t:"Administratum en français et textes qui restent dans leurs cadres",s:"Dans L'Administratum, chaque texte anglais (option d'équipement, aptitude, moment/cible/effet d'un stratagème) est maintenant montré aussi en français, sans rien cliquer : traduction validée si elle existe, sinon traduction automatique du traducteur local marquée « à vérifier » (jamais enregistrée toute seule), sinon une phrase qui explique comment l'installer. Sur téléphone, les titres, boutons et mots longs passent à la ligne au lieu de sortir de leur cadre (vérifié sur 21 écrans en 360 et 390 px). Les messages de règles BSData (« All models must have the same weapons »…) sont traduits, et quand une règle impose la même arme à toutes les figurines, « Revenir à l'arme de base » s'applique à toutes au lieu d'être refusé."},
+ {id:124,d:"2026-12-03",t:"Fiches à plusieurs profils : toutes les barres visibles",s:"Quand une fiche a plusieurs profils différents (les Boyz et le Nob, un escouade et son Sergent…), la carte de la liste d'armée et celle du mode jeu montrent maintenant une barre de caractéristiques par profil, avec son nom, sans avoir à ouvrir la fiche."},
  {id:123,d:"2026-12-03",t:"Flèche de retour et traducteur inclus dans l'application",s:"Une petite flèche ← apparaît en haut à gauche de chaque fenêtre (fiche d'unité ouverte depuis la liste d'armée, sélecteurs, bibliothèque, Administratum…) : elle te ramène à l'écran d'où tu viens. Sur les écrans principaux, la flèche de l'en-tête revient à l'écran précédent (liste ouverte → Mes listes). Dans l'application Android, le traducteur local est maintenant inclus : il s'installe tout seul au premier lancement, sans Internet (sauf si tu le supprimes toi-même)."},
  {id:122,d:"2026-12-03",t:"Traducteur local hors ligne (facultatif)",s:"Dans L'Administratum, tiroir « Traducteur local » : tu peux télécharger (≈ 40 Mo, une seule fois) un vrai traducteur anglais → français qui tourne sur ton téléphone, sans Internet ensuite. Il propose la traduction d'une phrase entière dans les éditeurs de règles, d'aptitudes, de stratagèmes et d'améliorations : tu vois l'anglais, la proposition, un statut (à vérifier / incertaine) et la liste des contrôles (quantités, négations, jusqu'à / chaque / peut / doit, termes du glossaire). Tu choisis Valider, Modifier ou Refuser. Rien n'est remplacé sans ton accord, les anciennes versions restent récupérables, aucune phrase ne quitte ton appareil, et tu peux désactiver ou supprimer le modèle à tout moment."},
  {id:121,d:"2026-12-03",t:"Règles d'armée V11, fiches Space Marines / Necrons / Orks, Administratum par armée",s:"Le contrôle de liste applique maintenant les règles V11 des Space Marines : un seul Chapitre par armée, pas de Psyker ni de Gladiator/Impulsor/Repulsor chez les Black Templars, pas de Scouts ni de Terminators chez les Deathwatch (500 pts au plus en soutien). Une optimisation réservée (« WARBOSS model only »…) est refusée sur une autre figurine ; une optimisation « Upgrade » peut aller sur 3 unités non-PERSONNAGE et ne compte que pour un choix. Les fiches Space Marines, Necrons et Orks sont presque toutes vérifiées deux fois (texte + BSData) : Captain, Lieutenant, Bladeguard, Vanguard, Gladiator, Wulfen, Boyz, Tankbustas… Les armes « Relic » ne disparaissent plus. Un choix que BSData n'autorise qu'en groupe (« tous les boucliers ou aucun ») ne bloque plus l'option : l'erreur reste affichée tant que l'unité n'est pas complète. Dans L'Administratum, nouvel onglet « Par armée » : choisis ton armée, ses fiches sont classées par rôle avec l'état de leurs options (🟢 vérifiée, 🟡 texte seul, 🟠 partielle, 🔴 non vérifiable) ; « À vérifier » se filtre aussi par armée. Les nouvelles capacités venues de BSData sont traduites en français."},
@@ -9690,7 +9693,11 @@ document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.c
    render();return}
   if(a==="figbase"){const e=entryOf(c.key),M=EQE.model(e.lib),r=+b.dataset.r,idx=BLD.fig||0,nf=JSON.parse(JSON.stringify(c.figs));if(!((nf[idx].c||{})[r]||[]).length)return;
    const before=EQE.validate(M,c.size,c.figs).errors.length;nf[idx].c[r]=[];
-   const v=EQE.validate(M,c.size,nf);if(v.errors.length>before){BIBLCK.pop({t:"Retour impossible",items:v.errors.slice(0,3).map(x=>({t:x.msg})),buttons:[{k:"ok",l:"Compris",cls:"p"}]});return}
+   let v=EQE.validate(M,c.size,nf);
+   /* règle « toutes les figurines ont la même arme » : on ne peut pas changer une seule figurine → on applique le retour à toutes celles qui portent le même choix */
+   if(v.errors.length>before){const cur0=JSON.stringify((c.figs[idx].c||{})[r]||[]),all=JSON.parse(JSON.stringify(c.figs));let n=0;all.forEach(f=>{if(f.t===c.figs[idx].t&&JSON.stringify((f.c||{})[r]||[])===cur0){f.c=f.c||{};f.c[r]=[];n++}});
+    const v2=EQE.validate(M,c.size,all);if(n>1&&v2.errors.length<=before){c.figs=all;figSync(c,e);try{toast("Règle de l'unité : toutes les figurines portent la même arme — le changement a été appliqué aux "+n+" figurines")}catch(_){}render();return}}
+   if(v.errors.length>before){BIBLCK.pop({t:"Retour impossible",items:v.errors.slice(0,3).map(x=>({t:x.msg})),buttons:[{k:"ok",l:"Compris",cls:"p"}]});return}
    c.figs=nf;figSync(c,e);render();return}
   if(a==="figo"||a==="figall"){const e=entryOf(c.key),M=EQE.model(e.lib),r=+b.dataset.r,ai=+b.dataset.a,idx=BLD.fig||0,nf=JSON.parse(JSON.stringify(c.figs));
    /* erreurs « souples » de BSData (minimum, « tous ou aucun ») : ne bloquent pas un choix, elles restent signalées sur la fiche */
@@ -10620,10 +10627,23 @@ const BSD=(()=>{
  function trMsg(t){let m;
   if((m=/^Max (\d+) (.+?) per (\d+) models?$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" » par tranche de "+m[3]+" figurines";
   if((m=/^Max (\d+) (.+)$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" »";
-  if(/^All models must be equipped with the same weapon/i.test(t))return"Toutes les figurines doivent porter la même arme";
+  t=String(t).trim();
+  if(/^All models must (?:be equipped with|have) the same weapons?/i.test(t))return"Toutes les figurines doivent porter la même arme";
+  if((m=/^All (.+?) models must (?:be equipped with|have) the same weapons?\.?$/i.test(t)&&/^All (.+?) models/i.exec(t)))return"Toutes les figurines « "+tr(m[1])+" » doivent porter la même arme";
+  if((m=/^Squad size must be (\d+)\.?$/i.exec(t)))return"L'escouade doit compter exactement "+m[1]+" figurines";
+  if((m=/^Cannot take more (?:than )?(\d+) of these types? of weapons\.?$/i.exec(t)))return"Au plus "+m[1]+" armes de ce type";
+  if((m=/^(\d+) Tokens? per (\d+) Models?\.?$/i.exec(t)))return m[1]+" jeton par tranche de "+m[2]+" figurines";
+  if((m=/^Cannot take (.+?) with less than (\d+) models in unit\.?$/i.exec(t)))return"Impossible de prendre « "+tr(m[1])+" » avec moins de "+m[2]+" figurines dans l'unité";
+  if((m=/^Can only be taken if there are (\d+) models in the squad\.?$/i.exec(t)))return"Possible seulement si l'escouade compte "+m[1]+" figurines";
+  if(/^An Attached Unit can only take 1 Enhancement\.?$/i.test(t))return"Une unité rattachée ne peut recevoir qu'une seule amélioration";
+  if((m=/^Requires at least (\d+) models in unit to take (?:a |an )?(.+?)\.?$/i.exec(t)))return"Il faut au moins "+m[1]+" figurines dans l'unité pour prendre « "+tr(m[2])+" »";
+  if((m=/^(?:You )?cannot (?:have|take) both (?:a |an )?(.+?) and (?:a |an )?(.+?)\.?$/i.exec(t)))return"Impossible d'avoir à la fois « "+tr(m[1])+" » et « "+tr(m[2])+" »";
+  if((m=/^Max (\d+) (.+?) in (?:the )?squad\.?$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" » dans l'escouade";
+  if((m=/^Max (\d+) (.+?) per (\d+) models?\.?$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" » par tranche de "+m[3]+" figurines";
+  if((m=/^Max (\d+) (.+?)\.?$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" »";
   if((m=/^You cannot have both (?:a |an )?(.+?) and (?:a |an )?(.+?)\.?$/i.exec(t)))return"Impossible d'avoir à la fois « "+tr(m[1])+" » et « "+tr(m[2])+" »";
   if((m=/^You must take (?:a |an )?(.+?) with this option\.?$/i.exec(t)))return"Cette option impose aussi « "+tr(m[1])+" »";
-  return t+" (BSData)"}
+  try{if(typeof trDesc==="function"){const r=trDesc(t);if(r&&(r.st==="ok"||r.st==="chk")&&(r.t||r.prop))return(r.t||r.prop)+(r.st==="ok"?"":" (à vérifier)")}}catch(_){}return t+" (BSData, anglais)"}
  /* auto-étalonnage : la configuration de base doit être reconnue et sans erreur, sinon la fiche n'est pas contrôlée */
  const CAL=new Map();
  function calibrated(lib,M,u){const key=lib.id+"|"+VER+"|"+(M&&M.rules?M.rules.length:0);if(CAL.has(key))return CAL.get(key);let ok=true,why="",r0=null;
@@ -11077,7 +11097,7 @@ function cxSaveEW(kind,id,idx,v){const c=cx(),en=String(v.n||"").trim(),k=v.kind
  cxEdit("Profil d\'arme « "+en+" » lié à « "+id+" »",{enhw:id},[["cx","ew",id]],()=>{c.ew[id]=L});if(!isBlank(v.fr))cxSetTr(en,v.fr,"Nom français de « "+en+" »");enhApplyAll();CXI=null;SI=null;return""}
 function cxDelEW(id,idx){const c=cx(),L=cxEW(id);L.splice(idx,1);cxEdit("Profil d\'arme retiré",{enhw:id},[["cx","ew",id]],()=>{if(L.length)c.ew[id]=L;else delete c.ew[id]});enhApplyAll();return""}
 const cxInfoLab={n:"Nom d'origine",f:"Faction",det:"Détachement",t:"Type",ph:"Phase",cp:"Coût en PC",pts:"Points",when:"Moment",tg:"Cible",fx:"Effet",rs:"Restrictions",d:"Description",src:"Source",id:"Identifiant"};
-function cxInfo(x,keys,miss){const rows=keys.map(k=>{const v=x[k],empty=v==null||String(v).trim()==="";if(empty&&!miss.includes(k))return"";return`<div class="row" style="justify-content:space-between;gap:8px;border-bottom:1px dotted #8884;padding:3px 0"><span class="bib-meta">${E(cxInfoLab[k]||k)}</span><span class="${empty?"cxer":""}" style="text-align:right;max-width:70%">${empty?"⚠ manquant : à compléter":E(String(v).replace(/\*\*/g,"").slice(0,220))}</span></div>`}).join("");return`<div class="cxpv"><b>Informations de l'appli</b>${rows}</div>`}
+function cxInfo(x,keys,miss){const rows=keys.map(k=>{const v=x[k],empty=v==null||String(v).trim()==="";if(empty&&!miss.includes(k))return"";return`<div class="row" style="justify-content:space-between;gap:8px;border-bottom:1px dotted #8884;padding:3px 0"><span class="bib-meta">${E(cxInfoLab[k]||k)}</span><span class="${empty?"cxer":""}" style="text-align:right;max-width:70%">${empty?"⚠ manquant : à compléter":E(String(v).replace(/\*\*/g,"").slice(0,220))}</span></div>${!empty&&/^(when|tg|fx|rs|d)$/.test(k)&&window.NMT&&NMT.autoHtml&&/[a-z]{3,} [a-z]{2,}/i.test(String(v))&&!/\b(le|la|les|des|une|vous|est|pour|chaque|cette)\b/i.test(String(v))?`<div class="bib-meta" style="padding:2px 0 4px">${NMT.autoHtml(String(v).slice(0,400),"texte")}</div>`:""}`}).join("");return`<div class="cxpv"><b>Informations de l'appli</b>${rows}</div>`}
 function cxEWHtml(kind,id){const L=cxEW(id);return`<b style="display:block;margin-top:12px">⚔ Profils d'arme liés (${L.length})</b>`+(kind==="enh"?`<p class="bib-meta">Quand tu choisis cette amélioration pour une unité d'une de tes armées, seules ces armes sont ajoutées à la fiche de cette unité, dans cette armée uniquement.</p>`:`<p class="bib-meta">Un stratagème n'est lié à aucune unité : ces profils restent sur la fiche du stratagème.</p>`)+L.map((w,i)=>`<div class="cxw"><div class="row" style="justify-content:space-between;gap:6px"><span class="cxwn">${w.k==="m"?"⚔":"🎯"} ${E(tName(w.n).t)}</span><span><button class="b" data-cx="editew" data-i="${i}">Modifier</button> <button class="b" data-cx="delew" data-i="${i}">Supprimer</button></span></div><div class="bib-meta">${w.k==="m"?"":E(w.r||"")+" · "}A ${E(w.a)} · ${w.k==="m"?"CC":"CT"} ${E(w.sk)} · F ${E(w.s)} · PA ${E(w.ap)} · D ${E(w.d)}${(w.kw||[]).length?" · "+E(w.kw.join(", ")):""}</div></div>`).join("")+`<div class="cxbt"><button class="b" data-cx="addew">Ajouter un profil d'arme</button></div>`}
 function cxPreview(u){const F=window.__FICHE;if(!F||!F.stx)return"";try{const pi=Math.max(0,(u.pr||[]).findIndex(p=>nk(p.n)===nk(u.n))),mk=p=>{const s={};["M","E","SV","PV","CD","CO"].forEach(k=>{s[k]=statOf(p,k)||""});return s};
  const ws=[...(u.rw||[]).map(w=>Object.assign(wToApp(w,false),{name:tName(cxWn(w)).t})),...(u.mw||[]).map(w=>Object.assign(wToApp(w,true),{name:tName(cxWn(w)).t}))],nm=tName(u.n).t;
@@ -11669,7 +11689,7 @@ const eqChip=(x,A,s)=>{const gear=eqGearSts.includes(x.st),nm=eqClean(x.n),tg=x.
  return`<button class="b eqchip${s.pick===x.key?" on":""}" data-cx="eqpick" data-k="${E(x.key)}">${gear?"🛡":"✅"} ${E(nm+tg)}</button>`};
 /* une phrase de la fiche (équipement de base ou option) avec ses noms d'armes */
 function eqGroupHtml(u,A,s,g,qmap){const gn=A.names.filter(x=>eqGrpOf(x)===g.key),todo=new Set(gn.filter(x=>qmap.has(x.key)).map(x=>x.key)),okN=gn.filter(x=>!todo.has(x.key)),qN=gn.filter(x=>todo.has(x.key)),
-  raw=String(g.text||"").replace(/\*\*/g,""),un=g.o!=null?A.unread.find(z=>z.idx===g.o):null,wo=g.o!=null&&s.wo===g.o,pickOk=okN.find(x=>x.key===s.pick);let fr="";if(g.o!=null){try{fr=frItem(raw,"option d'équipement").html}catch(_){}}
+  raw=String(g.text||"").replace(/\*\*/g,""),un=g.o!=null?A.unread.find(z=>z.idx===g.o):null,wo=g.o!=null&&s.wo===g.o,pickOk=okN.find(x=>x.key===s.pick);let fr="";if(g.o!=null){try{fr=(window.NMT&&NMT.autoHtml?NMT.autoHtml(raw,"option d'équipement"):frItem(raw,"option d'équipement").html)}catch(_){}}
  const nn=qN.filter(x=>qmap.get(x.key).k==="none"),st=todo.size?`<span class="eqs warn">🟡 ${todo.size} à régler</span>`:gn.length?`<span class="eqs ok">✅ tout est relié</span>`:`<span class="eqs">aucun nom d'arme</span>`;
  return`<div class="eqg${todo.size?" todo":""}" id="eqg-${g.key}"><div class="eqgh"><b>${E(g.lab)}</b>${st}</div>${wo?eqTextHtml(u,g.o,s)+eqWoHtml(u,s,g.o):`<div class="eqt">${eqHlHtml(raw,gn,todo)}</div>`}${fr?`<div class="bib-meta eqfr">${fr}</div>`:""}${un&&!un.seen?`<div class="eqs warn">⚠ HAMMER ne comprend pas cette phrase : voir l'étape 2.</div>`:""}`
   +(okN.length?`<div class="eqch">${okN.map(x=>eqChip(x,A,s)).join("")}</div>`:"")+(pickOk?`<div id="eqpk">${eqPickHtml(u,pickOk,A,s)}</div>`:"")
@@ -12083,7 +12103,7 @@ function fxCondText(c,M){const p=[],cd=c.cond;if(cd){if(cd.with&&cd.with.length)
  if(c.ty&&c.ty.length){const nm=k=>{const t=M&&(M.types||[]).find(x=>x.k===k);return t?t.name:k};p.push("figurines : "+c.ty.map(nm).join(", "))}return p.join(" · ")}
 const fxScopeTxt=a=>a.sc==="unit"?"toute l'unité (le porteur et les figurines de son unité)":a.sc==="led"?"l'unité dirigée par le porteur (sans effet sur cette fiche)":"la figurine qui porte l'équipement";
 /* texte source de l'aptitude (original + traduction connue) */
-function fxSrcHtml(c){let fr="";try{fr=frItem(c.ab.d,"description de l'aptitude").html}catch(_){}
+function fxSrcHtml(c){let fr="";try{fr=(window.NMT&&NMT.autoHtml?NMT.autoHtml(c.ab.d,"description de l'aptitude"):frItem(c.ab.d,"description de l'aptitude").html)}catch(_){}
  return`<div class="eqt"><b>Aptitude « ${E(c.ab.n)} »</b>${fxAbFr(c.ab.n)!==c.ab.n?" <small>("+E(fxAbFr(c.ab.n))+")</small>":""}\n${E(String(c.ab.d||"").replace(/\*\*/g,""))||"(texte vide)"}</div>${fr&&String(c.ab.d||"").trim()?`<div class="bib-meta" style="margin-top:4px">${fr}</div>`:""}${(c.det&&c.det.raw)||c.a.raw?`<p class="bib-meta">Phrase lue : « ${E((c.det&&c.det.raw)||c.a.raw)} »</p>`:""}`}
 const fxFormNew=()=>({id:null,eq:"",ab:"",kk:"inv",op:"set",v:"",w:"all",q:"",sc:"bearer",txt:"",with:[],without:[],size:null,ty:[],note:"",err:"",sec:""});
 function fxFormRead(s){const F=s.fx,f=F&&(F.f||F.add);if(!f||!document.getElementById("fxf"))return;const q=n=>document.querySelector('#fxf [data-fxf="'+n+'"]'),qa=p=>[...document.querySelectorAll('#fxf [data-fxf^="'+p+'"]')];
@@ -12112,7 +12132,7 @@ function fxFormHtml(u,R,M,f,isNew){const o=(v,l,sel)=>`<option value="${E(v)}"${
 function fxQCardHtml(u,c,F,R,M){const f=F.f&&F.f.id===c.id?F.f:null,fr=fxDisp(c.eq.n),why=(c.why2||[]).filter(Boolean),lab=fxLabel(c.a),hl=F.focus&&F.focus===c.eq.key,open=!!F.src[c.id],raw=String((c.det&&c.det.raw)||c.a.raw||c.ab.d||"").replace(/\*\*/g,"").replace(/\s+/g," ").trim();
  const q=c.a.sc==="unit"?`Toute l'unité du porteur obtient-elle <span class="fxv">${E(lab)}</span> quand cet équipement est porté ?`:c.a.sc==="led"?`Quand un chef porte cet équipement, l'unité qu'il dirige obtient-elle <span class="fxv">${E(lab)}</span> ?`:`Un modèle qui porte cet équipement obtient-il <span class="fxv">${E(lab)}</span> ?`;
  let h=`<div class="fxc eqq fx${hl?" hl":""}" data-fxid="${E(c.id)}"><div class="eqtag">Effet d'équipement à confirmer</div><div class="fxh eqh"><b>${E(c.eq.n)}</b>${fr!==c.eq.n?` <small class="bib-meta">(${E(fr)})</small>`:""}</div>`
-  +`<div class="eqquote">L'aptitude « ${E(c.ab.n)} » dit : « ${E(raw.length>200?raw.slice(0,190)+" …":raw)} »</div>`
+  +`<div class="eqquote">L'aptitude « ${E(c.ab.n)} » dit : « ${E(raw.length>200?raw.slice(0,190)+" …":raw)} »</div>`+(window.NMT&&NMT.autoHtml&&raw?`<div class="bib-meta">${NMT.autoHtml(raw.slice(0,400),"description de l'aptitude")}</div>`:"")
   +`<p class="eqask">${q}</p>`
   +(why.length?`<p class="bib-meta">Pourquoi je demande : ${E(why.join(" · "))}.</p>`:"")
   +(!fxReach(u,c)?'<p class="bib-meta" style="color:#e0a030"><b>⚠ Cet équipement ne peut pas encore être choisi dans le configurateur</b> (le texte de l\'option qui le propose n\'est pas lu par HAMMER). Ta réponse sera gardée et servira dès que ce sera possible.</p>':"");
@@ -12493,7 +12513,26 @@ async function nmAuto(n){n=n||0;if(!nmLocal()||NM.autoDone)return;let lb;try{lb=
  NM.autoDone=true;const r=await nmInstall();await nmSync();try{nmCardRender()}catch(_){}
  if(r&&r.ok){try{toast("🧠 Traducteur local installé")}catch(_){}}}
 setTimeout(()=>{nmAuto().catch(()=>{})},3500);
-window.NMT={auto:nmAuto,local:nmLocal,status:nmStatus,install:nmInstall,pause:nmPause,verify:nmVerify,remove:nmRemove,engine:nmEngine,raw:nmRaw,propose:nmPropose,checks:nmChecks,protect:nmProtect,restore:nmRestore,statusOf:nmStatusOf,validate:nmValidate,refuse:nmRefuse,restorePrev:nmRestorePrev,on:nmOn,setOn:nmSetOn,card:nmCard,block:nmBlock,files:NMTF,state:NM,hash:hh,cfg:NM};
+/* ===== Administratum : chaque texte anglais est montré aussi EN FRANÇAIS, sans rien cliquer =====
+   1) traduction déjà validée / proposition par règles → affichée tout de suite ; 2) sinon, si le traducteur local est installé, il propose en arrière-plan
+   (jamais enregistré : c'est un simple affichage « à vérifier ») ; 3) sinon, une phrase en français dit comment l'obtenir. */
+const NAUTO=new Map(),NAQ=[];let naBusy=false;
+function naRun(){if(naBusy)return;const it=NAQ.shift();if(!it)return;naBusy=true;
+ nmPropose(it.en).then(r=>{const v=r&&r.fr&&!r.fail?{fr:r.fr,st:(r.status&&r.status.t)||"à vérifier",bad:(r.alerts||[]).some(a=>a.lv==="bad")}:{err:(r&&r.fail)||"échec"};
+  NAUTO.set(it.k,v);if(NAUTO.size>400)NAUTO.delete(NAUTO.keys().next().value);
+  document.querySelectorAll('.nauto[data-nk="'+it.k+'"]').forEach(e=>{e.outerHTML=naView(it.k)})}).catch(()=>NAUTO.set(it.k,{err:"échec"})).finally(()=>{naBusy=false;naRun()})}
+function naView(k){const v=NAUTO.get(k);if(!v)return`<span class="nauto bib-meta" data-nk="${k}">⏳ Traduction en français en cours sur ton appareil…</span>`;
+ if(v.err)return`<span class="nauto bib-meta" data-nk="${k}">🇫🇷 Traduction automatique indisponible pour ce texte.</span>`;
+ return`<span class="nauto" data-nk="${k}">${v.bad?"🔴":"🟠"} <b>Traduction automatique (${E(v.bad?"incertaine : vérifie avec l'anglais":v.st)}) :</b> ${E(v.fr)}</span>`}
+function nmAutoHtml(en,kind){en=String(en||"").replace(/\*\*/g,"").trim();if(!en)return"";
+ let x;try{x=frItem(en,kind||"texte")}catch(_){return""}
+ if(x.st==="ok")return x.html;
+ if(x.st==="chk")return"🟠 <b>Traduction à vérifier :</b> "+x.html;
+ const k=x.k;if(NAUTO.has(k))return naView(k);
+ if(!NM.inst&&Date.now()-(NM._ts||0)>3000){NM._ts=Date.now();nmSync()}
+ if(nmOn()&&NM.inst){if(!NAQ.some(q=>q.k===k)){NAQ.push({k,en});setTimeout(naRun,0)}return naView(k)}
+ return`<span class="bib-meta">🇫🇷 Ce texte est encore en anglais. Installe le traducteur local (Administratum › Traducteur) pour le voir ici en français.</span>`}
+window.NMT={autoHtml:nmAutoHtml,auto:nmAuto,local:nmLocal,status:nmStatus,install:(...a)=>nmInstall(...a).then(async r=>{await nmSync();return r}),pause:nmPause,verify:nmVerify,remove:(...a)=>Promise.resolve(nmRemove(...a)).then(async r=>{await nmSync();return r}),engine:nmEngine,raw:nmRaw,propose:nmPropose,checks:nmChecks,protect:nmProtect,restore:nmRestore,statusOf:nmStatusOf,validate:nmValidate,refuse:nmRefuse,restorePrev:nmRestorePrev,on:nmOn,setOn:nmSetOn,card:nmCard,block:nmBlock,files:NMTF,state:NM,hash:hh,cfg:NM};
 
 /* ===== Retour : une petite flèche « ← » pour revenir à l'écran précédent, sur chaque fenêtre et chaque écran =====
    1) fenêtres (fiche d'unité, bibliothèque, éditeurs de l'Administratum, sélecteurs…) : la flèche est en haut à gauche de la barre de titre
@@ -12554,6 +12593,75 @@ const mo=new MutationObserver(()=>{if(pend)return;pend=true;Promise.resolve().th
 function start(){mo.observe(document.body,{childList:true,subtree:true});scan();sync()}
 if(document.body)start();else document.addEventListener("DOMContentLoaded",start);
 window.RETOUR={scan,sync,go,hist:HIST,target,state:()=>({tab:cur(),hist:HIST.slice(),target:target(),inner:!!inner()})};
+})();
+
+/* ===== Fiches à plusieurs profils (Boyz + Nob, Intercessors + Sergent…) : toutes les barres de caractéristiques visibles d'emblée =====
+   Dans la liste d'armée (carte de l'unité) et en mode jeu (carte repliée), on ne voyait que la barre du premier profil.
+   On affiche maintenant une barre par profil différent, avec son nom. Les données ne sont pas modifiées : lecture seule. */
+(function(){
+if(window.__PROF)return;window.__PROF=1;
+const K6=["M","E","SV","PV","CD","CO"];
+const st=document.createElement("style");st.id="profcss";
+st.textContent=`.pfs{margin-top:6px;display:grid;gap:5px}
+.pfs .pfn{display:block;font-size:12px;font-weight:700;color:var(--ac,#c9a227);text-transform:capitalize;margin:0 0 2px 2px;overflow-wrap:anywhere}
+.pfs .pfg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+.pfs .pfg span{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:2px 0;min-width:0;line-height:1.1}
+.pfs .pfg i{font-style:normal;font-size:9.5px;color:var(--mu)}.pfs .pfg b{font-size:15px;color:var(--tx)}
+.pfs.pfp{margin:4px 0 2px;cursor:pointer}`;
+document.head.appendChild(st);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function profs(p){
+ const ms=(p&&p.mdl||[]).filter(m=>m&&m.st&&typeof m.st==="object");if(ms.length<2)return null;
+ const seen=new Set(),out=[];
+ ms.forEach(m=>{const key=String(m.n||"").toLowerCase().trim()+"|"+K6.map(k=>m.st[k]).join("/");if(seen.has(key))return;seen.add(key);out.push(m)});
+ return out.length>=2?out:null}
+function bars(list){return`<div class="pfs">${list.map(m=>`<div><b class="pfn">${esc(m.n||"Profil")}</b><div class="pfg">${K6.map(k=>`<span><i>${k}</i><b>${esc(m.st[k]==null||m.st[k]===""?"–":m.st[k])}</b></span>`).join("")}</div></div>`).join("")}</div>`}
+function curList(){try{return S.lists.find(l=>l.id===S.cur)}catch(_){return null}}
+function pass(){
+ const L=curList();if(!L)return;
+ /* liste d'armée : carte de l'unité */
+ document.querySelectorAll('.card[data-act="view"][data-i]').forEach(c=>{
+  if(c.dataset.pf)return;const u=L.units[+c.dataset.i];const l=profs(u);if(!l)return;
+  const ch=c.querySelector(":scope > .chips");if(!ch)return;
+  c.dataset.pf="1";ch.outerHTML=bars(l)});
+ /* mode jeu : carte repliée (une ligne E / SV / PV par profil) */
+ document.querySelectorAll('.pu .psx[data-k]').forEach(x=>{
+  if(x.dataset.pf)return;const k=x.dataset.k||"";const a=k.split(":");let p=null;
+  try{const lst=S.lists.find(l=>l.id===a[1]);if(a[0]==="u")p=lst&&lst.units[+a[2]];else if(a[0]==="l")p=lst&&lst.units[+a[2]]&&lst.units[+a[2]].subs[+a[3]]}catch(_){}
+  const l=profs(p);if(!l)return;x.dataset.pf="1";
+  /* le premier profil reste dans la ligne existante ; on ajoute les autres juste dessous */
+  x.insertAdjacentHTML("afterend",bars(l.slice(1)).replace('class="pfs"','class="pfs pfp" data-act="ptog" data-k="'+esc(k)+'"'))})}
+let pend=false;
+const mo=new MutationObserver(()=>{if(pend)return;pend=true;Promise.resolve().then(()=>{pend=false;try{pass()}catch(_){}})});
+function start(){mo.observe(document.body,{childList:true,subtree:true});pass()}
+if(document.body)start();else document.addEventListener("DOMContentLoaded",start);
+window.PROFILS={pass,profs};
+})();
+
+/* ===== Téléphone : le texte ne sort plus des cadres =====
+   Filet de sécurité global (CSS seul, aucune donnée touchée) : les mots/titres/boutons trop longs passent à la ligne
+   au lieu de dépasser, les lignes à titre + bouton se replient, les boutons restent dans leur cadre. */
+(function(){
+if(window.__MOB)return;window.__MOB=1;
+const st=document.createElement("style");st.id="mobcss";
+st.textContent=`@media (max-width:700px){
+b,strong,h1,h2,h3,h4,summary,label,small,.mu,.card,.bib-meta,button,.b{overflow-wrap:anywhere}
+.gt b,.gt span,.gt small{overflow-wrap:anywhere!important;hyphens:auto;min-width:0}
+.gt b{font-size:clamp(13px,4.1vw,16px)}
+button,.b,label.b,select,input{max-width:100%;box-sizing:border-box}
+button:not(.wza),.b{white-space:normal}
+.card.row{flex-wrap:wrap;gap:6px}
+.card.row>b{min-width:0;flex:1 1 120px}
+.cmp-b>*{max-width:100%;box-sizing:border-box}
+td .wza{min-width:26px;padding:0 4px}
+td{overflow-wrap:anywhere}
+table{max-width:100%}
+img,video,canvas,svg{max-width:100%}
+pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
+.ov .mb,.bib-ov .bib-top{min-width:0}
+.ov .mb>*,.bib-ov .bib-top>*{min-width:0}
+}`;
+document.head.appendChild(st);
 })();
 
 /* ===== LORE : espace narratif personnel (Histoire en tiroirs, Personnages, Organisations, Couleurs et Héraldique) ===== */

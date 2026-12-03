@@ -159,10 +159,23 @@ const BSD=(()=>{
  function trMsg(t){let m;
   if((m=/^Max (\d+) (.+?) per (\d+) models?$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" » par tranche de "+m[3]+" figurines";
   if((m=/^Max (\d+) (.+)$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" »";
-  if(/^All models must be equipped with the same weapon/i.test(t))return"Toutes les figurines doivent porter la même arme";
+  t=String(t).trim();
+  if(/^All models must (?:be equipped with|have) the same weapons?/i.test(t))return"Toutes les figurines doivent porter la même arme";
+  if((m=/^All (.+?) models must (?:be equipped with|have) the same weapons?\.?$/i.test(t)&&/^All (.+?) models/i.exec(t)))return"Toutes les figurines « "+tr(m[1])+" » doivent porter la même arme";
+  if((m=/^Squad size must be (\d+)\.?$/i.exec(t)))return"L'escouade doit compter exactement "+m[1]+" figurines";
+  if((m=/^Cannot take more (?:than )?(\d+) of these types? of weapons\.?$/i.exec(t)))return"Au plus "+m[1]+" armes de ce type";
+  if((m=/^(\d+) Tokens? per (\d+) Models?\.?$/i.exec(t)))return m[1]+" jeton par tranche de "+m[2]+" figurines";
+  if((m=/^Cannot take (.+?) with less than (\d+) models in unit\.?$/i.exec(t)))return"Impossible de prendre « "+tr(m[1])+" » avec moins de "+m[2]+" figurines dans l'unité";
+  if((m=/^Can only be taken if there are (\d+) models in the squad\.?$/i.exec(t)))return"Possible seulement si l'escouade compte "+m[1]+" figurines";
+  if(/^An Attached Unit can only take 1 Enhancement\.?$/i.test(t))return"Une unité rattachée ne peut recevoir qu'une seule amélioration";
+  if((m=/^Requires at least (\d+) models in unit to take (?:a |an )?(.+?)\.?$/i.exec(t)))return"Il faut au moins "+m[1]+" figurines dans l'unité pour prendre « "+tr(m[2])+" »";
+  if((m=/^(?:You )?cannot (?:have|take) both (?:a |an )?(.+?) and (?:a |an )?(.+?)\.?$/i.exec(t)))return"Impossible d'avoir à la fois « "+tr(m[1])+" » et « "+tr(m[2])+" »";
+  if((m=/^Max (\d+) (.+?) in (?:the )?squad\.?$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" » dans l'escouade";
+  if((m=/^Max (\d+) (.+?) per (\d+) models?\.?$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" » par tranche de "+m[3]+" figurines";
+  if((m=/^Max (\d+) (.+?)\.?$/i.exec(t)))return"Au plus "+m[1]+" « "+tr(m[2])+" »";
   if((m=/^You cannot have both (?:a |an )?(.+?) and (?:a |an )?(.+?)\.?$/i.exec(t)))return"Impossible d'avoir à la fois « "+tr(m[1])+" » et « "+tr(m[2])+" »";
   if((m=/^You must take (?:a |an )?(.+?) with this option\.?$/i.exec(t)))return"Cette option impose aussi « "+tr(m[1])+" »";
-  return t+" (BSData)"}
+  try{if(typeof trDesc==="function"){const r=trDesc(t);if(r&&(r.st==="ok"||r.st==="chk")&&(r.t||r.prop))return(r.t||r.prop)+(r.st==="ok"?"":" (à vérifier)")}}catch(_){}return t+" (BSData, anglais)"}
  /* auto-étalonnage : la configuration de base doit être reconnue et sans erreur, sinon la fiche n'est pas contrôlée */
  const CAL=new Map();
  function calibrated(lib,M,u){const key=lib.id+"|"+VER+"|"+(M&&M.rules?M.rules.length:0);if(CAL.has(key))return CAL.get(key);let ok=true,why="",r0=null;

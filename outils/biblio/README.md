@@ -88,3 +88,9 @@ Un équipement sans profil d'arme (bouclier, étendard, drone, heaume…) peut a
 
 ## Application Android : traducteur embarqué (APK 2.6)
 Les fichiers du modèle sont dans `android/assets/nmt/` (copiés depuis `data/nmt/` au moment de la construction, non compressés dans l'APK ; pas stockés dans le dépôt). `MainActivity` les sert sous `https://app.armees40k.local/nmt/` avec prise en charge de l'en-tête `Range`. Au premier lancement, la page installe le modèle toute seule depuis l'APK (vérification SHA-256), sauf si le traducteur est désactivé ou si tu l'as supprimé toi-même. Test (simulé sur ordinateur) : `tests/t-nmt5.js`. Reconstruction : `android/build.sh` (copier d'abord `data/nmt` dans `android/assets/nmt`).
+
+## Fiches à plusieurs profils (profils.js)
+Une barre de caractéristiques par profil différent (Boyz + Nob…) sur la carte de la liste d'armée et en mode jeu. Lecture seule, aucune donnée modifiée. Test : `tests/t-prof.js` (5 contrôles).
+
+## Administratum en français + mobile (v368)
+`NMT.autoHtml(en,kind)` (nmt.js) : français immédiat si validé, sinon proposition automatique « à vérifier » non enregistrée, sinon aide en français. Utilisé dans eqadm.js, effets.js, centre.js. `mobile.js` : filet CSS anti-débordement (≤700 px). Tests : `t-adfr.js`, `t-mob.js`.

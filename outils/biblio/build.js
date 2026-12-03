@@ -588,7 +588,11 @@ document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.c
    render();return}
   if(a==="figbase"){const e=entryOf(c.key),M=EQE.model(e.lib),r=+b.dataset.r,idx=BLD.fig||0,nf=JSON.parse(JSON.stringify(c.figs));if(!((nf[idx].c||{})[r]||[]).length)return;
    const before=EQE.validate(M,c.size,c.figs).errors.length;nf[idx].c[r]=[];
-   const v=EQE.validate(M,c.size,nf);if(v.errors.length>before){BIBLCK.pop({t:"Retour impossible",items:v.errors.slice(0,3).map(x=>({t:x.msg})),buttons:[{k:"ok",l:"Compris",cls:"p"}]});return}
+   let v=EQE.validate(M,c.size,nf);
+   /* règle « toutes les figurines ont la même arme » : on ne peut pas changer une seule figurine → on applique le retour à toutes celles qui portent le même choix */
+   if(v.errors.length>before){const cur0=JSON.stringify((c.figs[idx].c||{})[r]||[]),all=JSON.parse(JSON.stringify(c.figs));let n=0;all.forEach(f=>{if(f.t===c.figs[idx].t&&JSON.stringify((f.c||{})[r]||[])===cur0){f.c=f.c||{};f.c[r]=[];n++}});
+    const v2=EQE.validate(M,c.size,all);if(n>1&&v2.errors.length<=before){c.figs=all;figSync(c,e);try{toast("Règle de l'unité : toutes les figurines portent la même arme — le changement a été appliqué aux "+n+" figurines")}catch(_){}render();return}}
+   if(v.errors.length>before){BIBLCK.pop({t:"Retour impossible",items:v.errors.slice(0,3).map(x=>({t:x.msg})),buttons:[{k:"ok",l:"Compris",cls:"p"}]});return}
    c.figs=nf;figSync(c,e);render();return}
   if(a==="figo"||a==="figall"){const e=entryOf(c.key),M=EQE.model(e.lib),r=+b.dataset.r,ai=+b.dataset.a,idx=BLD.fig||0,nf=JSON.parse(JSON.stringify(c.figs));
    /* erreurs « souples » de BSData (minimum, « tous ou aucun ») : ne bloquent pas un choix, elles restent signalées sur la fiche */

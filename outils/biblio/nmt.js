@@ -251,4 +251,23 @@ async function nmAuto(n){n=n||0;if(!nmLocal()||NM.autoDone)return;let lb;try{lb=
  NM.autoDone=true;const r=await nmInstall();await nmSync();try{nmCardRender()}catch(_){}
  if(r&&r.ok){try{toast("🧠 Traducteur local installé")}catch(_){}}}
 setTimeout(()=>{nmAuto().catch(()=>{})},3500);
-window.NMT={auto:nmAuto,local:nmLocal,status:nmStatus,install:nmInstall,pause:nmPause,verify:nmVerify,remove:nmRemove,engine:nmEngine,raw:nmRaw,propose:nmPropose,checks:nmChecks,protect:nmProtect,restore:nmRestore,statusOf:nmStatusOf,validate:nmValidate,refuse:nmRefuse,restorePrev:nmRestorePrev,on:nmOn,setOn:nmSetOn,card:nmCard,block:nmBlock,files:NMTF,state:NM,hash:hh,cfg:NM};
+/* ===== Administratum : chaque texte anglais est montré aussi EN FRANÇAIS, sans rien cliquer =====
+   1) traduction déjà validée / proposition par règles → affichée tout de suite ; 2) sinon, si le traducteur local est installé, il propose en arrière-plan
+   (jamais enregistré : c'est un simple affichage « à vérifier ») ; 3) sinon, une phrase en français dit comment l'obtenir. */
+const NAUTO=new Map(),NAQ=[];let naBusy=false;
+function naRun(){if(naBusy)return;const it=NAQ.shift();if(!it)return;naBusy=true;
+ nmPropose(it.en).then(r=>{const v=r&&r.fr&&!r.fail?{fr:r.fr,st:(r.status&&r.status.t)||"à vérifier",bad:(r.alerts||[]).some(a=>a.lv==="bad")}:{err:(r&&r.fail)||"échec"};
+  NAUTO.set(it.k,v);if(NAUTO.size>400)NAUTO.delete(NAUTO.keys().next().value);
+  document.querySelectorAll('.nauto[data-nk="'+it.k+'"]').forEach(e=>{e.outerHTML=naView(it.k)})}).catch(()=>NAUTO.set(it.k,{err:"échec"})).finally(()=>{naBusy=false;naRun()})}
+function naView(k){const v=NAUTO.get(k);if(!v)return`<span class="nauto bib-meta" data-nk="${k}">⏳ Traduction en français en cours sur ton appareil…</span>`;
+ if(v.err)return`<span class="nauto bib-meta" data-nk="${k}">🇫🇷 Traduction automatique indisponible pour ce texte.</span>`;
+ return`<span class="nauto" data-nk="${k}">${v.bad?"🔴":"🟠"} <b>Traduction automatique (${E(v.bad?"incertaine : vérifie avec l'anglais":v.st)}) :</b> ${E(v.fr)}</span>`}
+function nmAutoHtml(en,kind){en=String(en||"").replace(/\*\*/g,"").trim();if(!en)return"";
+ let x;try{x=frItem(en,kind||"texte")}catch(_){return""}
+ if(x.st==="ok")return x.html;
+ if(x.st==="chk")return"🟠 <b>Traduction à vérifier :</b> "+x.html;
+ const k=x.k;if(NAUTO.has(k))return naView(k);
+ if(!NM.inst&&Date.now()-(NM._ts||0)>3000){NM._ts=Date.now();nmSync()}
+ if(nmOn()&&NM.inst){if(!NAQ.some(q=>q.k===k)){NAQ.push({k,en});setTimeout(naRun,0)}return naView(k)}
+ return`<span class="bib-meta">🇫🇷 Ce texte est encore en anglais. Installe le traducteur local (Administratum › Traducteur) pour le voir ici en français.</span>`}
+window.NMT={autoHtml:nmAutoHtml,auto:nmAuto,local:nmLocal,status:nmStatus,install:(...a)=>nmInstall(...a).then(async r=>{await nmSync();return r}),pause:nmPause,verify:nmVerify,remove:(...a)=>Promise.resolve(nmRemove(...a)).then(async r=>{await nmSync();return r}),engine:nmEngine,raw:nmRaw,propose:nmPropose,checks:nmChecks,protect:nmProtect,restore:nmRestore,statusOf:nmStatusOf,validate:nmValidate,refuse:nmRefuse,restorePrev:nmRestorePrev,on:nmOn,setOn:nmSetOn,card:nmCard,block:nmBlock,files:NMTF,state:NM,hash:hh,cfg:NM};
