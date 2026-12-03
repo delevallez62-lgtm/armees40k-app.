@@ -4,11 +4,11 @@ await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForFunction((
 await p.evaluate(()=>{window.__majPop=1;document.querySelectorAll('.ov,.bib-ov,#encov,#bibp').forEach(e=>e.remove());tab='ctr';draw()});await p.waitForTimeout(500);
 await p.evaluate(()=>{const b=document.querySelector('[data-cx=tab][data-k=a]');b&&b.click()});await p.waitForTimeout(400);
 await p.selectOption('[data-cx-sel=fac]','sm:Ultramarines');await p.waitForTimeout(800);
-await p.screenshot({path:__dirname+'/adm-armee1.png'});
+await p.screenshot({path:require('os').tmpdir()+'/adm-armee1.png'});
 const info=await p.evaluate(()=>({n:document.querySelectorAll('#cxarmy [data-cx=open]').length,txt:(document.querySelector('#cxarmy')||{innerText:''}).innerText.slice(0,500)}));console.log(JSON.stringify(info));
 await p.evaluate(()=>{const b=document.querySelector('[data-cx=af][data-k=todo]');b&&b.click()});await p.waitForTimeout(500);
-console.log('todo',await p.evaluate(()=>document.querySelectorAll('#cxarmy [data-cx=open]').length));await p.screenshot({path:__dirname+'/adm-armee2.png'});
-await p.evaluate(()=>{const b=document.querySelector('#cxarmy [data-cx=open]');b&&b.click()});await p.waitForTimeout(600);await p.screenshot({path:__dirname+'/adm-armee3.png'});
+console.log('todo',await p.evaluate(()=>document.querySelectorAll('#cxarmy [data-cx=open]').length));await p.screenshot({path:require('os').tmpdir()+'/adm-armee2.png'});
+await p.evaluate(()=>{const b=document.querySelector('#cxarmy [data-cx=open]');b&&b.click()});await p.waitForTimeout(600);await p.screenshot({path:require('os').tmpdir()+'/adm-armee3.png'});
 await p.evaluate(()=>{const b=document.querySelector('[data-cx=tab][data-k=v]');b&&b.click()});await p.waitForTimeout(500);
 console.log('verif',await p.evaluate(()=>document.body.innerText.match(/Éléments à vérifier[^\n]*/)?.[0]));
 console.log('errs',errs);await b.close()})();
