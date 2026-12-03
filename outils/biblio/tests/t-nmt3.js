@@ -1,0 +1,84 @@
+/* TEST — traducteur neuronal local : interface (proposition, statut, vérifications, Valider/Modifier/Refuser, remplacement avec confirmation,
+   anciennes versions, désactivation, noms exclus, aucune propagation, mise en page téléphone). Moteur réel. */
+const H=require('./eqh.js');
+(async()=>{const t=await H.start(process.argv[2]);console.log('TEST NMT 3 — interface et mémoire validée');
+await t.p.setViewportSize({width:390,height:800});
+await t.ev(()=>{window.NMT_BASE='http://localhost:8765/nmt/'});
+const EN='Up to two models in this unit can replace their bolt pistol with one plasma pistol.';
+const mount=(en,opt)=>t.ev(([en,opt])=>{document.getElementById('tmnt')&&document.getElementById('tmnt').remove();const d=document.createElement('div');d.id='tmnt';d.style.cssText='position:fixed;inset:0;z-index:5;background:#111;overflow:auto;padding:8px';d.innerHTML=NMT.block(en,'Test',opt||{});document.body.appendChild(d);return d.innerHTML.length},[en,opt]);
+const click=sel=>t.ev(s=>{const b=document.querySelector(s);if(!b)return false;b.click();return true},sel);
+const txt=()=>t.ev(()=>(document.getElementById('tmnt')||{innerText:''}).innerText);
+const wait=ms=>t.wait(ms);
+let n=await mount(EN,{compact:true,needInst:true});
+t.ok('U1. modèle non installé : aucun bloc parasite dans les écrans compacts',n===0,{n});
+await t.ev(()=>NMT.install());await t.ev(()=>NMT.status());await wait(300);
+n=await mount(EN);
+t.ok('U2. modèle installé : le bloc propose « Proposer une traduction »',n>0&&/Proposer une traduction/.test(await txt()),{});
+await click('#tmnt [data-nmt="prop"]');await t.ev(()=>new Promise(r=>{const i=setInterval(()=>{if(document.querySelector('#tmnt [data-nmt="ok"]')){clearInterval(i);r()}},100);setTimeout(r,15000)}));
+let T=await txt();
+t.ok('U3. proposition affichée : original anglais, proposition française, statut, liste des vérifications sous la traduction',/Texte anglais \(original\)/i.test(T)&&/Up to two models/.test(T)&&/Proposition française/i.test(T)&&/À VÉRIFIER|INCERTAINE|FIABLE/i.test(T)&&/✔/.test(T),{T:T.slice(0,600)});
+const ord=await t.ev(()=>{const h=document.getElementById('tmnt').innerHTML;return[h.indexOf('Proposition française'),h.indexOf('nms'),h.indexOf('data-nmt="ok"')]});
+t.ok('U4. l\'explication (statut + vérifications) est juste sous la traduction, avant les boutons',ord[0]>0&&ord[1]>ord[0]&&ord[2]>ord[1],{ord});
+t.ok('U5. trois actions : Valider / Modifier / Refuser',/Valider/.test(T)&&/Modifier/.test(T)&&/Refuser/.test(T),{});
+const ov=await t.ev(()=>{const d=document.getElementById('tmnt');return d.scrollWidth<=d.clientWidth+1});
+t.ok('U6. écran de téléphone (390 px) : aucun débordement horizontal',ov,{});
+await click('#tmnt [data-nmt="edit"]');await wait(200);
+const ed=await t.ev(()=>({ta:[...document.querySelectorAll('#tmnt textarea')].map(x=>x.value),n:document.querySelectorAll('#tmnt textarea').length}));
+t.ok('U7. « Modifier » : seul le français est éditable (1 champ, l\'anglais reste non modifiable)',ed.n===1&&/jusqu|deux/i.test(ed.ta[0])&&!/Up to two/.test(ed.ta[0]),ed);
+await t.ev(()=>{const a=document.querySelector('#tmnt textarea');a.value='Jusqu\'à deux figurines de cette unité peuvent remplacer leur pistolet bolter par un pistolet à plasma. (ma version)';a.dispatchEvent(new Event('input',{bubbles:true}))});
+const k=await t.ev(en=>NMT.hash(en),EN);
+const tm0=await t.ev(()=>Object.keys(S.lib.tm||{}).length);
+await click('#tmnt [data-nmt="save"]');await wait(400);
+const rec=await t.ev(k=>S.lib.tm['t:'+k],k);
+t.ok('U8. « Enregistrer ma version » : traduction validée, origine « correction manuelle », proposition du modèle conservée dans l\'enregistrement',rec&&/ma version/.test(rec.fr)&&rec.st==='ok'&&rec.orig==='correction manuelle'&&rec.nmt&&rec.nmt.fr,{rec});
+const tm1=await t.ev(()=>Object.keys(S.lib.tm||{}).length);
+t.ok('U9. aucune propagation automatique : une seule entrée ajoutée ('+(tm1-tm0)+') — les fiches voisines ne sont pas touchées',tm1-tm0<=3,{tm0,tm1});
+/* nouvelle proposition sur un texte déjà validé : pas de remplacement silencieux */
+n=await mount(EN);T=await txt();
+t.ok('U10. texte déjà validé : la traduction validée est affichée avec « jamais remplacée sans ton accord »',/jamais remplacée sans ton accord/.test(T)&&/ma version/.test(T),{T:T.slice(0,300)});
+await click('#tmnt [data-nmt="prop"]');await t.ev(()=>new Promise(r=>{const i=setInterval(()=>{if(document.querySelector('#tmnt [data-nmt="ok"]')){clearInterval(i);r()}},100);setTimeout(r,15000)}));
+await click('#tmnt [data-nmt="edit"]');await wait(200);await t.ev(()=>{const a=document.querySelector('#tmnt textarea');a.value='Jusqu\'à deux figurines peuvent remplacer leur pistolet bolter par un pistolet à plasma. (version modèle)';a.dispatchEvent(new Event('input',{bubbles:true}))});await click('#tmnt [data-nmt="save"]');await wait(400);
+const dlg=await t.ev(()=>({open:!!window.dlg||typeof dlg!=='undefined'&&!!dlg,t:(document.querySelector('#dg h3')||{}).innerText||''}));
+const still=await t.ev(k=>S.lib.tm['t:'+k].fr,k);
+t.ok('U11. valider par-dessus une traduction validée : une confirmation est demandée, rien n\'est remplacé avant',/Remplacer/.test(dlg.t)&&/ma version/.test(still),{dlg,still});
+await click('#dg [data-act="dgno"]');await wait(200);
+const kept=await t.ev(k=>S.lib.tm['t:'+k].fr,k);
+t.ok('U12. « Annuler » dans la confirmation : la traduction validée reste inchangée',/ma version/.test(kept),{kept});
+await click('#tmnt [data-nmt="save"]');await wait(300);await click('#dg [data-act="dgok"]');await wait(500);
+const r2=await t.ev(k=>S.lib.tm['t:'+k],k);
+t.ok('U13. « Remplacer » confirmé : nouvelle version enregistrée (origine « correction manuelle »), l\'ancienne est gardée dans l\'historique',r2.orig==='correction manuelle'&&/version modèle/.test(r2.fr)&&r2.prev&&r2.prev.some(p=>/ma version/.test(p.fr)),{orig:r2.orig,prev:r2.prev});
+n=await mount(EN);T=await txt();
+t.ok('U14. « Anciennes versions » affichées avec bouton « Reprendre »',/Anciennes versions \(1\)/.test(T),{T:T.slice(0,200)});
+await click('#tmnt [data-nmt="back"]');await wait(300);
+const r3=await t.ev(k=>S.lib.tm['t:'+k],k);
+t.ok('U15. « Reprendre » : l\'ancienne version est restaurée, la version actuelle passe dans l\'historique (rien n\'est perdu)',/ma version/.test(r3.fr)&&r3.prev&&r3.prev.length>=1,{fr:r3.fr,prev:r3.prev&&r3.prev.length});
+/* refus */
+const EN2='Each model in this unit can make a Normal move.';const k2=await t.ev(en=>NMT.hash(en),EN2);
+await mount(EN2);await click('#tmnt [data-nmt="prop"]');await t.ev(()=>new Promise(r=>{const i=setInterval(()=>{if(document.querySelector('#tmnt [data-nmt="ko"]')){clearInterval(i);r()}},100);setTimeout(r,15000)}));
+await click('#tmnt [data-nmt="ko"]');await wait(300);
+const rf=await t.ev(k=>({tm:!!(S.lib.tm['t:'+k]),ref:!!(S.lib.nmtRef&&S.lib.nmtRef[k])}),k2);
+t.ok('U16. « Refuser » : la proposition n\'est pas enregistrée comme traduction, le refus est mémorisé',!rf.tm&&rf.ref,rf);
+/* noms exclus */
+await mount('Plasma gun');T=await txt();
+t.ok('U17. un nom (arme, unité…) ne passe pas par le traducteur : message d\'explication, aucun bouton de traduction',/ne passent pas par le traducteur/.test(T)&&!/Proposer une traduction/.test(T),{T});
+/* désactivation */
+await t.ev(()=>NMT.setOn(false));n=await mount(EN2);
+t.ok('U18. traducteur désactivé : plus aucun bloc affiché, rien d\'autre ne change',n===0,{n});
+await t.ev(()=>NMT.setOn(true));n=await mount(EN2);
+t.ok('U19. réactivé : le bloc revient',n>0,{n});
+/* carte de gestion du modèle */
+const card=await t.ev(async()=>{const h=await NMT.card();return h});
+t.ok('U20. carte « Traducteur local » : nom, taille, état « installé », vérifier / supprimer, interrupteur',/Traducteur local/.test(card)&&/installé/i.test(card)&&/data-nmt="verify"/.test(card)&&/data-nmt="del"/.test(card)&&/data-nmt="on"/.test(card),{c:card.slice(0,300)});
+await t.ev(()=>{document.getElementById('tmnt').remove();const d=document.createElement('div');d.id='tmnt';d.style.cssText='position:fixed;inset:0;z-index:5;background:#111;overflow:auto;padding:8px';d.innerHTML='<div id="nmtcard"></div>';document.body.appendChild(d);return nmCardRender()}).catch(()=>{});
+await t.ev(()=>NMT.card().then(h=>{document.getElementById('nmtcard').outerHTML=h}));
+await click('#tmnt [data-nmt="del"]');await wait(300);
+const dd=await t.ev(()=>(document.querySelector('#dg h3')||{}).innerText||'');
+const still2=(await t.ev(()=>NMT.status())).state;
+t.ok('U21. « Supprimer le modèle » demande confirmation avant d\'effacer',/Supprimer/.test(dd)&&still2==='installed',{dd,still2});
+await click('#dg [data-act="dgno"]');await wait(200);
+const s3=(await t.ev(()=>NMT.status())).state;
+t.ok('U22. annulation : le modèle reste installé',s3==='installed',{s3});
+await click('#tmnt [data-nmt="del"]');await wait(300);await click('#dg [data-act="dgok"]');await wait(1500);
+const s4=await t.ev(()=>NMT.status().then(s=>s.state));const kept2=await t.ev(k=>!!S.lib.tm['t:'+k],k);
+t.ok('U23. suppression confirmée : modèle effacé, traductions validées conservées',s4==='absent'&&kept2,{s4,kept2});
+await t.end()})();

@@ -66,3 +66,19 @@ Un équipement sans profil d'arme (bouclier, étendard, drone, heaume…) peut a
   2. `bsdRules(lib,M)` (dans `EQE.model`) : pour une phrase d'option que le lecteur de texte n'a pas comprise, ajoute la règle lue dans BSData (`rule.bsd=1`, badge « BSData » dans le configurateur) seulement si **tout** ce que l'option ajoute est cité dans la phrase ; un choix par défaut n'est « remplacé » que si le groupe est obligatoire.
   3. `bsdCheck(...)` (dans `EQE.validate`) : contrôle strict à la BattleScribe de la configuration figurine par figurine (limites, tranches de N, combinaisons interdites), messages en français. **Calibrage par fiche** : la configuration par défaut à la taille min et max doit être reconnue et valide, sinon le contrôle BSData est désactivé pour cette fiche (`M.bsd.st="off"`, raison affichée) ; une contrainte dont un modificateur dépend de l'armée entière est ignorée (`u:1`) ; un « remplace » saisi dans L'Administratum prime sur BSData.
 - **Crochet** : `window.BSD` (`status`, `unitOf`, `candidates`, `_off(true)` pour désactiver).
+
+## Traducteur neuronal local, hors ligne (v363)
+
+**Moteur** : Bergamot (Mozilla / browsermt, WebAssembly, MPL-2.0) avec le modèle Mozilla Translations anglais → français « base-memory » (MPL-2.0). Tout tourne dans l'appareil ; aucun texte n'est envoyé ailleurs.
+
+**Fichiers** : `nmt.js` (moteur, gestion du modèle, protection des termes, contrôles de sens, interface), `nmt-files.json` (liste, tailles et SHA-256 des 7 fichiers), `nmt-prepare.py` (régénère `data/nmt/` depuis les sources officielles), `data/nmt/` (moteur + modèle, ≈ 40 Mo, hébergés dans ce dépôt), `data/nmt/LICENCES.md`.
+
+**Installation du modèle** : Administratum → tiroir « Traducteur local » → « Télécharger ». Téléchargement par morceaux de 2 Mo, reprenable après coupure, vérification SHA-256 de chaque fichier, stockage dans IndexedDB (`hammer-nmt`). Suppression / vérification depuis la même carte (confirmation avant suppression). Interrupteur « utiliser le traducteur » pour le désactiver sans rien supprimer.
+
+**Chaîne de traduction** : phrase → mémoire des phrases déjà validées → protection des termes connus (glossaire, noms d'unités, nombres) → modèle → réinjection → contrôles (quantités, négations, mots sensibles, période, permission/obligation, terminologie) → statut. Le statut vient uniquement des contrôles, jamais du score du modèle ; une traduction neuronale n'est jamais « fiable » ni « officielle ».
+
+**Données** : une traduction validée est enregistrée dans `lb.tm["t:…"]` avec origine (`neuronal+validé`, `correction manuelle`, …), la proposition du modèle et les versions précédentes (`prev`, 12 max). Un refus est mémorisé dans `lb.nmtRef`. Désactivation : `lb.nmtOff`. Aucune propagation automatique vers d'autres fiches.
+
+**Tests** : `t-nmt1.js` (modèle, hors ligne, redémarrage, corruption, interruption), `t-nmt2.js` (68 phrases réelles + contrôles de sens, résultats dans `nmt-resultats.json`), `t-nmt3.js` (interface), `t-nmt4.js` (Administratum).
+
+**Test à faire sur téléphone (Android 10)** : 1) installer l'APK ; 2) Administratum → Traducteur local → Télécharger (en Wi-Fi) ; 3) passer en mode avion ; 4) ouvrir une règle, « Proposer une traduction » ; 5) fermer l'appli, la rouvrir, vérifier que le modèle est toujours « installé » ; 6) noter le temps de la première phrase.

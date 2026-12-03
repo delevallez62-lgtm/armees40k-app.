@@ -1,0 +1,51 @@
+[
+ {
+  "k": "translator.js",
+  "path": "engine/translator.js",
+  "size": 30661,
+  "sha": "b46f0ccf834392caf097cf4eed968d72e3ec8a855faaabe1b57bcc5f661994a5",
+  "grp": "engine"
+ },
+ {
+  "k": "translator-worker.js",
+  "path": "engine/worker/translator-worker.js",
+  "size": 17191,
+  "sha": "90257af9ee0758983501bdce77ca7ec168cd7360d4689298c20a81b0251d6b62",
+  "grp": "engine"
+ },
+ {
+  "k": "bergamot-translator-worker.js",
+  "path": "engine/worker/bergamot-translator-worker.js",
+  "size": 80474,
+  "sha": "748b2418418a2ffc6e70721aeb10098d8e6fb589ea156b91f4ae8bc3490d8f7a",
+  "grp": "engine"
+ },
+ {
+  "k": "bergamot-translator-worker.wasm",
+  "path": "engine/worker/bergamot-translator-worker.wasm",
+  "size": 5174294,
+  "sha": "95a2b58dd6773bf1b3f345d71f9149928b9f75f4ec9c9064c0b3e42c298671b2",
+  "grp": "engine"
+ },
+ {
+  "k": "model",
+  "path": "en-fr/model.enfr.intgemm.alphas.bin",
+  "size": 31561787,
+  "sha": "6322e296d4fecfe395a8d5723da4ec37ecbe6d7613bb1dfcf4b28e2a47498b68",
+  "grp": "model"
+ },
+ {
+  "k": "lex",
+  "path": "en-fr/lex.50.50.enfr.s2t.bin",
+  "size": 4372936,
+  "sha": "2585ed98d3af0bc949865aedeb390493d591f56870814376e73e4144c41ed059",
+  "grp": "model"
+ },
+ {
+  "k": "vocab",
+  "path": "en-fr/vocab.enfr.spm",
+  "size": 814404,
+  "sha": "783abf3abe075afdf8d85d233994bef2c3a064e935ab1bed946820aff6ac002a",
+  "grp": "model"
+ }
+]

@@ -1,0 +1,838 @@
+[
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "727dcc5b893c",
+  "en": "In your Command phase, you can select one friendly Termagants unit within 6\" of this model and return up to D3+3 destroyed models to that unit. A TERMAGANTS unit cannot be selected for this ability more than once per phase.",
+  "ref": "Lors de votre phase de Commandement, vous pouvez choisir une unité Termagants amie à 6\" ou moins de ce modèle et remettre jusqu'à D3+3 modèles détruits dans cette unité. Une unité TERMAGANTS ne peut pas être choisie pour cette capacité plus d'une fois par phase.",
+  "feat": [
+   "négation",
+   "quantité",
+   "permission/obligation",
+   "portée",
+   "dé"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "499598ab3f87",
+  "en": "The bearer has the Feel No Pain 3+ ability against Psychic Attacks.",
+  "ref": "Le porteur a la capacité Insensible à la douleur 3+ contre les Attaques psychiques.",
+  "feat": [
+   "négation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "052c76200e06",
+  "en": "While one or more units are embarked within this model, unless this model is Battle-shocked, add 1 to this model’s Objective Control characteristic for every 3 models (rounding down) embarked within it.",
+  "ref": "Tant qu’une ou plusieurs unités sont embarquées dans ce modèle, à moins qu’il ne soit Ébranlé, ajoutez 1 à sa caractéristique de Contrôle d’objectif par tranche de 3 modèles (arrondi à l’inférieur) embarqués dedans.",
+  "feat": [
+   "négation",
+   "quantité",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "fc7733010f7b",
+  "en": "While this model is attached to a unit, other Character models in this unit have Feel No Pain 4+.",
+  "ref": "Tant que cette figurine est attachée à une unité, les autres figurines Character de cette unité ont Insensible à la douleur 4+.",
+  "feat": [
+   "négation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "56b934d537a2",
+  "en": "In your Shooting phase or the Fight phase, when you select this model’s\nunit to shoot or fight, you can spend 1 Pain token to Empower that unit. If you do, select one of the following abilities: [SUSTAINED HITS 1]; [LETHAL HITS]. Until the end of the phase, while that unit is Empowered, weapons equipped by models in that unit have that selected ability.",
+  "ref": "« Dans votre phase de Tir ou la phase de Combat, quand vous choisissez l'unité de ce modèle pour tirer ou combattre, vous pouvez dépenser 1 jeton de Douleur pour Renforcer cette unité. Si vous le faites, choisissez l'une des capacités suivantes : [TOUCHES SOUTENUES 1] ; [TOUCHES FATALES]. Jusqu'à la fin de la phase, tant que cette unité est Renforcée, les armes dont sont équipés les modèles de cette unité possèdent la capacité choisie. »",
+  "feat": [
+   "permission/obligation",
+   "condition"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "5df40a3a7284",
+  "en": "This model can be attached to the following units: \nASSAULT INTERCESSOR SQUAD, CRUSADER SQUAD, DECIMUS KILL TEAM, DESOLATION SQUAD, FORTIS KILL TEAM, INTERCESSOR SQUAD, SWORD BRETHREN SQUAD",
+  "ref": "Ce modèle peut être attaché aux unités suivantes : \nASSAULT INTERCESSOR SQUAD, CRUSADER SQUAD, DECIMUS KILL TEAM, DESOLATION SQUAD, FORTIS KILL TEAM, INTERCESSOR SQUAD, SWORD BRETHREN SQUAD",
+  "feat": [
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "f1a5ac364824",
+  "en": "In the Fight phase, you can select one model from your army with this ability to use this ability. If you do, until the end of the phase, that model’s unit has the Fights First ability. Each model can only be selected for this ability once per battle.",
+  "ref": "Dans la phase de Combat, vous pouvez choisir un modèle de votre armée possédant cette capacité pour l’utiliser. Si vous le faites, jusqu’à la fin de la phase, l’unité de ce modèle a la capacité Frappe en premier. Chaque modèle ne peut être choisi pour cette capacité qu’une fois par bataille.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "f7d05ff5f582",
+  "en": "**^^Infantry^^** only. Change this model's Move characteristic to 7\", and add the list of units this model can be attached to: **^^Blood Claws^^**, **^^Grey Hunters^^**, **^^Wolf Guard Headtakers^^**.",
+  "ref": "**^^Infanterie^^** uniquement. Changez la caractéristique de Mouvement de cette figurine à 7\" et ajoutez à la liste des unités auxquelles cette figurine peut être attachée : **^^Blood Claws^^**, **^^Grey Hunters^^**, **^^Wolf Guard Headtakers^^**.",
+  "feat": [
+   "permission/obligation",
+   "portée"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "cb98671e9573",
+  "en": "While a friendly War Dog model is within 9\" of this model, each time that WAR DOG model makes a ranged attack, re-roll a Hit roll of 1.",
+  "ref": "Tant qu'une figurine War Dog amie est à 9\" ou moins de cette figurine, chaque fois que cette figurine WAR DOG effectue une attaque à distance, relancez un jet de touche de 1.",
+  "feat": [
+   "quantité",
+   "condition",
+   "portée"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "77199dbaf684",
+  "en": "Up to twice per battle, in your Shooting phase, when this unit is selected to shoot, it can use this ability. If it does, until the end of the phase, each time a model in this unit makes an attack with its breacher ordnance, you can re-roll the Wound roll.\n\n**Designer’s Note:** *Place two breacher ordnance tokens next to the unit, removing one each time this unit uses this ability.*",
+  "ref": "Jusqu'à deux fois par bataille, lors de votre phase de Tir, lorsque cette unité est choisie pour tirer, elle peut utiliser cette capacité. Dans ce cas, jusqu'à la fin de la phase, chaque fois qu'un modèle de cette unité effectue une attaque avec son breacher ordnance, vous pouvez relancer le jet de blessure.\n\n**Note de conception :** *Placez deux jetons de breacher ordnance à côté de l'unité, et retirez-en un chaque fois que cette unité utilise cette capacité.*",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "b3f91ccadb9f",
+  "en": "While a model is affected by this ability, each time that model makes an attack that targets a TITANIC or TOWERING model, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+  "ref": "Tant qu'un modèle est affecté par cette capacité, chaque fois que ce modèle effectue une attaque qui cible un modèle TITANESQUE ou TOWERING, vous pouvez relancer le jet de touche et relancer le jet de blessure.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "99fa7e9da346",
+  "en": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in this unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers D3 mortal wounds. If one or more enemy models are destroyed as a result of these mortal wounds, that enemy unit must take a Battle-shock test.",
+  "ref": "Chaque fois que cette unité termine un mouvement de Charge, choisissez une unité ennemie à Portée d'engagement de celle-ci, puis lancez un D6 pour chaque figurine de cette unité à Portée d'engagement de cette unité ennemie : pour chaque 4+, cette unité ennemie subit D3 blessures mortelles. Si une ou plusieurs figurines ennemies sont détruites par ces blessures mortelles, cette unité ennemie doit effectuer un test d'Ébranlement.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition",
+   "dé"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "534bb56af1c7",
+  "en": "At the start of your Command phase, if the bearer’s unit is below its Starting Strength, you can return up to D3 destroyed Tempestus Scions models to this unit.",
+  "ref": "Au début de votre phase de Commandement, si l'unité du porteur est en dessous de son effectif initial, vous pouvez remettre en jeu jusqu'à D3 modèles Tempestus Scions détruits dans cette unité.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition",
+   "dé"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "afbc23415c3e",
+  "en": "While this model is leading a unit, models in that unit have a 4+ invulnerable save.",
+  "ref": "Tant que ce modèle mène une unité, les modèles de cette unité ont une sauvegarde invulnérable de 4+.",
+  "feat": [
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "f3ba84e2daf1",
+  "en": "While a friendly **^^Spindle Drones^^** unit is within 6\" of this model, each time a model in that unit makes an attack, add 1 to the Hit roll.",
+  "ref": "Tant qu'une unité ^^Spindle Drones^^ amie est à 6\" ou moins de cette figurine, chaque fois qu'une figurine de cette unité effectue une attaque, ajoutez 1 au jet de touche.",
+  "feat": [
+   "quantité",
+   "condition",
+   "portée"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "8d97e5b54af3",
+  "en": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP.",
+  "ref": "À la fin de votre phase de Commandement, si ce modèle est sur le champ de bataille, effectuez un jet de commandement pour ce modèle ; si ce jet est réussi, vous gagnez 1 PC.",
+  "feat": [
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "stratagème : restrictions",
+  "key": "4a728b9ac2aa",
+  "en": "Until the end of the turn, your unit is not eligible to declare a charge.",
+  "ref": "Jusqu'à la fin du tour, votre unité n'est pas éligible pour déclarer une charge.",
+  "feat": [
+   "négation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "stratagème : restrictions",
+  "key": "5e02da784d0a",
+  "en": "You cannot select a unit that is within Engagement Range of one or more enemy units.",
+  "ref": "Vous ne pouvez pas choisir une unité qui est à portée d'engagement d'une ou plusieurs unités ennemies.",
+  "feat": [
+   "négation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "stratagème : restrictions",
+  "key": "b260b525a59f",
+  "en": "You cannot select the same Hyper-adaptation you selected at the start of the first battle round.",
+  "ref": "Vous ne pouvez pas choisir la même Hyper-adaptation que celle choisie au début du premier round de bataille.",
+  "feat": [
+   "négation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "stratagème : restrictions",
+  "key": "076b480b850a",
+  "en": "Each unit targeted with this Stratagem must be more than 3\" away from all enemy units.",
+  "ref": "Chaque unité ciblée par ce Stratagème doit se trouver à plus de 3\" de toutes les unités ennemies.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "portée"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "option d'équipement",
+  "key": "20b0461f8de2",
+  "en": "1 Breaka Boy model can have their Smash Hammer replaced with 1 Tankhammer.",
+  "ref": "1 figurine Breaka Boy peut remplacer son Smash Hammer par 1 Tankhammer.",
+  "feat": [
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "stratagème : restrictions",
+  "key": "9ebe1d0d96f0",
+  "en": "Unit must have the SMOKE keyword.",
+  "ref": "L'unité doit avoir le mot-clé SMOKE.",
+  "feat": [
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "option d'équipement",
+  "key": "aa8338b2e1e3",
+  "en": "This model can be equipped with up to 4 Big Shoota.",
+  "ref": "Cette figurine peut être équipée de jusqu'à 4 Big Shoota.",
+  "feat": [
+   "quantité",
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "option d'équipement",
+  "key": "af1c8d14d6f5",
+  "en": "For every four models in this unit, one model can be equipped with one of the following in addition to any other weapons:\n• 1 Grot tank shoota\n• 1 grotzooka\n• 1 kustom mega-blasta\n• 1 rokkit launcha\n• 1 skorcha",
+  "ref": "Pour chaque tranche de quatre figurines de cette unité, une figurine peut être équipée de l'un des éléments suivants, en plus de ses autres armes :\n• 1 Grot tank shoota\n• 1 grotzooka\n• 1 kustom mega-blasta\n• 1 rokkit launcha\n• 1 skorcha",
+  "feat": [
+   "quantité",
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "option d'équipement",
+  "key": "74aa1dfab72f",
+  "en": "For every 5 models in this unit, 1 Terminator model can have their Storm Bolter replaced with one of the following:\n• 1 Assault Cannon\n• 1 Heavy Flamer\n• 1 Cyclone Missile Launcher and 1 Storm Bolter (that model’s Storm Bolter cannot be replaced).",
+  "ref": "Pour chaque tranche de 5 figurines de cette unité, 1 figurine Terminator peut remplacer son Storm Bolter par l'un des éléments suivants :\n• 1 Assault Cannon\n• 1 Heavy Flamer\n• 1 Cyclone Missile Launcher et 1 Storm Bolter (le Storm Bolter de cette figurine ne peut pas être remplacé).",
+  "feat": [
+   "négation",
+   "quantité",
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "stratagème : restrictions",
+  "key": "d98dc7d6d602",
+  "en": "Note that even if this charge is successful, your unit does not receive any Charge bonus this turn.",
+  "ref": "Notez que même si cette charge réussit, votre unité ne reçoit aucun bonus de Charge ce tour-ci.",
+  "feat": [
+   "négation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "option d'équipement",
+  "key": "6a0f5aea91e6",
+  "en": "If this model is equipped with 1 Absolvor Bolt Pistol, it can be equipped with 1 Master-crafted Power Weapon (this model's 1 Absolvor Bolt Pistol cannot be replaced).",
+  "ref": "Si cette figurine est équipée de 1 Absolvor Bolt Pistol, elle peut être équipée de 1 Master-crafted Power Weapon (le 1 Absolvor Bolt Pistol de cette figurine ne peut pas être remplacé).",
+  "feat": [
+   "négation",
+   "permission/obligation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Options d'équipement / restrictions d'armement",
+  "kind": "option d'équipement",
+  "key": "777c77a4f72e",
+  "en": "If this model is equipped with 1 Deff Rolla, it can be equipped with up to 5 Big Shootas.",
+  "ref": "Si cette figurine est équipée de 1 Deff Rolla, elle peut être équipée de jusqu'à 5 Big Shootas.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : effet",
+  "key": "e3117bfc1d76",
+  "en": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back or Advanced (unless it used its turbo this turn).",
+  "ref": "Jusqu'à la fin du tour, votre unité est éligible pour tirer et déclarer une charge lors d'un tour où elle a effectué une Retraite ou Avancé (sauf si elle a utilisé son turbo ce tour-ci).",
+  "feat": [
+   "négation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : cible",
+  "key": "d3f5675e560d",
+  "en": "One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit from your army that has not been selected to shoot this phase.",
+  "ref": "Une unité ADEPTUS ARBITES, INQUISITORIAL AGENTS ou ORDO HERETICUS de votre armée qui n'a pas été choisie pour tirer durant cette phase.",
+  "feat": [
+   "négation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : cible",
+  "key": "6149316409b7",
+  "en": "One Emperor’s Children Daemon unit from your army that has not been selected to move or charge this phase.",
+  "ref": "Une unité Daemon Emperor's Children de votre armée qui n'a pas été choisie pour se déplacer ou charger durant cette phase.",
+  "feat": [
+   "négation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : cible",
+  "key": "417c17f0a3e9",
+  "en": "One KHORNE BERZERKERS unit from your army that can make a surge move as a result of those attacks.",
+  "ref": "Une unité KHORNE BERZERKERS de votre armée qui peut effectuer un mouvement de déferlement à la suite de ces attaques.",
+  "feat": [
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : effet",
+  "key": "fa68f638d5a8",
+  "en": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Wound roll.",
+  "ref": "Jusqu'à la fin de la phase, chaque fois qu'une figurine de votre unité effectue une attaque, vous pouvez relancer le jet de blessure.",
+  "feat": [
+   "quantité",
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : effet",
+  "key": "4ff07212b37d",
+  "en": "Until the end of the phase, each time your unit Piles In or Consolidates, each model in that unit can move up to 6\" instead of up to 3\".",
+  "ref": "Jusqu'à la fin de la phase, chaque fois que votre unité effectue un Mouvement d'insertion ou une Consolidation, chaque modèle de cette unité peut se déplacer de jusqu'à 6\" au lieu de jusqu'à 3\".",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "exception",
+   "portée"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : effet",
+  "key": "e73e5bb75ba4",
+  "en": "Until the end of the phase, each time an attack is allocated to a model in your unit (excluding PSYKER models), subtract 1 from the Damage characteristic of that attack.",
+  "ref": "Jusqu'à la fin de la phase, chaque fois qu'une attaque est allouée à un modèle de votre unité (hors modèles PSYKER), soustrayez 1 à la caractéristique de Dégâts de cette attaque.",
+  "feat": [
+   "quantité",
+   "exception"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : effet",
+  "key": "9cf3ec52f37e",
+  "en": "Select one friendly Blood Legions unit within 6\" of your unit. One destroyed Mounted model, up to D3 destroyed Beast models, or up to D6 destroyed Infantry models are returned to that BLOOD LEGIONS unit with their full wounds remaining.",
+  "ref": "Choisissez une unité amie Blood Legions à 6\" de votre unité. Une figurine Monté détruite, jusqu'à D3 figurines Bête détruites ou jusqu'à D6 figurines Infanterie détruites sont renvoyées dans cette unité BLOOD LEGIONS avec toutes leurs blessures restantes.",
+  "feat": [
+   "quantité",
+   "portée",
+   "dé"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : effet",
+  "key": "3d91c929b4a6",
+  "en": "Each enemy unit within 6\" of and visible to your unit (excluding MONSTER and VEHICLE units) must take a Battle-shock test.",
+  "ref": "Chaque unité ennemie à 6\" ou moins de votre unité et visible par elle (à l'exclusion des unités MONSTRE et VÉHICULE) doit faire un test d'Ébranlement.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "exception",
+   "portée"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : cible",
+  "key": "75d7d44c060b",
+  "en": "One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+  "ref": "Une unité Véhicule Necrons ou Monté Necrons (à l'exclusion des unités Titanesque) de votre armée qui a été choisie comme cible d'une ou plusieurs attaques de l'unité attaquante.",
+  "feat": [
+   "exception"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : effet",
+  "key": "ab5b37571937",
+  "en": "Until the end of the phase, when setting your unit up using a Cult Ambush marker, set your unit up anywhere on the battlefield wholly within 6\" of that Cult Ambush marker and not within Engagement Range of one or more enemy units.",
+  "ref": "Jusqu'à la fin de la phase, lorsque vous placez votre unité à l'aide d'un marqueur Cult Ambush, placez-la n'importe où sur le champ de bataille entièrement à 6\" ou moins de ce marqueur Cult Ambush et pas à portée d'engagement d'une ou plusieurs unités ennemies.",
+  "feat": [
+   "négation",
+   "condition",
+   "portée"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : effet",
+  "key": "c17b79f7d45a",
+  "en": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back. If your unit is Righteous, until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back instead.",
+  "ref": "Jusqu'à la fin du tour, votre unité est éligible pour tirer lors d'un tour où elle a fait Retraite. Si votre unité est Righteous, jusqu'à la fin du tour, votre unité est à la place éligible pour tirer et déclarer une charge lors d'un tour où elle a fait Retraite.",
+  "feat": [
+   "condition",
+   "exception"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : quand",
+  "key": "f991a227fe0d",
+  "en": "Your opponent’s Fight phase, when an enemy unit has fought.",
+  "ref": "La phase de Combat de votre adversaire, quand une unité ennemie a combattu.",
+  "feat": [
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Stratagèmes",
+  "kind": "stratagème : cible",
+  "key": "f17ce6c805a7",
+  "en": "One Soul Forge unit from your army that has not been selected to shoot or fight this phase.",
+  "ref": "Une unité Soul Forge de votre armée qui n'a pas été choisie pour tirer ou combattre durant cette phase.",
+  "feat": [
+   "négation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "7cb521ed4d2b",
+  "en": "Friendly **STORMBOYZ** units have **BATTLELINE**.\n- When a friendly **BOYZ/KOMMANDOS/STORMBOYZ** unit is selected to make an **fall‑back move**, that **fall-back move** does not prevent that unit from being **eligible to declare a charge**.",
+  "ref": "Les unités **STORMBOYZ** amies ont **LIGNE**.\n- Quand une unité **BOYZ/KOMMANDOS/STORMBOYZ** amie est choisie pour effectuer un **mouvement de retraite**, ce **mouvement de retraite** n'empêche pas cette unité de pouvoir **déclarer une charge**.",
+  "feat": [
+   "négation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "a0efca982f8a",
+  "en": "At the start of the first battle round, after selecting one or more Dread abilities to be active for your army, you can select one additional Dread ability to be active for your army (this additional Dread ability cannot be randomly selected).",
+  "ref": "Au début du premier round de bataille, après avoir choisi une ou plusieurs capacités Dread à activer pour votre armée, vous pouvez choisir une capacité Dread supplémentaire à activer pour votre armée (cette capacité Dread supplémentaire ne peut pas être choisie au hasard).",
+  "feat": [
+   "négation",
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "eb0e72a96472",
+  "en": "In the Declare Battle Formations step, you can select up to two friendly PLAGUE MARINES units. Those units have Infiltrators.\n\nThis detachment has the FLYBLOWN tag and cannot be taken with another FLYBLOWN **detachment**.",
+  "ref": "Lors de l'étape Déclaration des formations de bataille, vous pouvez choisir jusqu'à deux unités PLAGUE MARINES amies. Ces unités ont Infiltrateurs.\n\nCe détachement a l'étiquette FLYBLOWN et ne peut pas être pris avec un autre **détachement** FLYBLOWN.",
+  "feat": [
+   "négation",
+   "quantité",
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "f174bd43a515",
+  "en": "In your Shooting phase or the Fight phase, when a friendly **ORKS WALKER** unit (excluding **TITANIC** units) is **selected to attack**, you can use this ability. If you do, roll either one D6 or two D6 (keep re-rolling duplicate results). This unit's attacks have the relevant rule(s).\n\nIf you rolled two D6, when this unit has attacked, this unit makes one **hazard roll**.",
+  "ref": "Lors de votre phase de Tir ou de la phase de Combat, quand une unité amie **ORKS MARCHEUR** (hors unités **TITANESQUE**) est **choisie pour attaquer**, vous pouvez utiliser cette capacité. Si vous le faites, lancez soit un D6, soit deux D6 (relancez les résultats en double). Les attaques de cette unité ont la ou les règles correspondantes.\n\nSi vous avez lancé deux D6, quand cette unité a attaqué, elle effectue un **jet de risque**.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition",
+   "exception",
+   "dé"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "e30f3ad80276",
+  "en": "Each time a NECRONS model (excluding Monster models) from your army makes an attack that targets a unit within range of one or more objective markers, add 1 to the Hit roll. In addition, ranged weapons equipped by Necrons Vehicle and Necrons Mounted models (excluding Titanic models) from your army have the [ASSAULT] ability.",
+  "ref": "Chaque fois qu'une figurine NECRONS (à l'exclusion des figurines Monstre) de votre armée effectue une attaque qui cible une unité à portée d'un ou plusieurs marqueurs d'objectif, ajoutez 1 au jet de touche. De plus, les armes à distance équipant les figurines Necrons Véhicule et Necrons Monté (à l'exclusion des figurines Titanesque) de votre armée ont la capacité [ASSAUT].",
+  "feat": [
+   "quantité",
+   "exception"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "7ef4a779840e",
+  "en": "At the start of your Command phase, select one unit from your opponent’s army. Until the start of your next Command phase, that enemy unit is your Vendetta target. Each time a HERETIC ASTARTES model from your army (excluding Damned models) makes an attack that targets your Vendetta target, you can re-roll the Hit roll.",
+  "ref": "Au début de votre phase de Commandement, choisissez une unité de l'armée de votre adversaire. Jusqu'au début de votre prochaine phase de Commandement, cette unité ennemie est votre cible de Vendetta. Chaque fois qu'une figurine HERETIC ASTARTES de votre armée (à l'exclusion des figurines Damned) effectue une attaque qui cible votre cible de Vendetta, vous pouvez relancer le jet de touche.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "exception"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de faction",
+  "key": "9b112ac46bbd",
+  "en": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models) or within 12\" of a friendly WOLF PRIEST model, if this unit is not **battle-shocked**:\n\n• If this unit has INFANTRY, this unit has +1 **OC**.\n• If this unit has VEHICLE, this unit has +3 **OC**.**Bestial Forms:** For the purposes of **transport capacity**, each WULFEN model takes up the space of 2 models.",
+  "ref": "Tant que cette unité est à 6\" ou moins d'une figurine ^^**Space Wolves Character**^^ amie (à l'exclusion des figurines ^^**Wulfen**^^) ou à 12\" ou moins d'une figurine Wolf Priest amie, si cette unité n'est pas Ébranlée :\n\n\n- Si cette unité a ^^**Infantry**^^, elle a +1 OC.\n- Si cette unité a ^^**Vehicle**^^, elle a +3 OC.\n\n\nFormes bestiales : Pour la capacité de transport, chaque figurine ^^**Wulfen**^^ occupe la place de 2 figurines.",
+  "feat": [
+   "négation",
+   "quantité",
+   "condition",
+   "exception",
+   "portée"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "7b703377bde5",
+  "en": "Legiones Daemonica Slaanesh units from your army have the following ability:\n\n**Seductive Gambit:** Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re-roll the Hit roll and you can re-roll a Wound roll of 1.",
+  "ref": "Les unités Legiones Daemonica Slaanesh de votre armée ont la capacité suivante :\n\n**Seductive Gambit :** Chaque fois que cette unité termine un mouvement de Charge, vous pouvez déclarer qu’elle va effectuer un Seductive Gambit. Si vous le faites, jusqu’à la fin du tour, cette unité n’a pas la capacité Combat en premier, mais à la place, chaque fois qu’un modèle de cette unité effectue une attaque, vous pouvez relancer le jet de touche et vous pouvez relancer un jet de blessure de 1.",
+  "feat": [
+   "négation",
+   "quantité",
+   "permission/obligation",
+   "condition",
+   "exception"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "90f020de7e0d",
+  "en": "• Friendly TYRANID WARRIORS WITH RANGED BIO-WEAPONS/TYRANID WARRIORS WITH MELEE BIO-WEAPONS units have:\n• TYRANID WARRIORS.\n• BATTLELINE.\n• TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME models from your army have 5+ InSv.",
+  "ref": "• Les unités TYRANID WARRIORS WITH RANGED BIO-WEAPONS/TYRANID WARRIORS WITH MELEE BIO-WEAPONS amies ont :\n• TYRANID WARRIORS.\n• BATTLELINE.\n• Les modèles TYRANID WARRIORS/TYRANID PRIME WITH LASH WHIP/WINGED TYRANID PRIME de votre armée ont 5+ SI.",
+  "feat": [],
+  "long": false
+ },
+ {
+  "cat": "Règles d'armée",
+  "kind": "règle de détachement",
+  "key": "89fe5047fb90",
+  "en": "While a friendly Trusted Sentinel unit is within range of an objective, that unit’s attacks can re-roll wound rolls of 1.",
+  "ref": "Tant qu'une unité Trusted Sentinel amie est à portée d'un objectif, les attaques de cette unité peuvent relancer les jets de blessure de 1.",
+  "feat": [
+   "permission/obligation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Composition d'unité",
+  "kind": "équipement de base",
+  "key": "6a12f2f542d8",
+  "en": "**This model is equipped with:** 1 Kustom Blasta X; 1 Moonchewa.\n\n*This model’s Kustom Blasta X weapon has three separate ranged weapon profiles, each of which can be selected to make attacks with.*",
+  "ref": "**Cette figurine est équipée de :** 1 Kustom Blasta X ; 1 Moonchewa.\n\n*L'arme Kustom Blasta X de cette figurine possède trois profils d'arme à distance distincts, chacun pouvant être choisi pour effectuer des attaques.*",
+  "feat": [
+   "quantité",
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Composition d'unité",
+  "kind": "composition",
+  "key": "f365ee6e740b",
+  "en": "8 Kill Team Veterans:\n\n• Vael Donatus\n• Zameon Gydrael\n• Rodricus Grytt\n• Antor Delassio\n• Edryc Setorax\n• Jensus Natorian\n• Drenn Redblade\n• Ennox Sorrlock",
+  "ref": "8 Kill Team Veterans :\n\n• Vael Donatus\n• Zameon Gydrael\n• Rodricus Grytt\n• Antor Delassio\n• Edryc Setorax\n• Jensus Natorian\n• Drenn Redblade\n• Ennox Sorrlock",
+  "feat": [],
+  "long": false
+ },
+ {
+  "cat": "Composition d'unité",
+  "kind": "composition",
+  "key": "61ffaa1fd4e1",
+  "en": "1 Chaplain Cassius – EPIC HERO",
+  "ref": "1 Chaplain Cassius – HÉROS ÉPIQUE",
+  "feat": [],
+  "long": false
+ },
+ {
+  "cat": "Composition d'unité",
+  "kind": "composition",
+  "key": "249ade7861a2",
+  "en": "1 Kill Team Biker (Jetek Suberei)",
+  "ref": "1 Kill Team Biker (Jetek Suberei)",
+  "feat": [],
+  "long": false
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "ebcc856a3ca9",
+  "en": "SPIRITSEER model only. In your opponent’s Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to 6\".",
+  "ref": "Modèle SPIRITSEER uniquement. Durant la phase de Mouvement de votre adversaire, si une unité ennemie termine un mouvement à 8\" ou moins de cette unité, et que cette unité n’est pas à Portée d’engagement d’une ou plusieurs unités ennemies, cette unité peut effectuer un mouvement Normal de jusqu’à 6\".",
+  "feat": [
+   "négation",
+   "quantité",
+   "permission/obligation",
+   "condition",
+   "portée"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "a3b37ee3b5a0",
+  "en": "CANONESS or PALATINE model only. The bearer has a Save characteristic of 2+ and the Feel No Pain 5+ ability.",
+  "ref": "Modèle CANONESS ou PALATINE uniquement. Le porteur a une caractéristique de Sauvegarde de 2+ et la capacité Insensible à la douleur 5+.",
+  "feat": [
+   "négation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "134e0be0c2f6",
+  "en": "Chaos Knights model only. You can re-roll Advance and Charge rolls made for the bearer’s unit.",
+  "ref": "Figurine Chaos Knights uniquement. Vous pouvez relancer les jets d’Avance et de Charge effectués pour l’unité du porteur.",
+  "feat": [
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "e7ad6c3c28c6",
+  "en": "Succubus model only. Each time the bearer makes a melee attack, you can re-roll the Wound roll.",
+  "ref": "Figurine Succubus uniquement. Chaque fois que le porteur effectue une attaque de mêlée, vous pouvez relancer le jet de blessure.",
+  "feat": [
+   "quantité",
+   "permission/obligation"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "d27a83bfce74",
+  "en": "DESTROYER CULT model only. Each time an enemy unit within Engagement Range of the bearer’s unit is selected to Fall Back, roll one D6: on a 3+, that unit cannot Fall Back this phase and must Remain Stationary.",
+  "ref": "Modèle DESTROYER CULT uniquement. Chaque fois qu'une unité ennemie à portée d'engagement de l'unité du porteur est choisie pour effectuer une Retraite, lancez un D6 : sur 3+, cette unité ne peut pas effectuer de Retraite durant cette phase et doit Rester immobile.",
+  "feat": [
+   "négation",
+   "quantité",
+   "permission/obligation",
+   "dé"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "68a6b2884080",
+  "en": "CHAOS KNIGHTS model only. Add 2 to the bearer’s Wounds characteristic. Each time the bearer’s unit makes a Malefic Surge, you can re-roll the Leadership test taken to see if it suffers any mortal wounds.",
+  "ref": "Figurine CHAOS KNIGHTS uniquement. Ajoutez 2 à la caractéristique de PV du porteur. Chaque fois que l'unité du porteur effectue un Malefic Surge, vous pouvez relancer le jet de commandement effectué pour voir si elle subit des blessures mortelles.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "89b91b44035d",
+  "en": "Tyranids Monster model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
+  "ref": "Modèle Monstre Tyranids uniquement. Si le porteur est détruit par une attaque de mêlée, s'il n'a pas combattu durant cette phase, lancez un D6 : sur 3+, ne le retirez pas du jeu. Il peut combattre une fois que l'unité du modèle attaquant a terminé ses attaques, puis il est retiré du jeu.",
+  "feat": [
+   "négation",
+   "permission/obligation",
+   "condition",
+   "dé"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "3fbb22691b33",
+  "en": "Shield-Captain in Allarus Terminator Armour model only. (Once per phase, per army) You can target this unit with the Rapid Ingress **stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n\n• That use is -1 CP.\n• That use does not prevent any uses of that **stratagem** on other units this phase.",
+  "ref": "Modèle Shield-Captain in Allarus Terminator Armour uniquement. (Une fois par phase, par armée) Vous pouvez cibler cette unité avec le **stratagème** Intrusion rapide, indépendamment de toute autre utilisation de ce **stratagème** durant cette phase. Si vous le faites :\n\n• Cette utilisation coûte 1 PC de moins.\n• Cette utilisation n'empêche aucune utilisation de ce **stratagème** sur d'autres unités durant cette phase.",
+  "feat": [
+   "négation",
+   "permission/obligation",
+   "condition"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "472e12b69dfd",
+  "en": "Death Jester model only. When using the bearer’s Cruel Amusement ability, you can select two of the abilities for its shrieker cannon to gain, instead of one.",
+  "ref": "Modèle Death Jester uniquement. Quand vous utilisez la capacité Cruel Amusement du porteur, vous pouvez choisir deux des capacités que son shrieker cannon obtient, au lieu d’une.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition",
+   "exception"
+  ],
+  "long": false
+ },
+ {
+  "cat": "Effets d'équipement et améliorations",
+  "kind": "texte d'amélioration",
+  "key": "8f75560a8d08",
+  "en": "HERETIC ASTARTES model only (excluding Damned models). Each time the bearer’s unit is set up on the battlefield, each enemy unit within 6\" of the bearer’s unit (or within 12\" if the bearer’s unit was set up using the Deep Strike ability) takes a Battle-shock test.",
+  "ref": "Modèle HERETIC ASTARTES uniquement (hors modèles Damned). Chaque fois que l'unité du porteur est mise en place sur le champ de bataille, chaque unité ennemie à 6\" ou moins de l'unité du porteur (ou à 12\" ou moins si l'unité du porteur a été mise en place grâce à la capacité Frappe en profondeur) effectue un test d'Ébranlement.",
+  "feat": [
+   "quantité",
+   "condition",
+   "exception",
+   "portée"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "65f89eff7c13",
+  "en": "In your Shooting phase, after this model has shot, if an enemy INFANTRY unit was hit by one or more of those attacks made with a graviton crusher, until the end of your opponent’s next turn, that enemy unit is grav-pinned. While a unit is grav-pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made for that unit.",
+  "ref": "Lors de votre phase de Tir, après que ce modèle a tiré, si une unité ennemie INFANTERIE a été touchée par une ou plusieurs de ces attaques effectuées avec un graviton crusher, jusqu'à la fin du prochain tour de votre adversaire, cette unité ennemie est grav-clouée. Tant qu'une unité est grav-clouée, soustrayez 2 à la caractéristique de Mouvement de cette unité et soustrayez 2 aux jets de charge effectués pour cette unité.",
+  "feat": [
+   "condition"
+  ],
+  "long": true
+ },
+ {
+  "cat": "Aptitudes",
+  "kind": "texte de capacité",
+  "key": "f2d9170d7726",
+  "en": "**^^Warphead^^** only. In your opponent's Command phase, you can select one enemy unit within 18\" of and visible to this Psyker and roll one D6: on a 1, this unit suffers D3 mortal wounds; on a 2+, until the start of your opponent's next Command phase, that enemy unit is confrazzled. While a unit is confrazzled, each time a Battle-shock or Leadership test is taken for it, subtract 2 from that test.",
+  "ref": "**^^Warphead^^** uniquement. Dans la phase de Commandement de votre adversaire, vous pouvez choisir une unité ennemie à 18\" ou moins de ce Psyker et visible de lui, et lancer un D6 : sur 1, cette unité subit D3 blessures mortelles ; sur 2+, jusqu'au début de la prochaine phase de Commandement de votre adversaire, cette unité ennemie est confrazzled. Tant qu'une unité est confrazzled, chaque fois qu'un test d'état Ébranlé ou de Commandement est effectué pour elle, soustrayez 2 à ce test.",
+  "feat": [
+   "quantité",
+   "permission/obligation",
+   "condition",
+   "portée",
+   "dé"
+  ],
+  "long": true
+ }
+]

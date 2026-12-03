@@ -287,8 +287,9 @@ const TXM={};
 function trx(en,kind){en=String(en||"");if(!en.trim())return"";const isName=/^nom/.test(kind||""),r=isName?tName(en):trDesc(en),k=hh(en);TXM[k]={en,name:isName};
  const body=E(stripMd(en)).replace(/\n/g,"<br>");
  if(r.st==="ok")return`<div>${md2(r.t)}</div><details><summary class="bib-meta">Texte original anglais</summary><div>${body}</div></details><div class="bib-meta">🟢 Traduction confirmée</div>`;
- if(r.st==="chk"&&r.prop)return`<div>${body}</div><div class="bib-prop">🟠 <b>Traduction proposée (à vérifier)</b><br>${md2(r.prop)}<br><button class="b" data-bibtr="ok" data-k="${k}">✔ Valider</button> <button class="b" data-bibtr="fix" data-k="${k}">✎ Corriger</button></div>`;
- return`<div>${body}</div><div class="bib-meta">⚪ Non traduit (texte original)</div>`}
+ if(r.st==="chk"&&r.prop)return`<div>${body}</div><div class="bib-prop">🟠 <b>Traduction proposée (à vérifier)</b><br>${md2(r.prop)}<br><button class="b" data-bibtr="ok" data-k="${k}">✔ Valider</button> <button class="b" data-bibtr="fix" data-k="${k}">✎ Corriger</button></div>${nmX(en,isName)}`;
+ return`<div>${body}</div><div class="bib-meta">⚪ Non traduit (texte original)</div>${nmX(en,isName)}`}
+const nmX=(en,isName)=>{try{return !isName&&window.NMT&&typeof nmBlock==="function"?nmBlock(en,"Traducteur local",{compact:true,needInst:true}):""}catch(_){return""}};
 const md2=t=>E(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*(.+?)\*/g,"<i>$1</i>").replace(/\n/g,"<br>");
 const nameHtml=en=>{const t=tName(en);return`<b>${E(t.t)}</b>${t.st==="chk"&&t.prop?` <span class="bib-meta">· proposé : ${E(t.prop)}</span>`:""}`};
 function storeTr(k,fr){const m=TXM[k];if(!m||!fr)return;const lb=LB();if(m.name)lb.tr["n:"+nk(m.en)]={fr,st:"ok",src:"user",at:Date.now()};else lb.tm["t:"+k]={en:stripMd(m.en),fr,st:"ok",src:"validated",at:Date.now()};learnPair(m.en,fr);sv()}
@@ -689,6 +690,7 @@ window.BIB={hh,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:
 /*__CTR__*/
 /*__EQA__*/
 /*__FXE__*/
+/*__NMT__*/
 /*__LORE__*/
 /*__PSCAN__*/
 /*__ASSIST__*/
