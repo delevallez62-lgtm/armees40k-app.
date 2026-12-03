@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03T10:07:49.534Z",
+ "date": "2026-12-03T10:25:40.402Z",
  "n": 68,
  "moyenneF1": 0.792,
  "statuts": {
@@ -7,8 +7,8 @@
   "inc": 10,
   "fiable": 0
  },
- "msMoyen": 127,
- "msMax": 966,
+ "msMoyen": 160,
+ "msMax": 1956,
  "parCategorie": {
   "Aptitudes": {
    "n": 18,
@@ -60,7 +60,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.879,
-   "ms": 966
+   "ms": 1956
   },
   {
    "cat": "Aptitudes",
@@ -76,7 +76,7 @@
     "bad: Négation perdue : le texte anglais contient une négation (not / no / cannot / without…), pas la traduction."
    ],
    "f1": 1,
-   "ms": 48
+   "ms": 89
   },
   {
    "cat": "Aptitudes",
@@ -92,7 +92,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.648,
-   "ms": 125
+   "ms": 221
   },
   {
    "cat": "Aptitudes",
@@ -109,7 +109,7 @@
     "bad: Négation perdue : le texte anglais contient une négation (not / no / cannot / without…), pas la traduction."
    ],
    "f1": 0.636,
-   "ms": 66
+   "ms": 103
   },
   {
    "cat": "Aptitudes",
@@ -126,7 +126,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.817,
-   "ms": 245
+   "ms": 277
   },
   {
    "cat": "Aptitudes",
@@ -140,7 +140,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.962,
-   "ms": 108
+   "ms": 113
   },
   {
    "cat": "Aptitudes",
@@ -159,7 +159,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.816,
-   "ms": 157
+   "ms": 164
   },
   {
    "cat": "Aptitudes",
@@ -176,7 +176,7 @@
     "bad: Mot sensible sans équivalent repéré : « can / may » (permission : peut)."
    ],
    "f1": 0.678,
-   "ms": 147
+   "ms": 165
   },
   {
    "cat": "Aptitudes",
@@ -192,7 +192,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.588,
-   "ms": 95
+   "ms": 107
   },
   {
    "cat": "Aptitudes",
@@ -211,7 +211,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.815,
-   "ms": 236
+   "ms": 265
   },
   {
    "cat": "Aptitudes",
@@ -227,7 +227,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.892,
-   "ms": 121
+   "ms": 138
   },
   {
    "cat": "Aptitudes",
@@ -248,7 +248,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.767,
-   "ms": 220
+   "ms": 249
   },
   {
    "cat": "Aptitudes",
@@ -267,7 +267,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.857,
-   "ms": 93
+   "ms": 105
   },
   {
    "cat": "Aptitudes",
@@ -281,7 +281,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.857,
-   "ms": 50
+   "ms": 55
   },
   {
    "cat": "Aptitudes",
@@ -297,7 +297,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.733,
-   "ms": 104
+   "ms": 117
   },
   {
    "cat": "Aptitudes",
@@ -311,7 +311,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.806,
-   "ms": 86
+   "ms": 96
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -325,7 +325,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.857,
-   "ms": 43
+   "ms": 46
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -339,7 +339,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.857,
-   "ms": 49
+   "ms": 56
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -353,7 +353,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.769,
-   "ms": 47
+   "ms": 56
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -369,7 +369,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.857,
-   "ms": 50
+   "ms": 59
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -383,7 +383,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.88,
-   "ms": 45
+   "ms": 59
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -397,7 +397,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 1,
-   "ms": 29
+   "ms": 34
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -412,7 +412,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.7,
-   "ms": 33
+   "ms": 37
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -429,7 +429,7 @@
     "bad: Mot sensible sans équivalent repéré : « for every » (par tranche de…)."
    ],
    "f1": 0.718,
-   "ms": 142
+   "ms": 151
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -445,7 +445,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.796,
-   "ms": 144
+   "ms": 143
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -460,7 +460,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.889,
-   "ms": 46
+   "ms": 45
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -478,7 +478,7 @@
     "bad: Nombres ou valeurs différents : l'anglais contient 1 1 1, la traduction 1."
    ],
    "f1": 0.455,
-   "ms": 103
+   "ms": 102
   },
   {
    "cat": "Options d'équipement / restrictions d'armement",
@@ -494,7 +494,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.722,
-   "ms": 55
+   "ms": 57
   },
   {
    "cat": "Stratagèmes",
@@ -537,7 +537,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.698,
-   "ms": 59
+   "ms": 60
   },
   {
    "cat": "Stratagèmes",
@@ -551,7 +551,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.9,
-   "ms": 53
+   "ms": 78
   },
   {
    "cat": "Stratagèmes",
@@ -566,7 +566,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.87,
-   "ms": 70
+   "ms": 78
   },
   {
    "cat": "Stratagèmes",
@@ -585,7 +585,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.844,
-   "ms": 87
+   "ms": 97
   },
   {
    "cat": "Stratagèmes",
@@ -600,7 +600,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.906,
-   "ms": 96
+   "ms": 111
   },
   {
    "cat": "Stratagèmes",
@@ -618,7 +618,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.593,
-   "ms": 133
+   "ms": 164
   },
   {
    "cat": "Stratagèmes",
@@ -637,7 +637,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.815,
-   "ms": 83
+   "ms": 117
   },
   {
    "cat": "Stratagèmes",
@@ -653,7 +653,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.767,
-   "ms": 99
+   "ms": 106
   },
   {
    "cat": "Stratagèmes",
@@ -671,7 +671,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.771,
-   "ms": 148
+   "ms": 173
   },
   {
    "cat": "Stratagèmes",
@@ -688,7 +688,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.563,
-   "ms": 136
+   "ms": 150
   },
   {
    "cat": "Stratagèmes",
@@ -702,7 +702,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.923,
-   "ms": 39
+   "ms": 44
   },
   {
    "cat": "Stratagèmes",
@@ -716,7 +716,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.842,
-   "ms": 51
+   "ms": 68
   },
   {
    "cat": "Règles d'armée",
@@ -733,7 +733,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.657,
-   "ms": 138
+   "ms": 152
   },
   {
    "cat": "Règles d'armée",
@@ -748,7 +748,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.778,
-   "ms": 114
+   "ms": 115
   },
   {
    "cat": "Règles d'armée",
@@ -764,7 +764,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.838,
-   "ms": 135
+   "ms": 142
   },
   {
    "cat": "Règles d'armée",
@@ -785,7 +785,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.755,
-   "ms": 225
+   "ms": 266
   },
   {
    "cat": "Règles d'armée",
@@ -800,7 +800,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.79,
-   "ms": 190
+   "ms": 220
   },
   {
    "cat": "Règles d'armée",
@@ -818,7 +818,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.883,
-   "ms": 183
+   "ms": 248
   },
   {
    "cat": "Règles d'armée",
@@ -838,7 +838,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.653,
-   "ms": 255
+   "ms": 346
   },
   {
    "cat": "Règles d'armée",
@@ -858,7 +858,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.84,
-   "ms": 296
+   "ms": 264
   },
   {
    "cat": "Règles d'armée",
@@ -872,7 +872,7 @@
     "warn: Mots anglais restants dans la traduction : unit, with."
    ],
    "f1": 0.919,
-   "ms": 123
+   "ms": 137
   },
   {
    "cat": "Règles d'armée",
@@ -887,7 +887,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.875,
-   "ms": 78
+   "ms": 79
   },
   {
    "cat": "Composition d'unité",
@@ -904,7 +904,7 @@
     "bad: Mot sensible sans équivalent repéré : « can / may » (permission : peut)."
    ],
    "f1": 0.667,
-   "ms": 119
+   "ms": 126
   },
   {
    "cat": "Composition d'unité",
@@ -916,7 +916,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.667,
-   "ms": 155
+   "ms": 174
   },
   {
    "cat": "Composition d'unité",
@@ -928,7 +928,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.6,
-   "ms": 29
+   "ms": 32
   },
   {
    "cat": "Composition d'unité",
@@ -940,7 +940,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 1,
-   "ms": 30
+   "ms": 43
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -960,7 +960,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.857,
-   "ms": 147
+   "ms": 196
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -976,7 +976,7 @@
     "bad: Négation perdue : le texte anglais contient une négation (not / no / cannot / without…), pas la traduction."
    ],
    "f1": 0.93,
-   "ms": 71
+   "ms": 121
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -990,7 +990,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.706,
-   "ms": 62
+   "ms": 108
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -1005,7 +1005,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.85,
-   "ms": 71
+   "ms": 88
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -1025,7 +1025,7 @@
     "warn: Mots anglais restants dans la traduction : unit, phase."
    ],
    "f1": 0.771,
-   "ms": 129
+   "ms": 141
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -1041,7 +1041,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.675,
-   "ms": 129
+   "ms": 144
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -1058,7 +1058,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.762,
-   "ms": 162
+   "ms": 186
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -1076,7 +1076,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.862,
-   "ms": 195
+   "ms": 211
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -1093,7 +1093,7 @@
    "status": "ver",
    "alerts": [],
    "f1": 0.727,
-   "ms": 96
+   "ms": 105
   },
   {
    "cat": "Effets d'équipement et améliorations",
@@ -1112,7 +1112,7 @@
     "warn: Mots anglais restants dans la traduction : unit."
    ],
    "f1": 0.84,
-   "ms": 169
+   "ms": 187
   },
   {
    "cat": "Aptitudes",
@@ -1128,7 +1128,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.844,
-   "ms": 212
+   "ms": 234
   },
   {
    "cat": "Aptitudes",
@@ -1148,7 +1148,7 @@
     "warn: Mots anglais restants dans la traduction : phase, unit."
    ],
    "f1": 0.805,
-   "ms": 266
+   "ms": 300
   }
  ]
 }
