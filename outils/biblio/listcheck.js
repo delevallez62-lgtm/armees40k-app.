@@ -8,7 +8,8 @@ const LSZ={inc:{n:"Incursion",pts:1000,dp:2,enh:2,unit:2},sf:{n:"Strike Force",p
 const lckSize=L=>{const c=L.chk&&L.chk.size;if(c&&LSZ[c])return c;const lim=(L.bld&&+L.bld.limit)||(+L.ovP)||0;if(lim&&lim<=1000)return"inc";if(lim)return"sf";const tot=+L.total||0;return tot&&tot<=1000?"inc":"sf"};
 const lckLim=(L,k)=>{const lim=(L.bld&&+L.bld.limit)||0;return lim||LSZ[k].pts};
 const lckLib=u=>{if(!u)return null;const c=u.cfg;if(c&&c.lib&&D.byId[c.lib])return D.byId[c.lib];try{const l=LB().links[u.ref];if(l&&D.byId[l.id])return D.byId[l.id]}catch(_){}return null};
-const lckKw=u=>new Set(((u&&u.kw)||[]).map(k=>nk(k)));
+/* mots-clés de la fiche + ceux de BSData (plus complets : « Faction: Orks » → « orks ») */
+const lckKw=u=>{const k=((u&&u.kw)||[]).slice();try{const x=u&&window.BSD&&BSD.unitOf(u);if(x&&x.kw)x.kw.forEach(w=>k.push(String(w).replace(/^Faction:\s*/,"")))}catch(_){}return new Set(k.map(w=>nk(w)))};
 const lckRole=u=>u?roleOf(u):"Autre";
 const lckIsEpic=u=>lckRole(u)==="Héros épiques";
 const lckIsChar=u=>/Personnage|Héros/.test(lckRole(u));
@@ -143,7 +144,8 @@ function lckEquipCheck(u,lib,size,out){
 function lckEnhRestrict(e,bearer){const m=/^\s*([^.:]+?)\s+(?:model|unit)s?\s+only\b/i.exec(String(e.d||"").replace(/\*\*/g,""));if(!m)return null;
  const alts=m[1].split(/\s*(?:\/|,|\bor\b)\s*/i).map(x=>nk(x)).filter(Boolean);if(!alts.length)return null;
  const kw=lckKw(bearer),words=new Set([...kw].flatMap(k=>k.split(" ")));
- const ok=alts.some(a=>kw.has(a)||a.split(" ").every(w=>words.has(w)));return{ok,txt:m[1]}}
+ const flat=new Set([...kw,nk(bearer&&bearer.n||"")].map(k=>k.replace(/ /g,"")));
+ const ok=alts.some(a=>kw.has(a)||a.split(" ").every(w=>words.has(w))||flat.has(a.replace(/ /g,"")));return{ok,txt:m[1]}}
 /* contrôle d'équipement d'une entrée (unité ou meneur) : moteur figurine par figurine si disponible, sinon contrôle par totaux */
 function lckEqEntry(e,Q){if(!e.lib)return;const n=(e.u.cfg&&e.u.cfg.size)||+e.u.size||1;
   try{const M=e.u.cfg&&e.u.cfg.figs?EQE.model(e.lib):null;
@@ -193,23 +195,55 @@ function lckRun(L){const out=[],sec=[];const size=lckSize(L),S0=LSZ[size],lim=lc
  if(cnt.size&&!dupBad)C.push({lv:"ok",t:"Limite d'exemplaires respectée"});
  /* optimisations */
  const enhs=[];ent.forEach(e=>{const c=e.u.cfg;if(c&&c.enh&&c.enh.id){const x=D.enh.find(z=>z.id===c.enh.id);enhs.push({e,x,id:c.enh.id,name:c.enh.name||(x&&x.n)||"?"})}});
- if(enhs.length>S0.enh)C.push({lv:"bad",t:"Trop d'optimisations : "+enhs.length+" (maximum "+S0.enh+")"});else C.push({lv:enhs.length?"ok":"info",t:enhs.length+" / "+S0.enh+" optimisation"+(S0.enh>1?"s":"")});
- const seen={};enhs.forEach(h=>seen[h.id]=(seen[h.id]||0)+1);Object.keys(seen).forEach(k=>{if(seen[k]>1){const h=enhs.find(z=>z.id===k);C.push({lv:"bad",t:"Optimisation prise "+seen[k]+" fois",d:tName(h.name).t+" : une seule fois par armée"})}});
+ /* « Upgrade » (règles V11) : jusqu'à 3 unités non-PERSONNAGE, compte pour UN seul choix (chaque unité paie son coût) */
+ const isUp=h=>/\(upgrade\)/i.test(h.name)||(h.x&&/\bUpgrade\b/.test(String(h.x.d||"")));
+ const nEnh=enhs.filter(h=>!isUp(h)).length+new Set(enhs.filter(isUp).map(h=>h.id)).size;
+ if(nEnh>S0.enh)C.push({lv:"bad",t:"Trop d'optimisations : "+nEnh+" (maximum "+S0.enh+")"});else C.push({lv:enhs.length?"ok":"info",t:nEnh+" / "+S0.enh+" optimisation"+(S0.enh>1?"s":"")});
+ const seen={};enhs.forEach(h=>seen[h.id]=(seen[h.id]||0)+1);Object.keys(seen).forEach(k=>{const h=enhs.find(z=>z.id===k),up=isUp(h),mx=up?3:1;if(seen[k]>mx)C.push({lv:"bad",t:"Optimisation prise "+seen[k]+" fois",d:tName(h.name).t+(up?" : « Upgrade », 3 unités au plus":" : une seule fois par armée")})});
+ enhs.filter(isUp).forEach(h=>{if(h.e.lib&&lckIsChar(h.e.lib))C.push({lv:"bad",u:h.e.u.name,t:"« Upgrade » sur un PERSONNAGE",d:tName(h.name).t+" : réservée aux unités non-PERSONNAGE"})});
  const dets=detsOf(L);
  enhs.forEach(h=>{const lib=h.e.lib,who=h.e.u.name,nm=tName(h.name).t;
   if(!h.x){C.push({lv:"warn",t:"Optimisation « "+nm+" » introuvable dans la bibliothèque"});return}
   if(lib&&lckIsEpic(lib))C.push({lv:"bad",u:who,t:"Optimisation interdite : Héros épique",d:nm});
-  else if(lib&&!lckIsChar(lib)&&!/\bUpgrade\b/i.test(String(h.x.d||"")))C.push({lv:"bad",u:who,t:"Optimisation réservée aux PERSONNAGES",d:nm});
+  else if(lib&&!lckIsChar(lib)&&!isUp(h))C.push({lv:"bad",u:who,t:"Optimisation réservée aux PERSONNAGES",d:nm});
   else if(!lib)C.push({lv:"info",u:who,t:"Optimisation non vérifiable (unité non liée)",d:nm});
+  else if(!(lckEnhRestrict(h.x,lib)||{ok:true}).ok){}
   else C.push({lv:"ok",u:who,t:"Optimisation valide",d:nm});
   if(dets.length&&!dets.some(d=>nk(h.x.det||"")===nk(d.en||d.name)))C.push({lv:"bad",u:who,t:"Optimisation d'un détachement non choisi",d:nm+" → "+(h.x.det||"?")});
-  if(lib){const r=lckEnhRestrict(h.x,lib);if(r&&!r.ok)C.push({lv:"warn",u:who,t:"Optimisation réservée : "+r.txt,d:nm})}
+  /* réservée (« WARBOSS model only ») : refusée si au moins une autre fiche de la faction peut la porter (lecture fiable), sinon simple alerte */
+  if(lib){const r=lckEnhRestrict(h.x,lib);if(r&&!r.ok){const sure=(D.units||[]).some(u=>u._c===lib._c&&u!==lib&&(lckEnhRestrict(h.x,u)||{}).ok);C.push({lv:sure?"bad":"warn",u:who,t:"Optimisation réservée : "+r.txt,d:nm+(sure?" — "+lckName(lib)+" n'a pas ce mot-clé":"")})}}
   if(h.x.pts==null)C.push({lv:"warn",u:who,t:"Coût de l'optimisation inconnu",d:nm})});
  /* une seule optimisation par unité (y compris unité rattachée) */
  units.forEach((u,i)=>{const n=enhs.filter(h=>h.e.i===i).length;if(n>1)C.push({lv:"bad",u:u.name,t:"Deux optimisations dans la même unité",d:"Une seule permise, meneur et appui compris"})});
  /* faction */
- const fac=b.facN||(L.facN)||"";if(fac){const bad=ent.filter(e=>e.lib&&Array.isArray(e.lib.f)&&e.lib.f.length&&!e.lib.f.some(f=>nk(f)===nk(fac)));
+ const fac=b.facN||(L.facN)||"";if(fac){
+  /* armée Space Marines (avec ou sans Chapitre) : les unités ADEPTUS ASTARTES sont contrôlées par la règle des Chapitres ci-dessous */
+  const smArmy=/^sm:/.test(String(b.fac||""))||b.fac==="space-marines",astK=lib=>{try{const x=window.BSD&&BSD.unitOf(lib);if(x&&(x.kw||[]).some(k=>/adeptus astartes/i.test(k)))return true}catch(_){}return(lib.kw||[]).some(k=>/adeptus astartes/i.test(k))};
+  const bad=ent.filter(e=>e.lib&&Array.isArray(e.lib.f)&&e.lib.f.length&&!(smArmy&&astK(e.lib))&&!e.lib.f.some(f=>nk(f)===nk(fac)||(smArmy&&nk(f)==="space marines")));
   if(bad.length)C.push({lv:"warn",t:bad.length+" unité"+(bad.length>1?"s":"")+" hors de la faction « "+fac+" » : "+bad.slice(0,4).map(e=>e.u.name).join(", ")+(bad.length>4?"…":"")+" (alliés : vérifie qu'ils sont permis)"});else if(ent.some(e=>e.lib))C.push({lv:"ok",t:"Toutes les unités appartiennent à la faction « "+fac+" »"})}
+ /* Chapitres Space Marines (règles V11, Codex Space Marines) : « You cannot include units from more than one Chapter in your army » ;
+    le Chapitre d'une unité ADEPTUS ASTARTES = son 2e mot-clé de faction (lu dans BSData : « Faction: Ultramarines »…). */
+ try{const CH=["Black Templars","Blood Angels","Dark Angels","Deathwatch","Imperial Fists","Iron Hands","Raven Guard","Salamanders","Space Wolves","Ultramarines","White Scars"];
+  const kwOf=lib=>{let k=[];try{const b=window.BSD&&BSD.unitOf(lib);if(b&&b.kw)k=b.kw.slice()}catch(_){}return k.concat(lib.kw||[])};
+  const astartes=lib=>kwOf(lib).some(k=>/adeptus astartes/i.test(k));
+  const chapOf=lib=>{const k=kwOf(lib);const fk=k.filter(x=>/^Faction: /.test(x)).map(x=>x.slice(9));let c=fk.find(x=>CH.includes(x));
+   if(!c&&Array.isArray(lib.f)&&lib.f.length===1&&CH.includes(lib.f[0]))c=lib.f[0];return c||null};
+  const AE=ent.filter(e=>e.lib&&astartes(e.lib));
+  if(AE.length){const fk=String(b.fac||L.fac||""),armyCh=(fk.startsWith("sm:")&&CH.includes(fk.slice(3)))?fk.slice(3):(CH.find(c=>nk(fac)===nk(c)||nk(fac).endsWith(" "+nk(c)))||null);const dwSup=detsOf(L).some(d=>/deathwatch/i.test(String(d.en||d.name||"")))&&armyCh!=="Deathwatch";
+   const by=new Map();AE.forEach(e=>{const c=chapOf(e.lib);if(c){if(!by.has(c))by.set(c,[]);by.get(c).push(e)}});
+   const chs=[...by.keys()].filter(c=>!(dwSup&&c==="Deathwatch"));
+   if(armyCh){if(!chs.some(c=>c!==armyCh))C.push({lv:"ok",t:"Un seul Chapitre : "+armyCh});chs.filter(c=>c!==armyCh).forEach(c=>C.push({lv:"bad",t:"Unités d'un autre Chapitre ("+c+") dans une armée "+armyCh+" : "+by.get(c).slice(0,4).map(e=>e.u.name).join(", "),d:"Règle V11 : une armée ne peut pas contenir d'unités de plusieurs Chapitres"}))}
+   else if(chs.length>1)C.push({lv:"bad",t:"Unités de plusieurs Chapitres : "+chs.join(", "),d:"Règle V11 : une armée ne peut pas contenir d'unités de plusieurs Chapitres"});
+   else if(by.size)C.push({lv:"ok",t:"Un seul Chapitre : "+[...by.keys()].join(", ")});
+   /* Deathwatch en soutien : 500 points au plus */
+   if(dwSup&&by.has("Deathwatch")){const pts=by.get("Deathwatch").reduce((a,e)=>a+(+e.u.pts||0),0);if(pts>500)C.push({lv:"bad",t:"Unités Deathwatch en soutien : "+pts+" pts (500 au plus)"});else C.push({lv:"ok",t:"Unités Deathwatch en soutien : "+pts+" / 500 pts"})}
+   const ch=armyCh||(chs.length===1?chs[0]:null);
+   /* Black Templars (Heirs of Sigismund) : pas de PSYKER Adeptus Astartes, pas de Gladiator / Impulsor / Repulsor */
+   if(ch==="Black Templars"){const ban=/^(?:gladiator lancer|gladiator reaper|gladiator valiant|impulsor|repulsor|repulsor executioner)$/i;
+    AE.forEach(e=>{if(kwOf(e.lib).some(k=>/^psyker$/i.test(k)))C.push({lv:"bad",u:e.u.name,t:"PSYKER interdit chez les Black Templars",d:"Heirs of Sigismund : une armée Black Templars ne peut pas inclure de figurine PSYKER Adeptus Astartes"});
+     else if(ban.test(String(e.lib.n||"").trim()))C.push({lv:"bad",u:e.u.name,t:"Fiche interdite chez les Black Templars",d:"Heirs of Sigismund : Gladiator Lancer/Reaper/Valiant, Impulsor, Repulsor et Repulsor Executioner ne sont pas permis"})})}
+   /* Deathwatch (Veteran Recruits) : pas de Scout Squad, Terminator Squad, Terminator Assault Squad */
+   if(ch==="Deathwatch"&&!dwSup){const ban=/^(?:scout squad|terminator squad|terminator assault squad)$/i;AE.forEach(e=>{if(ban.test(String(e.lib.n||"").trim()))C.push({lv:"bad",u:e.u.name,t:"Fiche interdite chez les Deathwatch",d:"Veteran Recruits : Scout Squad, Terminator Squad et Terminator Assault Squad ne sont pas permis"})})}}}catch(_){}
  /* effectifs et rattachements */
  units.forEach((u,i)=>{const lib=lckLib(u);if(!lib)return;const c=u.cfg,sz=sizesOf(lib,1);const n=(c&&c.size)||+u.size;
   if(n&&sz.length&&!sz.some(s=>n>=s.n&&n<=s.m))C.push({lv:"bad",u:u.name,t:"Effectif non prévu : "+n,d:"Autorisé : "+sz.map(s=>s.n===s.m?s.n:s.n+"–"+s.m).join(", ")});
@@ -336,4 +370,4 @@ function lckUnitStatus(u){const lib=lckLib(u);if(!lib)return{s:"na",v:"need",t:"
  if(full)return{s:"ok",v:"full",t:"Équipement conforme : entièrement vérifié figurine par figurine",why:[]};
  if(part)return{s:"part",v:"partial",t:part.t+(part.d?" — "+part.d:""),why:[part.d||part.t]};
  return{s:"need",v:"need",t:"Équipement non détaillé : ouvre ⚙ pour choisir les armes de chaque figurine (sinon rien n'est vérifié)",why:["équipement non configuré"]}}
-window.BIBLCK={unitStatus:lckUnitStatus,lib:lckLib,eqe:()=>EQE,run:lckRun,text:lckText,open:lckOpen,parseOpts:lckParseOpts,cfgProblems:lckCfgProblems,cfgTry:lckCfgTry,cfgTryFull:lckCfgTryFull,unverif:lckUnverif,pop:lckPop};
+window.BIBLCK={_role:lckRole,_enhR:lckEnhRestrict,unitStatus:lckUnitStatus,lib:lckLib,eqe:()=>EQE,run:lckRun,text:lckText,open:lckOpen,parseOpts:lckParseOpts,cfgProblems:lckCfgProblems,cfgTry:lckCfgTry,cfgTryFull:lckCfgTryFull,unverif:lckUnverif,pop:lckPop};

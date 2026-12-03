@@ -16,7 +16,7 @@ import glob, json, os, sys, hashlib, re, datetime
 SRC, OUT = sys.argv[1], sys.argv[2]
 COMMIT = sys.argv[3] if len(sys.argv) > 3 else ''
 CDATE = sys.argv[4] if len(sys.argv) > 4 else ''
-SKIP = re.compile(r'^(crusade|battle honours|battle scars|battle tallies|battle traits|weapon modifications|crusade relic|requisitions|enhancements?|warlord|warlord traits|relics?|upgrades \(crusade\)|show .* content|agendas?)\b', re.I)
+SKIP = re.compile(r'^(crusade|battle honours|battle scars|battle tallies|battle traits|weapon modifications|crusade relic|requisitions|enhancements?|warlord|warlord traits|relics?$|upgrades \(crusade\)|show .* content|agendas?)\b', re.I)
 UNKNOWN_SCOPES = {'roster', 'force', 'primary-catalogue', 'primary-category'}
 SPECIAL = {'model', 'unit', 'any'}
 

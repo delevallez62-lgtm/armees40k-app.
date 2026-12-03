@@ -13,14 +13,18 @@
 const BSD=(()=>{
  const NK=s=>String(s==null?"":s).replace(/[’‘]/g,"'").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/\[legends\]/g," ").replace(/[^a-z0-9]+/g," ").trim();
  /* clé d'équipement : nom anglais canonique, sans les préfixes de faction (« Militarum multi-laser » = « Multi-laser ») */
- const QUAL=/\b(?:militarum|astartes|aeldari|asuryani|ministorum|necron|imperial|imperium|chaos|ork|orks|tau|t au|drukhari|xenos|heretic|daemonic|daemon)\b/g;
+ const QUAL=/\b(?:militarum|astartes|astarte|aeldari|asuryani|ministorum|necron|imperial|imperium|chaos|ork|orks|tau|t au|drukhari|xenos|heretic|daemonic|daemon)\b/g;
  const KB=n=>{let k;try{k=lckBase(String(n||"").replace(/^➤\s*/,"").split(/\s+[-–]\s+/)[0])}catch(_){k=NK(n)}const q=String(k).replace(QUAL," ").replace(/\s+/g," ").trim().split(" ").map(w=>w.length>3?w.replace(/s$/,""):w).filter(w=>w!=="the").join(" ");return q||k};
  /* même équipement écrit autrement : faute de frappe (1 lettre), « Twin », possessif (« Juggernaut's bladed horn » = « Bladed horn ») */
+ let UW=new Set();/* mots du nom de la fiche en cours (« Lancer Laser Destroyer » = « Laser Destroyer » du Gladiator Lancer) */
+ const GEN=k=>k.replace(/\bpower (?:sword|axe|maul|mace|lance)\b/g,"power weapon");
  function rk(left,k){if(left.has(k))return k;let hit=null,n=0;for(const x of left.keys()){let ok=false;
    if(k.length>=8&&x.length>=8&&Math.abs(k.length-x.length)<=1&&lev1(k,x))ok=true;
-   else{const [a,b]=k.length<x.length?[k,x]:[x,k];if(b.endsWith(" "+a)){const pre=b.slice(0,b.length-a.length).trim();if(/^(?:twin|the)$/.test(pre)||/(?:^| )s$/.test(pre))ok=true}}
-   if(ok){hit=x;n++}}return n===1?hit:null}
- function lev1(a,b){if(a===b)return true;let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;const A=a.slice(i),B=b.slice(i);return A.slice(1)===B.slice(1)||A.slice(1)===B||A===B.slice(1)}
+   else{const [a,b]=k.length<x.length?[k,x]:[x,k];if(b.endsWith(" "+a)){const pre=b.slice(0,b.length-a.length).trim();if(/^(?:twin|the)$/.test(pre)||/(?:^| )s$/.test(pre)||(a.length>=8&&pre.split(" ").every(w=>UW.has(w))))ok=true}}
+   if(ok){hit=x;n++}}if(n===1)return hit;
+  /* dernier recours : « Master-crafted power sword » = « Master-crafted power weapon » (arme énergétique générique), si un seul candidat */
+  if(!n){const g=GEN(k);const xs=[...left.keys()].filter(x=>x!==k&&GEN(x)===g);if(xs.length===1)return xs[0]}return null}
+ function lev1(a,b){if(a===b)return true;let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;const A=a.slice(i),B=b.slice(i);return A.slice(1)===B.slice(1)||A.slice(1)===B||A===B.slice(1)||(A.length>1&&A[0]===B[1]&&A[1]===B[0]&&A.slice(2)===B.slice(2))}
  const tr=n=>{try{return frName(n)}catch(_){return n}};
  let IDX=null,VER="";
  const short=c=>String(c||"").split(" - ").pop();
@@ -31,7 +35,9 @@ const BSD=(()=>{
  /* fiche BSData correspondant à une fiche de la bibliothèque (même nom, faction compatible) */
  const UCACHE=new Map();
  function unitOf(lib){if(!lib)return null;const key=(lib.id||"")+"|"+VER;if(UCACHE.has(key))return UCACHE.get(key);const ix=index();let c=ix.get(NK(lib.n))||[];
-  if(c.length>1){const fw=new Set((lib.f||[]).flatMap(facW));const home=NK(String(lib._c||"").replace(/-/g," "));const sc=c.map(u=>({u,s:facW(u.c).filter(w=>fw.has(w)).length+(home&&NK(short(u.c))===home?10:0)+(lib.f&&lib.f.length===1&&NK(short(u.c))===NK(lib.f[0])?10:0)}));const best=Math.max(...sc.map(x=>x.s));const top=sc.filter(x=>x.s===best);c=top.length===1?[top[0].u]:(best>0?[top[0].u]:[])}
+  if(c.length>1){const fw=new Set((lib.f||[]).flatMap(facW));const home=NK(String(lib._c||"").replace(/-/g," "));/* armes de la fiche retrouvées dans la fiche BSData : départage les homonymes (Venerable Dreadnought des Grey Knights / des Space Wolves) */
+   const lw=[...(lib.rw||[]),...(lib.mw||[])].map(w=>NK(String(w.n||"").replace(/^➤\s*/,"").split(/\s+[-–]\s+/)[0])).filter(Boolean),fit=u=>{if(!lw.length)return 0;const bw=new Set((u.w||[]).map(w=>NK(String(w.n||"").split(/\s+[-–]\s+/)[0])));return lw.filter(n=>bw.has(n)).length/lw.length};
+   const sc=c.map(u=>({u,s:facW(u.c).filter(w=>fw.has(w)).length+(home&&NK(short(u.c))===home?10:0)+(lib.f&&lib.f.length===1&&NK(short(u.c))===NK(lib.f[0])?10:0)+Math.round(fit(u)*15)}));const best=Math.max(...sc.map(x=>x.s));const top=sc.filter(x=>x.s===best);c=top.length===1?[top[0].u]:(best>0?[top[0].u]:[])}
   const r=c.length===1?prep(c[0]):null;if(UCACHE.size>800)UCACHE.clear();UCACHE.set(key,r);return r}
  /* préparation d'une fiche : parents, ce que donne chaque option, nœuds par identifiant */
  function prep(u){if(u._p)return u;const all=[];const walk=(n,p)=>{n._p=p;all.push(n);(n.c||[]).forEach(c=>walk(c,n))};walk(u.t,null);u._all=all;
@@ -55,30 +61,49 @@ const BSD=(()=>{
   const take1=g=>{const need=new Map();for(const n of g){const k=rk(left,KB(n));if(!k)return false;need.set(k,(need.get(k)||0)+1)}for(const [k,v] of need)if((left.get(k)||0)<v)return false;for(const [k,v] of need){const r=left.get(k)-v;if(r>0)left.set(k,r);else left.delete(k)}return true};
   const take=(g,n)=>{if(take1(g))return true;if(n&&n._alts)for(const a of n._alts.slice(1))if(take1(a)){n._used=a;return true}return false};
   const sl=slots(mi.n).filter(s=>s.n.y==="x");
+  /* figurine « X w/ Death Totem » : ce qui est dans son nom n'est pas une option, c'est la figurine elle-même */
+  if(isModel(mi.n)){const vm=/\s(?:w\/|with)\s*(.+)$/i.exec(mi.n.n);if(vm)vm[1].split(/\s+(?:and|&)\s+|,\s*/i).forEach(p=>{const k=rk(left,KB(p.replace(/^(?:two|2)\s+/i,"")));if(k&&!sl.some(s=>s.n._gives.some(g=>KB(g)===k))){const r=left.get(k)-1;if(r>0)left.set(k,r);else left.delete(k)}})}
   /* obligatoires d'abord */
-  sl.filter(s=>s.n._fixed).forEach(s=>{for(let i=0;i<(s.n._q||1);i++){if(take(s.n._gives,s.n)){const x=inst(s.n,mi,s.grp);addFixed(x);nest(x)}else miss++}});
-  /* options combinées (plusieurs armes d'un coup) */
+  sl.filter(s=>s.n._fixed).forEach(s=>{for(let i=0;i<(s.n._q||1);i++){if(take(s.n._gives,s.n)){const x=inst(s.n,mi,s.grp);addFixed(x);nest(x,take)}
+   /* équipement obligatoire sans profil d'arme (bouclier, coque…) que le texte ne liste pas : présent d'office */
+   else if(!(s.n.p||[]).length&&!(s.n.c||[]).length){const x=inst(s.n,mi,s.grp);addFixed(x)}else miss++}});
   const opt=sl.filter(s=>!s.n._fixed);
-  opt.filter(s=>s.n._gives.length>1).forEach(s=>{let g=0;while(g++<20&&take(s.n._gives,s.n)){const x=inst(s.n,mi,s.grp);addFixed(x);nest(x)}});
+  /* options « conteneur » (« Melee and Pistol » = un choix de pistolet + un choix de mêlée) : prises si chaque choix obligatoire est couvert par l'équipement */
+  const minG=g=>{const k=(g.k||[]).find(k=>k.y==="min"&&k.s==="parent");return k&&!k.u?+k.v:0};const gUse=new Map();
+  opt.filter(s=>!(s.n.c||[]).some(c=>c.y==="x"&&c._fixed)&&(s.n.c||[]).some(c=>c.y==="g")).forEach(s=>{if(!left.size||s.grp.some(g=>(gUse.get(g)||0)>=capG(g)))return;
+   const snap=new Map(left);const x=inst(s.n,mi,s.grp);nest(x,take);const gs=(s.n.c||[]).filter(c=>c.y==="g");
+   const ok=x.kids.length>0&&gs.every(g=>x.kids.filter(k=>k.grp.includes(g)).length>=minG(g));
+   if(!ok){left.clear();snap.forEach((v,k)=>left.set(k,v));mi.kids.splice(mi.kids.indexOf(x),1);return}s.grp.forEach(g=>gUse.set(g,(gUse.get(g)||0)+1))});
+  /* options combinées (plusieurs armes d'un coup) */
+  opt.filter(s=>s.n._gives.length>1).forEach(s=>{let g=0;while(g++<20&&take(s.n._gives,s.n)){const x=inst(s.n,mi,s.grp);addFixed(x);nest(x,take)}});
   /* options simples : chaque équipement restant va dans le groupe qui a encore de la place (respect des « au plus N ») */
-  const single=opt.filter(s=>s.n._gives.length===1);const capOf=g=>{const k=(g.k||[]).find(k=>k.y==="max"&&k.s==="parent");return k&&!k.u?+k.v:99};
+  const capOf=capG;
+  /* une option obligatoire qui peut être prise plusieurs fois (« Rokkit Pistol » min 1, max 2) reste proposée pour les exemplaires suivants */
+  const single=sl.filter(s=>s.n._gives.length===1&&(!s.n._fixed||capOf(s.n)>(s.n._q||1)));
   const keys=[];for(const [k,q] of left)for(let t=0;t<q;t++)keys.push(k);
   const offers=keys.map(k=>single.filter(s=>(s.n._alts||[s.n._gives]).some(a=>a.length===1&&rk(new Map([[k,1]]),KB(a[0]))===k)));
   const use=new Map();let best=null;const pick=new Array(keys.length).fill(-1);
+  sl.filter(s=>s.n._fixed).forEach(s=>{const q=s.n._q||1;s.grp.forEach(g=>use.set(g,(use.get(g)||0)+q));use.set(s.n,(use.get(s.n)||0)+q)});
+  opt.filter(s=>mi.kids.some(k=>k.n===s.n)).forEach(s=>{s.grp.forEach(g=>use.set(g,(use.get(g)||0)+1));use.set(s.n,(use.get(s.n)||0)+1)});
   const free=s=>s.grp.every(g=>(use.get(g)||0)<capOf(g))&&(use.get(s.n)||0)<capOf(s.n);
   const bump=(s,d)=>{s.grp.forEach(g=>use.set(g,(use.get(g)||0)+d));use.set(s.n,(use.get(s.n)||0)+d)};
   let steps=0;const dfs=(i,got)=>{if(++steps>4000)return;if(i===keys.length){if(!best||got>best.got)best={got,pick:pick.slice()};return}
    offers[i].forEach((s,j)=>{if(!free(s))return;bump(s,1);pick[i]=j;dfs(i+1,got+1);bump(s,-1);pick[i]=-1});
    dfs(i+1,got)};
   dfs(0,0);
-  if(best)keys.forEach((k,i)=>{const j=best.pick[i];if(j<0)return;const s=offers[i][j];const r=left.get(k)-1;if(r>0)left.set(k,r);else left.delete(k);const x=inst(s.n,mi,s.grp);addFixed(x);nest(x)});
+  if(best)keys.forEach((k,i)=>{const j=best.pick[i];if(j<0)return;const s=offers[i][j];const r=left.get(k)-1;if(r>0)left.set(k,r);else left.delete(k);const x=inst(s.n,mi,s.grp);addFixed(x);nest(x,take)});
   return{left,miss}}
  /* choix internes d'une option déjà prise (« Kustom Choppa and Kombi-skorcha » = un choix de mêlée + un choix de tir) */
- function nest(x){const pool=new Map();(x.n._used||x.n._gives).forEach(n=>{const k=KB(n);pool.set(k,(pool.get(k)||0)+1)});
-  slots(x.n).filter(s=>s.n.y==="x"&&!s.n._fixed).forEach(s=>{const need=new Map();(s.n._alts.find(a=>a.every(n=>pool.has(KB(n))))||s.n._gives).forEach(n=>{const k=KB(n);need.set(k,(need.get(k)||0)+1)});for(const [k,v] of need)if((pool.get(k)||0)<v)return;for(const [k,v] of need)pool.set(k,pool.get(k)-v);const y=inst(s.n,x,s.grp);addFixed(y)})}
+ /* tk : prise dans l'équipement restant de la figurine (choix d'un sous-groupe sans défaut : « Melee Weapon » = poing énergétique OU arme énergétique de maître) */
+ const capG=g=>{const k=(g.k||[]).find(k=>k.y==="max"&&k.s==="parent");return k&&!k.u?+k.v:99};
+ function nest(x,tk){const pool=new Map();(x.n._used||x.n._gives).forEach(n=>{const k=KB(n);pool.set(k,(pool.get(k)||0)+1)});const used=new Map();
+  slots(x.n).filter(s=>s.n.y==="x"&&!s.n._fixed).forEach(s=>{if(s.grp.some(g=>(used.get(g)||0)>=capG(g)))return;const need=new Map();(s.n._alts.find(a=>a.every(n=>pool.has(KB(n))))||s.n._gives).forEach(n=>{const k=KB(n);need.set(k,(need.get(k)||0)+1)});
+   let ok=true;for(const [k,v] of need)if((pool.get(k)||0)<v)ok=false;
+   if(ok){for(const [k,v] of need)pool.set(k,pool.get(k)-v)}else if(!(tk&&tk(s.n._gives,s.n)))return;
+   s.grp.forEach(g=>used.set(g,(used.get(g)||0)+1));const y=inst(s.n,x,s.grp);addFixed(y);nest(y,tk)})}
  function addFixed(x){(x.n.c||[]).forEach(c=>{if(c.y==="x"&&c._fixed)addFixed(inst(c,x,[],c._q))})}
  /* figurines -> sélections BSData ; renvoie null si l'équipement ne peut pas être rapproché */
- function build(u,M,size,final,figs){const root=inst(u.t,null,[]);const tops=slots(u.t);const single=isModel(u.t);const bad=[];
+ function build(u,M,size,final,figs){UW=new Set(NK(u.n).split(" ").filter(w=>w.length>2));const root=inst(u.t,null,[]);const tops=slots(u.t);const single=isModel(u.t);const bad=[];
   const typeName=i=>{const f=figs&&figs[i];const t=f&&M&&M.types&&M.types[f.t];return t?t.name:""};
   const unitOpts=tops.filter(s=>s.n.y==="x"&&!s.n._fixed);const sum=m=>[...m.values()].reduce((a,b)=>a+b,0);
   /* reste d'une figurine : équipement d'unité (Plasmacyte…) sinon non reconnu */
@@ -139,11 +164,11 @@ const BSD=(()=>{
   return t+" (BSData)"}
  /* auto-étalonnage : la configuration de base doit être reconnue et sans erreur, sinon la fiche n'est pas contrôlée */
  const CAL=new Map();
- function calibrated(lib,M,u){const key=lib.id+"|"+VER+"|"+(M&&M.rules?M.rules.length:0);if(CAL.has(key))return CAL.get(key);let ok=true,why="";
+ function calibrated(lib,M,u){const key=lib.id+"|"+VER+"|"+(M&&M.rules?M.rules.length:0);if(CAL.has(key))return CAL.get(key);let ok=true,why="",r0=null;
   try{const sizes=new Set();for(let s=1;s<=40;s++)if(EQE.counts(M,s))sizes.add(s);if(!sizes.size){ok=false;why="composition non lue"}
    for(const s of [Math.min(...sizes),Math.max(...sizes)]){if(!ok)break;const figs=EQE.newFigs(M,s);if(!figs){ok=false;why="effectif "+s;break}const fin=figs.map(f=>EQE.figItems(M,f).items);const b=build(u,M,s,fin,figs);
-    if(b.bad.length){ok=false;why="équipement de base non rapproché";break}const e=check(u,b.root);if(e.length){ok=false;why="configuration de base refusée : "+e[0].msg;break}}}catch(err){ok=false;why=String(err&&err.message||err)}
-  const r={ok,why};if(CAL.size>800)CAL.clear();CAL.set(key,r);return r}
+    if(b.bad.length){ok=false;why="équipement de base non rapproché";r0=b.bad.slice(0,4).map(x=>(figs[x.fig]&&M.types[figs[x.fig].t]?M.types[figs[x.fig].t].name:"?")+":"+(x.left||(x.miss?JSON.stringify(x.miss):"non placée")));break}const e=check(u,b.root);if(e.length){ok=false;why="configuration de base refusée : "+e[0].msg;break}}}catch(err){ok=false;why=String(err&&err.message||err)}
+  const r={ok,why,d:r0};if(CAL.size>800)CAL.clear();CAL.set(key,r);return r}
  /* appelé par EQE.validate : ajoute les erreurs BSData */
  let OFF=false;
  function validate(M,size,final,errors,figs){const lib=M&&M.lib;if(OFF||!lib||!data())return;const u=unitOf(lib);if(!u){M.bsd={st:"none"};return}
@@ -163,6 +188,8 @@ const BSD=(()=>{
    /* option facultative hors choix (groupe simple « Wargear » compris) */
    slots(m).filter(s=>s.n.y==="x"&&!s.n._fixed&&s.grp.every(g=>(g.c||[]).filter(c=>c.y==="x").length<2)).forEach(s=>C.push({m,from:[],alt:s.n._gives,nn:s.n.n}))});
   /* variantes de figurine (« X w/ arme ») : comparées plus tard à l'équipement de base du type de figurine */
+  /* option facultative à l'intérieur d'une option (« si équipée d'un Neo-volkite Pistol, peut prendre un Storm Shield ») : exige l'équipement de l'option parente */
+  models.forEach(m=>slots(m).filter(s=>s.n.y==="x"&&!s.n._fixed).forEach(s=>(s.n.c||[]).filter(c=>c.y==="x"&&!c._fixed&&!(c.c||[]).some(z=>z.y==="g")).forEach(c=>C.push({m,from:[],alt:c._gives,nn:c.n,req:s.n._gives.slice()}))));
   models.filter(m=>/\sw\/|\swith\s/i.test(m.n)).forEach(v=>{const vf=fixedOf(v);if(vf.length)C.push({m:v,variant:vf,from:[],alt:vf})});
   /* équipement d'unité (Plasmacyte…) */
   if(!isModel(u.t))slots(u.t).filter(s=>s.n.y==="x"&&!s.n._fixed).forEach(s=>C.push({m:null,from:[],alt:s.n._gives,nn:s.n.n}));
@@ -172,7 +199,7 @@ const BSD=(()=>{
   if(!h.length&&from.length)h=T.filter(t=>from.every(n=>(M.base[t.i]||[]).some(x=>KB(x.n)===KB(n))));
   return h.length?h.map(t=>t.i):(T.length===1?[0]:null)}
  function rules(lib,M){try{if(OFF)return;const b=data();if(!b||!M||!M.types||!M.types.length)return;const u=unitOf(lib);if(!u)return;
-  const opts=(lib.wp&&lib.wp.opt)||[];const covered=new Set((M.rules||[]).map(r=>r.idx));const bsdOnly=!opts.length&&lib.src==="bsd";
+  const opts=(lib.wp&&lib.wp.opt)||[];const covered=new Set((M.rules||[]).map(r=>r.idx));const bsdOnly=!opts.length&&(lib.src==="bsd"||!!(lib.wp&&lib.wp._bsd));
   const targets=[];opts.forEach((t,idx)=>{if(covered.has(idx)||!String(t||"").trim())return;const f=String(t).split("\n")[0].replace(/\*\*/g,"").trim();if(/^none\.?$/i.test(f)||/^\s*\*/.test(f)||/^a model can only/i.test(f)||/ is equipped with:/i.test(f))return;
    let names=[];try{names=EQE.fbNames(t)}catch(_){}const full=String(t).replace(/\*\*/g,"");targets.push({idx,t:f,keys:new Set(names.map(KB)),sk:" "+KB(full.replace(/\n/g," "))+" "})});
   /* l'équipement proposé est cité dans la phrase (et n'est pas déjà dans l'équipement de base de la figurine) */
@@ -184,17 +211,17 @@ const BSD=(()=>{
   /* l'option est nommée dans la phrase par son nom (« gun drone ») plutôt que par l'arme qu'elle porte : on garde le nom de la phrase */
   const cites=(T,c)=>allCit(T,c.alt)?c:(c.nn&&!/\s(?:and|&)\s|,/i.test(c.nn)&&!c.alt.every(n=>baseK.has(KB(n)))&&cit(T,c.nn)?Object.assign({},c,{alt:[c.nn]}):null);
   if(!targets.length&&!bsdOnly)return;const C=candidates(u);const added=new Set();let hit=0;
-  const push=(c,idx,txt)=>{if(c.variant){const ty=typesFor(M,c.m,[]);if(!ty)return false;let ok=false;ty.forEach(t=>{const base=(M.base[t]||[]).map(x=>x.n),bk=base.map(KB),vk=c.variant.map(KB);
+  let T0=null;const push=(c,idx,txt)=>{if(c.variant){const ty=typesFor(M,c.m,[]);if(!ty)return false;let ok=false;ty.forEach(t=>{const base=(M.base[t]||[]).map(x=>x.n),bk=base.map(KB),vk=c.variant.map(KB);
     const from=base.filter(n=>!vk.includes(KB(n))),alt=c.variant.filter(n=>!bk.includes(KB(n)));if(alt.length&&push({m:c.m,from,alt,types:[t]},idx,txt))ok=true});return ok}
    if(c.from.some(n=>SPL(n).length>1)){const f=c.from.flatMap(SPL);if(!f.every(n=>baseK.has(KB(n))))return false;c=Object.assign({},c,{from:f})}
    const types=c.types||typesFor(M,c.m,c.from);if(!types)return false;const key=idx+"|"+types.join(",")+"|"+c.from.map(KB).join("+")+">"+c.alt.map(KB).join("+");if(added.has(key))return true;added.add(key);
    /* les alternatives qui partagent le même « remplacé » forment une seule règle */
    let r=(M.rules||[]).find(r=>r.bsd&&r.idx===idx&&r.types.join(",")===types.join(",")&&r.from.map(KB).join("+")===c.from.map(KB).join("+"));
-   if(!r){r={id:M.rules.length,idx,txt,types,kind:"any",k:null,per:null,cond:null,from:c.from.slice(),req:[],alts:[],add:!c.from.length,bsd:1};M.rules.push(r)}
+   if(!r){r={id:M.rules.length,idx,txt,types,kind:"any",k:null,per:null,cond:null,from:c.from.slice(),req:c.req?c.req.filter(n=>T0&&men(T0,n)):[],alts:[],add:!c.from.length,bsd:1};if(c.req&&!r.req.length)r.req=c.req.slice();M.rules.push(r)}
    {const sp=c.alt.flatMap(n=>{const p=String(n).split(/\s+(?:and|&)\s+|,\s*/i).map(x=>x.trim()).filter(Boolean);return p.length>1?p:[n]});
     if(!r.alts.some(a=>a.map(x=>KB(x.n)).join("+")===sp.map(KB).join("+")))r.alts.push(sp.map(n=>({n,q:1})))}return true};
   if(bsdOnly)C.forEach(c=>{if(push(c,-1,"BSData"))hit++});
-  targets.forEach(T=>{let any=false;C.forEach(c0=>{const c=cites(T,c0);if(c){if(push(c,T.idx,T.t))any=true}});
+  targets.forEach(T=>{T0=T;let any=false;C.forEach(c0=>{const c=cites(T,c0);if(c){if(push(c,T.idx,T.t))any=true}});
    if(any){hit++;M.issues=(M.issues||[]).filter(m=>!(M.issuesX||[]).some(z=>z.idx===T.idx&&z.msg===m));M.issuesX=(M.issuesX||[]).filter(z=>z.idx!==T.idx);(M.bsdCover=M.bsdCover||[]).push(T.idx)}});
   /* notes « * … » (doublons interdits, arme non remplaçable…) : contrôlées par les limites BSData quand la fiche est reconnue */
   if(opts.some((t,idx)=>/^\s*\*/.test(String(t||""))&&(M.issuesX||[]).some(z=>z.idx===idx))){const c=calibrated(lib,M,u);if(c.ok){const ids=new Set();opts.forEach((t,idx)=>{if(/^\s*\*/.test(String(t||"")))ids.add(idx)});
@@ -208,6 +235,8 @@ const BSD=(()=>{
   const fq=new Map();(b.u||[]).forEach(u=>(u.ab||[]).forEach(a=>{const k=NK(a.n);if(!fq.has(k))fq.set(k,new Set());fq.get(k).add(NK(u.n))}));const freq=new Map([...fq].map(([k,v])=>[k,v.size]));
   const have=new Set();
   D.units.forEach(lib=>{const u=unitOf(lib);if(!u)return;have.add(u);
+   /* fiche sans données Wahapedia (composition, équipement, options) : lues dans BSData */
+   if(!lib.wp&&!/\[crucible\]/i.test(lib.n)&&!/\[legends\]/i.test(u.n)){try{const L=bsdLib(u);if(L&&L.wp&&L.wp.comp.length&&L.wp.loadout){lib.wp=Object.assign({},L.wp,{id:"bsd-"+lib.id,_bsd:1});n++}}catch(_){}}
    /* profils de figurines absents (caractéristiques différentes de tous les profils existants) */
    const prs=lib.pr||(lib.pr=[]);const ex=new Set(prs.map(sig));const names=prs.map(p=>NK(p.n));
    (u.pr||[]).forEach(p=>{if(/ref\.? only/i.test(p.n))return;const q={n:p.n,M:p.M,E:p.T,SV:p.SV,PV:p.W,CD:p.LD,CO:p.OC};const inv=String(p.inv||"").match(/^(\d)\+?$/);if(inv)q.inv=inv[1];
@@ -240,7 +269,7 @@ const BSD=(()=>{
  function status(lib){if(!data())return{st:"none",txt:"Données BSData non chargées"};const u=unitOf(lib);if(!u)return{st:"none",txt:"Fiche absente de BSData"};
   let M=null;try{M=EQE.model(lib)}catch(_){}if(!M||!M.usable)return{st:"off",txt:"Composition non lue : contrôle BSData impossible"};
   const c=calibrated(lib,M,u);return c.ok?{st:"on",txt:"Restrictions BSData actives"+(M.bsdRules?" · "+M.bsdRules+" option(s) lue(s) dans BSData":""),u}:{st:"off",txt:"Contrôle BSData désactivé pour cette fiche ("+c.why+")",u}}
- return{apply,rules,validate,unitOf,status,check,build,calibrated,index,candidates,_tr:trMsg,_D:()=>(typeof D!=="undefined"?D:null),_init:()=>(typeof init==="function"?init():null),_eqe:()=>EQE,_off:v=>{OFF=!!v}}})();
+ return{apply,rules,validate,unitOf,status,check,build,calibrated,index,candidates,_kb:n=>KB(n),_tr:trMsg,_D:()=>(typeof D!=="undefined"?D:null),_init:()=>(typeof init==="function"?init():null),_eqe:()=>EQE,_off:v=>{OFF=!!v}}})();
 function bsdApply(){try{return BSD.apply()}catch(_){return 0}}
 function bsdRules(lib,M){try{BSD.rules(lib,M)}catch(_){}}
 function bsdCheck(M,size,final,errors,figs){try{BSD.validate(M,size,final,errors,figs)}catch(_){}}
