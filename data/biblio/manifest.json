@@ -2,8 +2,8 @@
  "schema": 1,
  "game": "wh40k-11e",
  "rules": "V11",
- "version": "11e-2026-11-12-7cb6104+pa6ab33d+wp2026-12-01+bsf015101+fr15699.81d0e5",
- "generated": "2026-12-03",
+ "version": "11e-2026-11-12-7cb6104+pa6ab33d+wp2026-12-01+bsf015101+fr15815.e6b692",
+ "generated": "2026-12-04",
  "source": {
   "units": "BSData/wh40k-11e (communauté), via gregario/warhammer-oracle (MIT)",
   "detachments": "BSData/wh40k-11e via warhammer-oracle",
@@ -441,10 +441,10 @@
   {
    "id": "fr",
    "file": "fr.json",
-   "sha1": "81d0e5de98380ed969d888592a6e298ad1467c89",
-   "bytes": 2619700,
+   "sha1": "e6b6924776674cbecc2153ab8f6eca5a27c0132c",
+   "bytes": 2633302,
    "counts": {
-    "translations": 15699
+    "translations": 15815
    }
   }
  ]
