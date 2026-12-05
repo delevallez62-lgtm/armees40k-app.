@@ -8774,6 +8774,7 @@ window.BIB={hh,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:
 /* ---------- mises à jour : détail, propagation, nouvelles fiches, nouveautés, modifications de l'utilisateur ---------- */
 /* Journal de l'application (écrit à la main, plus récent d'abord). id croissant. */
 const APPLOG=[
+ {id:128,d:"2026-12-05",t:"Illustrations d'armes",s:"Les cartes d'équipement affichent maintenant un dessin représentatif pour 439 armes de la bibliothèque (bolters, plasma, fusion, lance-flammes, canons laser, lance-missiles, épées, poings, marteaux, shuriken, gauss, etc.), toutes factions ; les autres armes gardent une icône générique du type. Ce sont des dessins originaux faits pour HAMMER, marqués « ≈ » : ce ne sont ni des photos ni des images officielles. Touche 📷 sur une carte : tu vois la provenance et le statut, tu peux importer ta propre image (toujours prioritaire, jamais remplacée sans confirmation), la remplacer, la supprimer ou rétablir l'image automatique."},
  {id:127,d:"2026-12-05",t:"Équipement en cartes",s:"Sur la fiche d'une figurine, l'équipement s'affiche en petites cartes sombres et dorées, rangées en 4 tiroirs fermés par défaut : armes à distance, armes spéciales, armes de mêlée, options d'équipement. Chaque carte montre l'illustration, le nom, la portée et F/PA/D ; une carte bloquée explique pourquoi. Un récapitulatif en bas et le bouton « Confirmer l'équipement » (désactivé si la fiche est invalide). Touche 📷 sur une carte : ajoute ta propre image (enregistrée sur le téléphone, visible hors ligne). Les règles et les blocages sont exactement ceux d'avant ; le bouton « ☰ Liste » ramène l'ancien affichage."},
  {id:126,d:"2026-12-03",t:"Administratum : une fenêtre par changement",s:"Sur une fiche, L'Administratum ne liste plus que ce qui reste à traiter (nom à traduire, valeur manquante, question d'équipement…) ; chaque ligne s'ouvre dans sa propre fenêtre plein écran, avec « ← Retour à la fiche ». Ce qui est déjà renseigné et confirmé n'est plus présenté, y compris les traductions déjà validées. Quand tu cherches toi-même une fiche, tout est montré ; un bouton « Voir tout ce qui est possible » le fait aussi à la demande."},
  {id:125,d:"2026-12-03",t:"Administratum en français et textes qui restent dans leurs cadres",s:"Dans L'Administratum, chaque texte anglais (option d'équipement, aptitude, moment/cible/effet d'un stratagème) est maintenant montré aussi en français, sans rien cliquer : traduction validée si elle existe, sinon traduction automatique du traducteur local marquée « à vérifier » (jamais enregistrée toute seule), sinon une phrase qui explique comment l'installer. Sur téléphone, les titres, boutons et mots longs passent à la ligne au lieu de sortir de leur cadre (vérifié sur 21 écrans en 360 et 390 px). Les messages de règles BSData (« All models must have the same weapons »…) sont traduits, et quand une règle impose la même arme à toutes les figurines, « Revenir à l'arme de base » s'applique à toutes au lieu d'être refusé (cas des Factionnaires : épée + bouclier ↔ Fauchard). Les options d'équipement encore en anglais sur les fiches sont aussi montrées en français automatiquement."},
@@ -9292,19 +9293,81 @@ const on=()=>{try{return localStorage.getItem(MK)!=="list"}catch(_){return true}
 const wid=n=>"w:"+lckBase(String(n||"").replace(/^➤\s*/,"").replace(/^(?:up to\s+)?\d+\s*[x×]?\s+/i,""));
 const cdb=()=>CDB||(CDB=new Promise((ok,ko)=>{try{const r=indexedDB.open("hammer-wimg",1);r.onupgradeneeded=()=>r.result.createObjectStore("i");r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)}catch(x){ko(x)}}));
 async function iload(){if(ILOAD)return;ILOAD=1;try{const d=await cdb();await new Promise(res=>{const tx=d.transaction("i","readonly"),s=tx.objectStore("i"),q=s.openCursor();q.onsuccess=()=>{const c=q.result;if(c){IMG.set(c.key,c.value);c.continue()}else res()};q.onerror=()=>res()});if(IMG.size&&BLD&&BLD.figSheet&&on())try{render()}catch(_){}}catch(_){}}
-async function iput(id,url){IMG.set(id,url);try{const d=await cdb();await new Promise(r=>{const tx=d.transaction("i","readwrite");tx.objectStore("i").put(url,id);tx.oncomplete=r;tx.onerror=r})}catch(_){}}
+async function iput(id,url){const o={u:url,at:Date.now(),src:"Importée par l'utilisateur"};IMG.set(id,o);try{const d=await cdb();await new Promise(r=>{const tx=d.transaction("i","readwrite");tx.objectStore("i").put(o,id);tx.oncomplete=r;tx.onerror=r})}catch(_){}}
 async function idel(id){IMG.delete(id);try{const d=await cdb();await new Promise(r=>{const tx=d.transaction("i","readwrite");tx.objectStore("i").delete(id);tx.oncomplete=r;tx.onerror=r})}catch(_){}}
-/* illustrations génériques : dessinées d'après le TYPE de profil (distance / mêlée), jamais d'après une ressemblance de nom */
+/* ----- catalogue d'illustrations -----
+   Priorité : image importée par l'utilisateur > dessin représentatif de la famille de l'arme > icône générique du type.
+   Les dessins ci-dessous sont des créations originales pour HAMMER (aucune image Games Workshop ni d'un autre site n'est incluse).
+   La famille se déduit de l'identifiant canonique de l'arme par des règles explicites (mots entiers) : jamais par ressemblance approximative. */
+const FAM=[
+["plasmapistol",/\bplasma pistol\b|\bplasma blaster\b/,"Pistolet à plasma"],
+["plasma",/\bplasma\b/,"Arme à plasma"],
+["melta",/\b(meltagun|multi melta|melta rifle|melta cannon|meltacutter|melta lance|melta)\b/,"Arme à fusion"],
+["flamer",/\b(heavy flamer|hand flamer|flamer|incinerator|flamestorm|torrent|burna)\b/,"Lance-flammes"],
+["lascannon",/\blascannon\b|\blas cannon\b/,"Canon laser"],
+["lasgun",/\b(lasgun|laspistol|lascarbine)\b/,"Fusil laser"],
+["missile",/\b(missile launcher|hunter killer missile|krak missile|frag missile|missile|rokkit launcha)\b/,"Lance-missiles"],
+["grenade",/\bgrenade launcher\b/,"Lance-grenades"],
+["autocannon",/\b(autocannon|auto cannon|battle cannon)\b/,"Autocanon"],
+["heavybolter",/\b(heavy bolter|hurricane bolter|heavy stubber|stubber|autogun|assault cannon)\b/,"Arme lourde à tir soutenu"],
+["boltpistol",/\bbolt pistol\b/,"Pistolet bolter"],
+["bolter",/\b(boltgun|bolt rifle|bolt carbine|storm bolter|combi bolter|stalker bolt rifle|bolt sniper rifle|assault bolter|bolter)\b/,"Arme bolter"],
+["sniper",/\b(sniper rifle|long rifle|longrifle|rail rifle)\b/,"Fusil de précision"],
+["shotgun",/\b(combat shotgun|shotgun|scattergun)\b/,"Fusil à pompe"],
+["chainsword",/\bchain ?sword\b|\bchainaxe\b/,"Épée tronçonneuse"],
+["powerfist",/\b(power fist|power klaw)\b/,"Poing énergétique"],
+["thunderhammer",/\bthunder hammer\b/,"Marteau tonnerre"],
+["lightningclaw",/\blightning claw\b/,"Griffe électrique"],
+["poweraxe",/\bpower axe\b|\bchoppa\b/,"Hache"],
+["powersword",/\b(power sword|power weapon|power blade)\b/,"Arme énergétique"],
+["knife",/\b(combat knife|knives)\b/,"Couteau de combat"],
+["shuriken",/\b(shuriken (catapult|pistol|cannon)|starcannon|avenger shuriken)\b/,"Arme à shuriken"],
+["gauss",/\bgaus+\b/,"Arme gauss"],
+["shoota",/\b(shoota|slugga|big shoota|kustom shoota)\b/,"Arme orque à balles"],
+["talons",/\b(scything talons?|rending claws?|raking claws?|crushing claws?)\b/,"Griffes"]];
 const SV={
  rifle:'<path d="M4 24h70l6-3h30v4H80l-4 3H40l-4 8h-8l3-8H4z"/><rect x="58" y="15" width="16" height="6" rx="1"/>',
  pistol:'<path d="M30 14h50v8H64l-4 14H48l3-14H30z"/><path d="M80 16h14"/>',
  heavy:'<path d="M4 20h86v8H4z"/><path d="M90 17h22v14H90z"/><path d="M22 28l-8 10M44 28l8 10"/><rect x="40" y="12" width="20" height="8" rx="1"/>',
  blade:'<path d="M14 36L96 8l8 4-72 28z"/><path d="M8 40l14-8M20 30l8 8"/>',
- box:'<rect x="34" y="8" width="52" height="30" rx="4"/><path d="M34 18h52M60 18v20"/>'};
+ box:'<rect x="34" y="8" width="52" height="30" rx="4"/><path d="M34 18h52M60 18v20"/>',
+ bolter:'<path d="M4 22h70l6-4h30v5H80l-3 2H48l-3 8h-8l2-8H4z"/><rect x="54" y="12" width="16" height="6" rx="1"/><rect x="52" y="25" width="9" height="12" rx="1"/>',
+ boltpistol:'<path d="M32 14h54v10H66l-5 16H49l4-16H32z"/><path d="M86 17h14M44 14v-4h14v4"/>',
+ heavybolter:'<path d="M4 20h84v7H4z"/><path d="M88 17h14v13H88z"/><path d="M102 20h8v7h-8z"/><rect x="34" y="27" width="18" height="12" rx="1"/><path d="M18 27l-7 13M64 27l7 13M10 20v-5h8v5"/>',
+ plasma:'<path d="M6 24h62l6-4h34v8H74l-4 4H38l-4 8h-8l3-8H6z"/><path d="M78 20v8M86 20v8M94 20v8"/><circle cx="52" cy="16" r="4"/>',
+ plasmapistol:'<path d="M28 14h52v10H64l-4 14H48l4-14H28z"/><path d="M68 14v10M74 14v10"/><circle cx="90" cy="19" r="4"/>',
+ melta:'<path d="M6 24h60l6-3h20l12-7v20l-12-7H72l-6-3H44l-4 10h-8l3-10H6z"/>',
+ flamer:'<rect x="6" y="13" width="30" height="18" rx="9"/><path d="M36 22h38v6H36M60 28l-4 10"/><path d="M74 20l10-5 7 6 11-4-5 9 5 9-11-4-7 6-10-5z"/>',
+ lascannon:'<path d="M4 17h78v11H4z"/><path d="M82 14h8v17h-8zM90 19h20v7H90z"/><path d="M30 28l-9 12M58 28l9 12M12 13h14v4"/>',
+ lasgun:'<path d="M4 20h20l4 4h50v5H30l-3 5h-6l-2-10H4z"/><path d="M78 26h28"/><path d="M52 24v-6h14v6"/>',
+ missile:'<rect x="6" y="14" width="66" height="18" rx="4"/><path d="M72 18l28 5-28 5z"/><path d="M18 32l-5 8M58 32l5 8M6 20h-4M6 26h-4"/>',
+ grenade:'<path d="M20 18h50l6-3h18v10H76l-6-3H20z"/><circle cx="44" cy="31" r="9"/><path d="M20 18l-10 18"/>',
+ autocannon:'<path d="M4 22h58l4-8h14v22H66l-4-8H4z"/><path d="M80 18h26v5H80zM80 27h26v5H80z"/>',
+ sniper:'<path d="M2 25h34l4-3h66v4H42l-4 5H26l-3 9h-7l3-9H2z"/><rect x="42" y="11" width="28" height="8" rx="4"/><path d="M50 19v3M62 19v3"/>',
+ shotgun:'<path d="M4 25h26l4 4h62v4H36l-3 3H24l-3 7h-7l3-7H4z"/><path d="M62 25h40v4"/><rect x="50" y="29" width="22" height="6" rx="2"/>',
+ chainsword:'<path d="M4 30h22v5H4z"/><path d="M26 27v11M26 32h5"/><path d="M31 28h68l9 4-9 4H31z"/><path d="M40 28v-4M50 28v-4M60 28v-4M70 28v-4M80 28v-4M90 28v-4M40 36v4M55 36v4M70 36v4M85 36v4"/>',
+ powersword:'<path d="M26 26h72l12 6-12 6H26z"/><path d="M20 20v24M8 32h12"/><path d="M36 32h54"/><path d="M62 12v8M57 16h10"/>',
+ powerfist:'<path d="M16 14h46a14 14 0 0 1 0 28H38a14 14 0 0 1-8-3l-14-6z"/><path d="M42 14v28M54 14v28"/><path d="M88 18l9 5-9 5 9 5"/>',
+ thunderhammer:'<rect x="74" y="8" width="28" height="28" rx="3"/><path d="M10 40l64-14M84 16v16M94 16v16"/>',
+ lightningclaw:'<path d="M4 15h24v24H4z"/><path d="M28 18l78-7M28 27h82M28 36l78 7"/>',
+ poweraxe:'<path d="M10 40L92 12"/><path d="M86 5c18 2 24 14 12 26-3-7-9-12-16-13z"/>',
+ shuriken:'<path d="M6 26h60l8-5h26l6 5-6 5H72l-5 3H40l-4 7h-7l2-7H6z"/><circle cx="52" cy="19" r="6"/>',
+ gauss:'<path d="M4 20h92l12 6-12 6H4z"/><path d="M20 20v12M40 20v12M60 20v12M80 20v12"/><path d="M30 32l-6 8M70 32l6 8"/>',
+ shoota:'<path d="M4 20h30l4-4h26v12H38l-4 4h-6l-2 8h-8l2-8H4z"/><path d="M64 18h40v8H64z"/><circle cx="48" cy="30" r="8"/>',
+ talons:'<path d="M8 38C20 18 44 10 70 12c-14 2-26 8-34 20M20 40C34 24 56 18 86 22c-16 0-30 6-40 20M34 42C48 30 66 26 100 32c-20-2-34 4-44 14"/>',
+ knife:'<path d="M18 28h18v6H18z"/><path d="M36 25h4v12h-4z"/><path d="M40 28h50l13 3-13 3H40z"/>'};
+const CAT_META={src:"Dessin original créé pour HAMMER (SVG vectoriel, 2026-12-05)",lic:"Création originale : libre d'usage dans HAMMER. Aucune image de Games Workshop ni d'un autre site n'est incluse."};
+const famOf=id=>{const x=String(id||"").replace(/^w:/,"");const f=FAM.find(([k,re])=>re.test(x));return f?{k:f[0],lab:f[2]}:null};
 const ico=k=>`<svg viewBox="0 0 120 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${SV[k]||SV.box}</svg>`;
 function gclass(ws,fxk){if(!ws||!ws.length)return"box";const w=ws[0],mel=!w.range||/m[êe]l/i.test(w.range);if(mel)return"blade";const caps=String(w.caps||"").toLowerCase();
  if(/pistol|pistolet|rapproch/.test(caps))return"pistol";if(/heavy|lourd|blast|déflagration|torrent|indirect/.test(caps))return"heavy";return"rifle"}
-function pictoOf(id,k,gen){const u=IMG.get(id);return u?`<span class="cdi has"><img src="${u}" alt=""></span>`:`<span class="cdi gen" title="Illustration générique (aucune image exacte pour cette arme)">${ico(k)}</span>`}
+/* statut de l'illustration : custom (importée) | proche (dessin représentatif) | generique */
+function imgInfo(id,k){const u=IMG.get(id);if(u){const o=typeof u==="string"?{u,at:0,src:"Importée par l'utilisateur"}:u;return{st:"perso",u:o.u,at:o.at,src:o.src||"Importée par l'utilisateur",lab:"Image personnelle"}}
+ const f=famOf(id);if(f&&SV[f.k])return{st:"proche",svg:f.k,lab:"Dessin représentatif : "+f.lab,src:CAT_META.src,lic:CAT_META.lic};
+ return{st:"generique",svg:k||"box",lab:"Icône générique (aucune image pour cette arme)",src:"Icône générique HAMMER (dessinée d'après le type de profil)",lic:CAT_META.lic}}
+const STL={perso:"Image personnelle",proche:"Image représentative proche",generique:"Icône générique"};
+function pictoOf(id,k){const i=imgInfo(id,k);if(i.u)return`<span class="cdi has" title="${E(i.lab)}"><img src="${i.u}" alt=""></span>`;
+ return`<span class="cdi ${i.st==="proche"?"rep":"gen"}" title="${E(i.lab)}">${ico(i.svg)}${i.st==="proche"?'<i class="cdst">≈</i>':""}</span>`}
 /* caractéristiques compactes d'une liste d'objets (profil de la bibliothèque, ou profil fourni à défaut) */
 function stat(e,items){let ws=[];try{ws=wob(e,items)}catch(_){}
  if(ws.length){const w=ws[0],mel=!w.range||/m[êe]l/i.test(w.range),caps=String(w.caps||"").split(/\s*,\s*/).filter(x=>x&&x!=="-");
@@ -9352,12 +9415,17 @@ function html(c,e,M,v,sel,FX,lib){iload();
 function imgModal(id,name){document.getElementById("cdim")&&document.getElementById("cdim").remove();
  const ov=document.createElement("div");ov.id="cdim";ov.className="ov na";let pend=null;
  const q="https://www.google.com/search?tbm=isch&q="+encodeURIComponent(name+" Warhammer 40000");
- const draw=()=>{const cur=pend||IMG.get(id);ov.innerHTML=`<div class="pn dlgp na cdpn"><h3 style="margin:0 0 6px">Image de « ${E(name)} »</h3><div class="cdprev">${cur?`<img src="${cur}" alt="">`:`<span class="cdi gen">${ico("box")}</span><p class="mu">Aucune image : une illustration générique est affichée.</p>`}</div><p class="mu" style="font-size:12px;margin:8px 0">L'image est enregistrée sur ce téléphone pour cette arme précise (identifiant ${E(id)}) et reste visible hors ligne. Utilise seulement une image dont tu as le droit de te servir.</p><div class="cdbtn"><button type="button" class="b p" data-a="pick">📁 Choisir une image</button><a class="b" href="${q}" target="_blank" rel="noopener noreferrer" style="text-align:center;text-decoration:none">🔎 Chercher sur Internet</a>${pend?`<button type="button" class="b p" data-a="ok">✔ Valider cette image</button>`:""}${!pend&&IMG.has(id)?`<button type="button" class="b x" data-a="del">🗑 Supprimer l'image</button>`:""}<button type="button" class="b" data-a="no">Fermer</button></div></div>`};
+ const draw=()=>{const inf=imgInfo(id),cur=pend||inf.u,d=inf.at?new Date(inf.at).toLocaleDateString("fr-FR"):"";
+  ov.innerHTML=`<div class="pn dlgp na cdpn"><h3 style="margin:0 0 6px">Image de « ${E(name)} »</h3><div class="cdprev">${cur?`<img src="${cur}" alt="">`:`<span class="cdi ${inf.st==="proche"?"rep":"gen"}">${ico(inf.svg)}</span>`}</div>
+  <div class="cdprov"><b>${pend?"Nouvelle image (aperçu)":E(STL[inf.st])}</b><br>${pend?"À valider pour l'enregistrer.":`${E(inf.lab)}<br>Source : ${E(inf.src)}${d?" · "+d:""}${inf.lic?"<br>Licence : "+E(inf.lic):""}`}<br><small>Identifiant de l'arme : ${E(id)}</small></div>
+  <p class="mu" style="font-size:12px;margin:8px 0">Une image importée reste prioritaire sur l'image automatique et n'est jamais remplacée sans ta confirmation. Utilise seulement une image dont tu as le droit de te servir.</p>
+  <div class="cdbtn"><button type="button" class="b p" data-a="pick">📁 ${inf.u?"Remplacer par une image du téléphone":"Importer une image du téléphone"}</button><a class="b" href="${q}" target="_blank" rel="noopener noreferrer" style="text-align:center;text-decoration:none">🔎 Rechercher une autre illustration</a>${pend?`<button type="button" class="b p" data-a="ok">✔ Valider cette image</button>`:""}${!pend&&inf.u?`<button type="button" class="b" data-a="auto">↩ Rétablir l'association automatique</button><button type="button" class="b x" data-a="del">🗑 Supprimer mon image</button>`:""}<button type="button" class="b" data-a="no">Fermer</button></div></div>`};
  draw();document.body.appendChild(ov);
+ const hasOwn=()=>{const u=IMG.get(id);return !!u};
  ov.addEventListener("click",async ev=>{if(ev.target===ov){ov.remove();return}const b=ev.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;
   if(a==="no"){ov.remove();return}
-  if(a==="del"){await idel(id);ov.remove();try{render()}catch(_){}return}
-  if(a==="ok"){await iput(id,pend);ov.remove();try{toast("Image enregistrée")}catch(_){}try{render()}catch(_){}return}
+  if(a==="auto"||a==="del"){if(!confirm(a==="auto"?"Rétablir l'image automatique ? Ton image personnelle sera supprimée de ce téléphone.":"Supprimer ton image personnelle de cette arme ?"))return;await idel(id);ov.remove();try{render()}catch(_){}return}
+  if(a==="ok"){if(hasOwn()&&!confirm("Remplacer ton image personnelle actuelle par la nouvelle ?"))return;await iput(id,pend);ov.remove();try{toast("Image enregistrée")}catch(_){}try{render()}catch(_){}return}
   if(a==="pick"){const inp=document.createElement("input");inp.type="file";inp.accept="image/*";inp.onchange=()=>{const fl=inp.files&&inp.files[0];if(!fl)return;const rd=new FileReader();rd.onload=()=>{const im=new Image();im.onload=()=>{const M=360,s=Math.min(1,M/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.max(1,Math.round(im.width*s));cv.height=Math.max(1,Math.round(im.height*s));cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);let u="";try{u=cv.toDataURL("image/webp",.85);if(!/^data:image\/webp/.test(u))u=cv.toDataURL("image/jpeg",.85)}catch(_){u=rd.result}pend=u;draw()};im.onerror=()=>{try{toast("Image illisible")}catch(_){}};im.src=rd.result};rd.readAsDataURL(fl)};inp.click()}})}
 /* ----- actions (appelées par le gestionnaire de clics existant) : true = traité ici ----- */
 function act(a,b,c){
@@ -9379,7 +9447,7 @@ const css=`.cdk{background:#070a09;border:1px solid #1f2924;border-radius:16px;p
 .cdgr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}@media(min-width:560px){.cdgr{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cdc{position:relative;display:flex;flex-direction:column;min-width:0}.cdm{display:flex;flex-direction:column;gap:3px;width:100%;flex:1;min-width:0;text-align:left;font:inherit;color:#e8efe9;background:#161d19;border:1px solid #2b3631;border-radius:12px;padding:8px 9px;cursor:pointer;touch-action:manipulation;overflow:hidden}
 .cdc.on .cdm{border:2px solid #C89B3C;padding:7px 8px;background:#1b1a13}.cdc.off .cdm{opacity:.45;cursor:not-allowed}.cdc.fix .cdm{cursor:default;background:#131a16}
-.cdi-w{display:block;height:44px;margin:0 0 4px}.cdi{display:flex;align-items:center;justify-content:center;width:100%;height:44px;color:#8d9b93;overflow:hidden;border-radius:8px}.cdc.on .cdi{color:#C89B3C}.cdi svg{width:100%;height:100%}.cdi img{max-width:100%;max-height:100%;object-fit:contain}
+.cdi-w{display:block;height:44px;margin:0 0 4px}.cdi{display:flex;align-items:center;justify-content:center;width:100%;height:44px;color:#8d9b93;overflow:hidden;border-radius:8px}.cdc.on .cdi{color:#C89B3C}.cdi.rep{color:#b7c4bc;position:relative}.cdc.on .cdi.rep{color:#C89B3C}.cdst{position:absolute;left:4px;bottom:1px;font-style:normal;font-size:10px;color:#8d9b93}.cdprov{font-size:12.5px;line-height:1.4;margin-top:8px;padding:8px 10px;border-left:3px solid #C89B3C;background:#0b0f0d;border-radius:8px;overflow-wrap:anywhere}.cdi svg{width:100%;height:100%}.cdi img{max-width:100%;max-height:100%;object-fit:contain}
 .cdn{font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;line-height:1.2;overflow-wrap:anywhere}.cds{font-size:11px;color:#8d9b93;line-height:1.25;overflow-wrap:anywhere;min-height:13px}
 .cdr{display:flex;flex-direction:column;border-top:1px solid #2b3631;margin-top:3px;padding-top:3px}.cdr i{font-style:normal;font-size:9px;letter-spacing:.1em;color:#8d9b93}.cdr b{font-size:16px}.cdf{font-size:10.5px;color:#8d9b93;overflow-wrap:anywhere}.cdp{font-size:11px;color:#F1CC67;font-weight:700}
 .cdt{margin-top:4px;font-size:11px;font-weight:800;letter-spacing:.07em;color:#e8efe9}.cdt.eq{display:inline-block;align-self:flex-start;border:1px solid #2f7a52;background:#10261b;color:#7ee2a4;border-radius:12px;padding:2px 9px}.cdt.inc{color:#9fb0a6}.cdt.no{color:#e58a8a}
@@ -9391,7 +9459,7 @@ const css=`.cdk{background:#070a09;border:1px solid #1f2924;border-radius:16px;p
 .cdok{display:block;width:100%;min-height:48px;border:0;border-radius:12px;background:#C89B3C;color:#1b1405;font:inherit;font-weight:800;letter-spacing:.07em;font-size:14px;cursor:pointer}.cdok[disabled]{background:#2b3631;color:#7d8a83;cursor:not-allowed}
 .cdnone{color:#8d9b93;font-size:13px;margin:6px 2px}.cdpn{background:#10161a;color:#e8efe9}.cdprev{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:140px;background:#070a09;border-radius:12px;padding:8px}.cdprev img{max-width:100%;max-height:220px;object-fit:contain}.cdprev .cdi{width:140px;height:70px}.cdbtn{display:grid;gap:8px}`;
 const st=document.createElement("style");st.id="cdk-css";st.textContent=css;(document.head||document.documentElement).appendChild(st);
-return{on,html,act,toggleHtml,wid,imgs:IMG,stat,drawerOf,iload,iput,idel}})();
+return{on,html,act,toggleHtml,wid,imgs:IMG,stat,drawerOf,iload,iput,idel,famOf,imgInfo,FAM}})();
 try{window.CDK=CDK}catch(_){}
 
 function figSheetHtml(c,e,M){const v=EQE.validate(M,c.size,c.figs),sel=Math.min(BLD.fig||0,c.figs.length-1),f=c.figs[sel],t=M.types[f.t],lib=e.lib;
