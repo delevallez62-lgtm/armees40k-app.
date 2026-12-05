@@ -97,3 +97,7 @@ Une barre de caractéristiques par profil différent (Boyz + Nob…) sur la cart
 
 ## Administratum : fenêtres + masquage (v369)
 Fiche d'unité : sections `details.cxwin` (id, pr, w, ab, kw, eq) ; visibles seulement si `NEED[k]>0`, ou en mode « tout » (`ed.all`, recherche manuelle, bouton `showall`). Ouvertes, elles passent plein écran (CSS `.cxwin[open]`) avec « ← Retour à la fiche ». `CXHIDE()` masque les traductions déjà confirmées (nmBlock). Tests : `t-adwin.js` ; les anciens tests posent `window.__cxall=1` (eqh.js).
+
+
+## Équipement en cartes (v370) — `cartes.js`
+Affichage seulement : remplace « Que veux-tu changer ? » de `figSheetHtml` par 4 tiroirs de cartes (`CDK.html`). Source des options/blocages/raisons : `EQE.options` / `EQE.validate` ; les cartes portent les mêmes `data-bld="figo|figbase|figall"` que l'ancienne liste (aucun second moteur). Tiroir d'une règle : `CDK.drawerOf` (armes de `from` : tir/mêlée ; sans `from` : spéciales ; sans profil : options). Armes portées non liées à une règle : cartes « INCLUSE ». Images : IndexedDB `hammer-wimg` (clé `w:`+`lckBase(nom)`, donc EN = FR), jamais de rapprochement par ressemblance de nom ; sans image exacte → icône générique dessinée d'après le type de profil. Mode liste conservé (`localStorage hammer-cdk-mode=list`, bouton « ☰ Liste »). Test : `t-cartes.js` (eqh.js force le mode liste sauf `CDK=1`). Placeholder `/*__CARD__*/` dans build.js.

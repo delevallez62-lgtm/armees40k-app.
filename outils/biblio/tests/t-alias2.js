@@ -1,5 +1,5 @@
 const {chromium}=require('playwright');const fs=require('fs');
-(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:900}});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:900}});await ctx.addInitScript(()=>{try{localStorage.setItem('hammer-cdk-mode','list')}catch(_){}});await ctx.route(/^https?:\/\/(?!localhost)/,r=>r.abort());const p=await ctx.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
 await p.goto('http://localhost:8765/'+process.argv[2]);await p.waitForTimeout(3500);
 await p.evaluate(async()=>{await BIB.init();window.__majPop=1;document.querySelectorAll('#encov,.bib-ov').forEach(e=>e.remove());S.lists=[];tab='imp';draw()});await p.waitForTimeout(500);
 await p.evaluate(t=>{document.getElementById('raw').value=t},fs.readFileSync(__dirname+'/fixtures-aln-assault.txt','utf8'));
