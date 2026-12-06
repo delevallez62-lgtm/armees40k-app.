@@ -169,14 +169,14 @@ try{document.addEventListener("input",e=>{const t=e.target;if(t&&t.classList&&t.
 /* ===== L'Administratum : catalogue des armes et équipements (nom, catégorie, image) ===== */
 let WCAT=null;const WS={q:"",f:"all"};
 function wcatBuild(){const m=new Map(),wr=new Set(),wm=new Set();
- const add=(n,k,u)=>{const id=wid(n);let o=m.get(id);if(!o){o={id,en:n,k:{},u:new Set()};m.set(id,o)}o.k[k]=1;if(u)o.u.add(u.id)};
+ const add=(n,k,u)=>{if(String(n).replace(/[^A-Za-zÀ-ÿ0-9]/g,"").length<3)return;const id=wid(n);let o=m.get(id);if(!o){o={id,en:n,k:{},u:new Set()};m.set(id,o)}o.k[k]=1;if(u)o.u.add(u.id)};
  (D.units||[]).forEach(u=>{(u.rw||[]).forEach(w=>{const n=String(w.n||"").replace(/^➤\s*/,"").trim();if(n){add(n,"r",u);wr.add(lckBase(n))}});(u.mw||[]).forEach(w=>{const n=String(w.n||"").replace(/^➤\s*/,"").trim();if(n){add(n,"m",u);wm.add(lckBase(n))}})});
- (D.units||[]).forEach(u=>{let M;try{M=EQE.model(u)}catch(_){return}if(!M||!M.usable)return;(M.rules||[]).forEach(r=>{[].concat((r.from||[]).map(n=>({n})),...(r.alts||[])).forEach(x=>{const n=x&&x.n;if(!n)return;const id=wid(n);let st=null;try{st=stat({lib:u},[{n}])}catch(_){}add(n,st?(st.m?"m":"r"):"o",u);const o2=m.get(id);if(!o2.pref){o2.pref=1;o2.en=n}})})});
+ (D.units||[]).forEach(u=>{let M;try{M=EQE.model(u)}catch(_){return}if(!M||!M.usable)return;(M.rules||[]).forEach(r=>{[].concat((r.from||[]).map(n=>({n})),...(r.alts||[])).forEach(x=>{const n=x&&x.n;if(!n)return;const id=wid(n);let st=null;try{st=stat({lib:u},[{n}])}catch(_){}add(n,st?(st.m?"m":"r"):"o",u);const o2=m.get(id);if(o2&&!o2.pref){o2.pref=1;o2.en=n}})})});
  return m}
 const wdef=o=>o.k.m&&!o.k.r?"m":(o.k.r?"r":(o.k.m?"m":"o"));
 const wkind=o=>{try{return (cx().wc||{})[o.id]||wdef(o)}catch(_){return wdef(o)}};
 const WKL={r:"Distance",m:"Mêlée",o:"Équipement"};
-function admList(){if(!WCAT)WCAT=wcatBuild();const q=nk(WS.q||"");let l=[...WCAT.values()].map(o=>({o,t:EQE.itemTxt(o.en),k:wkind(o)})).filter(x=>(WS.f==="all"||x.k===WS.f)&&(!q||nk(x.t).includes(q)||nk(x.o.en).includes(q)));
+function admList(){if(!WCAT)WCAT=wcatBuild();const q=nk(WS.q||"");let l=[...WCAT.values()].map(o=>({o,t:EQE.itemTxt(o.en).replace(/^➤\s*/,""),k:wkind(o)})).filter(x=>(WS.f==="all"||x.k===WS.f)&&(!q||nk(x.t).includes(q)||nk(x.o.en).includes(q)));
  l.sort((a,b)=>a.t.localeCompare(b.t,"fr"));const tot=l.length;l=l.slice(0,150);
  return(l.map(x=>{const i=imgInfo(x.o.id);return`<button type="button" class="wal-r" data-cx="waopen" data-id="${E(x.o.id)}"><span class="wal-i">${pictoOf(x.o.id,"box")}</span><span class="wal-n"><b>${E(x.t)}</b><small>${E(x.o.en)} · ${x.o.u.size} fiche${x.o.u.size>1?"s":""}</small></span><span class="wal-k ${x.k}">${WKL[x.k]}</span><span class="wal-e">✎</span></button>`}).join("")||'<p class="mu">Aucun résultat.</p>')+(tot>150?`<p class="mu">${tot-150} autres : précise la recherche.</p>`:"")}
 function admHtml(){iload();if(!WCAT)WCAT=wcatBuild();const chip=(k,t)=>`<button type="button" class="b ${WS.f===k?"on":""}" data-cx="waf" data-k="${k}">${t}</button>`;
@@ -229,7 +229,7 @@ const css=`.cdk{background:#070a09;border:1px solid #1f2924;border-radius:16px;p
 .wal-q{width:100%;box-sizing:border-box;font-size:15px}.wal-r{display:flex;align-items:center;gap:10px;width:100%;min-height:54px;padding:6px 8px;margin:4px 0;border:1px solid var(--bd,#2b3631);border-radius:12px;background:var(--card,#10161a);color:inherit;font:inherit;text-align:left;cursor:pointer}
 .wal-i{flex:none;width:64px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:#161d19;overflow:hidden}.wal-i .cdi{width:100%;height:100%;background:none}.wal-i .cdi img{width:100%;height:100%;object-fit:contain}
 .wal-n{flex:1;min-width:0;display:flex;flex-direction:column}.wal-n b{font-size:14px}.wal-n small{font-size:11px;opacity:.7;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wal-k{flex:none;font-size:11px;font-weight:700;border-radius:8px;padding:2px 8px;background:#2b3631;color:#e8efe9}.wal-k.r{background:#4a1f1f}.wal-k.m{background:#1f3350}.wal-k.o{background:#3a3315}.wal-e{opacity:.6}
-.wam-k{display:flex;gap:6px;margin-top:10px}.wam-k label{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #2b3631;border-radius:10px;padding:10px 4px;font-size:13px;margin:0;color:#e8efe9;cursor:pointer}.wam-k label.on{border-color:#C89B3C;background:#2a210d}
+.wam-k{display:flex;gap:6px;margin-top:10px}.wam-k label{font-size:12px!important;flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #2b3631;border-radius:10px;padding:10px 4px;font-size:13px;margin:0;color:#e8efe9;cursor:pointer}.wam-k label.on{border-color:#C89B3C;background:#2a210d}
 .wzim{display:inline-block;width:38px;height:20px;vertical-align:middle;margin-right:5px}.wzim img{width:100%;height:100%;object-fit:contain;display:block}
 
 /* écran « catalogue des armes » (d'après la maquette) */
