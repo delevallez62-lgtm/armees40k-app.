@@ -40,7 +40,7 @@ const lk=await t.ev(()=>{const r=document.querySelector('.c2r.open');return{off:
 t.ok('C9. 1 seul lance-grenades : ligne bloquée, aucun bouton de choix, explication affichée',lk.off&&!lk.btn&&lk.why.length>5,lk);
 /* confirmation désactivée quand invalide */
 await t.ev(()=>{const c=BLDSTATE.cfg;c.figs.forEach((f,i)=>{if(i>0){f.c=f.c||{};f.c[2]=[0]}})});
-await t.ev(()=>document.querySelector('[data-bld=cmode]').click());await t.wait(300);await t.ev(()=>document.querySelector('[data-bld=cmode]').click());await t.wait(400);
+await t.ev(()=>document.querySelector('[data-bld=fignav][data-i="1"]').click());await t.wait(300);await t.ev(()=>document.querySelector('[data-bld=fignav][data-i="0"]').click());await t.wait(400);
 const forced=await t.ev(()=>{const b=document.querySelector('.cdok');return b?b.disabled:'nobtn'});
 t.ok('C10. équipement invalide → « Confirmer » désactivé et erreur visible',forced===true&&await t.ev(()=>!!document.querySelector('.c2val.bad')),forced);
 /* images */
@@ -67,7 +67,7 @@ await t.ev(async()=>{await CDK.iput('w:bolt rifle','data:image/png;base64,iVBORw
 t.ok('C19. une image importée est prioritaire sur l\'image IA',await t.ev(()=>CDK.imgInfo('w:bolt rifle').st==='perso'));
 await t.ev(async()=>{await CDK.idel('w:bolt rifle')});
 t.ok('C20. supprimer l\'image perso rétablit l\'image IA',await t.ev(()=>CDK.imgInfo('w:bolt rifle').st==='ia'));
-await t.ev(()=>{localStorage.setItem('hammer-cdk-mode','list')});
+await t.ev(()=>{localStorage.setItem('hammer-cdk-force','list')});
 await H.openFig(t,u,0,'edit');await t.wait(300);
-t.ok('C15. le mode liste (ancien affichage) reste disponible',await t.ev(()=>!document.querySelector('.cdk')&&document.querySelectorAll('details.bld-dr').length>0));
+t.ok('C15. l ancien affichage en liste reste disponible pour les tests (clé de forçage)',await t.ev(()=>!document.querySelector('.cdk')&&document.querySelectorAll('details.bld-dr').length>0));
 await t.end()})();
