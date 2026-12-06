@@ -1,66 +1,72 @@
-/* TEST — cartes d'équipement (Intercessors) : tiroirs, sélection via le moteur existant, blocages, récapitulatif, images locales, mode liste. */
+/* TEST — écran « catalogue des armes » (Intercessors) : lignes dépliables, filtres, recherche, sélection via le moteur existant, blocages, équipement sélectionné, images locales, mode liste. */
 process.env.CDK='1';
 const H=require('./eqh.js');const fs=require('fs');
-(async()=>{const t=await H.start(process.argv[2]);console.log('TEST CARTES D\'ÉQUIPEMENT (Intercessor Squad)');
+(async()=>{const t=await H.start(process.argv[2]);console.log('TEST CATALOGUE DES ARMES (Intercessor Squad)');
 const u=await H.unit(t,'Intercessor Squad','space-marines');
-await H.openFig(t,u,0,'edit');await t.wait(400);
-const open=()=>t.ev(()=>[...document.querySelectorAll('.cdd.open')].map(x=>x.dataset.cd));
-const sum=k=>t.ev(k=>{const s=document.querySelector('.cdd[data-cd="'+k+'"] .cdht small');return s?s.textContent:null},k);
-t.ok('C1. les tiroirs sont tous fermés par défaut, avec un résumé',(await open()).length===0&&/Fusils? bolter/i.test(await sum('r')||''),await sum('r'));
-await t.ev(()=>document.querySelector('[data-bld=cdr][data-k=r]').click());await t.wait(300);
-t.ok('C2. un appui ouvre le tiroir',(await open()).join()==='r',await open());
-await t.ev(()=>document.querySelector('[data-bld=cdr][data-k=m]').click());await t.wait(300);
-t.ok('C3. ouvrir un autre tiroir referme le premier',(await open()).join()==='m',await open());
-const cards=await t.ev(()=>[...document.querySelectorAll('.cdd[data-cd=m] .cdc')].map(c=>({n:c.querySelector('.cdn').textContent,tag:c.querySelector('.cdt').textContent,on:c.classList.contains('on')})));
-t.ok('C4. cartes de mêlée : nom, état et au moins une carte équipée',cards.length>=2&&cards.some(c=>c.on&&/ÉQUIPÉ/.test(c.tag)),cards);
-/* sélection : même résultat que l'ancien gestionnaire (figo) */
-const before=await t.ev(()=>JSON.stringify(BLDSTATE&&0));
-await t.ev(()=>{const b=[...document.querySelectorAll('.cdd[data-cd=m] [data-bld=figo]')].find(x=>!x.disabled);b.click()});await t.wait(500);
-t.ok('C5. après un choix, le tiroir se referme et le résumé change',(await open()).length===0&&!/Couteaux et poings/.test(await sum('m')||'')&&/✓/.test(await sum('m')||''),await sum('m'));
-const hd=await t.ev(()=>({ok:!!document.querySelector('.cdsv.ok,.cdsv.part'),btn:document.querySelector('.cdok').disabled,lines:[...document.querySelectorAll('.cdsl span')].map(x=>x.textContent)}));
-t.ok('C6. récapitulatif valide, bouton « Confirmer » actif',hd.ok&&!hd.btn&&hd.lines.length>=2,hd);
-/* retour à l'arme de base via la carte de base */
-await t.ev(()=>document.querySelector('[data-bld=cdr][data-k=m]').click());await t.wait(300);
-await t.ev(()=>document.querySelector('.cdd[data-cd=m] [data-bld=figbase]').click());await t.wait(500);
-t.ok('C7. la carte de base ramène l\'équipement d\'origine',/Couteaux et poings/.test(await sum('m')||''),await sum('m'));
-/* restrictions : lance-grenades (1 maximum) — la 2e figurine voit la carte bloquée avec une explication */
+await H.openFig(t,u,0,'edit');await t.wait(500);
+const openRows=()=>t.ev(()=>[...document.querySelectorAll('.c2r.open')].map(x=>x.dataset.i));
+const names=()=>t.ev(()=>[...document.querySelectorAll('.c2r')].filter(r=>r.style.display!=='none').map(r=>r.querySelector('.c2nm b').textContent));
+const n0=(await names()).length;
+t.ok('C1. le catalogue liste les armes de la figurine, toutes repliées',n0>=3&&(await openRows()).length===0,await names());
+await t.ev(()=>document.querySelectorAll('.c2rh')[0].click());await t.wait(300);
+t.ok('C2. un appui déplie la ligne',(await openRows()).length===1);
+await t.ev(()=>document.querySelectorAll('.c2rh')[1].click());await t.wait(300);
+t.ok('C3. en déplier une autre referme la première',(await openRows()).join()==='1',await openRows());
+const det=await t.ev(()=>{const r=document.querySelector('.c2r.open');return{stats:r.querySelectorAll('.c2st span').length,rest:!!r.querySelector('.c2rls'),img:!!r.querySelector('.c2img')}});
+t.ok('C4. une ligne dépliée montre les caractéristiques, les restrictions et le bouton image',det.stats===5&&det.rest&&det.img,det);
+await t.ev(()=>document.querySelector('[data-bld=c2f][data-f=m]').click());await t.wait(200);
+const mel=await t.ev(()=>[...document.querySelectorAll('.c2r')].filter(r=>r.style.display!=='none').every(r=>r.dataset.k==='m'));
+t.ok('C5. le filtre « Mêlée » ne garde que la mêlée',mel);
+await t.ev(()=>document.querySelector('[data-bld=c2f][data-f=all]').click());await t.wait(200);
+await t.ev(()=>{const i=document.querySelector('.c2q');i.value='bolter';i.dispatchEvent(new Event('input',{bubbles:true}))});await t.wait(200);
+const sr=await names();
+t.ok('C6. la recherche filtre par nom',sr.length>=1&&sr.every(x=>/bolter/i.test(x)),sr);
+await t.ev(()=>{const i=document.querySelector('.c2q');i.value='';i.dispatchEvent(new Event('input',{bubbles:true}))});
+/* sélection : même résultat que l'ancien gestionnaire */
+const before=await t.ev(()=>document.querySelector('.c2side').textContent);
+await t.ev(()=>{const r=[...document.querySelectorAll('.c2r')].find(x=>x.querySelector('[data-bld=figo]')&&!x.classList.contains('off'));r.querySelector('.c2rh').click()});await t.wait(300);
+await t.ev(()=>document.querySelector('.c2r.open [data-bld=figo]').click());await t.wait(500);
+const after=await t.ev(()=>document.querySelector('.c2side').textContent);
+t.ok('C7. un choix met à jour « Équipement sélectionné » via le moteur existant',before!==after,{before:before.slice(0,80),after:after.slice(0,80)});
+const hd=await t.ev(()=>({ok:!!document.querySelector('.c2val.ok,.c2val.part'),btn:document.querySelector('.cdok').disabled}));
+t.ok('C8. équipement valide → « Confirmer » actif',hd.ok&&!hd.btn,hd);
+/* restrictions : lance-grenades (1 maximum) bloqué pour la figurine suivante, avec explication */
 await t.ev(()=>document.querySelector('[data-bld=fignav][data-i="1"]').click());await t.wait(400);
-await t.ev(()=>document.querySelector('[data-bld=cdr][data-k=s]').click());await t.wait(300);
-await t.ev(()=>document.querySelector('.cdd[data-cd=s] [data-bld=figo]').click());await t.wait(500);
+await t.ev(()=>{const r=[...document.querySelectorAll('.c2r')].find(x=>/lance-grenades|grenade launcher/i.test(x.dataset.t));r.querySelector('.c2rh').click()});await t.wait(300);
+await t.ev(()=>{const b=document.querySelector('.c2r.open [data-bld=figo]');b&&b.click()});await t.wait(500);
 await t.ev(()=>document.querySelector('[data-bld=fignav][data-i="2"]').click());await t.wait(400);
-await t.ev(()=>document.querySelector('[data-bld=cdr][data-k=s]').click());await t.wait(300);
-const lk=await t.ev(()=>{const c=document.querySelector('.cdd[data-cd=s] .cdc');return{off:c.classList.contains('off'),dis:c.querySelector('.cdm').disabled,why:(c.querySelector('.cdw')||{}).textContent||'',tag:c.querySelector('.cdt').textContent}});
-t.ok('C8. 1 seul lance-grenades : la carte est bloquée et explique pourquoi',lk.off&&lk.dis&&lk.why.length>5,lk);
-t.ok('C9. un clic sur une carte bloquée ne change rien',await t.ev(()=>{const b=document.querySelector('.cdd[data-cd=s] .cdm');b.click();return document.querySelector('.cdd[data-cd=s] .cdc').classList.contains('off')}));
-/* confirmation désactivée quand l'équipement est invalide (état forcé directement dans les données) */
+await t.ev(()=>{const r=[...document.querySelectorAll('.c2r')].find(x=>/lance-grenades|grenade launcher/i.test(x.dataset.t));r.querySelector('.c2rh').click()});await t.wait(300);
+const lk=await t.ev(()=>{const r=document.querySelector('.c2r.open');return{off:r.classList.contains('off'),btn:!!r.querySelector('[data-bld=figo]'),why:[...r.querySelectorAll('.c2rl.no')].map(x=>x.textContent).join(' ')}});
+t.ok('C9. 1 seul lance-grenades : ligne bloquée, aucun bouton de choix, explication affichée',lk.off&&!lk.btn&&lk.why.length>5,lk);
+/* confirmation désactivée quand invalide */
 await t.ev(()=>{const c=BLDSTATE.cfg;c.figs.forEach((f,i)=>{if(i>0){f.c=f.c||{};f.c[2]=[0]}})});
 await t.ev(()=>document.querySelector('[data-bld=cmode]').click());await t.wait(300);await t.ev(()=>document.querySelector('[data-bld=cmode]').click());await t.wait(400);
 const forced=await t.ev(()=>{const b=document.querySelector('.cdok');return b?b.disabled:'nobtn'});
-t.ok('C10. équipement invalide → « Confirmer » désactivé et erreur affichée',forced===true&&await t.ev(()=>/corriger/i.test(document.querySelector('.cdsv').textContent)),forced);
-/* images : générique, import, hors ligne après rechargement, suppression */
-t.ok('C11. sans image importée : dessin représentatif (≈) ou icône générique, + bouton image',await t.ev(()=>!!document.querySelector('.cdi.rep, .cdi.gen')&&!!document.querySelector('[data-bld=cimg]')));
+t.ok('C10. équipement invalide → « Confirmer » désactivé et erreur visible',forced===true&&await t.ev(()=>!!document.querySelector('.c2val.bad')),forced);
+/* images */
+t.ok('C11. chaque ligne a une image (IA, dessin ou icône) et le bouton pour la changer',await t.ev(()=>[...document.querySelectorAll('.c2r')].every(r=>!!r.querySelector('.c2im .cdi'))&&!!document.querySelector('.c2img')));
 const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAFUlEQVR42mP8z8BQz0AEYBxVSF+FABJADq0qgAAAAABJRU5ErkJggg==','base64');fs.writeFileSync('/tmp/wimg.png',png);
-await t.ev(()=>{BLDSTATE.cdr=null});await t.ev(()=>document.querySelector('[data-bld=cimg]').click());await t.wait(300);
+await t.ev(()=>{BLDSTATE.c2o=null;const r=document.querySelector('.c2r');r.querySelector('.c2rh').click()});await t.wait(300);
+await t.ev(()=>document.querySelector('.c2r.open .c2img').click());await t.wait(300);
 const [fc]=await Promise.all([t.p.waitForEvent('filechooser'),t.ev(()=>document.querySelector('#cdim [data-a=pick]').click())]);await fc.setFiles('/tmp/wimg.png');await t.wait(700);
 t.ok('C12. aperçu avant validation',await t.ev(()=>!!document.querySelector('#cdim .cdprev img')&&!!document.querySelector('#cdim [data-a=ok]')));
-const wid=await t.ev(()=>document.querySelector('[data-bld=cimg]').dataset.w);
+const wid=await t.ev(()=>{const m=[...document.querySelectorAll('#cdim')][0];return CDK&&document.querySelector('.c2r.open .c2img').dataset.w});
 await t.ev(()=>document.querySelector('#cdim [data-a=ok]').click());await t.wait(600);
-t.ok('C13. image enregistrée, associée à l\'identifiant exact de l\'arme',await t.ev(w=>CDK.imgs.has(w)&&!!document.querySelector('.cdi.has img'),wid),wid);
+t.ok('C13. image enregistrée, associée à l\'identifiant exact de l\'arme',await t.ev(w=>CDK.imgs.has(w),wid),wid);
 await t.p.reload();await t.wait(3500);await t.ev(async()=>{await BIB.init()});
 const idb=await t.ev(w=>new Promise(r=>{const q=indexedDB.open('hammer-wimg',1);q.onsuccess=()=>{const g=q.result.transaction('i').objectStore('i').get(w);g.onsuccess=()=>r(!!g.result)}}),wid);
 t.ok('C14. l\'image survit au rechargement (stockage local, hors ligne)',idb);
-await t.ev(w=>{const m=document.querySelector('[data-bld=cimg][data-w="'+w+'"]');return 0},wid);
-/* catalogue : familles, provenance, priorité de l'image importée, confirmation, rétablissement */
-const fam=await t.ev(()=>{const f=n=>{const x=CDK.famOf(CDK.wid(n));return x?x.k:null};return{a:f('Bolt Rifle'),b:f('Fusil bolter'),c:f('Tesla cannon'),d:f('Bolt of Tzeentch'),e:f('Close combat weapon'),g:f('Power sword'),h:f('Épée énergétique')}});
+await t.ev(async w=>{await CDK.idel(w)},wid);
+/* catalogue d'images : familles, provenance, priorité */
+const fam=await t.ev(()=>{const f=n=>{const x=CDK.famOf(CDK.wid(n));return x?x.k:null};return{a:f('Bolt Rifle'),b:f('Fusil bolter'),c:f('Tesla cannon'),d:f('Bolt of Tzeentch'),e:f('Close combat weapon')}});
 t.ok('C16. « Bolt Rifle » et « Fusil bolter » → même identifiant, même famille (bolter)',fam.a==='bolter'&&fam.b==='bolter',fam);
-t.ok('C17. pas de rapprochement hasardeux : canon tesla, Bolt of Tzeentch et arme de mêlée standard restent génériques',fam.c===null&&fam.d===null&&fam.e===null,fam);
-const inf=await t.ev(w=>({p:CDK.imgInfo(w),g:CDK.imgInfo('w:close combat weapon','blade')}),'w:bolt rifle');
-t.ok('C18. provenance et statut : proche (dessin HAMMER) vs générique, jamais « officielle »',inf.p.st==='proche'&&/original/i.test(inf.p.src)&&inf.g.st==='generique'&&!/officiel/i.test(JSON.stringify(inf)),inf);
+t.ok('C17. pas de rapprochement hasardeux : tesla, Bolt of Tzeentch et arme de mêlée standard restent génériques',fam.c===null&&fam.d===null&&fam.e===null,fam);
+const inf=await t.ev(()=>({b:CDK.imgInfo('w:bolt rifle'),g:CDK.imgInfo('w:close combat weapon','blade'),p:CDK.imgInfo('w:power sword')}));
+t.ok('C18. statuts honnêtes : bolter = générée par IA (jamais officielle), épée = dessin proche, inconnue = générique',inf.b.st==='ia'&&/IA/.test(inf.b.src)&&inf.p.st==='proche'&&inf.g.st==='generique'&&!/"st":"officiel|exacte/i.test(JSON.stringify(inf)),inf);
 await t.ev(async()=>{await CDK.iput('w:bolt rifle','data:image/png;base64,iVBORw0KGgo=')});
-t.ok('C19. une image importée est prioritaire sur le dessin automatique',await t.ev(()=>CDK.imgInfo('w:bolt rifle').st==='perso'));
+t.ok('C19. une image importée est prioritaire sur l\'image IA',await t.ev(()=>CDK.imgInfo('w:bolt rifle').st==='perso'));
 await t.ev(async()=>{await CDK.idel('w:bolt rifle')});
-t.ok('C20. supprimer l\'image perso rétablit l\'association automatique',await t.ev(()=>CDK.imgInfo('w:bolt rifle').st==='proche'));
-/* mode liste conservé */
+t.ok('C20. supprimer l\'image perso rétablit l\'image IA',await t.ev(()=>CDK.imgInfo('w:bolt rifle').st==='ia'));
 await t.ev(()=>{localStorage.setItem('hammer-cdk-mode','list')});
 await H.openFig(t,u,0,'edit');await t.wait(300);
 t.ok('C15. le mode liste (ancien affichage) reste disponible',await t.ev(()=>!document.querySelector('.cdk')&&document.querySelectorAll('details.bld-dr').length>0));

@@ -74,15 +74,17 @@ const SV={
  talons:'<path d="M8 38C20 18 44 10 70 12c-14 2-26 8-34 20M20 40C34 24 56 18 86 22c-16 0-30 6-40 20M34 42C48 30 66 26 100 32c-20-2-34 4-44 14"/>',
  knife:'<path d="M18 28h18v6H18z"/><path d="M36 25h4v12h-4z"/><path d="M40 28h50l13 3-13 3H40z"/>'};
 const CAT_META={src:"Dessin original créé pour HAMMER (SVG vectoriel, 2026-12-05)",lic:"Création originale : libre d'usage dans HAMMER. Aucune image de Games Workshop ni d'un autre site n'est incluse."};
+const AIMG=/*__AIMG__*/{};
 const famOf=id=>{const x=String(id||"").replace(/^w:/,"");const f=FAM.find(([k,re])=>re.test(x));return f?{k:f[0],lab:f[2]}:null};
 const ico=k=>`<svg viewBox="0 0 120 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${SV[k]||SV.box}</svg>`;
 function gclass(ws,fxk){if(!ws||!ws.length)return"box";const w=ws[0],mel=!w.range||/m[êe]l/i.test(w.range);if(mel)return"blade";const caps=String(w.caps||"").toLowerCase();
  if(/pistol|pistolet|rapproch/.test(caps))return"pistol";if(/heavy|lourd|blast|déflagration|torrent|indirect/.test(caps))return"heavy";return"rifle"}
 /* statut de l'illustration : custom (importée) | proche (dessin représentatif) | generique */
 function imgInfo(id,k){const u=IMG.get(id);if(u){const o=typeof u==="string"?{u,at:0,src:"Importée par l'utilisateur"}:u;return{st:"perso",u:o.u,at:o.at,src:o.src||"Importée par l'utilisateur",lab:"Image personnelle"}}
- const f=famOf(id);if(f&&SV[f.k])return{st:"proche",svg:f.k,lab:"Dessin représentatif : "+f.lab,src:CAT_META.src,lic:CAT_META.lic};
+ const f=famOf(id);if(f&&AIMG[f.k])return{st:"ia",u:AIMG[f.k],at:0,src:"Générée par IA (Mammouth AI, gpt-image-2) à partir d'une maquette fournie par l'utilisateur, 2026-12-06",lab:"Image générée par IA : "+f.lab,lic:"Illustration générée pour HAMMER, usage personnel. Pas une image officielle."};
+ if(f&&SV[f.k])return{st:"proche",svg:f.k,lab:"Dessin représentatif : "+f.lab,src:CAT_META.src,lic:CAT_META.lic};
  return{st:"generique",svg:k||"box",lab:"Icône générique (aucune image pour cette arme)",src:"Icône générique HAMMER (dessinée d'après le type de profil)",lic:CAT_META.lic}}
-const STL={perso:"Image personnelle",proche:"Image représentative proche",generique:"Icône générique"};
+const STL={ia:"Générée par IA",perso:"Image personnelle",proche:"Image représentative proche",generique:"Icône générique"};
 function pictoOf(id,k){const i=imgInfo(id,k);if(i.u)return`<span class="cdi has" title="${E(i.lab)}"><img src="${i.u}" alt=""></span>`;
  return`<span class="cdi ${i.st==="proche"?"rep":"gen"}" title="${E(i.lab)}">${ico(i.svg)}${i.st==="proche"?'<i class="cdst">≈</i>':""}</span>`}
 /* caractéristiques compactes d'une liste d'objets (profil de la bibliothèque, ou profil fourni à défaut) */
@@ -103,29 +105,35 @@ function drawerOf(e,o){const from=(o.rule.from||[]).map(n=>({n})),af=[].concat(.
  if(!from.length)return ka==="n"?"o":"s";if(kf==="m")return"m";if(kf==="t"||kf==="x")return"r";return ka==="n"?"o":(ka==="m"?"m":"r")}
 function html(c,e,M,v,sel,FX,lib){iload();
  const f=c.figs[sel],opts=EQE.options(M,c.size,c.figs,sel),fin=(v.final[sel]||[]),hasIt=n=>fin.some(x=>x.q>0&&lckBase(x.n)===lckBase(n));
- const D={r:{c:[],s:[]},s:{c:[],s:[]},m:{c:[],s:[]},o:{c:[],s:[]}},cov=new Set();
- opts.forEach(o=>{const d=drawerOf(e,o),r=o.rule,selA=o.alts.find(x=>x.sel),hasFrom=!!(r.from&&r.from.length),gone=hasFrom&&!selA&&!r.from.every(hasIt),cur=((f.c||{})[r.id]||[]).length;
+ const rows=[],cov=new Set(),pw=((pcOf(e.lib)||{}).wg)||[],lines=[];let costSel=0;
+ const KD={r:"Arme de tir",s:"Arme de tir",m:"Arme de mêlée",o:"Équipement"};
+ opts.forEach(o=>{const d=drawerOf(e,o),r=o.rule,selA=o.alts.find(x=>x.sel),hasFrom=!!(r.from&&r.from.length),gone=hasFrom&&!selA&&!r.from.every(hasIt);
   (r.from||[]).forEach(n=>cov.add(lckBase(n)));if(selA)(r.alts[selA.ai]||[]).forEach(x=>cov.add(lckBase(x.n)));
-  const used=c.figs.filter(g=>((g.c||{})[r.id]||[]).length).length,cap=(typeof o.cap==="number"&&o.cap>0)?o.cap:null,pw=((pcOf(e.lib)||{}).wg)||[];
-  let h=`<div class="cdg"><div class="cdgh">${hasFrom?"Remplacer · "+E(o.from):"Ajouter"}${r.bsd?' <span class="cdbs" title="Option lue dans BSData">BSData</span>':""}${cap!=null?`<span class="cdq">${used} / ${cap} dans l'unité</span>`:""}</div><div class="cdgr">`;
+  const used=c.figs.filter(g=>((g.c||{})[r.id]||[]).length).length,cap=(typeof o.cap==="number"&&o.cap>0)?o.cap:null;
+  if(cap!=null)lines.push({ok:used<=cap,t:`${E(hasFrom?o.from:"Option")} : ${used} / ${cap} dans l'unité`});
   if(hasFrom){const items=r.from.map(n=>({n})),st=stat(e,items);
-   h+=card({id:wid(r.from[0]),name:o.from,st,on:!selA&&!gone,off:gone,why:gone?"remplacé par un autre choix":"",tag:gone?"🔒 REMPLACÉ":selA?"REVENIR ↩":"ÉQUIPÉ",tcls:!selA&&!gone?"eq":"",attr:`data-bld="figbase" data-r="${r.id}"`,sub:"De base"})}
+   rows.push({id:wid(r.from[0]),name:o.from,st,d,on:!selA&&!gone,off:gone,why:gone?"Remplacé par un autre choix.":"",state:gone?"lock":selA?"back":"eq",attr:`data-bld="figbase" data-r="${r.id}"`,line:"Arme de base de la figurine",act:selA?"Revenir à l'arme de base":"",rule:r,cap,used})}
   o.alts.slice().sort((x,y)=>(y.ok||y.sel?1:0)-(x.ok||x.sel?1:0)).forEach(a=>{const items=r.alts[a.ai]||[],st=stat(e,items);let pts=0;items.forEach(x=>{const m=pw.find(w=>lckBase(w.n)===lckBase(x.n));if(m)pts+=(x.q||1)*m.pts});
-   const lock=!a.ok&&!a.sel;
-   h+=card({id:wid((items[0]||{}).n),name:a.txt,st,on:a.sel,off:lock,why:lock?a.why:"",pts,tag:a.sel?(hasFrom?"ÉQUIPÉ ✓":"RETIRER −"):lock?"INDISPONIBLE":"CHOISIR +",tcls:a.sel?"eq":lock?"no":"",attr:`data-bld="figo" data-r="${r.id}" data-a="${a.ai}"`,sub:hasFrom?"Remplacement":"Option",
-    all:a.ok&&r.kind==="any"?`<button type="button" class="cdall" data-bld="figall" data-r="${r.id}" data-a="${a.ai}" title="Appliquer à toutes les figurines possibles">Toutes</button>`:""})});
-  h+=`</div></div>`;D[d].c.push(h);D[d].s.push(selA?"✓ "+selA.txt:(hasFrom?o.from:"aucun"))});
- /* ce que porte la figurine et qui n'est lié à aucune option : équipement inclus (non modifiable) */
- fin.filter(x=>x.q>0&&!cov.has(lckBase(x.n))).forEach(x=>{const items=[{n:x.n}],st=stat(e,items);let d="o";if(st)d=st.m?"m":"r";
-  D[d].c.unshift(`<div class="cdg fixg"><div class="cdgr">${card({id:wid(x.n),name:EQE.itemTxt(x.n)+(x.q>1?" ×"+x.q:""),st,fix:true,tag:"INCLUSE",tcls:"inc",sub:"Inclus"})}</div></div>`);D[d].s.unshift(EQE.itemTxt(x.n)+(x.q>1?" ×"+x.q:""))});
- const open=BLD.cdr;
- let h=`<div class="cdk"><div class="cdkh"><span>Équipement de la figurine</span><button type="button" class="cdmode" data-bld="cmode" title="Revenir à l'affichage en liste">☰ Liste</button></div>`;
- DRW.forEach(([k,t,ic])=>{const dd=D[k];if(!dd.c.length)return;const sm=dd.s.join(" · ");
-  h+=`<section class="cdd${open===k?" open":""}" data-cd="${k}"><button type="button" class="cdh" data-bld="cdr" data-k="${k}" aria-expanded="${open===k}"><span class="cdhi">${ic}</span><span class="cdht"><b>${t}</b><small>${E(sm||"—")}</small></span><span class="cdhc">▾</span></button><div class="cdbx"><div class="cdbi">${dd.c.join("")}</div></div></section>`});
- if(!DRW.some(([k])=>D[k].c.length))h+=`<p class="cdnone">Cette figurine n'a aucun équipement connu.</p>`;
- /* récapitulatif + confirmation : l'état vient de la validation existante */
- const hard=v.errors.filter(x=>!x.soft),ok=!hard.length;
- h+=`<div class="cdsum"><div class="cdsh">APERÇU DE LA FIGURINE</div>${fin.filter(x=>x.q>0).map(x=>`<div class="cdsl"><span>${E(EQE.itemTxt(x.n))}</span><b>${x.q>1?x.q+" ×":"1 ×"}</b></div>`).join("")||'<p class="cdnone">Aucun équipement connu.</p>'}<div class="cdsv ${ok?(M.reliable?"ok":"part"):"bad"}"><b>${ok?(M.reliable?"✅ Équipement valide":"🟡 Aucune erreur — vérification partielle"):"❌ Équipement à corriger"}</b>${ok?(M.reliable?"<span>Aucun choix obligatoire ne manque.</span>":""):`<span>${hard.slice(0,3).map(x=>E(x.msg)).join("<br>")}</span>`}</div><button type="button" class="cdok" data-bld="figback" ${ok?"":"disabled"}>CONFIRMER L'ÉQUIPEMENT</button></div></div>`;
+   const lock=!a.ok&&!a.sel;if(a.sel)costSel+=pts;
+   rows.push({id:wid((items[0]||{}).n),name:a.txt,st,d,on:a.sel,off:lock,why:lock?a.why:"",pts,state:a.sel?"eq":lock?"lock":"add",attr:`data-bld="figo" data-r="${r.id}" data-a="${a.ai}"`,line:hasFrom?"Remplace : "+o.from:"Option ajoutée",act:a.sel?(hasFrom?"Retirer ce choix":"Retirer"):"Choisir",all:a.ok&&r.kind==="any"?`<button type="button" class="c2all" data-bld="figall" data-r="${r.id}" data-a="${a.ai}">Appliquer à toutes les figurines possibles</button>`:"",rule:r,cap,used})})});
+ fin.filter(x=>x.q>0&&!cov.has(lckBase(x.n))).forEach(x=>{const st=stat(e,[{n:x.n}]);let d="o";if(st)d=st.m?"m":"r";
+  rows.unshift({id:wid(x.n),name:EQE.itemTxt(x.n)+(x.q>1?" ×"+x.q:""),st,d,on:true,fix:true,state:"inc",line:"Inclus avec la figurine (non modifiable)"})});
+ const ST={eq:"✓",back:"✓",add:"+",lock:"🔒",inc:"•"};
+ const rowH=(r,i)=>{const s=r.st,k=s?s.k:"box";const open=BLD.c2o===String(i);
+  const stats=s?`<div class="c2st"><span><i>${s.m?"Type":"Portée"}</i><b>${E(s.rg)}</b></span><span><i>A</i><b>${E(g1(s.a))}</b></span><span><i>F</i><b>${E(g1(s.f))}</b></span><span><i>PA</i><b>${E(g1(s.pa))}</b></span><span><i>D</i><b>${E(g1(s.d))}</b></span></div><p class="c2ln"><b>Règles :</b> ${s.caps.length?E(s.caps.join(", ")):'<span class="c2mu">Aucune règle spéciale.</span>'}${s.more>0?` <span class="c2mu">(+${s.more} autre${s.more>1?"s":""} profil${s.more>1?"s":""})</span>`:""}</p>`:`<p class="c2ln c2mu">Pas de profil dans les données.</p>`;
+  const rl=[];rl.push(`<div class="c2rl ok">${E(r.line)}</div>`);
+  if(r.cap!=null)rl.push(`<div class="c2rl ${r.used<=r.cap?"ok":"no"}">Maximum ${r.cap} dans l'unité (actuellement ${r.used})</div>`);
+  if(r.why)rl.push(`<div class="c2rl no">${E(r.why)}</div>`);else if(!r.fix&&!r.off)rl.push(`<div class="c2rl ok">Peut être choisie par cette figurine</div>`);
+  if(r.pts)rl.push(`<div class="c2rl ok">+${r.pts} pts</div>`);
+  const btn=r.fix?"":r.off?"":(r.act?`<button type="button" class="c2go ${r.on?"alt":""}" ${r.attr}>${E(r.act)}</button>`:"");
+  return`<div class="c2r${open?" open":""}${r.on?" on":""}${r.off?" off":""}" data-k="${r.d}" data-t="${E(String(r.name).toLowerCase())}" data-i="${i}"><button type="button" class="c2rh" data-bld="c2o" data-i="${i}" aria-expanded="${open}"><span class="c2im">${pictoOf(r.id,k)}</span><span class="c2nm"><b>${E(r.name)}</b><small>${KD[r.d]}${r.pts?` · +${r.pts} pts`:""}</small></span><span class="c2s ${r.state}">${ST[r.state]}</span><span class="c2ch">▾</span></button><div class="c2bd"><div class="c2bi">${stats}<div class="c2rls"><b>Restrictions :</b>${rl.join("")}</div><div class="c2ac">${btn}${r.all||""}<button type="button" class="c2img" data-bld="cimg" data-w="${E(r.id)}" data-n="${E(r.name)}">${IMG.has(r.id)?"🖼 Changer l'image":"📷 Ajouter une image"}</button></div></div></div></div>`};
+ const flt=BLD.c2f||"all",hard=v.errors.filter(x=>!x.soft),soft=v.errors.filter(x=>x.soft),ok=!hard.length;
+ /* équipement sélectionné : somme sur toute l'unité */
+ const tot={};(v.final||[]).forEach(L=>(L||[]).forEach(x=>{if(x.q>0){const k=lckBase(x.n);(tot[k]=tot[k]||{n:x.n,q:0}).q+=x.q}}));
+ const sel2=Object.values(tot).map(x=>{const st=stat(e,[{n:x.n}]);return`<div class="c2sl"><span class="c2im s">${pictoOf(wid(x.n),st?st.k:"box")}</span><b>${E(EQE.itemTxt(x.n))}</b><em>×${x.q}</em></div>`}).join("")||'<p class="c2mu">Aucun équipement connu.</p>';
+ const glob=lines.map(l=>`<div class="c2rl ${l.ok?"ok":"no"}">${l.t}</div>`).join("")+hard.map(x=>`<div class="c2rl no">${E(x.msg)}</div>`).join("")+soft.slice(0,3).map(x=>`<div class="c2rl warn">${E(x.msg)}</div>`).join("")+(ok&&!lines.length?`<div class="c2rl ok">${M.reliable?"Aucun choix obligatoire ne manque.":"Aucune erreur détectée (vérification partielle)."}</div>`:"");
+ const chips=[["all","Toutes"],["r","Tir"],["m","Mêlée"],["o","Équip."]].map(([k,t])=>`<button type="button" class="c2f${flt===k?" on":""}" data-bld="c2f" data-f="${k}">${t}</button>`).join("");
+ let h=`<div class="cdk cdk2"><div class="cdkh"><span>Équipement de la figurine</span><button type="button" class="cdmode" data-bld="cmode" title="Revenir à l'affichage en liste">☰ Liste</button></div><div class="c2grid"><section class="c2cat"><div class="c2h"><b>Catalogue des armes</b><small>${rows.length} disponible${rows.length>1?"s":""}</small></div><input class="c2q" type="search" placeholder="Rechercher une arme…" value="${E(BLD.c2q||"")}" aria-label="Rechercher une arme"><div class="c2fl">${chips}</div><div class="c2list">${rows.map(rowH).join("")||'<p class="c2mu">Cette figurine n\'a aucun équipement connu.</p>'}</div></section><aside class="c2side"><section class="c2box"><div class="c2h"><b>Équipement sélectionné</b></div>${sel2}</section><section class="c2box"><div class="c2h"><b>Restrictions globales</b></div>${glob}${costSel?`<div class="c2cost"><span>Coût des options</span><b>+${costSel} pts</b></div>`:""}</section><div class="c2val ${ok?(M.reliable?"ok":"part"):"bad"}"><b>${ok?(M.reliable?"✔ Équipement valide":"Aucune erreur — vérification partielle"):"Équipement à corriger"}</b></div><button type="button" class="cdok" data-bld="figback" ${ok?"":"disabled"}>CONFIRMER L'ÉQUIPEMENT</button></aside></div></div>`;
  try{h+=fxBlockHtml(FX)}catch(_){}
  return h}
 /* ----- fenêtre « image de l'arme » : aperçu, validation, remplacement, suppression ----- */
@@ -136,7 +144,7 @@ function imgModal(id,name){document.getElementById("cdim")&&document.getElementB
   ov.innerHTML=`<div class="pn dlgp na cdpn"><h3 style="margin:0 0 6px">Image de « ${E(name)} »</h3><div class="cdprev">${cur?`<img src="${cur}" alt="">`:`<span class="cdi ${inf.st==="proche"?"rep":"gen"}">${ico(inf.svg)}</span>`}</div>
   <div class="cdprov"><b>${pend?"Nouvelle image (aperçu)":E(STL[inf.st])}</b><br>${pend?"À valider pour l'enregistrer.":`${E(inf.lab)}<br>Source : ${E(inf.src)}${d?" · "+d:""}${inf.lic?"<br>Licence : "+E(inf.lic):""}`}<br><small>Identifiant de l'arme : ${E(id)}</small></div>
   <p class="mu" style="font-size:12px;margin:8px 0">Une image importée reste prioritaire sur l'image automatique et n'est jamais remplacée sans ta confirmation. Utilise seulement une image dont tu as le droit de te servir.</p>
-  <div class="cdbtn"><button type="button" class="b p" data-a="pick">📁 ${inf.u?"Remplacer par une image du téléphone":"Importer une image du téléphone"}</button><a class="b" href="${q}" target="_blank" rel="noopener noreferrer" style="text-align:center;text-decoration:none">🔎 Rechercher une autre illustration</a>${pend?`<button type="button" class="b p" data-a="ok">✔ Valider cette image</button>`:""}${!pend&&inf.u?`<button type="button" class="b" data-a="auto">↩ Rétablir l'association automatique</button><button type="button" class="b x" data-a="del">🗑 Supprimer mon image</button>`:""}<button type="button" class="b" data-a="no">Fermer</button></div></div>`};
+  <div class="cdbtn"><button type="button" class="b p" data-a="pick">📁 ${inf.st==="perso"?"Remplacer par une image du téléphone":"Importer une image du téléphone"}</button><a class="b" href="${q}" target="_blank" rel="noopener noreferrer" style="text-align:center;text-decoration:none">🔎 Rechercher une autre illustration</a>${pend?`<button type="button" class="b p" data-a="ok">✔ Valider cette image</button>`:""}${!pend&&inf.st==="perso"?`<button type="button" class="b" data-a="auto">↩ Rétablir l'association automatique</button><button type="button" class="b x" data-a="del">🗑 Supprimer mon image</button>`:""}<button type="button" class="b" data-a="no">Fermer</button></div></div>`};
  draw();document.body.appendChild(ov);
  const hasOwn=()=>{const u=IMG.get(id);return !!u};
  ov.addEventListener("click",async ev=>{if(ev.target===ov){ov.remove();return}const b=ev.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;
@@ -146,11 +154,15 @@ function imgModal(id,name){document.getElementById("cdim")&&document.getElementB
   if(a==="pick"){const inp=document.createElement("input");inp.type="file";inp.accept="image/*";inp.onchange=()=>{const fl=inp.files&&inp.files[0];if(!fl)return;const rd=new FileReader();rd.onload=()=>{const im=new Image();im.onload=()=>{const M=360,s=Math.min(1,M/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.max(1,Math.round(im.width*s));cv.height=Math.max(1,Math.round(im.height*s));cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);let u="";try{u=cv.toDataURL("image/webp",.85);if(!/^data:image\/webp/.test(u))u=cv.toDataURL("image/jpeg",.85)}catch(_){u=rd.result}pend=u;draw()};im.onerror=()=>{try{toast("Image illisible")}catch(_){}};im.src=rd.result};rd.readAsDataURL(fl)};inp.click()}})}
 /* ----- actions (appelées par le gestionnaire de clics existant) : true = traité ici ----- */
 function act(a,b,c){
- if(a==="fig"||a==="fignav"||a==="figback"||a==="figo"||a==="figbase"||a==="figall"){BLD.cdr=null;return false}
+ if(a==="fig"||a==="fignav"||a==="figback"||a==="figo"||a==="figbase"||a==="figall"){BLD.cdr=null;BLD.c2o=null;return false}
  if(a==="cdr"){const k=b.dataset.k,was=BLD.cdr===k;BLD.cdr=was?null:k;const root=b.closest(".cdk");if(root){root.querySelectorAll(".cdd").forEach(s=>{const o=!was&&s.dataset.cd===k;s.classList.toggle("open",o);const h=s.querySelector(".cdh");h&&h.setAttribute("aria-expanded",o)});if(!was){const s=root.querySelector('.cdd[data-cd="'+k+'"]');try{setTimeout(()=>s&&s.scrollIntoView({block:"nearest",behavior:"smooth"}),180)}catch(_){}}}return true}
+ if(a==="c2o"){const i=b.dataset.i,was=BLD.c2o===i;BLD.c2o=was?null:i;const root=b.closest(".c2list");if(root){root.querySelectorAll(".c2r").forEach(r=>{const o=!was&&r.dataset.i===i;r.classList.toggle("open",o);const h=r.querySelector(".c2rh");h&&h.setAttribute("aria-expanded",o)})}return true}
+ if(a==="c2f"){BLD.c2f=b.dataset.f;const root=b.closest(".c2cat");if(root){root.querySelectorAll(".c2f").forEach(x=>x.classList.toggle("on",x===b));c2apply(root)}return true}
  if(a==="cmode"){try{localStorage.setItem(MK,on()?"list":"cards")}catch(_){}render();return true}
  if(a==="cimg"){imgModal(b.dataset.w,b.dataset.n||"");return true}
  return false}
+function c2apply(root){const q=(BLD.c2q||"").trim().toLowerCase(),f=BLD.c2f||"all";root.querySelectorAll(".c2r").forEach(r=>{const k=r.dataset.k,okf=f==="all"||(f==="r"?(k==="r"||k==="s"):k===f),okq=!q||r.dataset.t.indexOf(q)>=0;r.style.display=okf&&okq?"":"none"})}
+try{document.addEventListener("input",e=>{const t=e.target;if(t&&t.classList&&t.classList.contains("c2q")){BLD.c2q=t.value;c2apply(t.closest(".c2cat"))}})}catch(_){}
 /* bouton pour revenir aux cartes depuis la liste */
 function toggleHtml(){return on()?"":`<button type="button" class="b" data-bld="cmode" style="margin:6px 0">▦ Afficher en cartes</button>`}
 const css=`.cdk{background:#070a09;border:1px solid #1f2924;border-radius:16px;padding:10px;margin:12px 0;color:#e8efe9}
@@ -174,7 +186,30 @@ const css=`.cdk{background:#070a09;border:1px solid #1f2924;border-radius:16px;p
 .cdsum{border:1px solid #2b3631;border-radius:14px;background:#10161a;padding:10px 12px;margin-top:10px}.cdsh{font-size:11px;letter-spacing:.1em;color:#C89B3C;font-weight:800;margin-bottom:6px}.cdsl{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid #1f2924;font-size:14px}.cdsl b{color:#7ee2a4;white-space:nowrap}
 .cdsv{margin:8px 0;font-size:13px}.cdsv span{display:block;color:#9fb0a6;margin-top:2px}.cdsv.ok b{color:#7ee2a4}.cdsv.part b{color:#e6c46a}.cdsv.bad b{color:#ff9c9c}.cdsv.bad span{color:#ffb3b3}
 .cdok{display:block;width:100%;min-height:48px;border:0;border-radius:12px;background:#C89B3C;color:#1b1405;font:inherit;font-weight:800;letter-spacing:.07em;font-size:14px;cursor:pointer}.cdok[disabled]{background:#2b3631;color:#7d8a83;cursor:not-allowed}
-.cdnone{color:#8d9b93;font-size:13px;margin:6px 2px}.cdpn{background:#10161a;color:#e8efe9}.cdprev{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:140px;background:#070a09;border-radius:12px;padding:8px}.cdprev img{max-width:100%;max-height:220px;object-fit:contain}.cdprev .cdi{width:140px;height:70px}.cdbtn{display:grid;gap:8px}`;
+.cdnone{color:#8d9b93;font-size:13px;margin:6px 2px}.cdpn{background:#10161a;color:#e8efe9}.cdprev{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:140px;background:#070a09;border-radius:12px;padding:8px}.cdprev img{max-width:100%;max-height:220px;object-fit:contain}.cdprev .cdi{width:140px;height:70px}.cdbtn{display:grid;gap:8px}
+/* écran « catalogue des armes » (d'après la maquette) */
+.cdk2 .c2grid{display:grid;gap:12px}@media(min-width:900px){.cdk2 .c2grid{grid-template-columns:1.6fr 1fr;align-items:start}}
+.c2cat,.c2box{border:1px solid #2b3631;border-radius:14px;background:#10161a;padding:10px}.c2box{margin-bottom:10px}
+.c2h{display:flex;align-items:baseline;gap:8px;margin:0 0 8px}.c2h b{font-size:16px;color:#F1CC67}.c2h small{color:#8d9b93;font-size:12px}
+.c2q{width:100%;box-sizing:border-box;background:#0b0f0d;border:1px solid #2b3631;border-radius:10px;color:#e8efe9;padding:10px 12px;font:inherit;font-size:15px;margin:0 0 8px}
+.c2fl{display:flex;gap:6px;overflow-x:auto;margin:0 0 8px}.c2f{flex:1;white-space:nowrap;border:1px solid #2b3631;background:#161d19;color:#e8efe9;border-radius:10px;padding:8px 10px;font:inherit;font-size:13px;cursor:pointer;min-height:40px}.c2f.on{border-color:#C89B3C;background:#2a210d;color:#F1CC67;font-weight:700}
+.c2list{display:flex;flex-direction:column;gap:6px}
+.c2r{border:1px solid #2b3631;border-radius:12px;background:#161d19;overflow:hidden}.c2r.on{border:1.5px solid #C89B3C}.c2r.off .c2rh{opacity:.5}.c2r.open{border-color:#C89B3C;background:#1b1a13}
+.c2rh{display:flex;align-items:center;gap:10px;width:100%;min-height:58px;padding:6px 10px;background:none;border:0;color:#e8efe9;font:inherit;text-align:left;cursor:pointer;touch-action:manipulation}
+.c2im{flex:none;width:78px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:8px;overflow:hidden;background:#161d19}.c2im .cdi{width:100%;height:100%;background:none;border-radius:0}.c2im .cdi img{width:100%;height:100%;object-fit:contain}.c2im.s{width:56px;height:30px}
+.c2nm{flex:1;min-width:0;display:flex;flex-direction:column}.c2nm b{font-size:15px;line-height:1.2}.c2nm small{font-size:12px;color:#9fb0a6}
+.c2s{flex:none;width:26px;text-align:center;font-weight:800;color:#8d9b93}.c2s.eq,.c2s.back{color:#7ee2a4;font-size:20px}.c2s.lock{font-size:14px}.c2s.add{color:#C89B3C;font-size:20px}
+.c2ch{color:#9fb0a6;transition:transform .2s}.c2r.open .c2ch{transform:rotate(180deg)}
+.c2bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.c2r.open .c2bd{grid-template-rows:1fr}.c2bi{min-height:0;overflow:hidden;padding:0 12px}.c2r.open .c2bi{padding:0 12px 12px}
+.c2st{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:4px 0 8px}.c2st span{background:#0b0f0d;border-radius:8px;padding:4px 0;text-align:center}.c2st i{display:block;font-style:normal;font-size:10px;color:#8d9b93;letter-spacing:.06em}.c2st b{font-size:16px}
+.c2ln{margin:4px 0;font-size:13px}.c2mu{color:#8d9b93}
+.c2rls{margin:8px 0 6px;font-size:13px}.c2rl{padding:3px 0 3px 22px;position:relative;font-size:13px;line-height:1.3}.c2rl::before{content:"✔";position:absolute;left:2px;color:#7ee2a4}.c2rl.no{color:#ffb3b3}.c2rl.no::before{content:"✖";color:#ff7d7d}.c2rl.warn{color:#e6c46a}.c2rl.warn::before{content:"!";color:#e6c46a}
+.c2ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.c2go{flex:1;min-height:44px;border:0;border-radius:10px;background:#C89B3C;color:#1b1405;font:inherit;font-weight:800;cursor:pointer}.c2go.alt{background:#2b3631;color:#e8efe9}
+.c2all,.c2img{flex:1 1 100%;min-height:38px;border:1px solid #2b3631;border-radius:10px;background:none;color:#C89B3C;font:inherit;font-size:13px;cursor:pointer}
+.c2sl{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #1f2924}.c2sl b{flex:1;font-size:15px}.c2sl em{font-style:normal;font-weight:800;color:#F1CC67}
+.c2cost{display:flex;justify-content:space-between;margin-top:8px;padding-top:8px;border-top:1px solid #2b3631}.c2cost b{color:#F1CC67}
+.c2val{border:1.5px solid #2f7a52;background:#10261b;color:#7ee2a4;border-radius:12px;text-align:center;padding:12px;margin:0 0 10px;font-size:16px}.c2val.bad{border-color:#a33;background:#2a1010;color:#ff9c9c}.c2val.part{border-color:#8a6d1f;background:#2a210d;color:#e6c46a}
+`;
 const st=document.createElement("style");st.id="cdk-css";st.textContent=css;(document.head||document.documentElement).appendChild(st);
 return{on,html,act,toggleHtml,wid,imgs:IMG,stat,drawerOf,iload,iput,idel,famOf,imgInfo,FAM}})();
 try{window.CDK=CDK}catch(_){}
