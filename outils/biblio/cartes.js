@@ -111,8 +111,8 @@ function html(c,e,M,v,sel,FX,lib){iload();
   (r.from||[]).forEach(n=>cov.add(lckBase(n)));if(selA)(r.alts[selA.ai]||[]).forEach(x=>cov.add(lckBase(x.n)));
   const used=c.figs.filter(g=>((g.c||{})[r.id]||[]).length).length,cap=(typeof o.cap==="number"&&o.cap>0)?o.cap:null;
   if(cap!=null)lines.push({ok:used<=cap,t:`${E(hasFrom?o.from:"Option")} : ${used} / ${cap} dans l'unité`});
-  if(hasFrom){const items=r.from.map(n=>({n})),st=stat(e,items);
-   rows.push({id:wid(r.from[0]),name:o.from,st,d,on:!selA&&!gone,off:gone,why:gone?"Remplacé par un autre choix.":"",state:gone?"lock":selA?"back":"eq",attr:`data-bld="figbase" data-r="${r.id}"`,line:"Arme de base de la figurine",act:selA?"Sélectionner cette arme":"",rule:r,cap,used})}
+  if(hasFrom&&!rows.some(x=>x.base&&x.id===wid(r.from[0]))){const items=r.from.map(n=>({n})),st=stat(e,items);
+   rows.push({base:1,id:wid(r.from[0]),name:o.from,st,d,on:!selA&&!gone,off:gone,why:gone?"Remplacé par un autre choix.":"",state:gone?"lock":selA?"add":"eq",attr:`data-bld="figbase" data-r="${r.id}"`,line:"Arme de base de la figurine",act:selA?"Sélectionner cette arme":"",rule:r,cap,used})}
   o.alts.slice().sort((x,y)=>(y.ok||y.sel?1:0)-(x.ok||x.sel?1:0)).forEach(a=>{const items=r.alts[a.ai]||[],st=stat(e,items);let pts=0;items.forEach(x=>{const m=pw.find(w=>lckBase(w.n)===lckBase(x.n));if(m)pts+=(x.q||1)*m.pts});
    const lock=!a.ok&&!a.sel;if(a.sel)costSel+=pts;
    rows.push({id:wid((items[0]||{}).n),name:a.txt,st,d,on:a.sel,off:lock,why:lock?a.why:"",pts,state:a.sel?"eq":lock?"lock":"add",attr:`data-bld="figo" data-r="${r.id}" data-a="${a.ai}"`,line:hasFrom?"Remplace : "+o.from:"Option ajoutée",act:a.sel?"Retirer cette arme":"Sélectionner cette arme",all:a.ok&&r.kind==="any"?`<button type="button" class="c2all" data-bld="figall" data-r="${r.id}" data-a="${a.ai}">Appliquer à toutes les figurines possibles</button>`:"",rule:r,cap,used})})});

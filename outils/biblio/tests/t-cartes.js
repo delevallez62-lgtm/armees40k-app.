@@ -57,6 +57,17 @@ await t.p.reload();await t.wait(3500);await t.ev(async()=>{await BIB.init()});
 const idb=await t.ev(w=>new Promise(r=>{const q=indexedDB.open('hammer-wimg',1);q.onsuccess=()=>{const g=q.result.transaction('i').objectStore('i').get(w);g.onsuccess=()=>r(!!g.result)}}),wid);
 t.ok('C14. l\'image survit au rechargement (stockage local, hors ligne)',idb);
 await t.ev(async w=>{await CDK.idel(w)},wid);
+/* armes de base remplacées : plus de ✓ trompeur, pas de doublon (Vanguard Veteran Squad with Jump Packs) */
+await t.ev(()=>{localStorage.removeItem('hammer-cdk-force')});
+const uv=await H.unit(t,'Vanguard Veteran Squad with Jump Packs','space-marines');
+await H.openFig(t,uv,0,'edit');await t.wait(500);
+const rw=()=>t.ev(()=>[...document.querySelectorAll('.c2r')].map(r=>({n:r.querySelector('.c2nm b').textContent,on:r.classList.contains('on'),g:r.querySelector('.c2s').textContent})));
+const r0=await rw();
+t.ok('C21. une arme de base présente une seule ligne (pas de doublon « Pistolet bolter lourd »)',r0.filter(x=>/bolter lourd/i.test(x.n)).length===1,r0);
+await t.ev(()=>{const r=[...document.querySelectorAll('.c2r')].find(x=>/Gantelet/i.test(x.querySelector('.c2nm b').textContent));r.querySelector('.c2rh').click()});await t.wait(250);
+await t.ev(()=>document.querySelector('.c2r.open .c2go').click());await t.wait(500);
+const r1=await rw();const lame=r1.find(x=>/Lame relique/i.test(x.n));
+t.ok('C22. une arme de base remplacée n\'affiche plus de ✓ et propose « Sélectionner cette arme »',lame&&!lame.on&&lame.g!=='✓',lame);
 /* catalogue d'images : familles, provenance, priorité */
 const fam=await t.ev(()=>{const f=n=>{const x=CDK.famOf(CDK.wid(n));return x?x.k:null};return{a:f('Bolt Rifle'),b:f('Fusil bolter'),c:f('Tesla cannon'),d:f('Bolt of Tzeentch'),e:f('Close combat weapon')}});
 t.ok('C16. « Bolt Rifle » et « Fusil bolter » → même identifiant, même famille (bolter)',fam.a==='bolter'&&fam.b==='bolter',fam);
