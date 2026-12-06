@@ -105,20 +105,21 @@ function drawerOf(e,o){const from=(o.rule.from||[]).map(n=>({n})),af=[].concat(.
  if(!from.length)return ka==="n"?"o":"s";if(kf==="m")return"m";if(kf==="t"||kf==="x")return"r";return ka==="n"?"o":(ka==="m"?"m":"r")}
 function html(c,e,M,v,sel,FX,lib){iload();
  const f=c.figs[sel],opts=EQE.options(M,c.size,c.figs,sel),fin=(v.final[sel]||[]),hasIt=n=>fin.some(x=>x.q>0&&lckBase(x.n)===lckBase(n));
- const rows=[],cov=new Set(),pw=((pcOf(e.lib)||{}).wg)||[],lines=[];let costSel=0;
+ const KO=(()=>{try{return cx().wc||{}}catch(_){return{}}})(),rows=[],cov=new Set(),pw=((pcOf(e.lib)||{}).wg)||[],lines=[];let costSel=0;
  const KD={r:"Arme de tir",s:"Arme de tir",m:"Arme de mêlée",o:"Équipement"};
  opts.forEach(o=>{const d=drawerOf(e,o),r=o.rule,selA=o.alts.find(x=>x.sel),hasFrom=!!(r.from&&r.from.length),gone=hasFrom&&!selA&&!r.from.every(hasIt);
   (r.from||[]).forEach(n=>cov.add(lckBase(n)));if(selA)(r.alts[selA.ai]||[]).forEach(x=>cov.add(lckBase(x.n)));
   const used=c.figs.filter(g=>((g.c||{})[r.id]||[]).length).length,cap=(typeof o.cap==="number"&&o.cap>0)?o.cap:null;
   if(cap!=null)lines.push({ok:used<=cap,t:`${E(hasFrom?o.from:"Option")} : ${used} / ${cap} dans l'unité`});
   if(hasFrom&&!rows.some(x=>x.base&&x.id===wid(r.from[0]))){const items=r.from.map(n=>({n})),st=stat(e,items);
-   rows.push({base:1,id:wid(r.from[0]),name:o.from,st,d,on:!selA&&!gone,off:gone,why:gone?"Remplacé par un autre choix.":"",state:gone?"lock":selA?"add":"eq",attr:`data-bld="figbase" data-r="${r.id}"`,line:"Arme de base de la figurine",act:selA?"Sélectionner cette arme":"",rule:r,cap,used})}
+   rows.push({base:1,id:wid(r.from[0]),name:o.from,st,d:KO[wid(r.from[0])]||d,on:!selA&&!gone,off:gone,why:gone?"Remplacé par un autre choix.":"",state:gone?"lock":selA?"add":"eq",attr:`data-bld="figbase" data-r="${r.id}"`,line:"Arme de base de la figurine",act:selA?"Sélectionner cette arme":"",rule:r,cap,used})}
   o.alts.slice().sort((x,y)=>(y.ok||y.sel?1:0)-(x.ok||x.sel?1:0)).forEach(a=>{const items=r.alts[a.ai]||[],st=stat(e,items);let pts=0;items.forEach(x=>{const m=pw.find(w=>lckBase(w.n)===lckBase(x.n));if(m)pts+=(x.q||1)*m.pts});
    const lock=!a.ok&&!a.sel;if(a.sel)costSel+=pts;
-   rows.push({id:wid((items[0]||{}).n),name:a.txt,st,d,on:a.sel,off:lock,why:lock?a.why:"",pts,state:a.sel?"eq":lock?"lock":"add",attr:`data-bld="figo" data-r="${r.id}" data-a="${a.ai}"`,line:hasFrom?"Remplace : "+o.from:"Option ajoutée",act:a.sel?"Retirer cette arme":"Sélectionner cette arme",all:a.ok&&r.kind==="any"?`<button type="button" class="c2all" data-bld="figall" data-r="${r.id}" data-a="${a.ai}">Appliquer à toutes les figurines possibles</button>`:"",rule:r,cap,used})})});
+   rows.push({id:wid((items[0]||{}).n),name:a.txt,st,d:KO[wid((items[0]||{}).n)]||d,on:a.sel,off:lock,why:lock?a.why:"",pts,state:a.sel?"eq":lock?"lock":"add",attr:`data-bld="figo" data-r="${r.id}" data-a="${a.ai}"`,line:hasFrom?"Remplace : "+o.from:"Option ajoutée",act:a.sel?"Retirer cette arme":"Sélectionner cette arme",all:a.ok&&r.kind==="any"?`<button type="button" class="c2all" data-bld="figall" data-r="${r.id}" data-a="${a.ai}">Appliquer à toutes les figurines possibles</button>`:"",rule:r,cap,used})})});
  fin.filter(x=>x.q>0&&!cov.has(lckBase(x.n))).forEach(x=>{const st=stat(e,[{n:x.n}]);let d="o";if(st)d=st.m?"m":"r";
-  rows.unshift({id:wid(x.n),name:EQE.itemTxt(x.n)+(x.q>1?" ×"+x.q:""),st,d,on:true,fix:true,state:"inc",line:"Inclus avec la figurine (non modifiable)"})});
+  rows.unshift({id:wid(x.n),name:EQE.itemTxt(x.n)+(x.q>1?" ×"+x.q:""),st,d:KO[wid(x.n)]||d,on:true,fix:true,state:"inc",line:"Inclus avec la figurine (non modifiable)"})});
  const ST={eq:"✓",back:"✓",add:"+",lock:"🔒",inc:"•"};
+ const flt0=BLD.c2f||"all",q0=String(BLD.c2q||"").trim().toLowerCase();
  const rowH=(r,i)=>{const s=r.st,k=s?s.k:"box";const open=BLD.c2o===String(i);
   const stats=s?`<div class="c2st"><span><i>${s.m?"Type":"Portée"}</i><b>${E(s.rg)}</b></span><span><i>A</i><b>${E(g1(s.a))}</b></span><span><i>F</i><b>${E(g1(s.f))}</b></span><span><i>PA</i><b>${E(g1(s.pa))}</b></span><span><i>D</i><b>${E(g1(s.d))}</b></span></div><p class="c2ln"><b>Règles :</b> ${s.caps.length?E(s.caps.join(", ")):'<span class="c2mu">Aucune règle spéciale.</span>'}${s.more>0?` <span class="c2mu">(+${s.more} autre${s.more>1?"s":""} profil${s.more>1?"s":""})</span>`:""}</p>`:`<p class="c2ln c2mu">Pas de profil dans les données.</p>`;
   const rl=[];rl.push(`<div class="c2rl ok">${E(r.line)}</div>`);
@@ -126,7 +127,8 @@ function html(c,e,M,v,sel,FX,lib){iload();
   if(r.why)rl.push(`<div class="c2rl no">${E(r.why)}</div>`);else if(!r.fix&&!r.off)rl.push(`<div class="c2rl ok">Peut être choisie par cette figurine</div>`);
   if(r.pts)rl.push(`<div class="c2rl ok">+${r.pts} pts</div>`);
   const btn=r.fix?"":r.off?"":(r.act?`<button type="button" class="c2go ${r.on?"alt":""}" ${r.attr}>${E(r.act)}</button>`:"");
-  return`<div class="c2r${open?" open":""}${r.on?" on":""}${r.off?" off":""}" data-k="${r.d}" data-t="${E(String(r.name).toLowerCase())}" data-i="${i}"><button type="button" class="c2rh" data-bld="c2o" data-i="${i}" aria-expanded="${open}"><span class="c2im">${pictoOf(r.id,k)}</span><span class="c2nm"><b>${E(r.name)}</b><small>${KD[r.d]}${r.pts?` · +${r.pts} pts`:""}</small></span><span class="c2s ${r.state}">${ST[r.state]}</span><span class="c2ch">▾</span></button><div class="c2bd"><div class="c2bi">${stats}<div class="c2rls"><b>Restrictions :</b>${rl.join("")}</div><div class="c2ac">${btn}${r.all||""}<button type="button" class="c2img" data-bld="cimg" data-w="${E(r.id)}" data-n="${E(r.name)}">${IMG.has(r.id)?"🖼 Changer l'image":"📷 Ajouter une image"}</button></div></div></div></div>`};
+  const hid=!(flt0==="all"||(flt0==="r"?(r.d==="r"||r.d==="s"):r.d===flt0))||(q0&&String(r.name).toLowerCase().indexOf(q0)<0);
+  return`<div class="c2r${open?" open":""}${r.on?" on":""}${r.off?" off":""}"${hid?' style="display:none"':""} data-k="${r.d}" data-t="${E(String(r.name).toLowerCase())}" data-i="${i}"><button type="button" class="c2rh" data-bld="c2o" data-i="${i}" aria-expanded="${open}"><span class="c2im">${pictoOf(r.id,k)}</span><span class="c2nm"><b>${E(r.name)}</b><small>${KD[r.d]}${r.pts?` · +${r.pts} pts`:""}</small></span><span class="c2s ${r.state}">${ST[r.state]}</span><span class="c2ch">▾</span></button><div class="c2bd"><div class="c2bi">${stats}<div class="c2rls"><b>Restrictions :</b>${rl.join("")}</div><div class="c2ac">${btn}${r.all||""}<button type="button" class="c2img" data-bld="cimg" data-w="${E(r.id)}" data-n="${E(r.name)}">${IMG.has(r.id)?"🖼 Changer l'image":"📷 Ajouter une image"}</button></div></div></div></div>`};
  const flt=BLD.c2f||"all",hard=v.errors.filter(x=>!x.soft),soft=v.errors.filter(x=>x.soft),ok=!hard.length;
  /* équipement sélectionné : somme sur toute l'unité */
  const tot={};(v.final||[]).forEach(L=>(L||[]).forEach(x=>{if(x.q>0){const k=lckBase(x.n);(tot[k]=tot[k]||{n:x.n,q:0}).q+=x.q}}));
@@ -163,6 +165,43 @@ function act(a,b,c){
  return false}
 function c2apply(root){const q=(BLD.c2q||"").trim().toLowerCase(),f=BLD.c2f||"all";root.querySelectorAll(".c2r").forEach(r=>{const k=r.dataset.k,okf=f==="all"||(f==="r"?(k==="r"||k==="s"):k===f),okq=!q||r.dataset.t.indexOf(q)>=0;r.style.display=okf&&okq?"":"none"})}
 try{document.addEventListener("input",e=>{const t=e.target;if(t&&t.classList&&t.classList.contains("c2q")){BLD.c2q=t.value;c2apply(t.closest(".c2cat"))}})}catch(_){}
+
+/* ===== L'Administratum : catalogue des armes et équipements (nom, catégorie, image) ===== */
+let WCAT=null;const WS={q:"",f:"all"};
+function wcatBuild(){const m=new Map(),wr=new Set(),wm=new Set();
+ const add=(n,k,u)=>{const id=wid(n);let o=m.get(id);if(!o){o={id,en:n,k:{},u:new Set()};m.set(id,o)}o.k[k]=1;if(u)o.u.add(u.id)};
+ (D.units||[]).forEach(u=>{(u.rw||[]).forEach(w=>{const n=String(w.n||"").replace(/^➤\s*/,"").trim();if(n){add(n,"r",u);wr.add(lckBase(n))}});(u.mw||[]).forEach(w=>{const n=String(w.n||"").replace(/^➤\s*/,"").trim();if(n){add(n,"m",u);wm.add(lckBase(n))}})});
+ (D.units||[]).forEach(u=>{let M;try{M=EQE.model(u)}catch(_){return}if(!M||!M.usable)return;(M.rules||[]).forEach(r=>{[].concat((r.from||[]).map(n=>({n})),...(r.alts||[])).forEach(x=>{const n=x&&x.n;if(!n)return;const id=wid(n);let st=null;try{st=stat({lib:u},[{n}])}catch(_){}add(n,st?(st.m?"m":"r"):"o",u);const o2=m.get(id);if(!o2.pref){o2.pref=1;o2.en=n}})})});
+ return m}
+const wdef=o=>o.k.m&&!o.k.r?"m":(o.k.r?"r":(o.k.m?"m":"o"));
+const wkind=o=>{try{return (cx().wc||{})[o.id]||wdef(o)}catch(_){return wdef(o)}};
+const WKL={r:"Distance",m:"Mêlée",o:"Équipement"};
+function admList(){if(!WCAT)WCAT=wcatBuild();const q=nk(WS.q||"");let l=[...WCAT.values()].map(o=>({o,t:EQE.itemTxt(o.en),k:wkind(o)})).filter(x=>(WS.f==="all"||x.k===WS.f)&&(!q||nk(x.t).includes(q)||nk(x.o.en).includes(q)));
+ l.sort((a,b)=>a.t.localeCompare(b.t,"fr"));const tot=l.length;l=l.slice(0,150);
+ return(l.map(x=>{const i=imgInfo(x.o.id);return`<button type="button" class="wal-r" data-cx="waopen" data-id="${E(x.o.id)}"><span class="wal-i">${pictoOf(x.o.id,"box")}</span><span class="wal-n"><b>${E(x.t)}</b><small>${E(x.o.en)} · ${x.o.u.size} fiche${x.o.u.size>1?"s":""}</small></span><span class="wal-k ${x.k}">${WKL[x.k]}</span><span class="wal-e">✎</span></button>`}).join("")||'<p class="mu">Aucun résultat.</p>')+(tot>150?`<p class="mu">${tot-150} autres : précise la recherche.</p>`:"")}
+function admHtml(){iload();if(!WCAT)WCAT=wcatBuild();const chip=(k,t)=>`<button type="button" class="b ${WS.f===k?"on":""}" data-cx="waf" data-k="${k}">${t}</button>`;
+ return`<h3 style="margin:10px 0 6px">Armes et équipements (${WCAT.size})</h3><p class="bib-meta">Corrige le nom, choisis la catégorie (distance, mêlée ou équipement) et ajoute une image. Le changement apparaît tout de suite dans le catalogue d'armes et dans les fiches.</p><div class="card"><input class="wal-q" data-cx-q="wa" type="search" placeholder="Rechercher une arme ou un équipement…" value="${E(WS.q)}"><div class="cxch" style="margin-top:8px">${chip("all","Toutes")}${chip("r","Distance")}${chip("m","Mêlée")}${chip("o","Équipement")}</div></div><div id="wal">${admList()}</div>`}
+function admOpen(id){if(!WCAT)WCAT=wcatBuild();const o=WCAT.get(id);if(!o)return;document.getElementById("wam")&&document.getElementById("wam").remove();const k=wkind(o),i=imgInfo(id);
+ const ov=document.createElement("div");ov.id="wam";ov.className="ov na";ov.innerHTML=`<div class="pn dlgp na cdpn"><h3 style="margin:0 0 8px">${E(EQE.itemTxt(o.en))}</h3><div class="cdprev" style="min-height:90px">${i.u?`<img src="${i.u}" alt="">`:`<span class="cdi gen" style="width:140px;height:70px">${ico(i.svg||"box")}</span>`}</div>
+ <label class="cxl">Nom affiché<input data-f="n" value="${E(EQE.itemTxt(o.en))}" autocomplete="off"></label><div class="bib-meta">Nom d'origine : ${E(o.en)}</div>
+ <div class="wam-k">${["r","m","o"].map(c=>`<label class="${k===c?"on":""}"><input type="radio" name="wk" value="${c}" ${k===c?"checked":""}>${WKL[c]}</label>`).join("")}</div>
+ <div class="cdbtn" style="margin-top:10px"><button type="button" class="b" data-cx="waimg" data-id="${E(id)}">🖼 Image…</button><button type="button" class="b p" data-cx="wasave" data-id="${E(id)}">Enregistrer</button><button type="button" class="b" data-cx="waclose">Annuler</button></div></div>`;
+ document.body.appendChild(ov)}
+function admAct(a,b){if(a==="waf"){WS.f=b.dataset.k;return true}
+ if(a==="waopen"){admOpen(b.dataset.id);return true}
+ if(a==="waclose"){const m=document.getElementById("wam");m&&m.remove();return true}
+ if(a==="waimg"){imgModal(b.dataset.id,(WCAT&&WCAT.get(b.dataset.id)?EQE.itemTxt(WCAT.get(b.dataset.id).en):""));return true}
+ if(a==="wasave"){const id=b.dataset.id,o=WCAT&&WCAT.get(id),m=document.getElementById("wam");if(!o||!m)return true;
+  const nm=(m.querySelector("[data-f=n]").value||"").trim(),k=(m.querySelector("input[name=wk]:checked")||{}).value||wkind(o);let msg=[];
+  if(nm&&nk(nm)!==nk(EQE.itemTxt(o.en))){cxSetTr(o.en,nm,"Nom de l'arme « "+o.en+" »");msg.push("nom")}
+  if(k!==wkind(o)){cxEdit("Catégorie de « "+o.en+" »",{wid:id},[["cx","wc",id]],()=>{cx().wc[id]=k});msg.push("catégorie")}
+  m.remove();try{CXS.msg="✓ Enregistré"+(msg.length?" ("+msg.join(", ")+")":"")+" : visible tout de suite dans le catalogue d'armes et les fiches."}catch(_){}
+  try{EQE.reset()}catch(_){}return true}
+ return false}
+try{document.addEventListener("input",e=>{const t=e.target;if(t&&t.dataset&&t.dataset.cxQ==="wa"){WS.q=t.value;const l=document.getElementById("wal");if(l)l.innerHTML=admList()}})}catch(_){}
+/* vignette d'image à côté du nom de l'arme dans les tableaux d'armes des fiches */
+function wzEnrich(){try{document.querySelectorAll("td.wzn:not([data-wi])").forEach(td=>{td.dataset.wi="1";const c=td.cloneNode(true);c.querySelectorAll(".wti,.wzim").forEach(x=>x.remove());const n=c.textContent.trim();if(!n)return;const i=imgInfo(wid(n));if(i&&i.u){const s=document.createElement("span");s.className="wzim";s.innerHTML='<img alt="" src="'+i.u+'">';td.insertBefore(s,td.firstChild)}})}catch(_){}}
+try{let tm=0;new MutationObserver(()=>{if(tm)return;tm=requestAnimationFrame(()=>{tm=0;wzEnrich()})}).observe(document.documentElement,{childList:true,subtree:true})}catch(_){}
 /* bouton pour revenir aux cartes depuis la liste */
 function toggleHtml(){return""}
 const css=`.cdk{background:#070a09;border:1px solid #1f2924;border-radius:16px;padding:10px;margin:12px 0;color:#e8efe9}
@@ -187,6 +226,12 @@ const css=`.cdk{background:#070a09;border:1px solid #1f2924;border-radius:16px;p
 .cdsv{margin:8px 0;font-size:13px}.cdsv span{display:block;color:#9fb0a6;margin-top:2px}.cdsv.ok b{color:#7ee2a4}.cdsv.part b{color:#e6c46a}.cdsv.bad b{color:#ff9c9c}.cdsv.bad span{color:#ffb3b3}
 .cdok{display:block;width:100%;min-height:48px;border:0;border-radius:12px;background:#C89B3C;color:#1b1405;font:inherit;font-weight:800;letter-spacing:.07em;font-size:14px;cursor:pointer}.cdok[disabled]{background:#2b3631;color:#7d8a83;cursor:not-allowed}
 .cdnone{color:#8d9b93;font-size:13px;margin:6px 2px}.cdpn{background:#10161a;color:#e8efe9}.cdprev{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:140px;background:#070a09;border-radius:12px;padding:8px}.cdprev img{max-width:100%;max-height:220px;object-fit:contain}.cdprev .cdi{width:140px;height:70px}.cdbtn{display:grid;gap:8px}
+.wal-q{width:100%;box-sizing:border-box;font-size:15px}.wal-r{display:flex;align-items:center;gap:10px;width:100%;min-height:54px;padding:6px 8px;margin:4px 0;border:1px solid var(--bd,#2b3631);border-radius:12px;background:var(--card,#10161a);color:inherit;font:inherit;text-align:left;cursor:pointer}
+.wal-i{flex:none;width:64px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:#161d19;overflow:hidden}.wal-i .cdi{width:100%;height:100%;background:none}.wal-i .cdi img{width:100%;height:100%;object-fit:contain}
+.wal-n{flex:1;min-width:0;display:flex;flex-direction:column}.wal-n b{font-size:14px}.wal-n small{font-size:11px;opacity:.7;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wal-k{flex:none;font-size:11px;font-weight:700;border-radius:8px;padding:2px 8px;background:#2b3631;color:#e8efe9}.wal-k.r{background:#4a1f1f}.wal-k.m{background:#1f3350}.wal-k.o{background:#3a3315}.wal-e{opacity:.6}
+.wam-k{display:flex;gap:6px;margin-top:10px}.wam-k label{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #2b3631;border-radius:10px;padding:10px 4px;font-size:13px;margin:0;color:#e8efe9;cursor:pointer}.wam-k label.on{border-color:#C89B3C;background:#2a210d}
+.wzim{display:inline-block;width:38px;height:20px;vertical-align:middle;margin-right:5px}.wzim img{width:100%;height:100%;object-fit:contain;display:block}
+
 /* écran « catalogue des armes » (d'après la maquette) */
 .cdk2 .c2grid{display:grid;gap:12px}@media(min-width:900px){.cdk2 .c2grid{grid-template-columns:1.6fr 1fr;align-items:start}}
 .c2cat,.c2box{border:1px solid #2b3631;border-radius:14px;background:#10161a;padding:10px}.c2box{margin-bottom:10px}
@@ -211,5 +256,5 @@ const css=`.cdk{background:#070a09;border:1px solid #1f2924;border-radius:16px;p
 .c2val{border:1.5px solid #2f7a52;background:#10261b;color:#7ee2a4;border-radius:12px;text-align:center;padding:12px;margin:0 0 10px;font-size:16px}.c2val.bad{border-color:#a33;background:#2a1010;color:#ff9c9c}.c2val.part{border-color:#8a6d1f;background:#2a210d;color:#e6c46a}
 `;
 const st=document.createElement("style");st.id="cdk-css";st.textContent=css;(document.head||document.documentElement).appendChild(st);
-return{on,html,act,toggleHtml,wid,imgs:IMG,stat,drawerOf,iload,iput,idel,famOf,imgInfo,FAM}})();
+return{on,html,act,toggleHtml,wid,imgs:IMG,stat,drawerOf,iload,iput,idel,famOf,imgInfo,FAM,admHtml,admAct,admOpen,imgModal,wcatBuild}})();
 try{window.CDK=CDK}catch(_){}

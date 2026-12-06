@@ -4,7 +4,7 @@
    qui en dépendent sont mises à jour par les mêmes fonctions que les mises à jour de la bibliothèque (pushUnitToSheet / pushSheetToLists).
    Rien n'est inventé : une alerte ne disparaît que si la donnée est réellement renseignée, puis validée par l'utilisateur. */
 const CXS={fac:"",af:"all",aq:"",o:{},od:{},tab:"v",v:"a",cat:"",kind:"",done:false,more:25,q:"",qs:"",ed:null,msg:"",hist:false,qmore:30};
-function cx(){const lb=LB();if(!lb.cx)lb.cx={v:1};const c=lb.cx;["st","w","wl","pr","ab","comp","del","trk","kw","ew","eq","eqs","fx"].forEach(k=>{if(!c[k])c[k]={}});["hist","rules","strs","eqbak"].forEach(k=>{if(!c[k])c[k]=[]});return c}
+function cx(){const lb=LB();if(!lb.cx)lb.cx={v:1};const c=lb.cx;["st","w","wl","pr","ab","comp","del","trk","kw","ew","eq","eqs","fx","wc"].forEach(k=>{if(!c[k])c[k]={}});["hist","rules","strs","eqbak"].forEach(k=>{if(!c[k])c[k]=[]});return c}
 const cxRaw=w=>String(w==null?"":w).replace(/"/g,"").trim();
 const cxWn=w=>String(w.n||"").replace(/^➤\s*/,"").trim();
 const cxKind=(w,def)=>def||(/m[êe]l|melee/i.test(String(w.r||""))?"m":"t");
@@ -343,7 +343,8 @@ function cxView(){cxCss();if(!D.ready&&!D.err)init();const all=cxIssues(),cnt={t
  let list=all.filter(i=>(!CXS.fac||(()=>{const u=cxIssueUnit(i);return !!u&&cxFacOf(u,CXS.fac)})())&&(!CXS.cat||i.cat===CXS.cat)&&(!CXS.kind||i.kind===CXS.kind)&&(CXS.v==="all"||(CXS.v==="a"?i.state!=="ok":i.state===CXS.v))).sort((a,b)=>a.pr-b.pr||a.name.localeCompare(b.name));
  const chip=(a,k,l,on)=>`<button class="b ${on?"on":""}" data-cx="${a}" data-k="${k}">${l}</button>`;
  let h=`<div class="card"><b>🔎 L'Administratum</b><p class="bib-meta">Ici tu retrouves ce qui manque ou paraît douteux dans la bibliothèque, et tu le corriges. Rien n'est jamais inventé : une alerte disparaît quand la donnée est vraiment renseignée et que tu la valides.</p>${CXS.msg?`<div class="cxok">${E(CXS.msg)}</div>`:""}</div>`+`<details class="card cxd" data-cxod="nmt"${CXS.od.nmt?" open":""}><summary><b>🧠 Traducteur local</b> <span class="bib-st">facultatif</span></summary><div id="nmtcard"><p class="bib-meta">Chargement…</p></div></details>`+cxEditor();setTimeout(()=>{try{nmCardRender()}catch(_){}},0);
- const tb=(k,l)=>`<button class="b ${CXS.tab===k?"on":""}" data-cx="tab" data-k="${k}">${l}</button>`;h+=`<div class="cxch">${tb("v","⚠ À vérifier ("+(cnt.todo+cnt.prog)+")")}${tb("a","🗂 Par armée")}${tb("s","🔎 Recherche")}${tb("h","🕘 Historique")}</div>`;
+ const tb=(k,l)=>`<button class="b ${CXS.tab===k?"on":""}" data-cx="tab" data-k="${k}">${l}</button>`;h+=`<div class="cxch">${tb("v","⚠ À vérifier ("+(cnt.todo+cnt.prog)+")")}${tb("a","🗂 Par armée")}${tb("s","🔎 Recherche")}${tb("w","🗡 Armes")}${tb("h","🕘 Historique")}</div>`;
+ if(CXS.tab==="w"&&typeof CDK!=="undefined")h+=CDK.admHtml();
  if(CXS.tab==="a")h+=cxArmyHtml();
  if(CXS.tab==="v"){
  h+=`<h3 style="margin:10px 0 6px">Éléments à vérifier (${cnt.todo+cnt.prog} à traiter · ${cnt.ok} validés)</h3><div class="cxch">${chip("v","a","À traiter",CXS.v==="a")}${chip("v","todo","À vérifier",CXS.v==="todo")}${chip("v","prog","En cours",CXS.v==="prog")}${chip("v","ok","Validés",CXS.v==="ok")}${chip("v","all","Tout",CXS.v==="all")}</div><div class="card" style="padding:8px 12px">${cxFacSel()}</div><div class="cxch">${chip("kind","","Tous types",!CXS.kind)}${Object.keys(KND).map(k=>chip("kind",k,E(KND[k]),CXS.kind===k)).join("")}</div>`;
@@ -371,6 +372,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
  if(ed&&ed.ref&&ed.ref.t==="unit"&&!ed.sub&&["eqopen","editw","edita","addw","assoc","addp","adda","delp","dela","delkw","delw"].includes(a)){const u0=D.byId[ed.ref.id];if(u0&&document.getElementById("cxed")&&document.querySelector("#cxed [data-cxf=pts]"))cxSaveUnit(u0,cxRd())}
  if(a==="v"){CXS.v=b.dataset.k;CXS.more=25}else if(a==="cat"){CXS.cat=b.dataset.k;CXS.more=25}else if(a==="kind"){CXS.kind=b.dataset.k;CXS.more=25}
  else if(a==="more")CXS.od["m"+b.dataset.k]=(CXS.od["m"+b.dataset.k]||25)+25;else if(a==="qmore")CXS.qmore+=30;
+ else if(a.indexOf("wa")===0&&typeof CDK!=="undefined"&&CDK.admAct(a,b)){}
  else if(a.indexOf("eq")===0&&typeof eqClick==="function"){if(ed)eqClick(a,b,ed)}
  else if(a==="fix"){const i=cxIssues().find(x=>x.id===b.dataset.i);if(i){CXS.ed=null;cxOpen(i.ref);CXS.ed.issue=i.id;if(i.ref.pm){CXS.ed.sub="addp";CXS.ed.pn=i.ref.pm}if(i.ref.eq){CXS.ed.sub="eq"}if(i.ref.fx&&typeof eqSt==="function"){const F=eqSt(CXS.ed).fx=eqSt(CXS.ed).fx||{f:null,add:null,src:{},cp:null,msg:"",focus:"",go:0};F.go="eqfx"}if(/^ps\|/.test(i.id))CXS.o.pr=true;if(/^pc\|/.test(i.id))CXS.o.id=true;if(/^(dw|tc)\|/.test(i.id))CXS.o.w=true;const c=cx();if(!c.st[i.id]||c.st[i.id].s!=="ok"){c.st[i.id]={s:"prog",at:Date.now()};sv();CXI=null}}}
  else if(a==="vi"){const i=cxIssues().find(x=>x.id===b.dataset.i);const m=i&&cxValidate(i);CXS.msg=m||"✓ Fiche validée.";if(m)toast(m)}
