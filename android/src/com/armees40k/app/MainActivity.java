@@ -423,7 +423,7 @@ public class MainActivity extends Activity {
     private ApkUpdater apkUp;
     @Override protected void onResume() {
         super.onResume(); web.onResume();
-        if (apkUp == null) apkUp = new ApkUpdater(this, prefs);
-        web.postDelayed(() -> apkUp.onResume(), 2500);
+        /* Plus de fenêtre « Nouvelle version disponible » au lancement : l'application se met à jour d'elle-même
+           (page chargée au démarrage). La vérification de l'APK reste possible à la demande (Bridge.checkApk). */
     }
 }

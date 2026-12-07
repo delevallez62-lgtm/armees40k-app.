@@ -17,18 +17,29 @@ async function idel(id){IMG.delete(id);try{const d=await cdb();await new Promise
    Les dessins ci-dessous sont des créations originales pour HAMMER (aucune image Games Workshop ni d'un autre site n'est incluse).
    La famille se déduit de l'identifiant canonique de l'arme par des règles explicites (mots entiers) : jamais par ressemblance approximative. */
 const FAM=[
+["plasmacannon",/\bplasma cannon\b/,"Canon à plasma"],
+["hkmissile",/\bhunter killer missile\b/,"Missile chasseur-tueur"],
+["multimelta",/\bmulti melta\b|\bmultimelta\b/,"Multi-fuseur"],
+["heavyflamer",/\b(twin )?heavy flamer\b/,"Lance-flammes lourd"],
+["combibolter",/\bcombi bolter\b/,"Bolter combiné"],
+["combiweapon",/\bcombi ?(weapon|plasma|melta|flamer|grenade launcher)\b/,"Arme combinée"],
+["stormbolter",/\bstorm bolter\b/,"Bolter d'assaut"],
+["twinheavybolter",/\btwin heavy bolter\b/,"Bolter lourd jumelé"],
+["stubber",/\b(heavy stubber|twin heavy stubber|stubber|autogun)\b/,"Mitrailleuse lourde"],
+["tracks",/\barmou?red tracks?\b|\btank tracks?\b/,"Chenilles blindées"],
+["hull",/\barmou?red hull\b/,"Coque blindée"],
 ["plasmapistol",/\bplasma pistol\b|\bplasma blaster\b/,"Pistolet à plasma"],
 ["plasma",/\bplasma\b/,"Arme à plasma"],
-["melta",/\b(meltagun|multi melta|melta rifle|melta cannon|meltacutter|melta lance|melta)\b/,"Arme à fusion"],
+["melta",/\b(meltagun|melta rifle|melta cannon|meltacutter|melta lance|melta)\b/,"Arme à fusion"],
 ["flamer",/\b(heavy flamer|hand flamer|flamer|incinerator|flamestorm|torrent|burna)\b/,"Lance-flammes"],
 ["lascannon",/\blascannon\b|\blas cannon\b/,"Canon laser"],
 ["lasgun",/\b(lasgun|laspistol|lascarbine)\b/,"Fusil laser"],
-["missile",/\b(missile launcher|hunter killer missile|krak missile|frag missile|missile|rokkit launcha)\b/,"Lance-missiles"],
+["missile",/\b(missile launcher|krak missile|frag missile|missile|rokkit launcha)\b/,"Lance-missiles"],
 ["grenade",/\bgrenade launcher\b/,"Lance-grenades"],
 ["autocannon",/\b(autocannon|auto cannon|battle cannon)\b/,"Autocanon"],
-["heavybolter",/\b(heavy bolter|hurricane bolter|heavy stubber|stubber|autogun|assault cannon)\b/,"Arme lourde à tir soutenu"],
+["heavybolter",/\b(heavy bolter|hurricane bolter|assault cannon)\b/,"Arme lourde à tir soutenu"],
 ["boltpistol",/\bbolt pistol\b/,"Pistolet bolter"],
-["bolter",/\b(boltgun|bolt rifle|bolt carbine|storm bolter|combi bolter|stalker bolt rifle|bolt sniper rifle|assault bolter|bolter)\b/,"Arme bolter"],
+["bolter",/\b(boltgun|bolt rifle|bolt carbine|stalker bolt rifle|bolt sniper rifle|assault bolter|bolter)\b/,"Arme bolter"],
 ["sniper",/\b(sniper rifle|long rifle|longrifle|rail rifle)\b/,"Fusil de précision"],
 ["shotgun",/\b(combat shotgun|shotgun|scattergun)\b/,"Fusil à pompe"],
 ["chainsword",/\bchain ?sword\b|\bchainaxe\b/,"Épée tronçonneuse"],
@@ -36,7 +47,7 @@ const FAM=[
 ["thunderhammer",/\bthunder hammer\b/,"Marteau tonnerre"],
 ["lightningclaw",/\blightning claw\b/,"Griffe électrique"],
 ["poweraxe",/\bpower axe\b|\bchoppa\b/,"Hache"],
-["powersword",/\b(power sword|power weapon|power blade)\b/,"Arme énergétique"],
+["powersword",/\b(power sword|power weapon|power blade|power maul|power lance|power rapier)\b/,"Arme énergétique"],
 ["knife",/\b(combat knife|knives)\b/,"Couteau de combat"],
 ["shuriken",/\b(shuriken (catapult|pistol|cannon)|starcannon|avenger shuriken)\b/,"Arme à shuriken"],
 ["gauss",/\bgaus+\b/,"Arme gauss"],
@@ -76,13 +87,14 @@ const SV={
  knife:'<path d="M18 28h18v6H18z"/><path d="M36 25h4v12h-4z"/><path d="M40 28h50l13 3-13 3H40z"/>'};
 const CAT_META={src:"Dessin original créé pour HAMMER (SVG vectoriel, 2026-12-05)",lic:"Création originale : libre d'usage dans HAMMER. Aucune image de Games Workshop ni d'un autre site n'est incluse."};
 const AIMG=/*__AIMG__*/{};
+const ARMUSR=new Set(["ccw","powersword","tracks","hull","combiweapon","combibolter","stormbolter","boltpistol","stubber","twinheavybolter","hkmissile","missile","plasmacannon","multimelta","heavyflamer","grenade","lascannon","powerfist","bolter","heavybolter","flamer","melta","plasma","chainsword"]);
 const famOf=id=>{const x=String(id||"").replace(/^w:/,"");const f=FAM.find(([k,re])=>re.test(x));return f?{k:f[0],lab:f[2]}:null};
 const ico=k=>`<svg viewBox="0 0 120 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${SV[k]||SV.box}</svg>`;
 function gclass(ws,fxk){if(!ws||!ws.length)return"box";const w=ws[0],mel=!w.range||/m[êe]l/i.test(w.range);if(mel)return"blade";const caps=String(w.caps||"").toLowerCase();
  if(/pistol|pistolet|rapproch/.test(caps))return"pistol";if(/heavy|lourd|blast|déflagration|torrent|indirect/.test(caps))return"heavy";return"rifle"}
 /* statut de l'illustration : custom (importée) | proche (dessin représentatif) | generique */
 function imgInfo(id,k){const u=IMG.get(id);if(u){const o=typeof u==="string"?{u,at:0,src:"Importée par l'utilisateur"}:u;return{st:"perso",u:o.u,at:o.at,src:o.src||"Importée par l'utilisateur",lab:"Image personnelle"}}
- const f=famOf(id);if(f&&AIMG[f.k])return{st:"ia",u:AIMG[f.k],at:0,src:f.k==="ccw"?"Image fournie par l'utilisateur (générée par IA), 2026-12-07":"Générée par IA (Mammouth AI, gpt-image-2) à partir d'une maquette fournie par l'utilisateur, 2026-12-06",lab:"Image générée par IA : "+f.lab,lic:"Illustration générée pour HAMMER, usage personnel. Pas une image officielle."};
+ const f=famOf(id);if(f&&AIMG[f.k])return{st:"ia",u:AIMG[f.k],at:0,src:ARMUSR.has(f.k)?"Image fournie par l'utilisateur (générée par IA), 2026-12-07":"Générée par IA (Mammouth AI, gpt-image-2) à partir d'une maquette fournie par l'utilisateur, 2026-12-06",lab:"Image générée par IA : "+f.lab,lic:"Illustration générée pour HAMMER, usage personnel. Pas une image officielle."};
  if(f&&SV[f.k])return{st:"proche",svg:f.k,lab:"Dessin représentatif : "+f.lab,src:CAT_META.src,lic:CAT_META.lic};
  return{st:"generique",svg:k||"box",lab:"Icône générique (aucune image pour cette arme)",src:"Icône générique HAMMER (dessinée d'après le type de profil)",lic:CAT_META.lic}}
 const STL={ia:"Générée par IA",perso:"Image personnelle",proche:"Image représentative proche",generique:"Icône générique"};
