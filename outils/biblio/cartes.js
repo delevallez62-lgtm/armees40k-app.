@@ -140,21 +140,65 @@ function html(c,e,M,v,sel,FX,lib){iload();
  try{h+=fxBlockHtml(FX)}catch(_){}
  return h}
 /* ----- fenêtre « image de l'arme » : aperçu, validation, remplacement, suppression ----- */
+/* Normalisation d'une image d'arme (hors ligne) : fond uni #16181b, arme détourée par sa texture, recadrée et agrandie.
+   Même algorithme que outils/biblio/normaliser-image.py. Retourne un canvas, ou null si l'arme n'est pas trouvée. */
+function cdkNorm(im){
+ const FOND=[22,24,27],W=420,MG=6,MAXW=640;
+ const sc=Math.min(1,MAXW/Math.max(im.width,im.height)),w=Math.max(2,Math.round(im.width*sc)),h=Math.max(2,Math.round(im.height*sc));
+ const cv=document.createElement("canvas");cv.width=w;cv.height=h;const cx=cv.getContext("2d",{willReadFrequently:true});cx.drawImage(im,0,0,w,h);
+ let id;try{id=cx.getImageData(0,0,w,h)}catch(_){return null}
+ const d=id.data,n=w*h;let amin=255;for(let i=3;i<d.length;i+=4)if(d[i]<amin)amin=d[i];
+ const g=new Float32Array(n);for(let i=0;i<n;i++)g[i]=.299*d[i*4]+.587*d[i*4+1]+.114*d[i*4+2];
+ /* masque */
+ let m=new Float32Array(n);
+ if(amin<250){for(let i=0;i<n;i++)m[i]=d[i*4+3]/255}
+ else{
+  const t=new Float32Array(n);for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=y*w+x;t[i]=(Math.abs(g[i]-g[x?i-1:i])+Math.abs(g[i]-g[y?i-w:i]))*8}
+  const r=Math.max(2,Math.floor(Math.min(w,h)/150)),tb=boxBlur(t,w,h,r);for(let i=0;i<n;i++)tb[i]=Math.min(255,tb[i])/8;
+  const bd=[];const E=6;for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(y<E||y>=h-E||x<E||x>=w-E)bd.push(tb[y*w+x]);
+  bd.sort((a,b)=>a-b);const p90=bd[Math.floor(bd.length*.9)]||0,seuil=Math.max(3,p90*1.8);
+  for(let i=0;i<n;i++)m[i]=Math.max(0,Math.min(1,(tb[i]-seuil)/seuil));
+ }
+ let core=new Uint8Array(n);for(let i=0;i<n;i++)core[i]=m[i]>.5?255:0;
+ core=morph(core,w,h,2,0);core=morph(core,w,h,2,1);                 /* ouverture 5×5 */
+ const rows=new Int32Array(h),cols=new Int32Array(w);for(let y=0;y<h;y++)for(let x=0;x<w;x++)if(core[y*w+x]){rows[y]++;cols[x]++}
+ let x0=-1,x1=-1,y0=-1,y1=-1;for(let x=0;x<w;x++)if(cols[x]>=3){if(x0<0)x0=x;x1=x}for(let y=0;y<h;y++)if(rows[y]>=3){if(y0<0)y0=y;y1=y}
+ if(x0<0||y0<0||x1-x0<5||y1-y0<5)return null;
+ if(amin>=250){let s=morph(core,w,h,7,1);s=morph(s,w,h,7,0);s=morph(s,w,h,1,1);const f=new Float32Array(n);for(let i=0;i<n;i++)f[i]=s[i]/255;m=boxBlur(boxBlur(f,w,h,1),w,h,1)}
+ x0=Math.max(0,x0-2);y0=Math.max(0,y0-2);x1=Math.min(w-1,x1+2);y1=Math.min(h-1,y1+2);
+ const bw=x1-x0+1,bh=y1-y0+1;
+ /* image et masque recadrés (couleurs sans alpha + alpha = masque) */
+ const cc=document.createElement("canvas");cc.width=bw;cc.height=bh;const cc2=cc.getContext("2d"),od=cc2.createImageData(bw,bh);
+ for(let y=0;y<bh;y++)for(let x=0;x<bw;x++){const s=((y+y0)*w+x+x0),o=(y*bw+x)*4;od.data[o]=d[s*4];od.data[o+1]=d[s*4+1];od.data[o+2]=d[s*4+2];od.data[o+3]=Math.round(Math.max(0,Math.min(1,m[s]))*255)}
+ cc2.putImageData(od,0,0);
+ const k=(W-2*MG)/Math.max(bw,bh),nw=Math.max(1,Math.round(bw*k)),nh=Math.max(1,Math.round(bh*k));
+ const out=document.createElement("canvas");out.width=nw+2*MG;out.height=nh+2*MG;const ox=out.getContext("2d");
+ ox.fillStyle="rgb("+FOND.join(",")+")";ox.fillRect(0,0,out.width,out.height);
+ ox.imageSmoothingQuality="high";ox.drawImage(cc,MG,MG,nw,nh);return out}
+function boxBlur(a,w,h,r){const o=new Float32Array(a.length),t=new Float32Array(a.length),k=2*r+1;
+ for(let y=0;y<h;y++){let s=0;const b=y*w;for(let x=-r;x<=r;x++)s+=a[b+Math.min(w-1,Math.max(0,x))];for(let x=0;x<w;x++){t[b+x]=s/k;s+=a[b+Math.min(w-1,x+r+1)]-a[b+Math.max(0,x-r)]}}
+ for(let x=0;x<w;x++){let s=0;for(let y=-r;y<=r;y++)s+=t[Math.min(h-1,Math.max(0,y))*w+x];for(let y=0;y<h;y++){o[y*w+x]=s/k;s+=t[Math.min(h-1,y+r+1)*w+x]-t[Math.max(0,y-r)*w+x]}}return o}
+function morph(a,w,h,r,dil){const t=new Uint8Array(a.length),o=new Uint8Array(a.length);
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){let v=dil?0:255;for(let j=-r;j<=r;j++){const xx=x+j;if(xx<0||xx>=w)continue;const q=a[y*w+xx];if(dil?q>v:q<v)v=q}t[y*w+x]=v}
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){let v=dil?0:255;for(let j=-r;j<=r;j++){const yy=y+j;if(yy<0||yy>=h)continue;const q=t[yy*w+x];if(dil?q>v:q<v)v=q}o[y*w+x]=v}return o}
+
 function imgModal(id,name){document.getElementById("cdim")&&document.getElementById("cdim").remove();
- const ov=document.createElement("div");ov.id="cdim";ov.className="ov na";let pend=null;
+ const ov=document.createElement("div");ov.id="cdim";ov.className="ov na";let pend=null,pendAuto=false,orig="",auto="";
  const q="https://www.google.com/search?tbm=isch&q="+encodeURIComponent(name+" Warhammer 40000");
  const draw=()=>{const inf=imgInfo(id),cur=pend||inf.u,d=inf.at?new Date(inf.at).toLocaleDateString("fr-FR"):"";
   ov.innerHTML=`<div class="pn dlgp na cdpn"><h3 style="margin:0 0 6px">Image de « ${E(name)} »</h3><div class="cdprev">${cur?`<img src="${cur}" alt="">`:`<span class="cdi ${inf.st==="proche"?"rep":"gen"}">${ico(inf.svg)}</span>`}</div>
-  <div class="cdprov"><b>${pend?"Nouvelle image (aperçu)":E(STL[inf.st])}</b><br>${pend?"À valider pour l'enregistrer.":`${E(inf.lab)}<br>Source : ${E(inf.src)}${d?" · "+d:""}${inf.lic?"<br>Licence : "+E(inf.lic):""}`}<br><small>Identifiant de l'arme : ${E(id)}</small></div>
+  <div class="cdprov"><b>${pend?"Nouvelle image (aperçu)":E(STL[inf.st])}</b><br>${pend?(pendAuto?"Fond uni et taille ajustés automatiquement. À valider pour l'enregistrer.":"À valider pour l'enregistrer."):`${E(inf.lab)}<br>Source : ${E(inf.src)}${d?" · "+d:""}${inf.lic?"<br>Licence : "+E(inf.lic):""}`}<br><small>Identifiant de l'arme : ${E(id)}</small></div>
   <p class="mu" style="font-size:12px;margin:8px 0">Une image importée reste prioritaire sur l'image automatique et n'est jamais remplacée sans ta confirmation. Utilise seulement une image dont tu as le droit de te servir.</p>
-  <div class="cdbtn"><button type="button" class="b p" data-a="pick">📁 ${inf.st==="perso"?"Remplacer par une image du téléphone":"Importer une image du téléphone"}</button><a class="b" download="fond-armes-hammer.png" href="${AIMG.fond}" style="text-align:center;text-decoration:none">⬇ Télécharger le fond des armes</a><a class="b" href="${q}" target="_blank" rel="noopener noreferrer" style="text-align:center;text-decoration:none">🔎 Rechercher une autre illustration</a>${pend?`<button type="button" class="b p" data-a="ok">✔ Valider cette image</button>`:""}${!pend&&inf.st==="perso"?`<button type="button" class="b" data-a="auto">↩ Rétablir l'association automatique</button><button type="button" class="b x" data-a="del">🗑 Supprimer mon image</button>`:""}<button type="button" class="b" data-a="no">Fermer</button></div></div>`};
+  <div class="cdbtn"><button type="button" class="b p" data-a="pick">📁 ${inf.st==="perso"?"Remplacer par une image du téléphone":"Importer une image du téléphone"}</button><a class="b" download="fond-armes-hammer.png" href="${AIMG.fond}" style="text-align:center;text-decoration:none">⬇ Télécharger le fond des armes</a><a class="b" href="${q}" target="_blank" rel="noopener noreferrer" style="text-align:center;text-decoration:none">🔎 Rechercher une autre illustration</a>${pend&&pendAuto?`<button type="button" class="b" data-a="orig">↩ Garder l'image telle quelle</button>`:""}${pend&&!pendAuto&&auto&&auto!==pend?`<button type="button" class="b" data-a="auto2">✨ Ajuster fond et taille</button>`:""}${pend?`<button type="button" class="b p" data-a="ok">✔ Valider cette image</button>`:""}${!pend&&inf.st==="perso"?`<button type="button" class="b" data-a="auto">↩ Rétablir l'association automatique</button><button type="button" class="b x" data-a="del">🗑 Supprimer mon image</button>`:""}<button type="button" class="b" data-a="no">Fermer</button></div></div>`};
  draw();document.body.appendChild(ov);
  const hasOwn=()=>{const u=IMG.get(id);return !!u};
  ov.addEventListener("click",async ev=>{if(ev.target===ov){ov.remove();return}const b=ev.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;
   if(a==="no"){ov.remove();return}
   if(a==="auto"||a==="del"){if(!confirm(a==="auto"?"Rétablir l'image automatique ? Ton image personnelle sera supprimée de ce téléphone.":"Supprimer ton image personnelle de cette arme ?"))return;await idel(id);ov.remove();try{render()}catch(_){}return}
+  if(a==="orig"){pend=orig;pendAuto=false;draw();return}
+  if(a==="auto2"){pend=auto;pendAuto=true;draw();return}
   if(a==="ok"){if(hasOwn()&&!confirm("Remplacer ton image personnelle actuelle par la nouvelle ?"))return;await iput(id,pend);ov.remove();try{toast("Image enregistrée")}catch(_){}try{render()}catch(_){}return}
-  if(a==="pick"){const inp=document.createElement("input");inp.type="file";inp.accept="image/*";inp.onchange=()=>{const fl=inp.files&&inp.files[0];if(!fl)return;const rd=new FileReader();rd.onload=()=>{const im=new Image();im.onload=()=>{const M=360,s=Math.min(1,M/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.max(1,Math.round(im.width*s));cv.height=Math.max(1,Math.round(im.height*s));cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);let u="";try{u=cv.toDataURL("image/webp",.85);if(!/^data:image\/webp/.test(u))u=cv.toDataURL("image/jpeg",.85)}catch(_){u=rd.result}pend=u;draw()};im.onerror=()=>{try{toast("Image illisible")}catch(_){}};im.src=rd.result};rd.readAsDataURL(fl)};inp.click()}})}
+  if(a==="pick"){const inp=document.createElement("input");inp.type="file";inp.accept="image/*";inp.onchange=()=>{const fl=inp.files&&inp.files[0];if(!fl)return;const rd=new FileReader();rd.onload=()=>{const im=new Image();im.onload=()=>{const M=360,s=Math.min(1,M/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.max(1,Math.round(im.width*s));cv.height=Math.max(1,Math.round(im.height*s));cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);let u="",nm=null,u0="";try{u0=cv.toDataURL("image/webp",.85);if(!/^data:image\/webp/.test(u0))u0=cv.toDataURL("image/jpeg",.85)}catch(_){u0=rd.result}try{nm=cdkNorm(im)}catch(_){nm=null}if(nm){try{u=nm.toDataURL("image/png")}catch(_){u=""}}if(!u)u=u0;orig=u0;auto=u;pendAuto=!!nm&&u!==u0;pend=u;draw()};im.onerror=()=>{try{toast("Image illisible")}catch(_){}};im.src=rd.result};rd.readAsDataURL(fl)};inp.click()}})}
 /* ----- actions (appelées par le gestionnaire de clics existant) : true = traité ici ----- */
 function act(a,b,c){
  if(a==="fig"||a==="fignav"||a==="figback"||a==="figo"||a==="figbase"||a==="figall"){BLD.cdr=null;BLD.c2o=null;return false}

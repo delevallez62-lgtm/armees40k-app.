@@ -93,10 +93,13 @@ rep(' if(a.sec==="his")return h+secHis()+"</div>";',' if(a.sec==="ast"&&window.B
 rep('const DESC={par:','const DESC={cons:"Conseils détaillés : modifie une copie de ta liste en direct, plusieurs unités à la fois, puis enregistre une variante ou reviens à ta liste initiale.",ast:"Analyse ta liste, repère ses faiblesses et applique des optimisations contrôlées (sur une copie de ta liste).",par:')
 # --- menus regroupés (épurés) ---
 rep('["tab","learn","learn",SEC.learn[1],"Les bases pour ta première partie",""],','')
-rep('["tab","mis","mis",SEC.mis[1],"Secondaires, primaires et layouts",""]','["tab","mis","mis",SEC.mis[1]+((window.CXN?CXN():0)+(window.BIBTRW?BIBTRW.n():0)?` <span class="gnum">${(window.CXN?CXN():0)+(window.BIBTRW?BIBTRW.n():0)}</span>`:""),"Missions, Administratum, nouveautés",""]')
+rep('["tab","mis","mis",SEC.mis[1],"Secondaires, primaires et layouts",""]','["tab","mis","mis",SEC.mis[1]+((window.CXN?CXN():0)+(window.BIBTRW?BIBTRW.n():0)?` <span class="gnum">${(window.CXN?CXN():0)+(window.BIBTRW?BIBTRW.n():0)}</span>`:""),"Missions, layouts, vérifications, nouveautés",""]')
 rep('["tab","enc","enc",\'Règles <span class="gnum">V11</span>\',"Encyclopédie, mots-clés et nouveautés",""]','["tab","enc","enc","Règles & Apprendre","Encyclopédie V11 et premiers pas",""]')
 rep('["learn","Apprendre à jouer"],["enc","Règles V11"],["imp","Importer"]','["enc","Règles & Apprendre"],["imp","Importer"]')
 rep('["lore","Lore","lore"],["ana","Centre de commandement","ana"],["learn","Apprendre à jouer","learn"],["enc","Règles V11","enc"]','["ana","Centre de commandement","ana"],["enc","Règles & Apprendre","enc"]')
+rep('["mis","Missions & Layout"],["ana","Centre de commandement"]','["mis","Administratum"],["ana","Centre de commandement"]')
+rep('mis:["map","Missions & Layout","#4aa3ff"]','mis:["map","Administratum","#4aa3ff"]')
+rep('["jeu","Mode jeu",""],["mis","Missions","mis"]','["jeu","Mode jeu",""],["mis","Admin","mis"]')
 MN=open(d+'/menus.js',encoding='utf8').read()
 
 k=s.rindex('</body>')
