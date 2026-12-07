@@ -48,6 +48,7 @@ const ICON={arm:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" str
  dot:'<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>',
  back:'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>',
  go:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>',
+ bin:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>',
  edit:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>'};
 const subBar=()=>{const on=A.sub;const b=(k,ic,t,a)=>`<button type="button" class="ar-s${on===k?" on":""}" ${a}>${ICON[ic]}<span>${t}</span></button>`;
  return`<div class="ar-subs" role="tablist">${b("fac","arm","Armées",'data-ar="sub" data-v="fac"')}${b("lists","lst","Listes",'data-ar="sub" data-v="lists"')}${b("coll","col","Collection",'data-tab="coll"')}${b("opt","opt","Optimisation",'data-ar="opt"')}</div>`};
@@ -62,7 +63,7 @@ function rowList(l,fc){const op=A.menu===l.id;
  ${op?`<div class="ar-la"><button class="b p" data-act="gstart" data-id="${l.id}">▶ Jouer</button><button class="b" data-chk="${l.id}">✅ Vérifier</button><button class="b" data-act="open" data-id="${l.id}">Gérer</button><button class="b" data-ar="opt2" data-id="${l.id}">Optimiser</button><button class="b" data-act="ren" data-id="${l.id}">Renommer</button><button class="b x" data-act="dlist" data-id="${l.id}">Supprimer</button></div>`:""}</div>`}
 function detail(f){const i=facInfo(f.name),im=pic(f),tab=A.ft;
  const ft=(k,ic,t)=>`<button type="button" class="ar-s${tab===k?" on":""}" ${k==="col"?'data-tab="coll"':k==="opt"?'data-ar="fopt"':`data-ar="ft" data-v="${k}"`}>${ICON[ic]}<span>${t}</span></button>`;
- const hd=`<header class="ar-dh" style="--c:${i.c}">${im?`<img src="${im}" alt="">`:""}<button type="button" class="ar-back" data-ar="back" aria-label="Retour">${ICON.back}</button><div class="ar-dt"><h2>${e2(f.name)}</h2><span class="ar-fm">${f.pts>0?`<span>${ICON.col.replace('width="22" height="22"','width="16" height="16"')} ${fmt(f.pts)} pts</span>`:""}<span>${ICON.lst.replace('width="22" height="22"','width="16" height="16"')} ${f.lists.length} liste${f.lists.length>1?"s":""}</span></span></div>${f.id!=="_"?`<button type="button" class="ar-ed" data-tab="coll" aria-label="Modifier la faction dans la collection">${ICON.edit}</button>`:""}</header>
+ const hd=`<header class="ar-dh" style="--c:${i.c}">${im?`<img src="${im}" alt="">`:""}<button type="button" class="ar-back" data-ar="back" aria-label="Retour">${ICON.back}</button><div class="ar-dt"><h2>${e2(f.name)}</h2><span class="ar-fm">${f.pts>0?`<span>${ICON.col.replace('width="22" height="22"','width="16" height="16"')} ${fmt(f.pts)} pts</span>`:""}<span>${ICON.lst.replace('width="22" height="22"','width="16" height="16"')} ${f.lists.length} liste${f.lists.length>1?"s":""}</span></span></div>${f.id!=="_"?`<button type="button" class="ar-ed" data-tab="coll" aria-label="Modifier la faction dans la collection">${ICON.edit}</button><button type="button" class="ar-ed ar-rm" data-ar="rm" data-id="${e2(f.id)}" aria-label="Retirer cette armée">${ICON.bin}</button>`:""}</header>
  <div class="ar-subs ar-ft">${ft("apercu","apc","Aperçu")}${ft("unites","uni","Unités")}${ft("listes","lst","Listes")}${ft("col","col","Collection")}${ft("opt","opt","Optimisation")}</div>`;
  let body="";
  if(tab==="apercu"){const tp=totP(f);
@@ -70,13 +71,13 @@ function detail(f){const i=facInfo(f.name),im=pic(f),tab=A.ft;
   <div class="ar-sec"><b>Mes listes</b><button type="button" class="ar-more" data-ar="ft" data-v="listes">Voir tout ${ICON.go.replace('width="24" height="24"','width="16" height="16"')}</button></div>${f.lists.slice(0,3).map(l=>rowList(l,f)).join("")||'<p class="ar-empty">Aucune liste pour cette armée.</p>'}`}
  else if(tab==="unites"){body=f.units.length?`<div class="ar-ul">${f.units.slice().sort((a,b)=>String(a.name).localeCompare(String(b.name))).map(u=>`<button type="button" class="ar-u" data-act="cview" data-r="${e2(u.ref)}"><b>${e2(u.name)}</b><span>×${+u.nb||1}${+u.pts>0?" · "+fmt(+u.pts)+" pts":""}</span></button>`).join("")}</div>`:'<p class="ar-empty">Aucune figurine de cette faction dans la collection.</p>'}
  else if(tab==="listes"){body=f.lists.map(l=>rowList(l,f)).join("")||'<p class="ar-empty">Aucune liste pour cette armée.</p>'}
- return`<div class="ar-d">${hd}${body}<div class="ar-cr"><button type="button" class="ar-add" data-tab="bld">+ Créer une liste</button><div class="ar-cr2"><button type="button" data-act="nlist">Liste simple</button><button type="button" data-bld="recv">Recevoir une armée</button></div></div></div>`}
+ return`<div class="ar-d">${hd}${body}<div class="ar-cr"><button type="button" class="ar-add" data-tab="bld">+ Créer une liste</button><div class="ar-cr2"><button type="button" data-act="nlist">Liste simple</button><button type="button" data-bld="recv">Recevoir une armée</button>${f.id!=="_"?`<button type="button" class="ar-rmb" data-ar="rm" data-id="${e2(f.id)}">Retirer cette armée</button>`:""}</div></div></div>`}
 function build(){const d=data(),all=d.fs.concat(d.sans?[d.sans]:[]);let f=all.find(x=>x.id===A.fid);
  if(!f&&wide()&&all.length&&A.sub==="fac"){f=all[0];A.fid=f.id}
  if(A.sub==="lists")return`<section class="ar-hero ar-h2"><div class="ar-ht"><h2>Mes Armées</h2></div></section>${subBar()}`;
- return`<div class="ar-grid${f?" det":""}"><div class="ar-l">${screen1(d)}</div>${f?`<div class="ar-r">${detail(f)}</div>`:""}</div>`}
+ const an=A.anim||"";A.anim="";return`<div class="ar-grid${f?" det":""}" data-anim="${an}"><div class="ar-l">${screen1(d)}</div>${f?`<div class="ar-r">${detail(f)}</div>`:""}</div>`}
 /* ----- synchronisation avec le rendu existant ----- */
-function sig(){const s=SS();if(!s)return"";return JSON.stringify([A,tabNow(),(s.lists||[]).map(l=>[l.id,l.name,l.total,l.ovP,(l.units||[]).length]),(s.fac||[]).map(f=>[f.id,f.name,!!f.banner]),Object.keys(s.coll||{}).length,wide()])}
+function sig(){const s=SS();if(!s)return"";return JSON.stringify([Object.assign({},A,{anim:0}),tabNow(),(s.lists||[]).map(l=>[l.id,l.name,l.total,l.ovP,(l.units||[]).length]),(s.fac||[]).map(f=>[f.id,f.name,!!f.banner]),Object.keys(s.coll||{}).length,wide()])}
 function sync(){const m=document.getElementById("m")||document.querySelector("main");if(!m)return;
  const t=tabNow(),isL=t==="lists",isC=t==="coll";
  const old=m.querySelector(":scope > .ar");
@@ -91,8 +92,11 @@ const goTab=t=>{const b=document.createElement("button");b.dataset.tab=t;b.style
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-ar]");if(!b)return;
  const a=b.dataset.ar,s=SS();
  if(a==="sub"){A.sub=b.dataset.v;A.fid=null;A.menu=null;e.stopPropagation();sync();return}
- if(a==="fac"){A.fid=b.dataset.id;A.ft="apercu";A.menu=null;e.stopPropagation();sync();try{window.scrollTo(0,0)}catch(_){}return}
- if(a==="back"){A.fid=null;A.menu=null;e.stopPropagation();sync();return}
+ if(a==="fac"){e.stopPropagation();openDet(b.dataset.id);return}
+ if(a==="back"){e.stopPropagation();closeDet();return}
+ if(a==="rm"){e.stopPropagation();const f=(s.fac||[]).find(x=>x.id===b.dataset.id);if(!f)return;
+  ask({t:"Retirer l'armée « "+f.name+" » ?",p:"Tes listes et ta collection sont conservées : seules la carte et le dossier de l'armée disparaissent (ses figurines passent dans « Sans faction »). Tu pourras la rajouter avec « + Ajouter une armée ».",ok:"Retirer",dg:1},()=>{
+   s.fac=(s.fac||[]).filter(x=>x.id!==f.id);try{save()}catch(_){}A.fid=null;A.menu=null;try{render()}catch(_){}sync();try{toast("Armée retirée")}catch(_){}});return}
  if(a==="ft"){A.ft=b.dataset.v;A.menu=null;e.stopPropagation();sync();return}
  if(a==="menu"){A.menu=A.menu===b.dataset.id?null:b.dataset.id;e.stopPropagation();sync();return}
  if(a==="opt"||a==="fopt"||a==="opt2"){e.stopPropagation();
@@ -145,7 +149,7 @@ const css=document.createElement("style");css.textContent=`
 .ar-dot{flex:none;width:44px;height:48px;border:0;background:none;color:#f2c744;cursor:pointer;display:grid;place-items:center}
 .ar-la{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 10px}.ar-la .b{min-height:42px;flex:1 1 30%}
 .ar-ul{display:flex;flex-direction:column;gap:6px}.ar-u{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:8px 12px;border:1px solid rgba(216,180,94,.3);border-radius:12px;background:rgba(255,255,255,.03);color:inherit;font:inherit;text-align:left;cursor:pointer}.ar-u span{color:var(--mu,#8f9a94);font-size:13px;white-space:nowrap}
-.ar-cr2{display:flex;justify-content:center;gap:18px;margin:2px 0 8px}.ar-cr2 button{background:none;border:0;color:var(--mu,#8f9a94);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;min-height:40px}
+.ar-cr2{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 14px;margin:2px 0 8px}.ar-cr2 button{white-space:nowrap;background:none;border:0;color:var(--mu,#8f9a94);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;min-height:40px}
 .ar-d{margin:0 0 6px}
 /* écran 1 ↔ écran 2 : un seul affiché sur téléphone */
 .ar-grid.det .ar-l{display:none}
@@ -176,6 +180,32 @@ const hcss=document.createElement("style");hcss.textContent=`
 @media(min-width:900px){#gbell{display:none}}`;
 document.head.appendChild(hcss);
 
+
+/* ----- navigation fluide sur téléphone : retour système, glissement, position de défilement, animation courte ----- */
+let listY=0,pushed=false;
+const rd=()=>{try{return matchMedia("(prefers-reduced-motion:reduce)").matches}catch(_){return false}};
+function openDet(id){listY=window.pageYOffset||0;A.fid=id;A.ft="apercu";A.menu=null;A.anim="in";sync();try{window.scrollTo(0,0)}catch(_){}
+ if(!wide()&&!pushed){try{history.pushState({ar:1},"");pushed=true}catch(_){}}}
+function closeDet(fromPop){if(A.fid==null)return;A.fid=null;A.menu=null;A.anim="out";sync();try{window.scrollTo(0,listY)}catch(_){}
+ if(pushed&&!fromPop){pushed=false;try{history.back()}catch(_){}}else pushed=false}
+window.addEventListener("popstate",()=>{if(pushed&&A.fid!=null){pushed=false;closeDet(true)}else pushed=false});
+/* barre du bas : toucher « Armées » dans une fiche ramène à la liste des armées */
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest('#gbn [data-tab="lists"]');if(b&&tabNow()==="lists"&&A.fid!=null&&A.sub==="fac"){e.stopPropagation();e.preventDefault();closeDet()}},true);
+/* glissement depuis le bord gauche = retour */
+let tx=0,ty=0,tt=0,te=false;
+document.addEventListener("touchstart",e=>{const t=e.touches[0];te=A.fid!=null&&t.clientX<28&&tabNow()==="lists";tx=t.clientX;ty=t.clientY;tt=Date.now()},{passive:true});
+document.addEventListener("touchend",e=>{if(!te)return;te=false;const t=e.changedTouches[0];if(t.clientX-tx>70&&Math.abs(t.clientY-ty)<60&&Date.now()-tt<700)closeDet()},{passive:true});
+const fcss=document.createElement("style");fcss.textContent=`
+.ar button,.ar .ar-s,#gbn button,#arpick button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.ar button:active,#gbn button:active,#arpick .it:active{transform:scale(.97);transition:transform .06s}
+@keyframes arin{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+@keyframes arout{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+.ar-grid[data-anim=in] .ar-r{animation:arin .18s ease-out}.ar-grid[data-anim=out] .ar-l{animation:arout .18s ease-out}
+@media(prefers-reduced-motion:reduce){.ar-grid .ar-r,.ar-grid .ar-l{animation:none!important}}
+.ar-rmb{color:#e0786a!important}.ar-rm{color:#e0786a!important}
+.ar-d .ar-dh .ar-ed+.ar-ed{margin-left:6px}
+#m,.ar{overscroll-behavior-y:contain}
+`;document.head.appendChild(fcss);
 /* ----- « + Ajouter une armée » : choisir parmi toutes les armées de la bibliothèque (ou saisir un nom libre) ----- */
 const PCSS=document.createElement("style");PCSS.textContent=`
 #arpick{position:fixed;inset:0;z-index:99990;background:rgba(0,0,0,.72);display:flex;align-items:flex-end;justify-content:center}
