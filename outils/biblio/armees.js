@@ -175,11 +175,50 @@ const hcss=document.createElement("style");hcss.textContent=`
 }
 @media(min-width:900px){#gbell{display:none}}`;
 document.head.appendChild(hcss);
+
+/* ----- « + Ajouter une armée » : choisir parmi toutes les armées de la bibliothèque (ou saisir un nom libre) ----- */
+const PCSS=document.createElement("style");PCSS.textContent=`
+#arpick{position:fixed;inset:0;z-index:99990;background:rgba(0,0,0,.72);display:flex;align-items:flex-end;justify-content:center}
+#arpick .pk{width:100%;max-width:560px;max-height:88vh;display:flex;flex-direction:column;background:#14161a;border:1px solid rgba(216,180,94,.45);border-radius:18px 18px 0 0;padding:14px 12px calc(12px + env(safe-area-inset-bottom))}
+@media(min-width:900px){#arpick{align-items:center}#arpick .pk{border-radius:18px}}
+#arpick h3{margin:0 0 8px;font-size:20px;display:flex;justify-content:space-between;align-items:center}
+#arpick h3 button{width:44px;height:44px;border-radius:12px;border:1px solid rgba(216,180,94,.4);background:#1b1d21;color:#f2c744;font-size:18px;cursor:pointer}
+#arpick input{width:100%;box-sizing:border-box;min-height:46px;margin:0 0 8px;border-radius:12px;border:1px solid rgba(216,180,94,.4);background:#0d0f12;color:inherit;padding:0 12px;font:inherit}
+#arpick .ls{overflow:auto;flex:1;display:flex;flex-direction:column;gap:6px;min-height:120px}
+#arpick .it{display:flex;align-items:center;gap:10px;min-height:56px;padding:4px 10px 4px 4px;border-radius:12px;border:1px solid rgba(216,180,94,.3);background:rgba(255,255,255,.04);color:inherit;font:inherit;text-align:left;cursor:pointer;width:100%}
+#arpick .it i{flex:none;width:76px;height:48px;border-radius:9px;background:#0b0d10 center/cover no-repeat;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:20px}
+#arpick .it b{flex:1;min-width:0;overflow-wrap:anywhere;font-size:15px}#arpick .it small{color:var(--mu,#8f9a94);white-space:nowrap}
+#arpick .it.dj{opacity:.55}
+#arpick .fr{margin-top:8px;min-height:50px;border-radius:12px;border:1px dashed rgba(216,180,94,.55);background:none;color:#f2c744;font:inherit;font-weight:700;cursor:pointer}`;
+document.head.appendChild(PCSS);
+const nk2=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+async function pickArmy(){
+ const s=SS();if(!s)return;document.getElementById("arpick")&&document.getElementById("arpick").remove();
+ let L=[];try{await window.BIB.init();L=window.BIB.facList().filter(x=>!String(x[0]).startsWith("__"))}catch(_){}
+ const ov=document.createElement("div");ov.id="arpick";
+ const have=n=>(s.fac||[]).some(f=>nk2(f.name)===nk2(n));
+ const draw=q=>{const k=nk2(q||"");const rows=L.filter(x=>!k||nk2(x[1]).includes(k));
+  ov.querySelector(".ls").innerHTML=rows.map(x=>{const i=facInfo(x[1]),im=FIMG[i.id],d=have(x[1]);
+   return`<button type="button" class="it${d?" dj":""}" data-g="${e2(x[0])}" data-n="${e2(x[1])}"><i style="${im?`background-image:url(${im});`:`color:${i.c};`}">${im?"":e2(String(x[1]).charAt(0))}</i><b>${e2(x[1])}</b><small>${d?"✓ déjà ajoutée":x[2]+" fiches"}</small></button>`}).join("")||'<p class="ar-empty">Aucune armée ne correspond.</p>'};
+ ov.innerHTML=`<div class="pk" role="dialog" aria-label="Ajouter une armée"><h3>Ajouter une armée<button type="button" data-pk="x" aria-label="Fermer">✕</button></h3><input type="search" placeholder="Chercher une armée…" autocomplete="off"><div class="ls"></div><button type="button" class="fr" data-pk="free">✎ Autre armée (saisir un nom)</button></div>`;
+ document.body.appendChild(ov);draw("");
+ ov.addEventListener("input",e=>{if(e.target.matches("input"))draw(e.target.value)});
+ ov.addEventListener("click",e=>{
+  if(e.target===ov){ov.remove();return}
+  const x=e.target.closest("[data-pk]");
+  if(x){if(x.dataset.pk==="x")ov.remove();
+   else{ov.remove();const t=document.createElement("button");t.dataset.act="fnew";t.style.display="none";document.body.appendChild(t);t.click();t.remove()}return}
+  const it=e.target.closest(".it");if(!it)return;
+  const nm=it.dataset.n;let f=(s.fac||[]).find(f=>nk2(f.name)===nk2(nm));
+  if(!f){f={id:(typeof rid==="function"?rid():"f"+Date.now().toString(36)),name:nm,banner:""};s.fac=s.fac||[];s.fac.push(f);try{save()}catch(_){}try{render()}catch(_){}}
+  ov.remove();A.sub="fac";A.fid=f.id;A.ft="apercu";A.menu=null;try{sync()}catch(_){}try{window.scrollTo(0,0)}catch(_){}});
+ setTimeout(()=>{const i=ov.querySelector("input");i&&!wide()&&0&&i.focus()},50)}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar-add[data-act=fnew]");if(!b)return;e.stopPropagation();e.preventDefault();pickArmy()},true);
 const start=()=>{const m=document.getElementById("m")||document.querySelector("main");if(!m){setTimeout(start,300);return}
  header();let busy=false;const run=()=>{if(busy)return;busy=true;try{sync();header()}catch(_){}busy=false};
  new MutationObserver(run).observe(m,{childList:true});
  const nav=document.getElementById("nav");nav&&new MutationObserver(run).observe(nav,{childList:true});
  window.addEventListener("resize",run);run()};
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
-window.ARMEES={sync,data,A};
+window.ARMEES={sync,data,A,pickArmy};
 })();
