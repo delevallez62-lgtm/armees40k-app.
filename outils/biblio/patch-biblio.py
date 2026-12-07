@@ -16,8 +16,8 @@ rep('function cres(){','function cres(){const _r=cres0();return _r+(window.BIBCS
 rep('function doImport(r,items,o){','function doImport(r,items,o){if(window.BIBMERGE&&!o.bm&&window.BIBMERGE.ask(r,items,o,doImport))return;')
 rep('syncAll(r.units);','syncAll(r.units);window.BIBMERGE&&window.BIBMERGE.post(o);window.BIBCLEAN&&window.BIBCLEAN();setTimeout(()=>{try{window.BIBUNI&&window.BIBUNI()}catch(_){}},300);',2)
 rep('function pkRes(){if(pk.mode==="d")return pkResD();','function pkRes(){if(pk.mode==="d")return pkResD();if(!pk.lead&&window.BIBPK){const _h=window.BIBPK(pk);if(_h!==null)return _h}')
-rep('["tab","learn","learn",SEC.learn[1],"Les bases pour ta première partie",""],','["tab","learn","learn",SEC.learn[1],"Les bases pour ta première partie",""],["tab","news","news",SEC.news[1],"Mises à jour de la bibliothèque et de l\'application",""],')
-rep('["tab","news","news",SEC.news[1],','["tab","lore","lore",SEC.lore[1],"Histoire, personnages, organisations et héraldique",""],...(window.CXN&&CXN()?[["tab","ctr","ctr","🔎 "+SEC.ctr[1]+" ("+CXN()+")","Données manquantes ou douteuses à corriger",""]]:[["tab","ctr","ctr","🔎 "+SEC.ctr[1],"Corriger, compléter et valider la bibliothèque",""]]),...(window.BIBTRW&&BIBTRW.n()?[["tab","trw","trw","⚠ "+SEC.trw[1]+" ("+BIBTRW.n()+")","Textes non traduits : touche pour les corriger",""]]:[]),["tab","news","news",SEC.news[1],')
+# (menus regroupés : tuile retirée, voir menus.js)
+# (menus regroupés : tuile retirée, voir menus.js)
 rep('<button class="b p" data-act="nlist">+ Nouvelle liste</button></div>`+(S.lists.length?','<span><button class="b p" data-tab="bld">🛠 Créer une armée</button> <button class="b" data-act="nlist">+ Liste simple</button> <button class="b" data-bld="recv">📥 Recevoir une armée</button></span></div>`+(S.lists.length?')
 # lien discret dans « Modifier » (fiche de collection uniquement)
 rep('${co?"":`<label>Optimisation (visible uniquement','${co&&window.BIBLNK?window.BIBLNK(u):""}${co?"":`<label>Optimisation (visible uniquement')
@@ -91,7 +91,15 @@ rep('rec:"Conseils",','rec:"Contre un adversaire",ast:"Mon assistant",cons:"Cons
 rep('const need=!["par","jou","his"].includes(a.sec);','const need=!["par","jou","his","ast","cons"].includes(a.sec);')
 rep(' if(a.sec==="his")return h+secHis()+"</div>";',' if(a.sec==="ast"&&window.BIBAST&&BIBAST.render)return h+BIBAST.render()+"</div>";\n if(a.sec==="cons"&&window.BIBAST&&BIBAST.renderCons)return h+BIBAST.renderCons()+"</div>";\n if(a.sec==="his")return h+secHis()+"</div>";')
 rep('const DESC={par:','const DESC={cons:"Conseils détaillés : modifie une copie de ta liste en direct, plusieurs unités à la fois, puis enregistre une variante ou reviens à ta liste initiale.",ast:"Analyse ta liste, repère ses faiblesses et applique des optimisations contrôlées (sur une copie de ta liste).",par:')
+# --- menus regroupés (épurés) ---
+rep('["tab","learn","learn",SEC.learn[1],"Les bases pour ta première partie",""],','')
+rep('["tab","mis","mis",SEC.mis[1],"Secondaires, primaires et layouts",""]','["tab","mis","mis",SEC.mis[1]+((window.CXN?CXN():0)+(window.BIBTRW?BIBTRW.n():0)?` <span class="gnum">${(window.CXN?CXN():0)+(window.BIBTRW?BIBTRW.n():0)}</span>`:""),"Missions, Administratum, nouveautés",""]')
+rep('["tab","enc","enc",\'Règles <span class="gnum">V11</span>\',"Encyclopédie, mots-clés et nouveautés",""]','["tab","enc","enc","Règles & Apprendre","Encyclopédie V11 et premiers pas",""]')
+rep('["learn","Apprendre à jouer"],["enc","Règles V11"],["imp","Importer"]','["enc","Règles & Apprendre"],["imp","Importer"]')
+rep('["lore","Lore","lore"],["ana","Centre de commandement","ana"],["learn","Apprendre à jouer","learn"],["enc","Règles V11","enc"]','["ana","Centre de commandement","ana"],["enc","Règles & Apprendre","enc"]')
+MN=open(d+'/menus.js',encoding='utf8').read()
+
 k=s.rindex('</body>')
-s=s[:k]+'<!-- ===== Bibliothèque de données V11 (Space Marines + Orks) ===== -->\n<script>window.__BIBLIO='+json.dumps(emb,separators=(',',':'))+';</script>\n<script>\n'+J+'\n</script>\n'+s[k:]
+s=s[:k]+'<!-- ===== Bibliothèque de données V11 (Space Marines + Orks) ===== -->\n<script>window.__BIBLIO='+json.dumps(emb,separators=(',',':'))+';</script>\n<script>\n'+J+'\n</script>\n<script>\n'+MN+'\n</script>\n'+s[k:]
 open(out,'w',encoding='utf8').write(s);print('ok',len(s))
 
