@@ -41,6 +41,7 @@ const FAM=[
 ["shuriken",/\b(shuriken (catapult|pistol|cannon)|starcannon|avenger shuriken)\b/,"Arme à shuriken"],
 ["gauss",/\bgaus+\b/,"Arme gauss"],
 ["shoota",/\b(shoota|slugga|big shoota|kustom shoota)\b/,"Arme orque à balles"],
+["ccw",/\bclose combat weapons?\b|\bcorps a corps\b/,"Arme de corps à corps"],
 ["talons",/\b(scything talons?|rending claws?|raking claws?|crushing claws?)\b/,"Griffes"]];
 const SV={
  rifle:'<path d="M4 24h70l6-3h30v4H80l-4 3H40l-4 8h-8l3-8H4z"/><rect x="58" y="15" width="16" height="6" rx="1"/>',
@@ -81,7 +82,7 @@ function gclass(ws,fxk){if(!ws||!ws.length)return"box";const w=ws[0],mel=!w.rang
  if(/pistol|pistolet|rapproch/.test(caps))return"pistol";if(/heavy|lourd|blast|déflagration|torrent|indirect/.test(caps))return"heavy";return"rifle"}
 /* statut de l'illustration : custom (importée) | proche (dessin représentatif) | generique */
 function imgInfo(id,k){const u=IMG.get(id);if(u){const o=typeof u==="string"?{u,at:0,src:"Importée par l'utilisateur"}:u;return{st:"perso",u:o.u,at:o.at,src:o.src||"Importée par l'utilisateur",lab:"Image personnelle"}}
- const f=famOf(id);if(f&&AIMG[f.k])return{st:"ia",u:AIMG[f.k],at:0,src:"Générée par IA (Mammouth AI, gpt-image-2) à partir d'une maquette fournie par l'utilisateur, 2026-12-06",lab:"Image générée par IA : "+f.lab,lic:"Illustration générée pour HAMMER, usage personnel. Pas une image officielle."};
+ const f=famOf(id);if(f&&AIMG[f.k])return{st:"ia",u:AIMG[f.k],at:0,src:f.k==="ccw"?"Image fournie par l'utilisateur (générée par IA), 2026-12-07":"Générée par IA (Mammouth AI, gpt-image-2) à partir d'une maquette fournie par l'utilisateur, 2026-12-06",lab:"Image générée par IA : "+f.lab,lic:"Illustration générée pour HAMMER, usage personnel. Pas une image officielle."};
  if(f&&SV[f.k])return{st:"proche",svg:f.k,lab:"Dessin représentatif : "+f.lab,src:CAT_META.src,lic:CAT_META.lic};
  return{st:"generique",svg:k||"box",lab:"Icône générique (aucune image pour cette arme)",src:"Icône générique HAMMER (dessinée d'après le type de profil)",lic:CAT_META.lic}}
 const STL={ia:"Générée par IA",perso:"Image personnelle",proche:"Image représentative proche",generique:"Icône générique"};

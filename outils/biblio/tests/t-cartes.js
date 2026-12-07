@@ -69,10 +69,10 @@ await t.ev(()=>document.querySelector('.c2r.open .c2go').click());await t.wait(5
 const r1=await rw();const lame=r1.find(x=>/Lame relique/i.test(x.n));
 t.ok('C22. une arme de base remplacée n\'affiche plus de ✓ et propose « Sélectionner cette arme »',lame&&!lame.on&&lame.g!=='✓',lame);
 /* catalogue d'images : familles, provenance, priorité */
-const fam=await t.ev(()=>{const f=n=>{const x=CDK.famOf(CDK.wid(n));return x?x.k:null};return{a:f('Bolt Rifle'),b:f('Fusil bolter'),c:f('Tesla cannon'),d:f('Bolt of Tzeentch'),e:f('Close combat weapon')}});
+const fam=await t.ev(()=>{const f=n=>{const x=CDK.famOf(CDK.wid(n));return x?x.k:null};return{a:f('Bolt Rifle'),b:f('Fusil bolter'),c:f('Tesla cannon'),d:f('Bolt of Tzeentch'),e:f('Close combat weapon'),h:f('Mystery blade')}});
 t.ok('C16. « Bolt Rifle » et « Fusil bolter » → même identifiant, même famille (bolter)',fam.a==='bolter'&&fam.b==='bolter',fam);
-t.ok('C17. pas de rapprochement hasardeux : tesla, Bolt of Tzeentch et arme de mêlée standard restent génériques',fam.c===null&&fam.d===null&&fam.e===null,fam);
-const inf=await t.ev(()=>({b:CDK.imgInfo('w:bolt rifle'),g:CDK.imgInfo('w:close combat weapon','blade'),p:CDK.imgInfo('w:power sword')}));
+t.ok('C17. pas de rapprochement hasardeux : tesla, Bolt of Tzeentch et arme inconnue restent génériques ; l\'arme de corps à corps a sa famille',fam.c===null&&fam.d===null&&fam.h===null&&fam.e==='ccw',fam);
+const inf=await t.ev(()=>({b:CDK.imgInfo('w:bolt rifle'),g:CDK.imgInfo('w:mystery blade','blade'),p:CDK.imgInfo('w:power sword')}));
 t.ok('C18. statuts honnêtes : bolter = générée par IA (jamais officielle), épée = dessin proche, inconnue = générique',inf.b.st==='ia'&&/IA/.test(inf.b.src)&&inf.p.st==='proche'&&inf.g.st==='generique'&&!/"st":"officiel|exacte/i.test(JSON.stringify(inf)),inf);
 await t.ev(async()=>{await CDK.iput('w:bolt rifle','data:image/png;base64,iVBORw0KGgo=')});
 t.ok('C19. une image importée est prioritaire sur l\'image IA',await t.ev(()=>CDK.imgInfo('w:bolt rifle').st==='perso'));
