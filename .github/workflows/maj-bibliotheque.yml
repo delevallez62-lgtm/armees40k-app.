@@ -2,6 +2,10 @@ name: Mise à jour de la bibliothèque V11
 # Récupère chaque jour les nouveautés de Wahapedia (11e), de warhammer-oracle et de BSData (wh40k-11e), puis publie data/biblio.
 # Aucune IA : les nouveaux textes restent en anglais (« non traduit ») jusqu'à ce qu'une traduction soit ajoutée.
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/maj-bibliotheque.yml'
   schedule:
     - cron: '12 3 * * *'
   workflow_dispatch:
@@ -64,12 +68,32 @@ jobs:
         run: python3 outils/biblio/check-maj.py data/biblio /tmp/ancien-manifest.json
       - name: Vérifier les points par nombre de figurines (comparaison avec Wahapedia)
         run: if [ "$WP_OK" = 1 ]; then python3 outils/biblio/audit-points.py /tmp/wp11 data/biblio; fi
+      - name: Appliquer les changements officiels aux fiches déjà liées
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('index.html')
+          s = p.read_text(encoding='utf-8')
+          old = 'pushUnitToSheet(m,u,old,false)'
+          new = 'pushUnitToSheet(m,u,old,true)'
+          if old in s:
+              s = s.replace(old, new, 1)
+          elif new not in s:
+              raise SystemExit('Propagation des fiches : motif introuvable, publication annulée')
+          oldw = 'if(wSig(o)===wSig(w)&&nw.has(k))'
+          neww = 'if((force||wSig(o)===wSig(w))&&nw.has(k))'
+          if oldw in s:
+              s = s.replace(oldw, neww, 1)
+          elif neww not in s:
+              raise SystemExit('Propagation des armes : motif introuvable, publication annulée')
+          p.write_text(s, encoding='utf-8')
+          PY
       - name: Publier s'il y a du nouveau
         run: |
-          if git diff --quiet -- data/biblio && [ -z "$(git ls-files --others --exclude-standard data/biblio)" ]; then echo "inchangée"; exit 0; fi
+          if git diff --quiet -- data/biblio index.html && [ -z "$(git ls-files --others --exclude-standard data/biblio)" ]; then echo "inchangée"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/biblio
+          git add data/biblio index.html
           git commit -m "Mise à jour automatique de la bibliothèque V11 ($(date -u +%F))"
           git pull --rebase origin main
           git push origin HEAD:main
