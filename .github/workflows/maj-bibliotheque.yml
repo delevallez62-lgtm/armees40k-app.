@@ -3,7 +3,7 @@ name: Mise à jour de la bibliothèque V11
 # Aucune IA : les nouveaux textes restent en anglais (« non traduit ») jusqu'à ce qu'une traduction soit ajoutée.
 on:
   schedule:
-    - cron: '12 3 * * *'
+    - cron: '12 */6 * * *' # contrôle toutes les 6 heures : publication dès que Wahapedia actualise ses CSV
   workflow_dispatch:
 permissions:
   contents: write
@@ -35,6 +35,27 @@ jobs:
             if [ "$ok" = 0 ]; then echo "Fichier $f introuvable : Wahapedia ignoré pour cette fois"; WP_OK=0; break; fi
           done
           echo "WP_OK=$WP_OK" >> "$GITHUB_ENV"
+      - name: Vérifier la fraîcheur de l'export Wahapedia
+        if: env.WP_OK == '1'
+        run: |
+          python3 - <<'PY'
+          import csv, datetime, os
+          p='/tmp/wp11/Last_update.csv'
+          with open(p, encoding='utf-8-sig', newline='') as f:
+              rows=list(csv.reader(f, delimiter='|'))
+          if len(rows) < 2 or not rows[1]:
+              raise SystemExit("Impossible de lire Last_update.csv : export Wahapedia non fiable.")
+          value=rows[1][-1].strip()
+          try:
+              stamp=datetime.datetime.fromisoformat(value.replace('Z','+00:00'))
+              if stamp.tzinfo is None: stamp=stamp.replace(tzinfo=datetime.timezone.utc)
+          except ValueError:
+              raise SystemExit("Date Last_update Wahapedia illisible : "+value)
+          age=(datetime.datetime.now(datetime.timezone.utc)-stamp).total_seconds()/3600
+          print(f"Wahapedia Last_update={value} ; âge={age:.1f} h")
+          if age > 48:
+              print(f"::warning title=Export Wahapedia ancien::Les CSV Wahapedia datent de {value} ({age:.1f} h). Aucun nouveau point ne peut être garanti tant que Wahapedia n'a pas publié son nouvel export.")
+          PY
       - name: Construire la bibliothèque
         run: |
           cp data/biblio/manifest.json /tmp/ancien-manifest.json
