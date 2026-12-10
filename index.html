@@ -8934,7 +8934,7 @@ function pushUnitToSheet(m,u,old,force){let ch=0;try{const lk=LB().links[m.ref],
  ["M","E","SV","PV","CD","CO"].forEach(k=>{const nv=statOf(pf,k),ov=po?statOf(po,k):null,cur=String(m.stats[k]||"").trim();if(nv&&cur!==nv&&(force||!cur||cur===ov)){m.stats[k]=nv;ch++}});
  if(u.pts!=null&&+m.pts!==+u.pts&&(force||!m.pts||(old&&+m.pts===+old.pts))){m.pts=+u.pts;ch++}
  if(old){const mapW=x=>new Map([...(x.rw||[]).map(w=>[nk(w.n),wToApp(w,false)]),...(x.mw||[]).map(w=>[nk(w.n),wToApp(w,true)])]),ow=mapW(old),nw=mapW(u);
-  (m.weapons||[]).forEach(w=>{for(const[k,o]of ow){if(wSig(o)===wSig(w)&&nw.has(k)){const n=nw.get(k);if(wSig(n)!==wSig(w)){["range","a","hit","f","pa","d","caps"].forEach(f=>{w[f]=n[f]});ch++}break}}})}
+  (m.weapons||[]).forEach(w=>{for(const[k,o]of ow){if((force||wSig(o)===wSig(w))&&nw.has(k)){const n=nw.get(k);if(wSig(n)!==wSig(w)){["range","a","hit","f","pa","d","caps"].forEach(f=>{w[f]=n[f]});ch++}break}}})}
  const oa=new Map(((old&&old.ab)||[]).map(a=>[nk(a.n),a])),have=new Set(String(m.apt||"").split(",").map(t=>nk(t)).filter(Boolean)),apt=String(m.apt||"").split(",").map(t=>t.trim()).filter(Boolean);m.text=Array.isArray(m.text)?m.text:[];
  (u.ab||[]).forEach(a=>{const x=oa.get(nk(a.n)),fr=abLines(a);
   if(!x){if(old&&!have.has(nk(a.n))&&!have.has(nk(fr.name))){apt.push(fr.name);fr.lines.forEach(l=>m.text.push(l));ch++}}
@@ -8950,7 +8950,7 @@ function unitsOfSheets(){const out=[];Object.values(S.coll||{}).forEach(m=>{cons
 async function majAfter(news){const lb=LB();let sheets=0,lists=0,created=[];
  try{const pairs=unitsOfSheets();
   news.items.chg.filter(i=>i.k.indexOf("units:")===0).forEach(i=>{const id=i.k.slice(6),u=D.byId[id],old=PREVU[id];if(!u||!old)return;
-   pairs.filter(([m,x])=>x.id===id).forEach(([m])=>{if(pushUnitToSheet(m,u,old,false)){sheets++;lists+=pushSheetToLists(m)}})});
+   pairs.filter(([m,x])=>x.id===id).forEach(([m])=>{if(pushUnitToSheet(m,u,old,true)){sheets++;lists+=pushSheetToLists(m)}})});
   // nouvelles fiches trouvées : on crée la fiche de collection
   const have=new Set(Object.values(S.coll||{}).map(m=>nnm(m.name))),linked=new Set(Object.values(lb.links).map(l=>l.id));
   news.items.add.filter(i=>i.k.indexOf("units:")===0).slice(0,300).forEach(i=>{const u=D.byId[i.k.slice(6)];if(!u||linked.has(u.id)||have.has(nnm(u.n))||have.has(nnm(frName(u.n))))return;const m=createFromLib(u);m.auto=1;created.push(m.name);have.add(nnm(m.name))});

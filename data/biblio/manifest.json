@@ -2,7 +2,7 @@
  "schema": 1,
  "game": "wh40k-11e",
  "rules": "V11",
- "version": "11e-2026-11-12-7cb6104+padca9dd+wp2026-12-04+bsf015101+fr16359.120c95",
+ "version": "11e-2026-11-12-7cb6104+pa690af1+wp2026-12-04+bsf015101+fr16359.120c95",
  "generated": "2026-12-06",
  "source": {
   "units": "BSData/wh40k-11e (communauté), via gregario/warhammer-oracle (MIT)",
@@ -24,8 +24,8 @@
   },
   "paints": {
    "source": "WarHub/warhub-catalog (MIT)",
-   "version": "2026.12.7",
-   "synchronised": "2026-12-08"
+   "version": "2026.12.10",
+   "synchronised": "2026-12-10"
   },
   "bsdata": {
    "repo": "BSData/wh40k-11e (communauté)",
@@ -429,8 +429,8 @@
   {
    "id": "paints",
    "file": "paints.json",
-   "sha1": "dca9dd1190ba058d4737337dc077b74b4cbf7261",
-   "bytes": 923993,
+   "sha1": "690af1e0c98a7da585b0e38ddfa9e6e4b7cac297",
+   "bytes": 923994,
    "counts": {
     "paints": 8409,
     "barcodes": 5118,
