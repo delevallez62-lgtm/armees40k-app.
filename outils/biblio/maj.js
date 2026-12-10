@@ -160,7 +160,7 @@ function replaceAbility(m,a,lines){try{const names=[nk(a.n),nk(frAbN(a.n))];let 
  m.text=parts.map(x=>((x.n?x.n+" ":"")+x.b).trim()).filter(Boolean);return true}catch(_){return false}}
 function pushUnitToSheet(m,u,old,force){let ch=0;try{const lk=LB().links[m.ref],pi=(lk&&lk.prof)||0,pf=profOf(u,pi),po=old?profOf(old,pi):null;m.stats=m.stats||{};
  ["M","E","SV","PV","CD","CO"].forEach(k=>{const nv=statOf(pf,k),ov=po?statOf(po,k):null,cur=String(m.stats[k]||"").trim();if(nv&&cur!==nv&&(force||!cur||cur===ov)){m.stats[k]=nv;ch++}});
- if(u.pts!=null&&+m.pts!==+u.pts&&(force||!m.pts||(old&&+m.pts===+old.pts))){m.pts=+u.pts;ch++}
+ if(u.pts!=null&&+m.pts!==+u.pts){m.pts=+u.pts;ch++}
  if(old){const mapW=x=>new Map([...(x.rw||[]).map(w=>[nk(w.n),wToApp(w,false)]),...(x.mw||[]).map(w=>[nk(w.n),wToApp(w,true)])]),ow=mapW(old),nw=mapW(u);
   (m.weapons||[]).forEach(w=>{for(const[k,o]of ow){if(wSig(o)===wSig(w)&&nw.has(k)){const n=nw.get(k);if(wSig(n)!==wSig(w)){["range","a","hit","f","pa","d","caps"].forEach(f=>{w[f]=n[f]});ch++}break}}})}
  const oa=new Map(((old&&old.ab)||[]).map(a=>[nk(a.n),a])),have=new Set(String(m.apt||"").split(",").map(t=>nk(t)).filter(Boolean)),apt=String(m.apt||"").split(",").map(t=>t.trim()).filter(Boolean);m.text=Array.isArray(m.text)?m.text:[];
