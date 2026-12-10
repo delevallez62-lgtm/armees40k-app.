@@ -242,10 +242,10 @@ function applyCmp(m,u,pi,rows,pick,map){map=map||{};const ref=m.ref,lb=LB();cons
  sv();return done}
 function undoLink(ref,restore){const lb=LB(),m=S.coll[ref];if(!m)return;const bk=lb.bk[ref];if(restore&&bk){m.stats=clone(bk.stats);m.weapons=clone(bk.weapons);m.apt=bk.apt;m.text=clone(bk.text);m.kw=bk.kw;m.pts=bk.pts;delete lb.bk[ref]}delete lb.links[ref];sv()}
 /* ---------- synchronisation facultative et différentielle ---------- */
-function chunkIndex(c){const o={};(c.rules||[]).forEach(x=>{o["rules:"+x.n]={n:x.n,h:sha1(JSON.stringify(x)).slice(0,10)}});["units","detachments","enhancements","stratagems"].forEach(k=>(c[k]||[]).forEach(x=>{o[k+":"+x.id]={n:x.n,h:x.h||sha1(JSON.stringify(x,(k,v)=>k[0]==="_"?undefined:v)).slice(0,10)}}));return o}
+function chunkIndex(c){const o={};(c.rules||[]).forEach(x=>{o["rules:"+x.n]={n:x.n,h:sha1(JSON.stringify(x)).slice(0,10)}});["units","detachments","enhancements","stratagems"].forEach(k=>(c[k]||[]).forEach(x=>{o[k+":"+x.id]={n:x.n,h:x.h||sha1(JSON.stringify(x,(k,v)=>k[0]==="_"?undefined:v)).slice(0,10)}}));Object.entries(c.ext||{}).forEach(([id,x])=>{if(x&&x.pc)o["points:"+id]={n:x.n||id,h:sha1(JSON.stringify(x.pc)).slice(0,10)}});return o}
 function diffNews(oldC,newC){const a=chunkIndex(oldC||{}),b=chunkIndex(newC),add=[],chg=[],del=[];
  Object.keys(b).forEach(k=>{if(!a[k])add.push(k);else if(a[k].h!==b[k].h)chg.push(k)});Object.keys(a).forEach(k=>{if(!b[k])del.push(k)});
- const lbl=k=>({units:"fiche",detachments:"détachement",enhancements:"amélioration",stratagems:"stratagème",rules:"règle"}[k.split(":")[0]]);
+ const lbl=k=>({units:"fiche",points:"barème de points",detachments:"détachement",enhancements:"amélioration",stratagems:"stratagème",rules:"règle"}[k.split(":")[0]]);
  return{add:add.map(k=>({k,t:lbl(k),n:b[k].n})),chg:chg.map(k=>({k,t:lbl(k),n:b[k].n})),del:del.map(k=>({k,t:lbl(k),n:a[k].n}))}}
 async function checkUpdate(manual){const lb=LB();await init();
  if(!navigator.onLine&&!manual)return{state:"off"};
