@@ -431,8 +431,8 @@
   {
    "id": "lex",
    "file": "lex.json",
-   "sha1": "269cae5d7bd51d33d56db2fd3e0dd659f0ef3622",
-   "bytes": 104952,
+   "sha1": "622871eda29a68a4ad56fa532fa3948c088280d2",
+   "bytes": 104968,
    "counts": {
     "words": 3534
    }
@@ -440,7 +440,7 @@
   {
    "id": "bsd",
    "file": "bsd.json",
-   "sha1": "0e2cc0473df1e84a7b3f46c9faf5e7a881f9c429",
+   "sha1": "88e31ce0cbd3ecda3ababe2316bfc262b2361fdb",
    "bytes": 5226684,
    "counts": {
     "units": 0,
