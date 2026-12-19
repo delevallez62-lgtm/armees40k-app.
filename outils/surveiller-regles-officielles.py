@@ -37,7 +37,7 @@ def extract_pdf(url):
         req = urllib.request.Request(url, headers={"User-Agent":UA})
         with urllib.request.urlopen(req, timeout=120) as r: pdf.write_bytes(r.read())
         raw = subprocess.run(["pdftotext","-layout",str(pdf),"-"],capture_output=True,text=True,check=True).stdout
-    return [re.sub(r"\\s+"," ",x).strip() for x in raw.splitlines() if x.strip()]
+    return [re.sub(r"\s+"," ",x).strip() for x in raw.splitlines() if x.strip()]
 
 def main():
     if not shutil_which("pdftotext"):
@@ -55,7 +55,7 @@ def main():
         except Exception as exc:
             print("PDF ignoré (téléchargement/extraction impossible):", doc["title"], str(exc))
             continue
-        text = "\\n".join(lines)
+        text = "\n".join(lines)
         digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
         if old and old.get("sha256")==digest:
             previous[slug] = {**doc,"sha256":digest}
