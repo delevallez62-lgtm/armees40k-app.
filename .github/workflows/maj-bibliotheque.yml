@@ -104,7 +104,7 @@ jobs:
           if git diff --quiet -- data/biblio index.html && [ -z "$(git ls-files --others --exclude-standard data/biblio)" ]; then echo "inchangée"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/biblio index.html
+          git add data/biblio index.html outils/surveiller-regles-officielles.py
           git commit -m "Mise à jour automatique de la bibliothèque V11 ($(date -u +%F))"
           git pull --rebase origin main
           git push origin HEAD:main
