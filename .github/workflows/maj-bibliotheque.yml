@@ -68,6 +68,11 @@ jobs:
         run: python3 outils/biblio/check-maj.py data/biblio /tmp/ancien-manifest.json
       - name: Vérifier les points par nombre de figurines (comparaison avec Wahapedia)
         run: if [ "$WP_OK" = 1 ]; then python3 outils/biblio/audit-points.py /tmp/wp11 data/biblio; fi
+      - name: Surveiller les PDF officiels Warhammer Community
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          python3 outils/surveiller-regles-officielles.py
       - name: Appliquer les changements officiels aux fiches déjà liées
         run: |
           python3 - <<'PY'
