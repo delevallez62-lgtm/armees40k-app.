@@ -48,7 +48,7 @@ def main():
     changed = []
     for slug, doc in sorted(docs.items()):
         old = previous.get(slug)
-        if old and old.get("file")==doc["file"] and old.get("updated")==doc["updated"]:
+        if old and not old.get("_removed") and old.get("file")==doc["file"] and old.get("updated")==doc["updated"]:
             continue
         try:
             lines = extract_pdf(doc["url"])
@@ -70,11 +70,12 @@ def main():
             "added":added[:160],"removed":removed[:160],
             "note":"Extraits textuels comparés automatiquement au PDF précédent. À interpréter avec le document officiel.",
             "language":"fr"})
-        previous[slug] = {**doc,"sha256":digest,"text":lines}
+        previous[slug] = {**doc,"sha256":digest,"text":lines,"_removed":False}
         print(("NOUVEAU" if not old else "MODIFIÉ"),doc["title"],"ajouts",len(added),"retraits",len(removed))
     # Les documents retirés du site sont signalés, mais ne provoquent pas la suppression des règles de HAMMER.
     for slug, old in previous.items():
-        if slug not in docs:
+        if slug not in docs and not old.get("_removed"):
+            old["_removed"] = True
             changed.append({"id":slug,"title":old.get("title",slug),"kind":"removed_from_downloads",
                 "updated":old.get("updated"),"source":old.get("url"),"added":[],"removed":[],
                 "note":"Document absent du catalogue officiel actuel ; aucune règle n'est supprimée automatiquement."})
