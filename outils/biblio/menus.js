@@ -1,7 +1,7 @@
 /* ===== HAMMER · menus regroupés : Missions & Layout + Administratum + Nouveautés ; Règles V11 + Apprendre à jouer ===== */
 (()=>{
 const GR=[
- {k:"mis",items:[["mis","🗺 Missions & Layout"],["ctr","🔎 Vérifications"],["trw","⚠ À traduire"],["news","🆕 Nouveautés"]]},
+ {k:"mis",items:[["mis","🗺 Missions & Layout"],["ctr","🔎 Vérifications"],["trw","⚠ À traduire"],["news","🆕 Nouveautés"],["pts","💰 Points"]]},
  {k:"enc",items:[["enc","📘 Règles V11"],["learn","🎓 Apprendre à jouer"]]}];
 const cur=()=>{try{return typeof tab!=="undefined"?tab:""}catch(_){return""}};
 const grp=t=>GR.find(g=>g.items.some(i=>i[0]===t));

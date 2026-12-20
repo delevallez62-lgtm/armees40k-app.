@@ -96,6 +96,9 @@ jobs:
               raise SystemExit('Remplacement des personnalisations obsolètes : motif introuvable, publication annulée')
           p.write_text(s, encoding='utf-8')
           PY
+      - name: Journal des points modifiés
+        continue-on-error: true
+        run: python3 outils/biblio/points-log.py
       - name: Documents officiels Warhammer Community (français) - règles, points, packs de faction
         continue-on-error: true
         run: |
