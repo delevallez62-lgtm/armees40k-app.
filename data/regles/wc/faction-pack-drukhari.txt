@@ -1,0 +1,987 @@
+LIGUES DE VOTANN
+PACK DE FACTION : VERSION 1.3
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Pionniers Blindés����������������������������������������������������������������������������������������2
+Chercheurs des Confins����������������������������������������������������������������������������3
+Convention d'Âtrebandes��������������������������������������������������������������������������4
+Âtrebande������������������������������������������������������������������������������������������������������5
+Mercenaires Assermentés�����������������������������������������������������������������������7
+Fiches Techniques�������������������������������������������������������������������������9
+Berehk Stornbröw���������������������������������������������������������������������������������������9
+Mises à Jour de Règles����������������������������������������������������������������11
+
+PIONNIERS BLINDÉS
+DE RAPIDES SAGITAUR À SA TÊTE, LA CAVALERIE BLINDÉE ENCERCLE L’ENNEMI
+
+RÈGLES DE DÉTACHEMENT
+
+FER DE LANCE DE SAGITAUR
+Lors du repérage des positions ennemies où ils effectuent une
+reconnaissance en force, de rapides Sagitaur mènent la charge
+blindée des Cognats.
+Les unités de SAGITAUR amies ont Éclaireurs 6".
+
+OPTIMISATIONS
+
+MUNITIONS À SATURATION AMÉLIORATION
+Pour aider les Sagitaur dans leurs fers de lance motorisés, ils
+disposent de munitions spéciales leur permettant de chasser
+l’ennemi de son couvert.
+Unité de SAGITAUR seulement. Les attaques de tir de cette unité ont
+[IGNORE LE COUVERT].
+
+LIGNES D’ATTAQUE OPTIMISÉES AMÉLIORATION
+Avec les renforts structurels appropriés, les Sagitaur peuvent passer
+à travers les débris et les ruines au lieu de perdre du temps à
+les contourner.
+Unité de SAGITAUR seulement. Cette unité a le mot-clé MOBILE.
+
+TIRS CROISÉS COORDONNÉS
+
+1PC
+
+STRATAGÈME PIONNIERS BLINDÉS
+Leur cible prise de flanc et à découvert, les artilleurs des
+Sagitaur coordonnent leurs tirs pour l’éliminer vite et bien.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Deux unités de SAGITAUR amies maximum.
+EFFET : Choisissez une unité ennemie. Les attaques de tir de vos
+unités qui ciblent l’unité ennemie choisie peuvent :
+▪ Relancer les jets de touche de 1.
+▪ Relancer les jets de blessure de 1.
+
+DÉBORDEMENT DE BLINDÉS PAR LE FLANC
+
+1PC
+
+STRATAGÈME PIONNIERS BLINDÉS
+Les faiblesses ennemies identifiées, des Sagitaur prennent
+l’adversaire de flanc pour exploiter les failles et plonger dans
+ses lignes.
+
+QUAND : À la fin de la phase de Mouvement adverse, à partir du
+deuxième round de bataille.
+CIBLE : Deux unités de SAGITAUR amies en réserve
+stratégique maximum.
+EFFET : Vos unités font un mouvement d’arrivée chacune.
+
+CONSTRUIT POUR DURER
+STRATAGÈME PIONNIERS BLINDÉS
+Conçus pour résister aux environnements étrangers les plus
+hostiles, sans parler des espèces étrangères elles-mêmes,
+les Sagitaur peuvent encaisser une quantité remarquable de
+tirs ennemis.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité de SAGITAUR amie.
+CIBLE : Cette unité de SAGITAUR.
+EFFET : Les attaques de tir qui ciblent votre unité et dont la F est
+supérieur à son E ont -1 aux jets de blessure.
+
+1PC
+
+CHERCHEURS DES CONFINS
+LA FURIEUSE MACHINE DE GUERRE COGNATE EST GUIDÉE PAR L’INSTINCT DE CHASSEUR DES RUSÉS HERNKOGS
+
+RÈGLES DE DÉTACHEMENT
+
+ŒIL DE LA CHASSE
+Combinant fonctions de scan et de visée pour une efficacité
+maximale, les Hernkogs guident les tirs jusqu’à leurs cibles de
+façon troublante.
+Les attaques des unités de HERNKOGS amies qui ciblent une unité à
+12" ou moins ont +1 aux jets de touche.
+
+OPTIMISATIONS
+
+VERROUILLEURS PANSPECTRAUX AMÉLIORATION
+Grâce à leurs scanners panspectraux et leur instinct d’éclaireurs,
+les Hernkogs localisent rapidement les forces ennemies et signalent
+leurs positions pour leurs camarades.
+Unité de PIONNIERS seulement. À votre phase de Tir, vous pouvez
+choisir une unité ennemie visible et à 12" ou moins de cette unité.
+L’unité ennemie choisie est pointée :
+▪ Tant qu’une unité est pointée, elle a +3" en portée de détection.
+
+TALISMANS EMBRÜMONDE AMÉLIORATION
+Ces dispositifs compacts et robustes projettent un champ de
+trämonde qui, au lieu de protéger le porteur physiquement,
+étouffent sa signature sur les scanners ennemis et trompent
+les sens des prédateurs.
+Unité de YAEGIRS seulement. Cette unité a ‑3" en portée
+de détection.
+
+ANALYSE MÉPRISANTE
+
+1PC
+
+STRATAGÈME CHERCHEURS DES CONFINS
+D’un regard cynique sur les soi-disant fortifications de leurs
+ennemis, les Hernkogs identifient les points faibles des
+défenses adverses et font passer le mot à leurs camarades.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité de HERNKOGS amie.
+EFFET : Choisissez une unité ennemie visible et à 12" ou moins de
+votre unité. Les attaques des unités des LIGUES DE VOTANN amies qui
+ciblent l’unité ennemie choisie ont [IGNORE LE COUVERT].
+
+NE GÂCHEZ AUCUN TIR
+
+1PC
+
+STRATAGÈME CHERCHEURS DES CONFINS
+Sous le poids des responsabilités placées sur eux par la
+Cognation et les Ancêtres, les Hernkogs concentrent leur visée
+pour veiller à ce que chaque tir soit décisif.
+
+QUAND : À votre phase de Tir, quand une unité de HERNKOGS amie est
+choisie pour tirer.
+CIBLE : Cette unité de HERNKOGS.
+EFFET : Les attaques de tir de votre unité ont [TOUCHES FATALES].
+
+ÉCONOMIE DE MOUVEMENT
+STRATAGÈME CHERCHEURS DES CONFINS
+Les pionniers opèrent si souvent en danger derrière les lignes
+hostiles que réagir à la moindre indication sur les manœuvres
+ennemies est pour eux une seconde nature.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie finit un mouvement à 8" ou moins d’une unité de
+PIONNIERS amie non engagée.
+CIBLE : Cette unité de PIONNIERS.
+EFFET : Votre unité peut faire un mouvement normal de
+D3+3" maximum.
+
+1PC
+
+UNIQUE : ÂTREGARDES
+
+CONVENTION D’ÂTREGARDES
+RASSEMBLÉE POUR ACCOMPLIR UNE MISSION VITALE, L’ÉLITE DES COGNATS LUTTE AVEC DÉTERMINATION ET UNITÉ
+
+RÈGLES DE DÉTACHEMENT
+
+AVATARS DES ANCÊTRES
+Porteuse d’une lourde responsabilité, l’élite de l’Âtrebande redouble
+d’efforts pour vaincre et détruire ses ennemis.
+Les attaques de tir des unités de KÂHL/CHAMPION EINHYR/
+ÂTREGARDES EINHYRS/ÛTHAR LE DESTINÉ amies qui ciblent une unité
+à 9" ou moins peuvent relancer les jets de blessure de 1.
+Ce détachement a l’étiquette ÂTREGARDES et ne peut pas être pris
+avec un autre détachement d’ÂTREGARDES.
+
+OPTIMISATIONS
+
+DÜRRLÂKS
+Ces microgénérateurs de bouclier, intégrés à quelque parure
+ou cimier, se déclenchent sur commande pour fournir un bref
+surcroît de protection.
+
+QUAND : À la phase de Tir adverse ou à la phase de Combat, quand
+une unité ennemie cible une unité d’ÂTREGARDES EINHYRS amie.
+CIBLE : Cette unité d’ÂTREGARDES EINHYRS.
+EFFET : Votre unité a une SvIn de 4+.
+
+FUREUR DE L’ÂTRE
+Alors qu’ils déchaînent le feu rageur du foyer de leur
+cognation, les Einhyrs noient littéralement l’ennemi dans
+les flammes.
+
+Les plus illustres Kâhls des Cognats ne renoncent pas facilement
+à la vie, pas tant qu’ils peuvent bénéficier aux Votann.
+
+QUAND : À votre phase de Tir, quand une unité d’ÂTREGARDES
+EINHYRS amie est choisie pour tirer.
+
+FERROTRAME
+La structure osseuse et l’épiderme résistants de ce guerrier sont le
+produit de brins de clonetrame d’une grande rareté.
+Figurine de KÂHL seulement. Cette figurine a +2 en PV.
+
+1PC
+
+STRATAGÈME CONVENTION D’ÂTREBANDES
+
+GRAND KÂHL
+
+Figurine de KÂHL seulement. À la phase de Combat, quand une
+figurine de cette unité est détruite, si cette unité n’a pas été choisie
+pour combattre à cette phase, jetez un D6 : sur 4+, ne retirez pas la
+figurine du champ de bataille ; une fois que cette unité a combattu,
+ou à la fin de la phase (selon ce qui advient en premier), la figurine
+est retirée du champ de bataille.
+
+1PC
+
+STRATAGÈME CONVENTION D’ÂTREBANDES
+
+CIBLE : Cette unité d’ÂTREGARDES EINHYRS.
+EFFET : Les attaques de tir de votre unité ont :
+▪ +1 en F.
+▪ Si vous dépensez 1 PdR, elles ont [TOUCHES SOUTENUES 1].
+
+MATRICES DE MATÉRIALISATION
+STRATAGÈME CONVENTION D’ÂTREBANDES
+Construits avec une qualité supérieure grâce aux secrets des
+Votann, les téléporteurs employés par cette Âtrebande peuvent
+stabiliser les champs de rematérialisation remarquablement près
+de l’ennemi.
+
+QUAND : À votre phase de Mouvement, quand une unité
+d’ÂTREGARDES EINHYRS amie avec Frappe en Profondeur est choisie
+pour faire un mouvement d’arrivée.
+CIBLE : Cette unité d’ÂTREGARDES EINHYRS.
+EFFET :
+▪ Votre unité peut être placée n’importe où sur le champ de bataille
+à plus de 6" à l’horizontale des unités ennemies, et même dans la
+zone de déploiement adverse.
+▪ Jusqu’à la fin du tour, votre unité n’est pas éligible pour déclarer
+une charge.
+
+1PC
+
+ÂTREBANDE
+Quand l’Œil des Ancêtres a jugé inestimable la valeur de quelque site ou ressource, les Cognats
+formeront une âtrebande pour veiller à sa conquête rapide. Généralement menées par les Kâhls
+parmi les plus courageux et rusés de la cognation, ces forces sont méticuleusement articulées pour
+accomplir la mission précise pour laquelle elles ont été réunies. Une élite d’Einhyrs mène la charge,
+leurs exo-scaphandres avançant tels les Ancêtres ramenés à la vie, en méprisant les pitoyables
+tentatives adverses de les faucher par des tirs ou déséquilibrer leur charge. Leur progression est
+appuyée par des Âtrekogs triés sur le volet qui, loin de soldats citoyens ordinaires, sont les meilleurs
+guerriers de l’ost-cognat mobilisés pour cette mission cruciale. S’enfonçant inexorablement chez
+l’ennemi, l’âtrebande ne s’arrêtera pas avant d’avoir rempli son devoir et remporté la bataille.
+
+RÈGLE DE DÉTACHEMENT
+
+OPTIMISATIONS
+
+ANNIHILATION MÉTHODIQUE
+
+BOUCLIER MODÈLE BASTION
+
+Chaque fois qu’une figurine des Ligues
+de Votann de votre armée fait une attaque
+avec une arme qui cible la cible éligible la
+plus proche ou une cible qui est à Portée
+d’Engagement de l’unité de la figurine :
+
+Figurine des Ligues de Votann seulement. Chaque
+fois qu’une attaque de tir cible l’unité du porteur, si
+la figurine attaquante est à 12" de l’unité du porteur,
+dégradez de 1 la caractéristique de Pénétration
+d’Armure de l’attaque. À la place, si vous dépensez
+1PdR, jusqu’à la fin de la phase, si la figurine attaquante
+est à 18" de l’unité du porteur, dégradez de 1 la caractéristique de Pénétration d’Armure de l’attaque.
+
+Concentrés exclusivement sur la mission
+dont ils ont été chargés, les Cognats
+s’affairent à ouvrir un passage dans la
+ligne ennemie avec la même ténacité qu’un
+Brôkhyr bat le métal ou qu’un mineur
+cthonien broie la roche mère.
+
+■ Relancez tout jet de Blessure de 1.
+■ Si votre unité est une unité de
+Kâhl, d’Âtregardes Einhyrs ou
+d’Ûthar le Destiné, améliorez de
+1 la caractéristique de Pénétration
+d’Armure de l’attaque.
+
+La technologie exceptionnelle contenue dans ce cimier
+héraldique projette un dôme de trämonde ablative
+qui sape l’énergie des projectiles ennemis.
+
+MULTIGÉNÉRATEUR SISMIQUE
+
+Rare et chère à produire, cette bobine de sombrétoile
+permet à une arme de créer une réverbération d’une
+puissance prodigieuse.
+Figurine de Kâhl seulement. À votre phase de Tir,
+après que le porteur a tiré, choisissez 1 unité ennemie
+(unités Titanesques exclues) touchée par une ou
+plusieurs de ces attaques. Jusqu’au début de votre
+prochain tour, cette unité ennemie est pilonnée.
+Tant qu’une unité est pilonnée, à chaque attaque d’une
+figurine de l’unité, soustrayez 1 au jet de Touche.
+
+FERROTRAME
+
+La structure osseuse et l’épiderme résistants de ce guerrier
+sont le produit de brins de clonetrame d’une grande rareté.
+Figurine des Ligues de Votann seulement.
+Ajoutez 2 à la caractéristique de PV du porteur.
+
+GRAND KÂHL
+
+Ce grand chef militaire est estimé par ses camarades.
+Les Cognats qui ont juré de le protéger préféreront
+rendre leur dernier soupir que de faillir à leur devoir.
+
+5
+
+Figurine de Kâhl seulement. Chaque fois qu’une
+figurine de l’unité du porteur est détruite par une
+attaque de mêlée, si elle n’a pas combattu à cette phase,
+jetez 1 D6 : sur 4+, ne la retirez pas du jeu. La figurine
+détruite peut combattre après que l’unité attaquante
+a résolu ses attaques, puis elle est retirée du jeu.
+
+1PC
+
+DÜRRLÂKS
+
+HARGNE OBSTINÉE
+
+ÂTREBANDE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+ÂTREBANDE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Ces micro-générateurs de bouclier, intégrés à quelque
+parure ou cimier, se déclenchent sur commande pour
+fournir un bref surcroît de protection.
+
+1PC
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité d’Infanterie des Ligues de Votann
+de votre armée a Battu en Retraite.
+
+CIBLE : 1 unité de Kâhl, d’Ûthar le Destiné ou
+d’Âtregardes Einhyrs de votre armée qui a été
+choisie comme cible d’une ou plusieurs attaques
+de l’unité attaquante.
+
+CIBLE : Cette unité d’Infanterie des Ligues de Votann.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer et déclarer une charge à un tour où elle
+a Battu en Retraite.
+
+EFFET : Jusqu’à la fin de la phase, les figurines de
+votre unité ont une sauvegarde invulnérable de 4+.
+
+MATRICES DE MATÉRIALISATION
+
+CAUSE CERTAINE
+
+ÂTREBANDE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+ÂTREBANDE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Par leur progression opiniâtre, les Cognats brisent
+les lignes adverses exploitent la moindre faiblesse
+ennemie, ce qui les rapproche de leur objectif.
+
+1PC
+
+QUAND : À la phase de Combat.
+
+CIBLE : 1 unité des Ligues de Votann de votre
+armée qui est en Réserve et qui a l’aptitude Frappe
+en Profondeur.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une figurine de votre unité fait un mouvement
+d’Engagement ou de Consolidation, elle peut se
+déplacer de jusqu’à 6" au lieu de jusqu’à 3".
+
+EFFET : Jusqu’à la fin de la phase, quand votre unité
+est placée sur le champ de bataille en utilisant
+l’aptitude Frappe en Profondeur, elle peut être placée
+n’importe où sur le champ de bataille à plus de 6"
+à l’horizontale des unités ennemies.
+
+SAVOIR-FAIRE SUPÉRIEUR
+
+RESTRICTIONS : Jusqu’à la fin du tour, votre unité
+n’est pas éligible pour déclarer une charge.
+
+ÂTREBANDE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Seuls les meilleurs guerriers ont été choisis pour
+cette tâche, mais en outre, ils sont équipés des
+meilleurs équipements et armes que les Brôkhyrs
+peuvent produire.
+
+FUREUR DE L’ÂTRE
+ÂTREBANDE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+QUAND : À la phase de Combat.
+CIBLE : 1 unité des Ligues de Votann de votre armée
+qui n’a pas été choisie pour combattre à cette phase.
+EFFET : Jusqu’à la fin de la phase, à chaque
+attaque d’une figurine de votre unité qui cible une
+unité de Monstre ou de Véhicule, ajoutez 1 à la
+caractéristique de Dégâts de l’attaque.
+
+Construits avec une qualité supérieure grâce aux
+secrets des Votann, les téléporteurs employés par
+cette Âtrebande peuvent stabiliser les champs de
+rematérialisation remarquablement près de l’ennemi.
+QUAND : À l’étape des Renforts de votre phase
+de Mouvement.
+
+CIBLE : 1 unité des Ligues de Votann de votre armée
+qui n’a pas été choisie pour combattre à cette phase.
+
+2PC
+
+Même lorsqu’ils sont contraints de se replier
+momentanément, les guerriers d’une Âtrebande font
+s’abattre un rideau de tirs pour éroder l’ennemi ou se
+rallier rapidement et se ruer au combat à nouveau.
+
+1PC
+
+Alors qu’ils déchaînent le feu rageur du foyer de leur
+cognation, les Einhyrs noient littéralement l’ennemi
+dans les flammes.
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité d’Âtregardes Einhyrs de votre
+armée qui n’a pas été choisie pour tirer à cette phase.
+EFFET : Jusqu’à la fin de la phase, améliorez de 1
+la caractéristique de Force des armes de tir dont
+sont équipées les figurines de votre unité. Si vous
+dépensez 1PdR, jusqu’à la fin de la phase, les armes
+de tir dont sont équipées les figurines de l’unité ont
+l’aptitude [TOUCHES SOUTENUES 1] également.
+
+6
+
+MERCENAIRES ASSERMENTÉS
+Pour les Cognats, les contrats de mercenaires sont un moyen comme un autre de pourvoir aux besoins
+de leur cognation. Sécuriser un site pour un employeur ; opérer en tant que pirates ; soutenir des
+guerres de conquête : les Cognats sont sans scrupules tant qu’ils sont payés et que cela bénéficie à
+leur peuple. Les Bandes Assermentées peuvent amasser des avances lucratives pour ces services
+auprès de leurs alliés temporaires, comme des renseignements, des matériaux et une connaissance
+des capacités de leur employeur, à exploiter ultérieurement. Les commandants d’ost-cognat astucieux
+identifieront les opportunités pendant un contrat pour un meilleur retour sur investissement.
+Les ennemis défaits peuvent être délestés de tout matériel utile. Des contrats d’assassinats sont
+remplis dans le dos des alliés des Cognats. Un équipement spécialisé conservé à raison peut éventrer
+les lignes adverses, et ouvrir la voie aux guerriers jusqu’à de nouvelles ressources. Les Cognats
+mercenaires guettent toujours les occasions et s’en saisiront avec la poigne d’un gantelet corroyé.
+
+RÈGLE DE DÉTACHEMENT
+RÉINVESTISSEMENT
+IMPITOYABLE
+
+Les Cognats mercenaires sont des pingres
+notoires lorsqu’il est question d’investir des
+ressources pour répondre aux requêtes de
+leurs employeurs. Ils n’en sont pas moins
+motivés par les bénéfices. Appâtés par le
+gain, ils n’hésiteront pas à dépenser des
+munitions, de l’énergie, des informations et
+toute autre ressource amassée au préalable
+auprès de ceux qui les rémunèrent si cela
+leur permet de multiplier leur mise.
+Vos unités des Ligues de Votann n’ont
+pas les aptitudes Acquisition Hostile ni
+Consolider la Prise mis à part ce qui est
+décrit dans cette règle. Au début de la
+bataille, vos unités des Ligues de Votann
+ont l’aptitude Acquisition Hostile. À la
+fin de votre phase de Commandement,
+vous pouvez dépenser 3PdR. Dans ce cas,
+les unités des Ligues de Votann de votre
+armée perdent l’aptitude Acquisition
+Hostile et gagnent l’aptitude Consolider
+la Prise, ou vice versa.
+
+OPTIMISATIONS
+
+PROSPECTEUR MERCENAIRE
+
+Les commandants de mercenaires assermentés réputés
+sont prompts à exploiter la mort et la destruction de
+leurs ennemis. Dénigrer ces moyens tangibles ou ces
+bénéfices stratégiques déshonorerait les ancêtres.
+Figurine de Kâhl seulement. Chaque fois qu’une unité
+ennemie est détruite par l’unité du porteur, gagnez 2PdR.
+
+COURTAGE MÉTAPHYSIQUE
+
+Ce cogitateur analyse chaque segment de données
+récupéré par ses camarades mercenaires, et peut en
+tirer avantage même dans les pires circonstances.
+Figurine de Stratège Memnyr seulement. À la fin de
+votre tour, si le porteur est sur le champ de bataille
+et si vous avez gagné moins de 3PdR à ce tour, vous
+gagnez autant de PdR que la différence.
+
+IMPLANT DE CIBLAGE ETACARN SB9
+
+En alimentant ce dispositif coûteux en données glanées
+sur la noosphère guerrière, le porteur peut récupérer des
+informations d’acquisition de cibles optimales.
+Figurine des Ligues de Votann seulement. À chaque
+attaque d’une figurine de l’unité du porteur, relancez
+tout jet de Touche de 1. Chaque fois que l’unité du
+porteur est choisie pour tirer ou combattre, vous
+pouvez dépenser 3PdR. Dans ce cas, jusqu’à la fin
+de la phase, à chaque attaque d’une figurine de l’unité
+du porteur, l’attaque a l’aptitude [TOUCHES SOUTENUES 1].
+
+MANIPULATEUR DE MOYENS
+
+Ce pillard manipulateur exploite ses ressources de
+façon plus subtile que la simple destruction de l’ennemi.
+Grâce à des informations, des neuro-inhibiteurs ou des
+pots-de-vin, il prive l’ennemi de la capacité à s’agripper
+à ce qui revient de droit aux Cognats.
+
+7
+
+Figurine des Ligues de Votann seulement. Au début
+de la phase de Commandement, vous pouvez
+dépenser 3PdR. Dans ce cas, jusqu’à la fin du tour,
+tant qu’une unité ennemie est à 3” du porteur,
+soustrayez 1 à la caractéristique de Contrôle
+d’Objectif des figurines de l’unité ennemie.
+
+CONTRAT AUXILIAIRE
+
+ARSENAL DE FLIBUSTIER
+
+MERCENAIRES ASSERMENTÉS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+MERCENAIRES ASSERMENTÉS – STRATAGÈME D’ÉQUIPEMENT
+
+Il n’est pas rare pour les Cognats mercenaires de
+travailler pour plus d’un employeur à la fois, et
+les contrats supplémentaires d’assassinat ou de
+capture spécifiques peuvent être très lucratifs.
+
+1PC
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+QUAND : À votre phase de Tir.
+
+CIBLE : 1 unité Montée des Ligues de Votann ou
+d’Infanterie des Ligues de Votann de votre armée qui
+n’a pas été choisie pour tirer ou combattre à cette phase.
+
+CIBLE : 1 unité d’Infanterie des Ligues de Votann
+de votre armée qui n’a pas été choisie pour tirer à
+cette phase.
+
+EFFET : Jusqu’à la fin de la phase, les armes dont
+sont équipées les figurines de votre unité ont
+l’aptitude [PRÉCISION].
+
+EFFET : Chaque fois que vous utilisez ce Stratagème,
+vous pouvez dépenser 3PdR. Jusqu’à la fin de la phase,
+à chaque attaque d’une figurine de votre unité, relancez
+tout jet de Touche de 1 et relancez tout jet de Blessure
+de 1. À la place, si vous avez dépensé 3PdR pour cette
+utilisation de ce Stratagème, vous pouvez relancer
+le jet de Touche et relancer tout jet de Blessure de 1.
+
+DÉPENSE OPTIMALE
+MERCENAIRES ASSERMENTÉS – STRATAGÈME D’ÉQUIPEMENT
+
+1PC
+
+En dépensant des réserves d’énergie, les armes
+de combat rapproché des Cognats vrombissent de
+puissance corroyée. L’allocation de ces ressources
+pousse les guerriers à porter des coups décisifs.
+QUAND : À la phase de Combat.
+CIBLE : 1 unité d’Infanterie des Ligues de Votann
+de votre armée qui n’a pas été choisie pour combattre
+à cette phase.
+
+1PC
+
+NOUVEAUX HORIZONS
+MERCENAIRES ASSERMENTÉS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Efficaces et impatients d’amasser leur prochaine
+part de butin, les Cognats sont prêts à tout moment
+à embarquer pour une nouvelle destination.
+QUAND : À la fin de la phase de Combat adverse.
+
+EFFET : Chaque fois que vous utilisez ce Stratagème,
+vous pouvez dépenser 3PdR. Jusqu’à la fin de la phase,
+à chaque attaque d’une figurine de votre unité, relancez
+tout jet de Touche de 1 et relancez tout jet de Blessure
+de 1. À la place, si vous avez dépensé 3PdR pour cette
+utilisation de ce Stratagème, vous pouvez relancer
+tout jet de Touche de 1 et relancer le jet de Blessure.
+
+CIBLE : 1 unité d’Infanterie des Ligues de Votann
+de votre armée qui n’est à Portée d’Engagement
+d’aucune unité ennemie et 1 Transport ami dans
+lequel elle peut embarquer.
+
+GRAND ARTIFICE
+
+EXPLOITATION MOBILE
+
+MERCENAIRES ASSERMENTÉS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+MERCENAIRES ASSERMENTÉS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Les flibustiers cognats n’hésitent pas à recourir au
+subterfuge en cas d’usage pratique, et ils simuleront
+volontiers une débandade pour revenir au combat
+depuis une position plus avantageuse dès que
+l’ennemi les perd de vue.
+
+Les Hernkogs des mercenaires assermentés sont
+prompts à contourner l’ennemi pour viser les points
+faibles tout en effectuant un repérage en quête
+de nouvelles sources de revenus.
+
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité des Ligues de Votann de votre armée
+a Battu en Retraite.
+CIBLE : Cette unité des Ligues de Votann.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer et déclarer une charge à un tour où elle
+a Battu en Retraite.
+
+8
+
+Assurés de faire basculer les choses en leur faveur,
+les Cognats utilisent leurs munitions personnelles,
+des batteries portant la marque de Brôkhyr réputés
+ou des augures ancestraux pour cribler l’adversaire.
+
+EFFET : Si votre unité des Ligues de Votann
+est entièrement à 6" de ce Transport, elle peut
+y embarquer.
+
+1PC
+
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : 1 unité de Hernkogs de votre armée qui n’est
+à Portée d’Engagement d’aucune unité ennemie. À la
+place, vous pouvez dépenser 2PdR et cibler jusqu’à
+deux unités de Hernkogs de votre armée qui ne sont
+à Portée d’Engagement d’aucune unité ennemie.
+EFFET : Retirez vos unités du champ de bataille
+et placez-les en Réserve Stratégique.
+
+BEREHK STORNBRÖW
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+6
+
+5+
+
+5
+
+7+
+
+1
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE MÊLÉE
+Vengeance de Kromlôk – frappes à gravitons
+[ANTI-MONSTRE 3+, ANTI-VÉHICULE 3+]
+
+Vengeance de Kromlôk – balayages à plasma
+Gantelets de la Forge de Guerre [ATTAQUES BONUS]
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Mêlée
+
+4
+
+2+
+
+10
+
+-2
+
+4
+
+BASE : Insensible à la Douleur 4+, Meneur
+
+Mêlée
+Mêlée
+
+8
+2
+
+2+
+2+
+
+7
+6
+
+-2
+-2
+
+2
+1
+
+FACTION : Efficience Ordonnée
+Briser l’Ennemi : Les armes de mêlée dont sont équipées
+les figurines de l’unité de cette figurine ont l’aptitude
+[TOUCHES SOUTENUES 1].
+Avalanche Inexorable : Vous pouvez cibler l’unité de cette
+figurine avec le Stratagème Intervention Héroïque pour 0PC,
+et vous pouvez le faire même si vous avez déjà ciblé une
+unité différente avec ce Stratagème à cette phase.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : I nfanterie, Personnage, Héros Épique, Cthonien,
+Berehk Stornbröw
+
+MOTS-CLÉS DE FACTION :
+Ligues de Votann
+
+BEREHK STORNBRÖW
+Armé du redoutable marteau-pioche Vengeance de Kromlôk,
+Berehk Stornbröw mène ses Beserks Cthoniens, les Briseurs
+de Berehk, au cœur de la bataille. Capable d’encaisser les coups
+sans faiblir, Berehk est une force de destruction inarrêtable,
+dont la spécialité est l’abattage des champions ennemis.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+Aucune.
+
+■ 1 Berehk Stornbröw – Héros Épique
+Cette figurine est équipée de : Vengeance de Kromlôk ;
+Gantelets de la Forge de Guerre.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+Beserks Cthoniens
+
+MOTS-CLÉS : I nfanterie, Personnage, Héros Épique, Cthonien,
+Berehk Stornbröw
+
+MOTS-CLÉS DE FACTION :
+Ligues de Votann
+
+LIGUES DE VOTANN
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l’expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+
+DÉTACHEMENT DE BANDE ASSERMENTÉE EXPRESSE
+Stratagème Positions Sûres
+Remplacez par :
+“QUAND : À la fin de n’importe laquelle de votre phases.
+CIBLE : 1 unité de TRANSPORT des LIGUES DE VOTANN de votre armée.
+EFFET : 1 unité des LIGUES DE VOTANN embarquée dans votre TRANSPORT
+peut débarquer. Ce faisant, les figurines de l’unité peuvent être placées
+n’importe où sur le champ de bataille entièrement à 6” de votre
+TRANSPORT. L’unité ne peut pas déclarer une charge au même tour, mais
+peut agir normalement par ailleurs pour le restant du tour.”
+
+DÉTACHEMENT D’ÉQUIPE D’ASSAUT DE GHÂLERIE
+Optimisation Navigateur de Ghâlmonde, Dernière Phrase
+Remplacez par :
+"Restituez 1 figurine détruite (figurines de PERSONNAGE exclues) à l’unité
+puis, par tranche de 2PdR que vous venez de dépenser, restituez jusqu’à
+1 figurine détruite supplémentaire (figurines de PERSONNAGE exclues)
+à l’unité."
+
+DÉTACHEMENT D’ARSENAL DU FEU DE L’ÂTRE
+Règle de Détachement Fonction Optimale
+Remplacez par :
+▪ À la fin de votre phase de Commandement, vous gagnez 1PdR pour
+chaque pion d’objectif que vous contrôlez qui n’est pas dans votre
+zone de déploiement et dont une ou plusieurs figurines de Maîtrefer et/ou de Stratège Memnyr de votre armée sont à portée (jusqu’à
+un maximum de 2PdR gagnés grâce à cette règle de Détachement
+par tour).
+▪ Les attaques des unités de BRÔKHYR/CHAUDRONNIERS COGNATS DE FER/
+ÉVALUATEUR ARKANYSTE amies peuvent relancer les jets de touche de 1.
+▪ À votre phase de Tir, quand une unité des LIGUES DE VOTANN amie
+est choisie pour tirer, vous pouvez dépenser 1 PdR. Dans ce cas, les
+attaques de l’unité peuvent relancer les jets de touche de 1.
+Optimisation Écrin à Gravitons
+Remplacez par :
+“Figurine des LIGUES DE VOTANN seulement. À n’importe quelle phase,
+une fois que cette unité a attaqué, vous pouvez choisir une unité
+ennemie touchée par ces attaques. L’unité ennemie est neutralisée
+jusqu’au début de votre prochaine phase de Commandement :
+▪ Tant qu’une unité est neutralisée, elle a -1 aux jets de touche.”
+
+Optimisation Manteau des Anciens
+Remplacez par :
+“Figurine de MAÎTRE-FER/STRATÈGE MEMNYR seulement. Les attaques de
+tir de cette unité ont [IGNORE LE COUVERT].”
+Stratagème Précision Infaillible
+Remplacez par :
+“1PC
+QUAND : À votre phase de Tir, quand une unité de BRÔKHYR/IRONKIN
+STEELJACKS amie est choisie pour tirer.
+CIBLE : Cette unité de BRÔKHYR/IRONKIN STEELJACKS.
+EFFET : Les attaques de votre unité peuvent ignorer les modificateurs :
+▪ À la CT.
+▪ Aux jets de touche.
+▪ Si vous avez dépensé 1PdR, aux jets de blessure.”
+Stratagème Préoccupation Première
+Remplacez par :
+“QUAND : À votre phase de Tir, une fois qu’une unité de BRÔKHYR/
+CHAUDRONNIERS COGNATS DE FER amie a tiré.
+CIBLE : Cette unité de BRÔKHYR/CHAUDRONNIERS COGNATS DE FER.
+EFFET :
+▪ SI votre unité est non engagée, elle peut faire un mouvement
+normal de 5" maximum, et doit le finir à portée d’un objectif.
+▪ Votre unité n’est pas éligible pour déclarer une charge ou
+embarquer dans un TRANSPORT jusqu’à la fin du tour.”
+
+DÉTACHEMENT DE BANDE ASSERMENTÉE
+DE GAÂRD DU BESOIN
+Réaction de Représailles, section Effet
+Remplacez par  :
+“Votre unité peut tirer comme si c’était votre phase de Tir, peut
+seulement cibler cette unité ennemie ce faisant, et seulement si c’est
+une cible éligible.”
+Stratagème Endurcis dans l’Espace, section Effet
+Remplacez par :
+“Jusqu’à ce que l’unité attaquante a fini de faire ses attaques, chaque
+fois qu’une attaque cible votre unité, dégradez de 1 la caractéristique
+de Pénétration d’Armure de cette attaque.”
+
+DÉTACHEMENT DE PROSPECTION PERSÉCUTRICE
+Règle de Détachement Assailli de Tous Côtés
+Remplacez par :
+“Les unités HERNKOGS amies ont l’aptitude suivante :
+Adeptes de la Guérilla : À votre phase de Tir, une fois que cette unité
+a tiré, choisissez une unité ennemie touchée par ces attaques. L’unité
+ennemie choisie est assaillie :
+▪ Lest attaques de tir des unités des LIGUES DE VOTANN amies qui
+ciblent une unité ennemie assaillie ont [IGNORE LE COUVERT].”
+
+Optimisation Décret d’Acquisition
+Remplacez par :
+“Figurine des LIGUES DE VOTANN seulement. Tant que votre armée est en
+Acquisition Hostile, les attaques de tir de cette unité ont [ASSAUT].”
+Optimisation Saboteur Chirurgical
+Remplacez par :
+“Figurine des LIGUES DE VOTANN seulement. À votre phase de Tir, une
+fois que l’unité du porteur a tiré, choisissez une unité ennemie touchée
+par ces attaques. L’unité ennemie choisie est assaillie.”
+Stratagème Formation Dispersée
+Remplacez par :
+“QUAND : À votre phase de Tir, une fois qu’une unité des LIGUES DE
+VOTANN amie a tiré.
+CIBLE : Cette unité des LIGUES DE VOTANN.
+EFFET : Cest attaques n’empêchent pas votre unité d’être éligible pour
+entreprendre une action.”
+Réflexe d’Accapareur, section Cible
+Remplacez 9" par 8"
+
+FICHES TECHNIQUES
+Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar le Destiné –
+Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Buri Aegnirssen, Aptitude Vengeance Obsessionnelle
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie a tiré, si cette
+figurine un perdu un ou plusieurs points de vie à cause de ces attaques,
+elle peut faire un mouvement d’élan de D6+2" maximum.”
+Forteresse Mobile Hekaton, Section Transport
+Remplacez par :
+“Cette figurine a une capacité de transport de 14 figurines d’INFANTERIE
+des LIGUES DE VOTANN. Chaque figurine d’EXO-SCAPHANDRE, d’EXOCHÂSSIS ou de CHAUDRONNIERS COGNATS DE FER occupe la place
+de 2 figurines. Cette figurine ne peut pas transporter de figurines
+d’ARTILLERIE.”
+Yaegirs Hernkogs, Aptitude Chasseurs Pragmatiques
+Remplacez par :
+“À la phase de Mouvement adverse, si une unité ennemie finit un
+mouvement à 8" ou moins de cette unité, si cette dernière n’est à Portée
+d’Engagement d’aucune unité ennemie, elle peut faire un mouvement
+Normal de D6" maximum.”
+Stratège Memnyr, Aptitude Guidage Prédictif
+Remplacez par :
+“Une fois par round de bataille, cette figurine peut utiliser cette aptitude.
+Quand vous ciblez cette unité avec le stratagème Tir en État d’Alerte/
+Intervention Héroïque, cette utilisation coûte -1 PC.”
+Sagitaur, Section Transport
+Remplacez le premier paragraphe par :
+“Cette figurine a une capacité de transport de 6 figurines d’INFANTERIE
+des LIGUES DE VOTANN. Elle ne peut pas transporter de figurine
+d’ARTILLERIE, d’EXO-SCAPHANDRE, d’EXO-CHÂSSIS, ou de CHAUDRONNIERS
+COGNATS DE FER.”
+Ûthar le Destiné, Aptitude Efficacité Austère
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+
+Ûthar le Destiné, Aptitude Chance Ancestrale
+Remplacez par :
+“Une fois par tour, vous pouvez dépenser 1PdR pour changer 1 jet de
+Touche, 1 jet de Blessure ou 1 jet de sauvegarde pour cette figurine en 6
+non modifié.”
+Forteresse Mobile Hekaton, Sagitaur – section Mots-clés
+Ajoutez “CHÂSSIS”.
+
+FAQ
+
+Q : L’aptitude Soutien de la Guilde Scientifique d’un Évaluateur Arkanyste
+donne-t-elle Agent Solitaire à la figurine si la seule autre unité à 3" ou
+moins est un autre Évaluateur Arkanyste ?
+R : Non.
+

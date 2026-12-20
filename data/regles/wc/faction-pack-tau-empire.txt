@@ -1,0 +1,1094 @@
+EMPIRE T’AU
+
+PACK DE FACTION : VERSION 1.3
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Cadre d’Acquisition Avancée��������������������������������������������������������������������2
+Cadre Auxiliaire��������������������������������������������������������������������������������������������3
+Cadre de Prototypes Expérimentaux�����������������������������������������������������4
+Fiches Techniques�������������������������������������������������������������������������5
+Les Lances Jumelles���������������������������������������������������������������������������������5
+Exo-armures Stealth�����������������������������������������������������������������������������������7
+Frelons Vespides�����������������������������������������������������������������������������������������9
+Mises à Jour de Règles����������������������������������������������������������������11
+
+CADRE D’ACQUISITION AVANCÉE
+LES SPÉCIALISTES DE L’INFILTRATION DES T’AU S’EMPARENT DE POSITIONS VITALES EN VUE D’UNE FRAPPE MAJEURE
+
+RÈGLES DE DÉTACHEMENT
+
+EXPERTISE DU TERRAIN
+Un entraînement supplémentaire intensif, y compris par des Mentors
+Pisteurs, permet à ces guerriers de tirer et de se relocaliser tout en
+restant dissimulés.
+À votre phase de Tir, quand une unité d’ÉQUIPE DE CIBLEURS/ EXOARMURES STEALTH amie est choisie pour tirer, ces attaques de tir ne
+l’empêchent pas d’être cachée.
+
+OPTIMISATIONS
+
+ÉMETTEURS NULLIFICATEURS AMÉLIORATION
+Ces modules de microcircuits incrustés dans les plaques des exoarmures dissimulent les émissions énergétiques, supplantent les
+signaux de communication et aveuglent les senseurs à l’aide de
+diffuseurs de particules.
+Unité d’EXO-ARMURES STEALTH seulement. Cette unité a -3" en
+portée de détection.
+
+PANOPLIE DE DÉMASQUAGE AMÉLIORATION
+
+BALISE DE MARQUAGE
+
+1PC
+
+STRATAGÈME CADRE D’ACQUISITION AVANCÉE
+Ces petits dispositifs émettent des faisceaux de triangulation
+pour les forces t’au en approche, en signalant silencieusement
+les sites stratégiques à sécuriser.
+
+QUAND : À la fin de votre phase de Mouvement.
+CIBLE : Une unité d’ÉQUIPE DE CIBLEURS/EXO-ARMURES STEALTH amie.
+EFFET : Choisissez un objectif que votre unité contrôle. Cet objectif
+est sécurisé.
+
+APPUI DE MICRODRONES
+
+1PC
+
+STRATAGÈME CADRE D’ACQUISITION AVANCÉE
+Déployés par aéronefs ou drones furtifs de transport, ces
+machines miniatures fournissent un soutien polyvalent aux unités
+furtives spécialisées des T’au, même en pleine fusillade.
+
+QUAND : À votre phase de Tir, quand une unité d’ÉQUIPE DE
+CIBLEURS/EXO-ARMURES STEALTH amie entreprend une action.
+CIBLE : Cette unité d’ÉQUIPE DE CIBLEURS/EXO-ARMURES STEALTH.
+EFFET : Cette action n’empêche pas votre unité d’être éligible
+pour tirer.
+
+CAMOUFLAGE AUTORÉACTIF
+
+Cet assistant de ciblage avancé incorpore des scanners capables
+de localiser et identifier l’ennemi le mieux dissimulé comme s’il se
+tenait à découvert au grand jour.
+
+STRATAGÈME CADRE D’ACQUISITION AVANCÉE
+
+Unité d’EXO-ARMURE GHOSTKEEL/ÉQUIPE DE CIBLEURS/EXO-ARMURES
+STEALTH seulement. Quand cette unité est choisie pour tirer, vous
+pouvez choisir une unité ennemie à 24" ou moins d’elle. Jusqu’à
+ce que cette unité ait tiré, l’unité ennemie choisie a +9" en portée
+de détection.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité d’ÉQUIPE DE CIBLEURS/EXO-ARMURES STEALTH amie, si cette
+dernière est cachée.
+
+Générateurs d’électrocamouflage expérimentaux, ces appareils
+compacts émettent un bouclier protecteur doublé d’un brouillage
+passif pour accroître la protection des soldats t’au dissimulés.
+
+CIBLE : Cette unité d’ÉQUIPE DE CIBLEURS/EXO-ARMURES STEALTH.
+EFFET : Votre unité a +1 en Sv.
+
+1PC
+
+UNIQUE : AUXILIAIRES
+
+CADRE AUXILIAIRE
+CE CADRE D’AUXILIAIRES ÉTRANGERS LUTTE POUR L’AVANCEMENT DU BIEN SUPRÊME
+
+RÈGLES DE DÉTACHEMENT
+
+STRUCTURE DE COMMANDEMENT INTÉGRÉE
+Les officiers t’au affectés aux cadres auxiliaires reçoivent une
+formation supplémentaire dans les doctrines optimisées et
+l’intégration stratégique étrangère. À cela s’ajoutent des drones
+traducteurs et des exercices de combat en immersion, qui leur
+permettent de tirer le meilleur de leurs subordonnés étrangers.
+Les unités de KROOTS/FRELONS VESPIDES amies ont l’aptitude
+suivante :
+Instincts Étrangers Exploités : À votre phase de Tir, cette unité
+peut choisir une unité ennemie visible et à 12" ou moins d’elle.
+L’unité ennemie choisie est marquée comme proie :
+▪ Tant qu’une unité est marquée comme proie, elle a +3" en
+portée de détection.
+Les unités d’EXO-ARMURE GHOSTKEEL/ÉQUIPE DE CIBLEURS/EXOARMURES STEALTH amies ont l’aptitude suivante :
+Projecteurs Furtifs Localisés (Aura) : Quand une unité de
+KROOTS/FRELONS VESPIDES amie à 6" ou moins de cette unité a
+tiré, ces attaques ne l’empêchent pas d’être cachée.
+Ce détachement a l’étiquette AUXILIAIRES et ne peut pas être pris
+avec un autre détachement d’AUXILIAIRES.
+
+OPTIMISATIONS
+
+DISCIPLE DU KAUYON
+Ce Mentor a non seulement étudié le Code du Feu, mais il l’a adapté
+au mieux aux talents de son peuple.
+Figurine de MENTOR KROOT seulement. À l’étape Déclarer les
+Formations de Combat, vous pouvez choisir trois unités de
+CARNIVORES KROOTS/EXORÔDEURS amies maximum. Ces unités ont
+Frappe en Profondeur.
+
+CHEF ADMIRÉ
+Après avoir prouvé sa valeur auprès des étrangers, ce T’au a gagné
+leur loyauté et est devenu un héros à leurs yeux.
+Figurine de l’EMPIRE T’AU seulement (figurines de KROOT exclues).
+À votre phase de Commandement, vous pouvez choisir une unité
+de KROOTS/FRELONS VESPIDES à 12" ou moins de cette figurine. Dans
+ce cas, l’unité choisie a +1 en Cd et en CO jusqu’au début de votre
+prochaine phase de Commandement.
+
+MODIFICATIONS EXPÉRIMENTALES
+
+1PC
+
+STRATAGÈME CADRE AUXILIAIRE
+Ces améliorations d’armes expérimentales de la Caste de la Terre
+ne peuvent déclencher que de courtes rafales, mais le surcroît
+de puissance d’arrêt qu’elles fournissent est redoutable.
+
+QUAND : À votre phase de Tir ou à la phase de Combat, quand une
+unité de KROOTS/FRELONS VESPIDES amie est choisie pour attaquer.
+CIBLE : Cette unité de KROOTS/FRELONS VESPIDES.
+EFFET : Les attaques de votre unité ont +1 en PA et en F.
+
+EXPERTISE ÉTRANGÈRE
+
+1PC
+
+STRATAGÈME CADRE AUXILIAIRE
+Les auxiliaires étrangers de l’Empire T’au ont beaucoup
+à enseigner à la Caste du Feu, en particulier lors de
+démonstrations en conditions réelles.
+
+QUAND : À votre phase de Mouvement, quand une unité de KROOTS/
+FRELONS VESPIDES amie finit un mouvement d’avance.
+CIBLE : Cette unité de KROOTS/FRELONS VESPIDES.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour déclarer une charge.
+
+GUIDÉS PAR L’UNITÉ
+STRATAGÈME CADRE AUXILIAIRE
+En faisant feu sur les coordonnées fournies par leurs altruistes
+auxiliaires étrangers, les T’au sont capables de faucher leurs
+cibles avec une précision absolue.
+
+QUAND : À votre phase de Tir, quand une unité de l’EMPIRE T’AU amie
+(unités de KROOTS/FRELONS VESPIDES exclues) est choisie pour tirer.
+CIBLE : Cette unité de l’EMPIRE T’AU.
+EFFET : Les attaques de tir de votre unité qui ciblent une unité à
+9" ou moins d’une unité de KROOTS/FRELONS VESPIDES amie ont
+[TOUCHES FATALES].
+
+1PC
+
+UNIQUE : RÉTORSION
+
+CADRE DE PROTOTYPES
+EXPÉRIMENTAUX
+DES CADRES D’ÉLITE SONT ÉQUIPÉS DE PROTOTYPES, QU’ILS ONT L’HONNEUR DE TESTER AU COMBAT
+
+RÈGLES DE DÉTACHEMENT
+
+SAVOIR-FAIRE SUPÉRIEUR
+Les divisions scientifiques appliquées de la caste de la Terre
+travaillent inlassablement pour fournir les lignes de front en
+instruments de destruction créés de main de maître.
+Les attaques de tir des unités de PERSONNAGE en EXO-ARMURE amies
+ont +6" en P.
+Ce détachement a l’étiquette RÉTORSION et ne peut pas être pris
+avec un autre détachement de RÉTORSION.
+
+OPTIMISATIONS
+
+PROJECTEUR THERMONEUTRONIQUE
+Le projecteur thermoneutronique emploie des gaz volatils
+siphonnés dans la couronne d’une étoile à neutrons. Lorsque l’arme
+tire, elle produit une gerbe de flammes capables de faire fondre un
+char d’assaut.
+Figurine d’EXO-ARMURE seulement. À l’étape Déclarer les Formations
+de Combat, choisissez un des Lance-flammes T’au de cette figurine.
+Les attaques de cette arme ont :
+▪ +2 en F
+▪ +1 en PA et en D.
+
+FUSIL ACCÉLÉRATEUR À PLASMA FROID
+Le fusil accélérateur à plasma froid mêle la technologie d’impulsions
+à un générateur à plasma froid à haut rendement, ce qui le rend très
+efficace contre l’infanterie et les véhicules légers.
+Figurine d’EXO-ARMURE seulement. À l’étape Déclarer les Formations
+de Combat, choisissez un des Fusils à Plasma Froid de cette
+figurine. Les attaques de l’arme choisie ont :
+▪ +2 en F
+▪ +1 en A, en PA et en D.
+
+LANCEUR DE SUPERNOVA
+Adaptation des lanceurs de charges à dispersion standards, cette
+arme tire des charges à plasma selon une trajectoire parabolique.
+Ces projectiles explosent en boules de feu aveuglantes qui
+vaporisent la chair comme le métal.
+Figurine d’EXO-ARMURE seulement. À l’étape Déclarer les Formations
+de Combat, choisissez un des Lanceurs de Charges à Dispersion de
+cette figurine. Les attaques de cette arme ont :
+▪ +3 en F
+▪ +1 en PA et en D.
+
+MUNITIONS EXPÉRIMENTALES
+STRATAGÈME CADRE DE PROTOTYPES EXPÉRIMENTAUX
+Qu’il s’agisse d’ogives renforcées, d’accumulateurs à ions
+amplifiés, de champs impulseurs hyperaccélérés ou de réacteurs à
+fusion améliorés, les T’au innovent constamment pour accroître
+l’efficacité de leurs munitions.
+
+QUAND : À votre phase de Tir, quand une unité de PERSONNAGE en
+EXO-ARMURE amie est choisie pour tirer.
+CIBLE : Cette unité de PERSONNAGE en EXO-ARMURE.
+EFFET : Les attaques de tir de votre unité ont :
+▪ +1 en F.
+▪ OU : +1 en F et en PA, et [À RISQUE].
+
+1PC
+
+LES LANCES JUMELLES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+6
+
+2+
+
+8
+
+6+
+
+2
+
+4+ SAUVEGARDE INVULNÉRABLE
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Éliminateur à fusion [FUSION 2]
+
+18"
+
+2
+
+2+
+
+10
+
+-4
+
+D6
+
+BASE : Frappe en Profondeur, Éclaireurs 8"
+
+Canon disperseur à ions – standard [TIR RAPIDE 2]
+Canon disperseur à ions – surcharge
+
+18"
+
+4
+
+2+
+
+7
+
+-2
+
+2
+
+18"
+
+4
+
+2+
+
+8
+
+-3
+
+3
+
+Système à Induction Shardstorm [PISTOLET]
+
+18"
+
+D6
+
+2+
+
+5
+
+0
+
+1
+
+Éclateur à impulsions jumélé [ASSAUT, JUMELÉ]
+
+10"
+
+2
+
+5+
+
+6
+
+-1
+
+1
+
+Pistolet à impulsions XV [TIR RAPIDE 2]
+
+12"
+
+2
+
+2+
+
+6
+
+-1
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Éliminateur à fusion [ATTAQUES BONUS]
+Canon disperseur à ions [ATTAQUES BONUS]
+
+Mêlée
+Mêlée
+
+1
+3
+
+4+
+4+
+
+10
+7
+
+-4
+-2
+
+D6+2
+2
+
+Pistolet à impulsions XV
+
+Mêlée
+
+4
+
+3+
+
+6
+
+-1
+
+2
+
+ARMES DE TIR
+
+[À RISQUE, TIR RAPIDE 2]
+
+FACTION : Pour le Bien Suprême
+Parangons du Mont’ka : À chaque attaque de tir d’une figurine de
+cette unité qui cible la cible éligible la plus proche, l’attaque a les
+aptitudes [TOUCHES SOUTENUES 1] et [IGNORE LE COUVERT].
+Boucliers à néocondensateurs : Au début de la phase de
+Charge adverse, vous pouvez choisir 1 unité ennemie (unités
+de Monstre et de Véhicule exclues) à 12" de cette unité.
+L’unité choisie doit faire un test d’Ébranlement et, jusqu’à
+la fin du tour, soustrayez 1 aux jets de Charge pour elle.
+Rétrofusées : À la fin de la phase de Combat, si cette unité était
+éligible pour combattre à cette phase, elle peut soit faire un
+mouvement Normal de 6" maximum, soit faire un mouvement
+de Retraite.
+
+APTITUDES D’ÉQUIPEMENT
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Véhicule, Marcheur, Vol, Personnage, Héros Épique, Exo-armure,
+Les Lances Jumelles
+
+Drone armé MV15 : Le porteur est équipé de 1 éclateur
+à impulsions jumélé.
+
+MOTS-CLÉS DE FACTION :
+Empire T’au
+
+LES LANCES JUMELLES
+La Shas’ri Locaï et le Shas’ri Lantar luttent avec une combativité rarement
+vue au sein de la caste du Feu. Ils font cependant montre de concentration
+malgré leur férocité. Portés par leurs répulseurs, ils bondissent sur
+l’ennemi et déchaînent leurs armes à feu avant de décharger les ondes
+de choc accumulées dans leurs boucliers à néocondensateurs, puis ils
+se replient à distance du carnage qu’ils ont commis.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 Ri’Lantar – Héros Épique
+■ 1 Ri’Locaï – Héros Épique
+Ri’Lantar est équipé de : 1 éliminateur à fusion ;
+1 pistolet à impulsions XV ; 1 système à Induction
+Shardstorm ; 1 drone armé MV15.
+Ri’Locaï est équipée de : 1 canon disperseur à ions ;
+1 pistolet à impulsions XV ; 1 système à Induction
+Shardstorm ; 1 drone armé MV15.
+
+MOTS-CLÉS : Véhicule, Marcheur, Vol, Personnage, Héros Épique, Exo-armure,
+Les Lances Jumelles
+
+MOTS-CLÉS DE FACTION :
+Empire T’au
+
+EXO-ARMURES STEALTH
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+4
+
+3+
+
+2
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Canon à induction
+
+18"
+
+4
+
+4+
+
+5
+
+0
+
+1
+
+BASE : Infiltrateurs, Discrétion
+
+Éclateur à fusion [FUSION 2]
+
+12"
+
+1
+
+4+
+
+9
+
+-4
+
+D6
+
+Pistolet à impulsions [PISTOLET]
+
+12"
+
+1
+
+4+
+
+5
+
+0
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Poings d’exo-armure
+
+Mêlée
+
+2
+
+5+
+
+4
+
+0
+
+1
+
+FACTION : Pour le Bien Suprême
+Observateurs d’Avant-garde : Chaque fois que cette unité est
+une unité Observatrice, jusqu’à la fin de la phase, à chaque
+attaque de tir d’une figurine d’une unité Guidée ciblant son
+unité Pointée, relancez tout jet de Touche de 1 et relancez tout
+jet de Blessure de 1.
+
+APTITUDES D’ÉQUIPEMENT
+Balise de Position : Une fois par bataille, vous pouvez utiliser le
+Stratagème Arrivée Précipitée pour 0PC. La cible doit être placée
+à 3" de l’unité du porteur et plus de 9" des unités ennemies.
+Note de Conception : Placez un pion de Balise de Position à côté de cette unité,
+et retirez-le une fois cette aptitude utilisée.
+
+MOTS-CLÉS : Infanterie, Vol, Exo-armure, Grenades, Désignateur Laser, Stealth
+
+MOTS-CLÉS DE FACTION :
+T’au Empire
+
+EXO-ARMURES STEALTH
+Bénéficiant d’une technologie furtive, de répulseurs et d’une
+impressionnante puissance de feu, les équipes d’Exo-armures
+Stealth font d’excellents agents avancés pouvant déployer
+des balises de position pour guider l’insertion au combat
+de forces entières conservées en orbite basse.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Le Shas’vre Stealth peut être équipé de 1 drone armé.*
+■ Le Shas’vre Stealth être équipé de 1 drone de marquage.*
+■ Le Shas’vre Stealth peut être équipé de 1 pistolet à impulsions.
+■ 1 Shas’ui Stealth peut être équipé de 1 balise de position.
+■ 2 figurines peuvent chacune remplacer leur canon à induction par 1 éclateur à fusion.
+
+■ 1 Shas’vre Stealth
+■ 4 Shas’ui Stealth
+Chaque figurine est équipée de : canon à induction ;
+poings d’exo-armure.
+
+* Les règles de ce drone se trouvent page 77 du Codex : T’au Empire.
+
+MOTS-CLÉS : Infanterie, Vol, Exo-armure, Grenades, Désignateur Laser, Stealth
+
+MOTS-CLÉS DE FACTION :
+T’au Empire
+
+FRELONS VESPIDES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+4
+
+4+
+
+1
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Éclateur à neutrons [ASSAUT]
+
+18"
+
+2
+
+4+
+
+5
+
+-2
+
+2
+
+BASE : Frappe en Profondeur
+
+Lance-grenades à neutrons [ANTI-INFANTERIE 3+, DÉFLAGRATION]
+
+18"
+
+D6
+
+4+
+
+4
+
+-1
+
+2
+
+Fusil-rail à neutrons [BLESSURES DÉVASTATRICES]
+Lance-flammes T’au [IGNORE LE COUVERT, TORRENT]
+
+30"
+12"
+
+1
+D6
+
+4+
+N/A
+
+10
+4
+
+-4
+0
+
+3
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Griffes de frelon
+
+Mêlée
+
+1
+
+4+
+
+4
+
+-1
+
+1
+
+Agilité Aéroportée : À la fin du tour de l’adversaire, si cette
+unité n’est pas à Portée d’Engagement d’une unité ennemie,
+vous pouvez la retirer du champ de bataille et la placer dans
+les Réserves Stratégiques.
+
+APTITUDES D’ÉQUIPEMENT
+Drone de Supervision : Une fois par bataille, quand l’unité
+du porteur est choisie pour tirer, jusqu’à la fin de la phase,
+les armes de tir des figurines de cette unité ont l’aptitude
+[IGNORE LE COUVERT].
+Note du Concepteur : Placez un pion de Drone de Supervision à côté du
+porteur, et retirez-le une fois que cette aptitude a été utilisée.
+
+MOTS-CLÉS :Infanterie, Vol, Frelons Vespides
+
+MOTS-CLÉS DE FACTION :
+Empire T’au
+
+FRELONS VESPIDES
+Ces auxiliaires extraterrestres se rendent au combat en volant grâce
+à leurs ailes, et profitent de cet avantage pour débusquer l’ennemi.
+Ils sont assez robustes pour résister aux tirs d’armes légères, et font
+feu avec des éclateurs à neutrons qui ne laissent que des cratères
+fumants là où se trouvaient leurs cibles.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Si cette unité contient 10 figurines :
+◦ Le Ka’Bri’Dan Vespide peut être équipé de 1 Drone de Supervision.
+◦ 1 Frelon Vespide peut remplacer son éclateur à neutrons par 1 lance-flammes T’au.
+◦ 1 Frelon Vespide peut remplacer son éclateur à neutrons par 1 lance-grenades à neutrons.
+◦ 1 Frelon Vespide peut remplacer son éclateur à neutrons par 1 fusil-rail à neutrons.
+
+■ 1 Ka’Bri’Dan Vespide
+■ 4-9 Frelons Vespides
+Chaque figurine est équipée de : Éclateur à neutrons ; griffes
+de frelon.
+
+FRELONS VESPIDES
+Cette fiche technique remplace celle des Frelons Vespides du
+Codex : Empire T’au.
+
+MOTS-CLÉS :Infanterie, Vol, Frelons Vespides
+
+MOTS-CLÉS DE FACTION :
+Empire T’au
+
+EMPIRE T’AU
+
+MISES À JOUR DE RÈGLES
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l’expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+
+Stratagème Modifications Expérimentales, Section Effet
+Remplacez par :
+“Les attaques de votre unité ont +1 en PA et en F.”
+
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+
+Stratagème Expertise Étrangère, Section Quand
+Remplacez par :
+“À votre phase de Mouvement, quand une unité de KROOTS/FRELONS
+VESPIDES amie finit un mouvement d’avance.”
+
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+
+DÉTACHEMENT DE KAUYON
+
+Pour le Bien Suprême
+Remplacez par :
+“Si votre Faction d’Armée est EMPIRE T’AU, au début de votre phase de
+Tir vous pouvez choisir des unités de votre armée ayant cette aptitude
+pour qu’elles deviennent des unités Observatrices.
+À votre phase de Tir, pour chaque unité Observatrice de votre armée
+qui n’a pas été choisie pour tirer à cette phase et qui est éligible pour
+tirer (sauf les FORTIFICATIONS et les unités Ébranlées) choisissez 1 unité
+ennemie qui est visible afin qu’elle soit désignée comme son unité
+Pointée jusqu’à la fin de la phase. Chaque unité ennemie peut être
+désignée comme unité Pointée une seule fois par phase.
+Les unités de votre armée avec l’aptitude Pour le Bien Suprême (sauf
+les unités Observatrices) sont des unités Guidées lorsqu’elles ciblent
+une unité Pointée.
+Jusqu’à la fin de la phase, chaque fois qu’une figurine de votre armée
+dans une unité Guidée fait une attaque qui cible une unité Pointée,
+améliorez de 1 la caractéristique de Capacité de Tir de l’attaque et, si
+l’unité Pointée était désignée par une unité Observatrice qui a le motclé Désignateur Laser, l’attaque a l’aptitude [IGNORE LE COUVERT].”
+
+DÉTACHEMENT DE CADRE AUXILIAIRE
+Règle de Détachement Structure de Commandement Intégrée
+Remplacez par :
+“Les unités de KROOTS/FRELONS VESPIDES amies ont l’aptitude suivante :
+Instincts Étrangers Exploités : À votre phase de Tir, cette unité peut
+choisir une unité ennemie visible à 24” ou moins. L’unité ennemie
+choisie est marquée comme proie :
+▪ Tant qu’une unité est marquée comme proie, elle a +3" en portée
+de détection.
+Les unités d’EXO-ARMURE GHOSTKEEL/ÉQUIPE DE CIBLEURS/EXO-ARMURES
+STEALTH amies ont l’aptitude suivante :
+Projecteurs Furtifs Localisés (Aura) : Une fois qu’une unité de KROOTS/
+FRELONS VESPIDES amie à 9" ou moins de cette unité a tiré, ces attaques
+ne l’empêchent pas d’être cachée.
+Ce détachement a l’étiquette AUXILIAIRES et ne peut pas être pris avec
+un autre détachement d’AUXILIAIRES.”
+
+Optimisation La Dévastation par l’Harmonie
+Remplacez par :
+“Figurine de l’EMPIRE T’AU seulement (figurines de MENTOR KROOT
+exclues). Tant que le porteur mène une unité, chaque fois que cette
+unité est une unité Observatrice, jusqu’à la fin de la phase, les armes de
+tirs dont sont équipées les figurines d’une unité Guidée ont l’aptitude
+[TOUCHES FATALES] tant qu’elles ciblent leur unité Pointée.”
+Stratagème Grenades à Photons, section Quand
+Remplacez par :
+“À la phase de charge adverse, juste après qu’une unité ennemie
+a choisi sa cible de charge.”
+Règle de Détachement Chasseur Patient
+Remplacez par :
+“Aux troisième, quatrième et cinquième rounds de bataille, les armes
+de tir dont les figurines de l’EMPIRE T’AU de votre armée sont équipées
+ont l’aptitude [TOUCHES SOUTENUES 1]. Aux troisième, quatrième et
+cinquième rounds de bataille, Tant qu’une unité est une unité Guidée
+(voir Pour le Bien Suprême), à chaque attaque de tir d’une de ses
+figurines qui cible une unité Pointée, vous pouvez ignorer certains
+ou tous les modificateurs aux caractéristiques de Capacité de Tir
+de l’Attaque et/ou tous les modificateurs au jet de Touche.”
+
+DÉTACHEMENT DE MONT’KA
+Optimisation Exploitation Coordonnée
+Remplacez par :
+“Figurine EMPIRE T’AU seulement (figurines MENTOR KROOT exclues).
+Tant que le porteur mène une unité, chaque fois que cette unité
+est unité Observatrice, jusqu’à la fin de la phase, les armes de tir
+dont sont équipées les figurines d’une unité Guidée ont l’aptitude
+[TOUCHES SOUTENUES 1] tant qu’elles ciblent leur unité Pointée.”
+Optimisation Frapper Promptement
+Remplacez par :
+“À l’étape Résoudre les Aptitudes de Prébataille, vous pouvez choisir
+jusqu’à 2 unités de l’EMPIRE T’AU amies à 6” ou moins de cette figurine
+et qui n’ont pas l’aptitude Éclaireurs. Jusqu’à la fin de la bataille, toutes
+les figurines des unités choisies ont l’aptitude Éclaireur 6".”
+
+Règle de Détachement Coup Mortel
+Remplacez par :
+“Aux premier, deuxième et troisième rounds de bataille, les armes
+de tir dont sont équipées les figurines de l’EMPIRE T’AU de votre
+armée ont l’aptitude [ASSAUT]. Aux premier, deuxième et troisième
+rounds de bataille, tant qu’une unité est une unité Guidée (voir
+Pour le Bien Suprême), ses armes de tir ont également l’aptitude
+[TOUCHES FATALES].”
+
+DÉTACHEMENT DE CADRE DE RIPOSTE
+Optimisation Puce Engrammatique de Puretide
+Remplacez par :
+“Figurine d’EXO-ARMURE de l’EMPIRE T’AU seulement. Chaque fois que
+vous ciblez l’unité du porteur avec un Stratagème, jetez 1 D6  : sur 4+,
+vous gagnez 1PC.”
+Stratagème La Lame Raccourcie
+Remplacez 3” par 6”
+Règle de Détachement Héros Obstinés
+Remplacez par :
+“À chaque attaque de tir d’une figurine d’EXO-ARMURE de l’EMPIRE T’AU
+de votre armée qui cible une unité à 12" ou moins, améliorez de 1 la
+caractéristique de Force de cette attaque. Si cette attaque cible une
+unité à 8" ou moins, améliorez également de 1 la caractéristique de
+Pénétration d’Armure de cette attaque.”
+
+FICHES TECHNIQUES
+Commandant Farsight, Commandant en Exo-armure Coldstar,
+Commandant en Exo-armure Enforcer, Commandante Shadowsun –
+Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Devilfish, Char Hammerhead, Piranha, Char Sky Ray, Droneport
+Tidewall, Tourelle Tidewall, Ligne-bouclier Tidewall – section Mots-clés
+Ajoutez “CHÂSSIS”.
+Commandant Farsight, Aptitude Leçons de Puretide
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Exo-armure Crisis Sunforge, Aptitude Sunforge
+Remplacez par :
+“Chaque fois qu’une figurine de cette unité fait une attaque de tir
+qui cible une unité de MONSTRE ou de VÉHICULE, vous pouvez relancer
+le jet de Blessure et vous pouvez relancer le jet de Dégâts.”
+Éthéré, Aptitudes
+Ajoutez la section Aptitudes de Faction suivante :
+“FACTION : Pour le Bien Suprême”
+Équipe de Tir Furtif, Aptitude Ciblage Précis
+Remplacez par :
+“À chaque attaque d’une figurine de cette unité qui cible une unité
+Pointée, vous pouvez relancer le jet de Touche.”
+Mentor Pisteur Kroot
+▪ Aptitude Embuscade Kroot - Remplacez par :
+“Après que les joueurs ont déployé leurs armées, vous pouvez
+redéployer l’unité de cette figurine et 1 autre unité KROOT amie.
+Ce faisant, certaines ou toutes ces unités peuvent être placées
+en Réserve Stratégique, quel que soit le nombre d’unités s’y
+trouvant déjà.”
+
+▪ Aptitude Pistage - Remplacez par :
+“À la phase de Mouvement adverse, si une unité ennemie finit
+un mouvement à 8" ou moins de cette unité, si cette unité n’est à
+Portée d’Engagement d’aucune unité ennemie, elle peut faire un
+mouvement Normal de D6" maximum.”
+Mentor de Guerre Kroot, Aptitude Chef de Guerre
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Équipe de Cibleurs, Aptitude Cible Téléversée
+Remplacez par :
+“À chaque attaque d’une figurine de cette unité qui cible son unité
+Pointée, améliorez de 1 la caractéristique de Capacité de Tir de l’attaque
+et l’attaque a l’aptitude [IGNORE LE COUVERT].”
+Exo-armure Riptide
+▪ Aptitude Charge Nova
+Remplacez par :
+“Une fois par bataille, quand cette unité est choisie pour tirer à
+votre phase de Tir, choisissez 1 arme de tir dont cette figurine est
+équipée. Jusqu’à la fin de la phase, cette arme a l’aptitude [BLESSURES
+DÉVASTATRICES].”
+▪ Armes de Tir Accélérateur à Ions
+Remplacez le profil par :
+Accélérateur à Ions - Standard
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+72"
+
+6
+
+4+
+
+9
+
+-2
+
+3
+
+Accélérateur à Ions - Surcharge [À RISQUE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+72"
+
+6
+
+4+
+
+10
+
+-3
+
+4
+
+Exo-armures Stealth
+▪ Aptitude Observateurs d’Avant-garde - Remplacez par :
+“Chaque fois que cette unité est une unité Observatrice, jusqu’à la fin
+de la phase, à chaque attaque de tir d’une figurine d’une unité Guidée
+ciblant son unité Pointée, relancez tout jet de Touche de 1 et relancez
+tout jet de Blessure de 1.”
+▪ Aptitudes d’Équipement Balise de Position - Remplacez 9" par 8".
+Chasseur Razorshark, Bombardier Sun Shark, profil
+Remplacez le M et le CO par “-”.
+Bombardier Sun Shark, Aptitude Bombes à Impulsions
+Remplacez par :
+“À la fin de la phase de Combat adverse, choisissez 1 unité ennemie
+visible (unités d’Agent Solitaire exclues) à 24" ou moins de cette unité,
+et jetez six D6 pour cette unité ennemie : Pour chaque 4+, cette unité
+ennemie subit 1 blessure mortelle.”
+Les Lances Jumelles, aptitude Boucliers à néocondensateurs
+Remplacez par :
+“Au début de la phase de Charge adverse, vous pouvez choisir 1 unité
+ennemie visible (unités de MONSTRE et de VÉHICULE exclues) à 12" de
+cette unité. L’unité choisie doit faire un test d’Ébranlement et, jusqu’à
+la fin du tour, soustrayez 1 aux jets de Charge pour elle.”
+
+FAQ
+
+Q : Puis-je utiliser l’aptitude Commandement Coordonné d’un Éthéré
+tandis qu’il est embarqué dans un TRANSPORT ?
+R : Oui.
+Q : Si j’utilise le Détachement de Meute de Chasse Kroot, si une unité
+ennemie choisit une unité de KROOTS de mon armée comme cible de
+ses attaques de tir, mais si j’utilise le Stratagème Chasseurs Dissimulés
+de sorte que mon unité de KROOTS ne soit plus une unité éligible pour
+ces attaques, et s’il n’y a aucune autre cible éligible pour ces attaques
+(comme décrit dans le Commentaire de Règles), est-ce que mon unité
+CAVALIERS KROOTOX à proximité peut quand même utiliser son aptitude
+Meute de Kroots pour tirer sur cette unité attaquante ?
+R : Non.
+

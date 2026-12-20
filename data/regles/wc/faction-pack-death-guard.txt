@@ -1,0 +1,742 @@
+DEATH GUARD
+
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Machines de Contagion�����������������������������������������������������������������������������2
+Ost Vermoulu������������������������������������������������������������������������������������������������3
+Parangons de la Putrescence������������������������������������������������������������������4
+Fiches Techniques�������������������������������������������������������������������������5
+Profanateur���������������������������������������������������������������������������������������������������5
+Mises à Jour de Règles������������������������������������������������������������������7
+
+UNIQUE : MACHINES
+
+MACHINES DE CONTAGION
+DES MACHINES IGNOBLES ET INFECTÉES AVANCENT AUSSI RAPIDEMENT QUE DES VECTEURS DE RUINE
+
+RÈGLES DE DÉTACHEMENT
+
+ESPRITS DE LA MACHINE CORROMPUS ET CORRODÉS
+Malgré leur lente dégénérescence, la plupart des machines de la
+Death Guard sont animées d’un besoin irrépressible qui les fait
+pointer promptement leurs armes sur l’ennemi.
+▪ Les unités de DRONE FÉTIDE/DRONE FÉTIDE AVEC LANCE-PESTE
+LOURD/MÉTABRUTUS/SEMI-CHENILLÉ MÉPHITIQUE amies ont le
+mot-clé MACHINES DE CONTAGION.
+▪ Les attaques de tir des unités de MACHINES DE CONTAGION amie
+ont [ASSAUT].
+
+Ce détachement a l’étiquette MACHINES et ne peut pas être pris
+avec un autre détachement de MACHINES.
+
+OPTIMISATIONS
+
+PARASITE MOISSONNEUR AMÉLIORATION
+Le mal infligé par cette machine crée dans sa victime un barbillon
+empyréen par lequel elle se nourrit, et sa silhouette bouffie se
+hérisse de nouvelles pousses après chaque attaque.
+Unité de MACHINES DE CONTAGION seulement. Une fois que cette
+unité a combattu, une de ses figurines soigne D3 points de vie.
+
+LANCETTE DE LA PLAIE DU MONDE AMÉLIORATION
+La proximité de cette masse infectée déstabilise la réalité, au point
+qu’en sa présence, même les remparts se fendent sous forme de
+lésions pleines de bubons, que l’arme perce telle une lancette
+monstrueuse et rouillée.
+Unité de MÉTABRUTUS/SEMI-CHENILLÉ MÉPHITIQUE amie seulement.
+Cette unité a le mot-clé MOBILE.
+
+NOUVEAUX VECTEURS
+
+1PC
+
+STRATAGÈME MACHINES DE CONTAGION
+Comme attirées par la chair et la matière attendant d’être
+bénies par la corruption, les armes infectées trouvent leur
+cible de façon troublante.
+
+QUAND : À votre phase de Tir ou à la phase de Combat, quand une
+unité de MACHINES DE CONTAGION amie est choisie pour attaquer.
+CIBLE : Cette unité de MACHINES DE CONTAGION.
+EFFET : Les attaques de votre unité peuvent <li>Relancer les jets de
+blessure de 1.
+
+DÉLUGE DE ROUILLE
+
+1PC
+
+STRATAGÈME MACHINES DE CONTAGION
+Un mucus empyréen suinte de ce véhicule jusque dans ses armes,
+qui crachent leur infection sur l’ennemi.
+
+QUAND : À votre phase de Tir, quand une unité de MACHINES DE
+CONTAGION amie est choisie pour tirer.
+CIBLE : Cette unité de MACHINES DE CONTAGION.
+EFFET : Choisissez une unité ennemie visible. Cette unité ennemie
+est Affligée jusqu’à ce que votre unité ait attaqué.
+
+CYCLE DE LA VÉSANIE PUTRESCENTE
+STRATAGÈME MACHINES DE CONTAGION
+Alors que le courage s’effondre face à une aversion mécanique,
+la vésanie putrescente trouve une faille pour répandre son
+infection Cyclique.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie est choisie pour faire un mouvement de retraite, si elle
+est engagée avec une unité de MACHINES DE CONTAGION amie.
+CIBLE : Cette unité de MACHINES DE CONTAGION.
+EFFET : Quand une unité ennemie engagée avec votre unité est
+choisie pour faire un mouvement de retraite, jetez un D6 :
+▪ Sur un jet de 1, l’unité ennemie subit 1 blessure mortelle.
+▪ Sur 2‑5, l’unité ennemie subit D3 blessures mortelles.
+▪ Sur un résultat de 6, l’unité ennemie subit 3 blessures mortelles.
+
+1PC
+
+UNIQUE : VERMOULU
+
+OST VERMOULU
+DES MARINES DE LA PESTE AVANCENT INEXORABLEMENT DANS LE BOURDONNEMENT DE MOUCHES DÉMONS BOUFFIES
+
+RÈGLES DE DÉTACHEMENT
+
+BRUME VERMINEUSE
+Un nuage d’insectes volants descend sur les fils pestiférés de
+Mortarion, obscurcissant leurs rangs nauséabonds et les masquant
+aux yeux et aux augures de l’ennemi. Sous la tempête bourdonnante
+de mouches bouffies, les Marines de la Peste marchent vers leurs
+adversaires tremblants jusqu’à être suffisamment près pour
+déchaîner une salve meurtrière.
+
+PAROXYSME NAUSÉABOND
+La contagion véhiculée par la Death Guard et sa nuée de vermine
+volante provoque une éclosion de maladies et de convulsions chez
+leurs adversaires.
+
+QUAND : Au début de la phase de Combat
+CIBLE : Une unité de MARINES DE LA PESTE amie engagée.
+EFFET : Choisissez une unité ennemie engagée avec votre unité.
+L’unité ennemie fait un jet d’ébranlement, avec -1 à ce jet.
+
+À l’étape Déclarer les Formations de Combat, vous pouvez choisir
+deux unités de MARINES DE LA PESTE amies maximum. Ces unités
+ont Infiltrateurs.
+
+HORREUR BOURDONNANTE
+
+Ce détachement a l’étiquette VERMOULU et ne peut pas être pris avec
+un autre détachement VERMOULU.
+
+Des nuages de mouches démons balayent le champ de bataille
+pour envelopper les ennemis de la Death Guard. Tandis que leurs
+victimes tentent vainement de se débarrasser des insectes, les
+fils de Mortarion éliminent leurs cibles à loisir.
+
+OPTIMISATIONS
+
+MURMURE D’INSECTES AMÉLIORATION
+
+QUAND : À votre phase de Tir, quand une unité de MARINES DE LA
+PESTE amie est choisie pour tirer.
+CIBLE : Cette unité de MARINES DE LA PESTE.
+EFFET : Les attaques de tir de votre unité :
+▪ Peuvent relancer les jets de touche de 1.
+▪ Qui ciblent une unité à demi-portée, peuvent relancer les jets de
+blessure de 1.
+
+Unité de MARINES DE LA PESTE seulement. Quand les attaques de
+cette unité ciblent une unité à Portée de Contagion d’une unité
+amie, ces attaques peuvent relancer les jets de blessure de 1.
+
+ŒIL DE LA NUÉE
+
+les bienfaits de Nurgle se manifestent dans un caillot de ténèbres
+bourdonnantes qui s’abat tel un brouillard sur ces pèlerins.
+Unité de MARINES DE LA PESTE seulement. Cette unité a -3" en
+portée de détection.
+
+1PC
+
+STRATAGÈME OST VERMOULU
+
+La nuée bourdonnante se plie à la volonté des disciples de Nurgle,
+en fondant sur sa proie désignée afin d’affaiblir cet ennemi horrifié.
+
+VOILE DE PESTE AMÉLIORATION
+
+1PC
+
+STRATAGÈME OST VERMOULU
+
+STRATAGÈME OST VERMOULU
+La nuée de vermine se densifie tandis que la Death Guard se
+rapproche de l’adversaire. Alors que l’ennemi tourmenté se
+lacère la peau, les impitoyables Marines de la Peste le criblent
+de tirs à bout portant.
+
+QUAND : À votre phase de Tir, quand une unité de MARINES DE LA
+PESTE amie est choisie pour tirer.
+CIBLE : Cette unité de MARINES DE LA PESTE.
+EFFET : Les attaques de tir de votre unité ont [COMBAT RAPPROCHÉ].
+
+1PC
+
+PARANGONS DE LA PUTRESCENCE
+DES CHAMPIONS DE LA DEATH GUARD ÉMANENT LES MALADIES CONTAGIEUSES LES PLUS FATALES
+
+RÈGLES DE DÉTACHEMENT
+
+SOUCHES HYPERVIRULENTES
+Les infects champions de la Death Guard ont reçu les maladies les
+plus virulentes de Nurgle, des souches surnaturelles qui répandent
+leurs bienfaits abjects sur des hôtes récalcitrants.
+Les unités de PERSONNAGE de la DEATH GUARD amies ont +3" à leur
+Portée de Contagion (jusqu’à un maximum de 12").
+
+OPTIMISATIONS
+
+ESSAIM REVIGORANT
+En entonnant une prière à Nurgle d’une voix hachée, ce guerrier
+fait appel à la nuée. Des essaims de mouches malades et des tapis
+de choses qui se tortillent recouvrent les corps bouffis des Death
+Guard et vomissent un flot de contagion bienfaisant dans leurs
+plaies suppurantes.
+Figurine d’INFANTERIE de la DEATH GUARD seulement (figurines de
+TERMINATOR exclues). Les attaques qui ciblent cette unité avec une
+F supérieure à son E ont -1 aux jets de blessure.
+
+HÔTE DE LA VÉROLE HYBRIDE
+Ce champion ne peut se contenter d’une seule maladie ; sa silhouette
+repoussante est ainsi le vecteur d’une souche mutante semiconsciente capable de manifester diverses formes de contagions.
+Figurine d’INFANTERIE de la DEATH GUARD seulement. (Une fois
+par bataille, par armée) À votre phase de Commandement, vous
+pouvez utiliser cette aptitude. Dans ce cas, choisissez une des
+Maladies listées parmi les Bienfaits de Nurgle (voir le Codex :
+Death Guard). Jusqu’à la fin de la bataille, les unités ennemies
+à Portée de Contagion de cette unité ont également l’effet de
+cette Maladie en plus de la Maladie choisie pour votre armée.
+
+INFECTION TERRITORIALE
+
+1PC
+
+STRATAGÈME PARANGONS DE LA PUTRESCENCE
+Les maladies contagieuses qui émanent en abondance de ce
+champion affectent tout ce qui l’entoure, ce qui rend toute
+prise de terrain répugnante pour l’ennemi.
+
+QUAND : Au début de la phase de Commandement.
+CIBLE : Une unité de PERSONNAGE de la DEATH GUARD amie.
+EFFET : Votre unité a +1 en CO jusqu’à la fin du tour.
+
+SPASMES AGGRAVÉS
+
+1PC
+
+STRATAGÈME PARANGONS DE LA PUTRESCENCE
+On ne peut se prémunir de la contagion, et certains pathogènes
+peuvent induire des crises neurologiques qui forcent leurs
+victimes à trahir leurs positions dans d’atroces convulsions.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité de PERSONNAGE de la DEATH GUARD amie.
+EFFET : Choisissez une unité ennemie visible et à Portée de
+Contagion de votre unité. L’unité ennemie choisie a +6" en portée
+de détection.
+
+CONTAMINATION SIMULTANÉE
+STRATAGÈME PARANGONS DE LA PUTRESCENCE
+Les pires infections se répandent de façon visible et subtile.
+Ainsi les champions de la Death Guard attaquent tout en
+ordonnant de viles opérations, les deux vecteurs agissant plus
+redoutablement que chacun pris séparément.
+
+QUAND : À votre phase de Tir, quand une unité de PERSONNAGE de la
+DEATH GUARD amie entreprend une action.
+CIBLE : Cette unité de PERSONNAGE de la DEATH GUARD.
+EFFET : Cette action n’empêche pas votre unité d’être éligible
+pour tirer.
+
+1PC
+
+PROFANATEUR
+M
+
+E
+
+12" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+18
+
+6+
+
+5
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Destructeur à ectoplasma [DÉFLAGRATION, TOUCHES FATALES]
+
+36"
+
+D6
+
+3+
+
+12
+
+-3
+
+3
+
+Canon Excruciator [TOUCHES FATALES]
+
+36"
+
+6
+
+3+
+
+6
+
+-1
+
+2
+
+BASE : Destruction Néfaste D6
+
+Obusier Hadès [DÉFLAGRATION, TOUCHES FATALES]
+
+48"
+
+D6+3
+
+3+
+
+10
+
+-1
+
+3
+
+Canon laser Hadès [TOUCHES FATALES]
+
+48"
+
+2
+
+3+
+
+12
+
+-3
+
+D6+1
+
+Conflagrateur lourd [IGNORE LE COUVERT, TORRENT]
+Lance-missiles lourd – Krak [TOUCHES FATALES]
+Lance-missiles lourd – Frag
+
+12"
+48"
+
+D6+3
+2
+
+N/A
+3+
+
+7
+10
+
+-2
+-2
+
+2
+D6+1
+
+48"
+
+2D6
+
+3+
+
+5
+
+-1
+
+1
+
+48"
+
+4
+
+3+
+
+9
+
+-1
+
+3
+
+12"
+
+2
+
+3+
+
+9
+
+-4
+
+D6
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+Mêlée
+
+5
+5
+10
+
+3+
+3+
+3+
+
+12
+16
+6
+
+-2
+-3
+-2
+
+2
+D6+1
+1
+
+[DÉFLAGRATION, TOUCHES FATALES]
+
+Autocanon faucheur lourd
+[BLESSURES DÉVASTATRICES, TOUCHES FATALES,
+TOUCHES SOUTENUES 1]
+
+Découpeurs à magma [TOUCHES FATALES, FUSION 2]
+
+ARMES DE MÊLÉE
+Électrofléau [ATTAQUES BONUS, TOUCHES SOUTENUES 2]
+Pinces cisailleuses – frappe [TOUCHES FATALES]
+Pinces cisailleuses – balayage [TOUCHES FATALES]
+
+FACTION : Bienfait de Nurgle (Aura)
+Marcheur Crapahuteur : Chaque fois que cette unité fait un
+mouvement Normal, d’Avance ou de Retraite, elle peut passer
+à travers les figurines (figurines Titanesques exclues) et
+les éléments de terrain. Ce faisant, elle peut passer à Portée
+d’Engagement des figurines ennemies, mais ne peut pas finir
+ce mouvement à Portée d’Engagement d’elles, et tout test de
+Fuite Désespérée est automatiquement réussi.
+Barrage d’Immondices : À votre phase de Tir, après que cette
+figurine a tiré, choisissez 1 unité ennemie touchée par une ou
+plusieurs de ces attaques. Jusqu’à la fin de la phase, l’unité
+ne peut pas avoir le Bénéfice du Couvert.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Nurgle, Démon, Profanateur
+
+MOTS-CLÉS DE FACTION :
+Death Guard
+
+PROFANATEUR
+Immenses Machines-démons dégoulinant de corruption, les
+Profanateurs employés par la Death Guard sont horriblement
+puissants, qu’ils bombardent l’ennemi à distance avec des
+projectiles contaminés ou qu’ils les démembrent au corps à corps
+avec des pinces à pistons rouillées et gravées de runes de ruine.
+
+OPTIONS D’ÉQUIPEMENT
+■ Cette figurine peut remplacer son obusier Hadès par 1 destructeur à ectoplasma.
+■ Cette figurine peut remplacer ses canons Excruciator par 2 découpeurs à magma.
+■ Cette figurine peut remplacer son conflagrateur lourd par 1 des choix suivants:
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+■ Cette figurine peut remplacer son lance-missiles lourd par 1 des choix suivants:
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Nurgle, Démon, Profanateur
+
+ENDOMMAGÉ : 1-6 PV RESTANTS
+Tant que cette figurine a 1-6 PV restants, à chacune de ses
+attaques, soustrayez 1 au jet de Touche.
+
+COMPOSITION D’UNITÉ
+■ 1 Profanateur
+Cette figurine est équipée de : 1 obusier Hadès ; 2 canons
+Excruciator ; 1 lance-missiles lourd ; 1 conflagrateur lourd ; 1
+pinces cisailleuses
+
+MOTS-CLÉS DE FACTION :
+Death Guard
+
+DEATH GUARD
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Bienfait de Nurgle, Section Portée de Contagion
+Ajoutez : “La portée de contagion ne peut pas être supérieure à 12" après
+les modificateurs.”
+Bienfait de Nurgle, Vrillette Crânienne
+Remplacez par :
+“• À chaque attaque de tir d’une figurine de cette unité, les unités
+ennemies ont le bénéfice du couvert contre cette attaque.
+• À chaque attaque de mêlée d’une figurine de cette unité, soustrayez 1
+au jet de Touche.”
+
+DÉTACHEMENT DE VECTORIUM DE LA POURRITURE TITUBANTE
+Stratagème Mur Titubant, Section Effet
+Remplacez par :
+“Quand une unité ennemie fait des attaques, à la fin de l’étape Jets de
+Blessure, si ces attaques ciblent l’unité de la DEATH GUARD et si votre
+unité de VÉROLEUX est visible de l’unité attaquante, votre adversaire fait
+ce qui suit :
+▪ Choisir une blessure.
+▪ Mettre fin à la séquence d’attaque de cette blessure.
+▪ Un nombre de figurines de votre unité de VÉROLEUX égal aux D de
+l’attaque sont détruites.
+Votre adversaire répète ces étapes jusqu’à ce qu’il n’y ait plus de touche
+à résoudre, ou jusqu’à ce que votre unité de VÉROLEUX soit détruites
+(selon ce qui advient en premier). Quand votre unité de VÉROLEUX est
+détruite, la séquence d’attaque se poursuit pour les attaques restantes
+éventuelles.”
+
+DÉTACHEMENT DE MARTEAU DE MORTARION
+Stratagème Bourvier Infect, Sections Cible et Effet
+Remplacez par :
+“CIBLE : Une unité de VÉHICULE de la DEATH GUARD non engagée amie.
+EFFET : Choisissez une unité ennemie visible à 12" ou moins de votre
+unité. Quand cette unité ennemie déclare une charge, elle a ‑1 aux jets
+de charge.”
+
+DÉTACHEMENT D'INVOCATEURS D'INTENDANCE
+Optimisation Fléau du Fanal
+Remplacez par :
+“Figurine de la DEATH GUARD seulement. Chaque fois qu'une unité
+des LÉGIONS DE LA PESTE de votre armée est placée sur le champ de
+bataille en utilisant l'aptitude Frappe en Profondeur, si elle est placée
+entièrement à 12" ou moins du porteur, elle peut être placée n'importe
+où à plus de 6" à l'horizontale des figurines ennemies, au lieu d'à plus
+de 8".”
+
+DÉTACHEMENT DE VECTORIUM VIRULENT
+Règle de Détachement Ruinemonde
+Remplacez par :
+“À la fin de votre phase de Commandement, si une unité de la DEATH
+GUARD amie contrôle un objectif, ce dernier est sécurisé. Jusqu’à ce que
+vous perdiez le contrôle de cet objectif, tant qu’une unité ennemie est
+à portée de cet objectif, elle est Affligée (p. 71).”
+
+FICHES TECHNIQUES
+Modifiez les caractéristiques d’armes ci-dessous comme suit :
+ARME
+Pistolet Bolter
+Bolter
+
+Combi-bolter
+
+Arme Combinée
+Arme de Corps à Corps
+Couteau de la Peste
+Couteaux de la Peste
+
+MODIF.
+F5
+PA -1
+F5
+PA -1
+F5
+PA -1
+F5
+PA -1
+F5
+F5
+PA -1
+F5
+PA -1
+
+UNITÉS
+Marines de la Peste, Chirurgien de la Peste,
+Essaimeur Répugnant
+Porte-icône, Marines de la Peste
+Terminators Rouillarques, Land Raider
+du Chaos, Predator Annihilator du Chaos,
+Predator Destructor du Chaos, Rhino du Chaos,
+Métabrutus
+Terminators Rouillarques, Land Raider du
+Chaos, Predator Annihilator du Chaos, Predator
+Destructor du Chaos, Rhino du Chaos
+Terminators Rouillarques, Corrupteur Nidoreux,
+Intendant
+Porte-icône
+Biologus Putréfacteur, Marines de la Peste
+
+Prince Démon de Nurgle, Prince Démon de Nurgle Ailé, Seigneur de la
+Contagion, Seigneur des Véroles, Seigneur de la Virulence, Mortarion,
+Typhus – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Land Raider du Chaos, Predator Annihilator du Chaos, Predator
+Destructor du Chaos, Rhino du Chaos, Exhausteur Miasmatique
+et Chenillé Crachepeste – section Mots-clés
+Ajoutez “CHÂSSIS”.
+Predator Destructor du Chaos, Aautocannon Predator
+Remplacez la Force par “9”.
+
+Prince Démon de Nurgle, Aptitude Stratège Fiévreux
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Terminators du Linceul, aptitude La Mort Approche
+Remplacez par :
+“À votre phase de Mouvement, chaque fois que cette unité est placée
+sur le champ de bataille en utilisant l’aptitude Frappe en Profondeur,
+elle peut être placée n’importe où sur le champ de bataille à plus
+de 6" à l’horizontale des unités ennemies Affligées, et à plus de 8" à
+l’horizontale des autres unités ennemies.”
+Seigneur de la Contagion, Aptitude Résistance Impie
+Remplacez par :
+“(Une fois par bataille, par unité) Quand une figurine amie avec cette
+aptitude est détruite, jetez un D6 à la fin de la phase. Sur 2+, replacez la
+figurine sur le champ de bataille, aussi près que possible de là où elle
+a été détruite, non engagée, et avec 3 points de vie restants. Chaque
+figurine ne peut être placée de la sorte qu’une seule fois par bataille.”
+Mortarion, Aptitude Influence Contagieuse
+Remplacez par :
+“Juste après qu’une unité ennemie a fini un mouvement Normal,
+d’Avance ou de Retraite à 8" ou moins d’une unité de la DEATH GUARD
+amie qui est à 6" ou moins de cette figurine, si cette unité de la DEATH
+GUARD n’est à Portée d’Engagement d’aucune unité ennemie, elle peut
+faire un mouvement Normal de 5" maximum.”
+Mortarion, Aptitude Riposte Fielleuse
+Remplacez par :
+“À la phase de Tir adverse, quand une unité de la DEATH GUARD amie
+à 6" ou moins de cette figurine est choisie comme cible d’une attaque,
+cette figurine peut utiliser cette aptitude. En ce cas, après que l’unité
+attaquante a résolu ses attaques, cette unité de la DEATH GUARD
+peut tirer comme si c’était votre phase de Tir, mais en résolvant ces
+attaques, dégradez de 1 la caractéristique de CT de l’attaque et elle
+peut seulement cibler cette unité ennemie (et seulement si c’est
+une cible éligible).”
+Typhus, Aptitude Peste du Dévoreur
+Remplacez par :
+“À votre phase de Tir, vous pouvez choisir 1 unité ennemie à 18" ou
+moins et visible de ce PSYKER (sauf les unités avec l'aptitude Agent
+Solitaire qui ne font pas partie d'une unité Attachée et sont à plus de 12"
+de ce PSYKER) et jeter 1 D6 : sur 1, l'unité de ce PSYKER subit D3 blessures
+mortelles; sur 2-5, l'unité ennemie subit D6 blessures mortelles; sur 6,
+l'unité ennemie subit D3+3 blessures mortelles.”
+
+FAQ
+
+Q : Quand j’utilise le stratagème Mur Titubant, qu’arrive-t-il aux attaques
+de [BLESSURES DÉVASTATRICES] adverses ?
+R : Quand une attaque avec [BLESSURES DÉVASTATRICES] cause une
+blessure critique, la séquence d’attaque prend fin pour cette attaque.
+Ces blessures ne seront pas dans le “lot” de blessures que votre
+adversaire résout lorsque vous utilisez ce stratagème, et les blessures
+mortelles qui résultent de ces attaques seront subies par l’unité cible
+(votre unité de VÉROLEUX ne peut pas les “absorber”).
+Exemple : Si deux attaques adverses à [BLESSURES DÉVASTATRICES]
+causent une blessure et une blessure critique, votre adversaire doit
+résoudre la blessure comme décrit dans votre stratagème, mais
+la séquence d’attaque prendra fin pour la blessure critique, et la
+cible de votre adversaire subira les blessures critiques causées par
+cette attaque.
+Q : Quand j’utilise le stratagème Mur Titubant, qu’arrive-t-il si une
+attaque avec des D supérieurs à 1 détruit la dernière figurine de
+VÉROLEUX ? Est-ce que les dégâts restants “débordent” sur l’unité cible ?
+R : Non, les dégâts restants sont perdus.
+Q : Si mon unité de Rejeton du Chaos est détruite par des attaques de
+mêlée, résout-on l’aptitude Ichor Fatal de l’unité pour ces attaques ?
+R : Oui.
+Q : Est-ce que l’aptitude Vrillette Crânienne effecte mes unités ou les
+unités ennemies Affligées ?
+R : Les unités ennemies Affligées.
+Q : Si une unité de Véroleux est détruite, mais que certaines de ses
+figurines attendent de Combattre après leur Destruction (ex : grâce
+à l’aptitude Faveur de la Mort de Mortarion), que se passe-t-il si les
+attaques de ces figurines déclenchent l’aptitude Malédiction de la Vérole
+Ambulante ?
+R : Restituez les figurines détruites à l’unité avant que les figurines qui
+ont Combattu après leur Destruction sont retirées du champ de bataille.
+Gardez à l’esprit qu’après cela, les figurines qui ont Combattu après leur
+Destruction seront retirées su champ de bataille, ce qui peut rompre
+la cohésion de votre unité. Dans l’éventualité où vous auriez besoin
+de restituer une figurine détruite qui Combattait après sa Destruction
+également, il suffit de ne pas la retirer.
+Q : L’aptitude Ondes de Choc Mêlées de Spores du Chenillé Crachepeste
+inflige-t-elle des blessures mortelles à chaque tour aux unités affectées
+par ladite aptitude ?
+R : Non.
+

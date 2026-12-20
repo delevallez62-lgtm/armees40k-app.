@@ -1,0 +1,2883 @@
+AELDARI
+
+PACK DE FACTION : VERSION 1.5
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+▪ “Croc Stellaire, Aptitude Grenades Hallucinogènes
+Remplacer par :
+“À votre phase de Tir, une fois que cette unité a tiré, vous pouvez choisir
+une seule unité ennemie (unités de MONSTRE/VÉHICULE exclues)
+touchée par ces attaques de Lance-grenades Croc Stellaire. Ladite
+unité ennemie hallucine jusqu’au début de votre prochain tour :
+▫ Tant qu’une unité hallucine, ses attaques de tir ont ‑6" de P
+(jusqu’à un minimum de 6" de P).”
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Ost Blindé������������������������������������������������������������������������������������������������������2
+Représentation Fatidique�������������������������������������������������������������������������3
+Voie de l'Errant���������������������������������������������������������������������������������������������4
+Vacillement Crépusculaire������������������������������������������������������������������������5
+Fils du Serpent���������������������������������������������������������������������������������������������6
+Pillards Sorciers�������������������������������������������������������������������������������������������8
+Coterie de Corsaires���������������������������������������������������������������������������������10
+Fiches Techniques�����������������������������������������������������������������������12
+Chevaliers Dragons����������������������������������������������������������������������������������12
+Traqueur Tellurien�������������������������������������������������������������������������������������13
+Chanteur de Pierre�����������������������������������������������������������������������������������14
+Lame de Clan���������������������������������������������������������������������������������������������15
+Prince Yriel��������������������������������������������������������������������������������������������������16
+Kharseth�����������������������������������������������������������������������������������������������������18
+Vyper������������������������������������������������������������������������������������������������������������20
+Croc Stellaire���������������������������������������������������������������������������������������������22
+Écumeurs Célestes Corsaires���������������������������������������������������������������24
+Mises à Jour de Règles����������������������������������������������������������������26
+
+OST BLINDÉ
+D’ÉLÉGANTES MACHINES DE GUERRE DÉCHAÎNENT UNE PUISSANCE DE FEU TERRIBLE À UNE VITESSE EXCEPTIONNELLE
+
+RÈGLES DE DÉTACHEMENT
+
+ÉQUIPAGES CHEVRONNÉS
+Les équipages de véhicules asuryani sont parmi les pilotes et les
+artilleurs les plus doués de la galaxie. Ils peuvent soutirer jusqu’à la
+dernière once de performance de leurs machines et de leurs armes.
+Les attaques de tir des unités de VÉHICULE AELDARI amies
+ont [ASSAUT].
+
+OPTIMISATIONS
+
+PIERRE-ESPRIT DE RAELYTH
+Cette pierre-esprit contient l’essence du Chanteur de moelle Raelyth.
+Un psyker asuryani qui la porte au combat peut puiser dans le
+talent de l’artisan défunt.
+Figurine de PSYKER AELDARI seulement.
+▪ Tant que cette figurine est à 3" ou moins d’une unité de
+VÉHICULE AELDARI amie, elle a Agent Solitaire.
+▪ À votre phase de Mouvement, au début ou à la fin du
+mouvement de cette unité, vous pouvez choisir une figurine de
+VÉHICULE AELDARI amie à 3" ou moins de cette figurine. Cette
+figurine de VÉHICULE amie soigne D3 PV.
+
+INFLUENCE DIRECTRICE
+Ce prophète est en lien étroit avec les véhicules de son vaisseaumonde. En communiquant avec les pierres-esprits montées sur leur
+coque, il affûte la perception tactique de ces âmes et des équipages.
+Figurine de PSYKER AELDARI seulement. Au début de votre phase
+de Tir, choisissez une unité de VÉHICULE AELDARI amie visible et
+à 6" ou moins de cette figurine. Les attaques de tir de l’unité de
+VÉHICULE choisie ont +1 aux jets de touche.
+
+PROTECTION ÉSOTÉRIQUE
+
+1PC
+
+STRATAGÈME OST BLINDÉ
+La superstructure de moelle spectrale de ce véhicule a été
+entrelacée de runes de protection, pour permettre à sa coque de
+résister aux tirs adverses.
+
+QUAND : À n’importe quelle phase, quand une unité de VÉHICULE
+AELDARI amie subit une blessure mortelle.
+CIBLE : Cette unité de VÉHICULE AELDARI.
+EFFET : Votre unité a Insensible à la Douleur 5+ contre les
+blessures mortelles.
+
+VISION DES ÂMES
+
+1PC
+
+STRATAGÈME OST BLINDÉ
+Des pierres-esprits abritant les âmes de prescients illustres ont
+été intégrées aux matrices de visée de ce véhicule. Les essences
+qu’elles contiennent offrent leur aide même dans la mort.
+
+QUAND : À votre phase de Tir, quand une unité de VÉHICULE AELDARI
+amie est choisie pour tirer.
+CIBLE : Cette unité de VÉHICULE AELDARI.
+EFFET : Les attaques de votre unité peuvent relancer :
+▪ Un jet de touche.
+▪ Un jet de blessure.
+▪ Un jet de dégâts.
+
+MOTEURS VECTORIELS
+STRATAGÈME OST BLINDÉ
+Résultat de l’ingénierie raffinée des Aeldari, les moteurs
+vectoriels permettent aux véhicules antigrav d’échapper à leurs
+ennemis tout en exécutant des tirs précis.
+
+QUAND : À votre phase de Mouvement, quand une unité de VÉHICULE
+AELDARI amie fait un mouvement de retraite.
+CIBLE : Cette unité de VÉHICULE AELDARI.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour tirer.
+
+1PC
+
+UNIQUE : ACROBATIQUE
+
+REPRÉSENTATION FATIDIQUE
+LES TUEURS ACROBATIQUES DES MASQUES D’ARLEQUINS FRAPPENT AVEC VITESSE, TALENT ET GRÂCE
+
+RÈGLES DE DÉTACHEMENT
+
+ASSAUT ACROBATIQUE
+Se risquer à affronter les Arlequins du Dieu Moqueur revient à
+combattre une brume acérée. Ils bondissent et cabriolent dans les
+rangs ennemis avec une facilité méprisante, s’appuient sur les têtes
+et les épaules de soldats stupéfaits et courent sur les coques des
+chars, à la poursuite de leurs proies véritables.
+Lorsqu’une unité d’ARLEQUINS amie fait un mouvement de charge,
+elle peut se déplacer à travers les figurines ennemies.
+Ce détachement a l’étiquette ACROBATIQUE et ne peut pas être pris
+avec un autre détachement ACROBATIQUE.
+
+OPTIMISATIONS
+
+UN PIED DANS LE FUTUR
+Étincelant telle la lueur stellaire sur la toile du champ de bataille,
+ce guerrier artiste dirige une chorégraphie dont la vitesse s’accroît
+à mesure qu’il se rue sur l’ennemi.
+Figurine de CORYPHÉE seulement. Cette unité peut relancer les jets
+de charge.
+
+GAZE DE BRUME
+Ce Prophète de l’Ombre emploie ses pouvoirs d’illusion et
+d’occultation pour soustraire ses camarades à la perception
+de l’ennemi.
+Figurine de PROPHÈTE DE L’OMBRE seulement. Cette unité
+a Infiltrateurs.
+
+LA CHUTE DES HÉROS
+
+1PC
+
+STRATAGÈME REPRÉSENTATION FATIDIQUE
+Bien que cela puisse être fatal, cette étape du saedath demande
+aux comédiens de recréer le décès de héros tragiques qui
+emportent leurs ennemis avec eux dans la mort.
+
+QUAND : À la phase de Combat, quand une unité ennemie cible une
+unité d’ARLEQUINS amie.
+CIBLE : Cette unité d’ARLEQUINS.
+EFFET : Quand une figurine de votre unité est détruite, si votre unité
+n’a pas été choisie pour combattre à cette phase, jetez un D6 :
+▪ Sur 4+, ne retirez pas la figurine du champ de bataille. Une fois
+que votre unité a combattu, ou à la fin de la phase (selon ce qui
+advient en premier), la figurine est retirée du champ de bataille.
+
+SORTIE DE SCÈNE
+
+1PC
+
+STRATAGÈME REPRÉSENTATION FATIDIQUE
+Les Comédiens savent quand s’effacer de la scène de la guerre,
+prêts à frapper de nouveau quand le moment sera venu.
+
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : Une unité d’ARLEQUINS amie non engagée.
+EFFET : Placez votre unité en réserve stratégique.
+
+FEINTE PIÉGEUSE
+STRATAGÈME REPRÉSENTATION FATIDIQUE
+Des ennemis assurés de faucher les Arlequins se retrouvent
+souvent sans plus qu’un tourbillon d’éclats d’holo-champ là où
+leur proie se tenait un instant plus tôt.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie finit un mouvement à 8" ou moins d’une unité d’ARLEQUINS
+d’INFANTERIE amie non engagée.
+CIBLE : Cette unité d’ARLEQUINS d’INFANTERIE.
+EFFET : Votre unité peut faire un mouvement normal de
+D3+3" maximum.
+
+1PC
+
+VOIE DE L’ERRANT
+DES TUEURS D’ÉLITE ET DES CHASSEURS PRÉDATEURS DISPENSENT LA MORT ET LA PEUR À DISTANCE
+
+RÈGLES DE DÉTACHEMENT
+
+FATALITÉ LONGUE DISTANCE
+Grâce à l’instinct et à des lunettes psychoréactives, les éclaireurs
+asuryani peuvent percer toutes les protections pour abattre leur
+cible en plein cœur.
+Quand une unité de RANGERS/COUREURS MIRAGES amie est choisie
+pour tirer, les unités ennemies ont +6" en portée de détection
+jusqu’à ce que cette unité amie ait tiré.
+
+OPTIMISATIONS
+
+TIREURS D’ÉLITE CAMOUFLÉS AMÉLIORATION
+
+SUPPRESSION SURNATURELLE
+Être touché par des tirs précis sans qu’aucun ennemi ne soit
+visible peut ébranler les combattants les plus imperturbables.
+
+QUAND : À votre phase de Tir, quand une unité de RANGERS/COUREURS
+MIRAGES amie a tiré.
+CIBLE : Cette unité de RANGERS/COUREURS MIRAGES.
+EFFET : Choisissez une unité ennemie touchée par ces attaques de
+tir. L’unité ennemie fait un jet d’ébranlement, avec ‑1 à ce jet si une
+ou plusieurs figurines de cette unité ennemie ont été détruites par
+ces attaques.
+
+REPOUSSER LE VOILE
+Grâce à leur instinct et une technologie de ciblage ésotérique,
+une fois que ces tireurs d'élite sont à portée d'un ennemi
+dissimulé, ils transmettent ces données à leurs alliés.
+
+Unité de RANGERS seulement. Les attaques de tir de cette unité ne
+l’empêchent pas d’être cachée.
+
+CIBLE : Cette unité de RANGERS/COUREURS MIRAGES.
+
+QUAND : À votre phase de Tir, quand une unité de RANGERS/COUREURS
+MIRAGES amie a tiré.
+EFFET : Choisissez une unité ennemie touchée par ces attaques de tir.
+L’unité ennemie a +6" en portée de détection.
+
+ŒIL DE L'ASSASSIN AMÉLIORATION
+
+Unité de RANGERS/COUREURS MIRAGES seulement. Les attaques de tir
+de cette unité qui ciblent une unité de PERSONNAGE ont +1 en PA.
+
+1PC
+
+STRATAGÈME VOIE DE L’ERRANT
+
+Les Rangers aeldari s’appuient sur la connaissance du terrain et
+l’adresse au tir pour tenir l’ennemi en échec. Ils se dissimulent avec
+une telle expertise que même le fait de tirer sur l’ennemi ne révèle
+pas leur emplacement précis.
+
+Ces tireurs d'élite ont arpenté la Voie de l'Errant pendant si
+longtemps qu'ils risquent de s'y trouver piégés, mais leurs talents
+sont à présent si affûtés qu'ils peuvent atteindre les optiques,
+les joints et autres points faibles pour abattre les ennemis les
+plus résistants.
+
+1PC
+
+STRATAGÈME VOIE DE L’ERRANT
+
+NOMADES DU CHEMIN CACHÉ
+STRATAGÈME VOIE DE L’ERRANT
+Le nomadisme sans contrainte des errants d'un vaisseau-monde
+s'étend sur le champ de bataille. Rares sont les ennemis capables
+de riposter avant qu'ils se fondent dans l'environnement en
+quête d'une nouvelle cible.
+
+QUAND : À votre phase de Tir, quand une unité de RANGERS/COUREURS
+MIRAGES amie a tiré.
+CIBLE : Cette unité de RANGERS/COUREURS MIRAGES.
+EFFET :
+▪ Votre unité peut faire un mouvement normal de D6" maximum.
+▪ Jusqu’à la fin du tour, votre unité n’est pas éligible pour déclarer
+une charge ou embarquer dans un TRANSPORT.
+
+1PC
+
+UNIQUE : ACROBATIQUE
+
+VACILLEMENT CRÉPUSCULAIRE
+DES ARLEQUINS DRAPÉS D’OMBRE SE RUENT EN AVANT, AUSSI VIFS ET INEXORABLES QUE DES SPECTRES
+
+RÈGLES DE DÉTACHEMENT
+
+DANSE DE LA DISTORSION
+Leurs holo-champs réglés pour une prestation d’ombre et de brume,
+les Arlequins semblent flous et intangibles tandis qu’ils surgissent
+du couvert pour atteindre la scène qu’ils ont choisie.
+Les unités d’ARLEQUINS amies ont DISCRÉTION.
+Ce détachement a l'étiquette ACROBATIQUE et ne peut pas être pris
+avec un autre détachement ACROBATIQUE.
+
+OPTIMISATIONS
+
+MASQUES DU RIDEAU D’OMBRE AMÉLIORATION
+Ces masques cauchemardesques tourmentent l’ennemi par un
+bombardement psychoréactif mêlé à l’obscurité générée par les
+holo-champs de leurs porteurs. La distorsion engendrée rend
+l’ennemi vulnérable aux lames qui surgissent soudainement
+des ténèbres.
+
+RÉPÉTITION PRÉDITE
+
+1PC
+
+STRATAGÈME VACILLEMENT CRÉPUSCULAIRE
+Parmi les représentations d’un saedath, on trouve
+l’anéantissement d’ennemis monstrueux ou des atroces vaisseaux
+adverses, des actes que les Arlequins ont appris à maîtriser
+depuis bien longtemps.
+
+QUAND : À la phase de Combat, quand une unité de TROUPE amie est
+choisie pour combattre.
+CIBLE : Cette unité de TROUPE.
+EFFET : Les attaques de mêlée de votre unité ont [LANCE].
+
+REPRÉSENTATION CAPTIVANTE
+
+1PC
+
+STRATAGÈME VACILLEMENT CRÉPUSCULAIRE
+Grâce à des modules sentinelles et en donnant une représentation
+qui évoque la conservation de ce que les autres Aeldari ont
+égaré, les vigilants Arlequins gardent ce qui leur est sacré.
+
+QUAND : À la fin de votre phase de Mouvement.
+CIBLE : Une unité de TROUPE amie.
+EFFET : Choisissez un objectif que votre unité contrôle. Cet objectif
+est sécurisé.
+
+Unité de TROUPE seulement. Cette unité a Combat en Premier.
+
+MIRAGE FANTASMATIQUE
+
+ARTISTE DU PRÉAMBULE
+
+STRATAGÈME VACILLEMENT CRÉPUSCULAIRE
+
+Dans des gestes subtils mais à couper le souffle, ce maître de
+l’ouverture mène les Arlequins dans une danse mortelle qui prend
+l’ennemi de court.
+
+Les lanceurs Mirage de l’appareil gracieux d’un masque
+d’Arlequins peuvent produire un simulacre troublant assez
+longtemps pour tromper l’ennemi et laisser l’équipage manœuvrer
+jusqu’à la scène suivante.
+
+Figurine d’ARLEQUIN seulement. Cette unité a Éclaireurs 6".
+
+QUAND : À votre phase de Tir, quand une unité VÉHICULE des
+ARLEQUINS amie a tiré.
+CIBLE : Cette unité de VÉHICULE des ARLEQUINS.
+EFFET :
+▪ Votre unité peut faire un mouvement normal de D6" maximum.
+▪ Jusqu’à la fin du tour, votre unité n’est pas éligible pour déclarer
+une charge.
+
+1PC
+
+LES FILS DU SERPENT
+Les saedaths des Arlequins sont à la fois des représentations codifiées et des plans de bataille,
+dont l’intrication n’est compréhensible que pour un Aeldari. Certains saedaths sont extrêmement
+spécialisés, comme celui des Fils du Serpent. Inspiré des mythes du Serpent Cosmique des
+Aeldari, il se concentre sur les troupes d’Arlequins à bord de Transports Tisseur Stellaire; appuyés
+par des escadrons de Motojets Tisseur Céleste et de Tisseurs du Néant, plus lourdement armés.
+Comme chacune de ces unités porte le nom d’un des enfants du Serpent Cosmique, elles en
+jouent le rôle sur le champ de bataille : les Tisseurs Stellaires, loyaux et consciencieux, tandis
+qu’ils transportent leurs passagers au combat, les Tisseurs Célestes qui effectuent des va-etvient en faisant des ravages, et les Tisseurs du Néant, aussi impérieux que meurtriers.
+
+RÈGLE DE DÉTACHEMENT
+BIENFAITS DES FILS
+
+Jouant leur rôle à la perfection, les
+Arlequins incarnent les crochets meurtriers
+et le venin mortel des enfants du Serpent
+Cosmique, en dominant la scène du champ
+de bataille par leurs performances aussi
+rapides que cruelles.
+Les armes dont sont équipées les
+figurines d’Arlequin Monté et de
+Véhicule Arlequin de votre armée ont
+l’aptitude [TOUCHES SOUTENUES 1].
+Chaque fois qu’une unité d’Arlequins de
+votre armée débarque d’un Transport,
+jusqu’à la fin du tour, les armes de l’unité
+ont l’aptitude [TOUCHES SOUTENUES 1].
+COMÉDIENS ITINÉRANTS
+
+■ Les unités de Troupe de votre armée
+gagnent le mot-clé Ligne, et les
+figurines de Troupe de ces unités
+ont une caractéristique de Contrôle
+d’Objectif de 2.
+■ Vous pouvez inclure jusqu’à trois
+de chacune des figurines suivantes
+dans votre armée : Bouffon Tragique,
+Prophète de l’Ombre, Coryphée.
+■ Quand vous rassemblez votre armée,
+vous pouvez choisir une figurine de
+Personnage Arlequin ami pour être
+votre Seigneur de Guerre.
+
+6
+
+OPTIMISATIONS
+
+CLEF DES FANTÔMES
+
+Ce mystique instrument de moelle spectrale permet
+au porteur de se glisser sur la scène depuis la Toile
+avant même le lever de rideau, et de commencer sa
+performance à son plein potentiel.
+Figurine d’Arlequin seulement (Solitaire exclu).
+Les figurines de l’unité du porteur ont l’aptitude
+Éclaireurs 6".
+
+PLAINTE DU TISSEUR
+
+Arme cruelle généralement gardée sous clef, cet
+instrument curieusement ornementé est supposé faire
+l’écho du désarroi du Serpent Cosmique provoqué par
+la souffrance de ses enfants pendant la Chute.
+Figurine de Coryphée seulement. Ajoutez 3
+à la caractéristique de Force et ajoutez 1 à la
+caractéristique d’Attaques des armes de mêlée
+du porteur.
+
+REGARD PERFIDE
+
+Ce masque cruel est porté pendant le saedath des Fils
+du Serpent, et confère une part surnaturelle de venin et
+de rancœur à celui qui s’en coiffe.
+Figurine de Bouffon Tragique seulement. Quand
+vous utilisez l’aptitude Amusement Cruel du porteur,
+vous pouvez choisir deux aptitudes pour son canon
+hurleur, au lieu d’une seule.
+
+ATOURS DE LA MUE
+
+Cette cape scintillante projette une illusion qui
+s’évanouit comme si son porteur la déchirait telle
+la mue d’un serpent, en révélant une réalité bien
+plus alarmante.
+Figurine de Prophète de l’Ombre seulement.
+Après que les deux joueurs ont déployé leur armée,
+choisissez jusqu’à trois unités d’Arlequins de votre
+armée et redéployez-les. Ce faisant, vous pouvez
+placer ces unités en Réserve Stratégique, quel que
+soit le nombre d’unités s’y trouvant déjà.
+
+1PC
+
+CROCHETS DES FILS
+
+ANNEAUX DU TISSEUR
+
+LES FILS DU SERPENT – STRATAGÈME
+
+LES FILS DU SERPENT – STRATAGÈME
+
+Nombreuses sont les têtes des Fils du Serpent, et
+leurs crochets le sont plus encore. Alors que les
+Arlequins bondissent et cabriolent par-dessus leurs
+ennemis, leurs armes sont l’écho des morsures
+multiples du nid d’ophidiens mythiques.
+
+1PC
+
+QUAND : À la fin de votre phase de Combat.
+CIBLE : 1 unité d’Arlequins Montés de votre armée
+qui était éligible pour combattre à cette phase.
+
+QUAND : Au début de la phase de Combat.
+CIBLE : 1 unité de Troupe de votre armée.
+
+EFFET : Si votre unité n’est à Portée d’Engagement
+d’aucune unité ennemie, elle peut faire un
+mouvement Normal. Sinon, votre unité peut faire
+un mouvement de Retraite de 6" maximum.
+
+EFFET : Jusqu’à la fin de la phase, quand vous
+utilisez l’aptitude Danse de la Mort de votre unité,
+vous pouvez choisir trois aptitudes que gagne
+votre unité au lieu d’une seule.
+
+FOULÉE TRAMÉE
+
+COLÈRE VENIMEUSE
+
+LES FILS DU SERPENT – STRATAGÈME
+
+LES FILS DU SERPENT – STRATAGÈME
+
+1PC
+
+Incarnant le serpent qui frappe à une vitesse
+aveuglante, ce glisseur antigrav se place subitement
+à portée de tir et déchaîne sa fureur sur l’ennemi.
+
+1PC
+
+CIBLE : 1 de Véhicule Arlequin unité de votre
+armée qui n’a pas été choisie pour tirer à cette phase.
+
+CIBLE : 1 unité d’Infanterie Arlequin de votre
+armée qui est à 9" de l’unité ennemie.
+
+EFFET : Après que votre unité a tiré, si elle n’est à
+Portée d’Engagement d’aucune unité ennemie, elle
+peut faire un mouvement Normal de 6" maximum.
+Jusqu’à la fin du tour, votre unité n’est pas éligible
+pour déclarer une charge.
+
+EFFET : Votre unité peut faire un mouvement Normal
+de 6" maximum.
+
+BOND AÉRIEN
+LES FILS DU SERPENT – STRATAGÈME
+
+FOULÉE FULGURANTE
+
+1PC
+
+Tourbillonnant entre les piliers et les décombres,
+bondissant comme s’ils couraient au-dessus du sol,
+les Arlequins se ruent au combat tels des acrobates.
+QUAND : À votre phase de Charge.
+CIBLE : 1 unité d’Arlequins de votre armée.
+EFFET : Jusqu’à la fin de la phase, votre unité est
+éligible pour déclarer une charge à un tour où elle
+a Avancé.
+
+7
+
+Sans ralentir leur allure, ces guerriers réagissent aux
+déplacements ennemis dans le cadre du saedath,
+en exécutant des mouvements défiant la gravité.
+QUAND : À la phase de Mouvement adverse, juste
+après qu’une unité ennemie a fini un mouvement
+Normal, d’Avance ou de Retraite.
+
+QUAND : À votre phase de Tir.
+
+LES FILS DU SERPENT – STRATAGÈME
+
+Inéluctable et insaisissable, cette unité personnifie
+les anneaux intangibles des Tisseurs Célestes des
+mythes aeldari.
+
+1PC
+
+Tel un serpent qui se dresse pour attaquer, les
+Arlequins semblent quitter la scène par le haut avant
+de s’abattre ultérieurement avec fureur.
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : 1 unité d’Arlequins Montés ou de Véhicule
+Arlequin de votre armée.
+EFFET : Si votre unité n’est à Portée d’Engagement
+d’aucune unité ennemie, vous pouvez la retirer du
+champ de bataille et la placer en Réserve Stratégique.
+
+PILLARDS SORCIERS
+Parmi les pirates de l’espace, rares sont ceux aussi craints que les Pillards Sorciers. Dirigés par le Prince Yriel d’Iyanden,
+le fameux seigneur corsaire, ces forbans en quête de sensations fortes sillonnent les étoiles à la recherche de proies,
+en frappant vite, fort et sans merci. La célérité et la ruse sont la marque des Anhrathes, et les Pillards Sorciers n’en sont
+point avares. Quand sonne l’heure de se battre, les vétérans neanti et les bandes de Neantari se pressent au combat,
+en lâchant des grêles de shurikens pour clouer l’ennemi au sol avant de se ruer pour faucher l’infanterie sans qu’elle ait
+le temps de se défendre. Des bandes d’Écumeurs Célestes bondissent par-delà la ligne ennemie pour frapper les flancs
+vulnérables, tandis que les Vyper et Croc Stellaire filent dans les airs, en criblant l’infanterie lourde et les véhicules
+ennemis. Toujours au plus fort des combats, le Prince Yriel pare, se fend et tue avec sa Lance du Crépuscule, en menant
+par l’exemple avec l’acuité stratégique de celui qui a arpenté la Voie du Commandement.
+
+RÈGLE DE DÉTACHEMENT
+ÉLUS D’YRIEL
+
+Il s’agit des pillards d’élite d’Yriel, doués
+pour les raids à grande vitesse et habitués
+à affronter des forces supérieures grâce à
+une combinaison de ruse, de technologie
+supérieure, et de prouesses physiques.
+Les unités Aeldari de votre armée sont
+éligibles pour déclarer une charge à
+un tour où elles ont Avancé. De plus,
+chaque fois qu’une unité Anhrathe,
+Rangers ou Coureurs Mirages de votre
+armée Avance, vous pouvez relancer
+le jet d’Avance.
+
+VÉTÉRANS DE L’ESPACE
+
+8
+
+OPTIMISATIONS DE CORSAIRE
+
+PRINCE PIRATE
+
+La vitesse d’Yriel, de pensée et d’action, lui permet
+d’avoir toujours un coup d’avance sur ses adversaires.
+Unité du Prince Yriel seulement. Chaque fois que
+vous dépensez un pion de Transe Guerrière pour
+permettre à cette unité d’effectuer une Manœuvre
+Agile, jetez 1 D6 : sur 3+, vous gagnez 1 pion de
+Transe Guerrière.
+
+CÉLÉRITÉ DE L’ASSAUT
+
+La clé de n’importe quel raid est le choc de la frappe
+initiale. Les guerriers anhrathes attaquent à une vitesse
+vertigineuse, en infligeant des blessures dévastatrices à
+coup d’épées énergétiques et de crochets d’abordage.
+
+Aucune bande de guerriers anhrathes
+ne se ressemble. Chacune possède une
+expérience qu’un commandant habile
+saura mettre à profit contre l’ennemi.
+
+Unité Anhrathe seulement. Les armes de mêlée
+dont sont équipées les figurines de cette unité
+ont l’aptitude [LANCE].
+
+Chaque fois que vous ajoutez une
+unité Anhrathe à votre armée, elle
+peut recevoir jusqu’à 1 Optimisation
+de Corsaire (voir ci-contre). Chaque
+Optimisation de Corsaire incluse dans
+votre armée doit être unique. Si une unité
+reçoit une Optimisation de Corsaire,
+vous devez augmenter le coût en points
+de l’unité du montant indiqué (voir
+Inventaire du Munitorum). Si cela fait
+dépasser votre armée de la limite en
+points pour la bataille que vous jouez,
+vous ne pouvez pas inclure l’unité dans
+votre armée.
+
+Dans leurs voyages à travers le vide sidéral, ces
+guerriers anhrathes ont collecté toute sorte de
+munitions ésotériques. Les plus mortelles sont assez
+toxiques ou acides pour abattre les proies monstrueuses
+ou désagréger les armures et les servomoteurs à une
+vitesse effroyable.
+
+MUNITIONS EXOTIQUES
+
+Unité Anhrathe seulement. Les armes de tir dont
+sont équipées les figurines de cette unité ont les
+aptitudes [ANTI-MONSTRE 5+] et [ANTI-VÉHICULE 5+].
+
+INJECTIONS SURRÉNALES
+
+On compte de nombreux stimulants et élixirs parmi
+les prises des Corsaires Aeldari, et les plus puissants
+sont capables d’augmenter la grâce et l’agilité pourtant
+considérables de ces guerriers.
+Unité d’Infanterie Anhrathe seulement. Cette unité
+peut effectuer la Manœuvre Agile Se Replier sans
+dépenser un pion de Transe Guerrière. Elle peut
+le faire même si d’autres unités l’ont fait à la même
+phase, et cela n’empêche pas d’autres unités d’effectuer
+la même Manœuvre Agile à la même phase.
+
+1PC
+
+BUTIN DES PILLARDS
+
+NULLE PROIE HORS D’ATTEINTE
+
+PILLARDS SORCIERS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+PILLARDS SORCIERS – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Alors que la bataille fait rage autour d’eux, les
+Pillards Sorciers favorisent la prise de trésors
+sur la destruction de l’ennemi.
+
+1PC
+
+QUAND : À la phase de Commandement.
+
+QUAND : À votre phase de Tir.
+
+CIBLE : 1 unité Anhrathe de votre armée qui
+est à Portée d’Engagement d’une ou plusieurs
+unités ennemies.
+
+CIBLE : 1 unité Anhrathe, de Rangers ou de
+Coureurs Mirages de votre armée qui n’a pas
+été choisie pour tirer à cette phase.
+
+EFFET : Jusqu’au début de la prochaine phase de
+Commandement, ajoutez 1 à la caractéristique de
+Contrôle d’Objectif des figurines de votre unité.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une figurine de votre unité fait une attaque,
+si la caractéristique de Force de l’attaque est inférieure
+à la plus haute caractéristique d’Endurance des
+figurines de l’unité ciblée, ajoutez 1 au jet de Blessure.
+
+TUEURS IMPITOYABLES
+PILLARDS SORCIERS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+TIR HANDICAPANT
+
+Ce sont les tueurs d’élite d’Yriel, auxquels nulle proie
+ne peut échapper.
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+CIBLE : 1 unité de Corsaires Neanti de votre armée
+qui n’a pas été choisie pour tirer ou combattre à
+cette phase.
+
+PILLARDS SORCIERS – STRATAGÈME D’ÉQUIPEMENT
+
+1PC
+
+Alors que l’ennemi se rapproche, les errants d’Yriel
+entravent son assaut avec des rafales aveuglantes.
+QUAND : Au début de la phase de Charge adverse.
+CIBLE : 1 unité de Rangers, de Coureurs Mirages
+ou de Croc Stellaire de votre armée.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait une attaque, ajoutez 1 à la
+caractéristique de Dégâts de l’attaque.
+
+PILLARDS SORCIERS – STRATAGÈME DE FAIT ÉPIQUE
+
+EFFET : Choisissez 1 unité ennemie (unités Titanesques
+exclues) visible et à 36" de votre unité. Jusqu’à la fin
+de la phase, chaque fois que l’unité ennemie déclare
+une charge, soustrayez 2 au jet de Charge (ceci ne se
+cumule avec aucun autre modificateur négatif à ce jet
+de Charge).
+
+Inspirés par leur prince, qui a senti la caresse
+d’Ynnead, les Pillards Sorciers se rient de la mort.
+
+REPLI ET RENFORTS
+
+L’EXEMPLE D’YRIEL
+
+1PC
+
+En ciblant précisément des points faibles de
+l’anatomie et des superstructures, les Anhrathes
+peuvent faucher les ennemis les plus résistants.
+
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité d’Infanterie Aeldari de votre armée
+(unités de Châsses Fantômes exclues) qui a été
+choisie comme cible d’une ou plusieurs attaques
+de l’unité attaquante.
+EFFET : Jusqu’à la fin de la phase, les figurines de
+votre unité ont l’aptitude Insensible à la Douleur 5+.
+
+PILLARDS SORCIERS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Le Prince Yriel possède des ressources au-delà
+des rêves de la plupart des Princes Corsaires.
+Des bandes amoindries peuvent ainsi quitter
+le champ de bataille à tout moment afin d’être
+réapprovisionnées et voir leurs effectifs restaurés.
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : 1 unité Anhrathe de votre armée qui n’est
+à Portée d’Engagement d’aucune unité ennemie.
+EFFET : Retirez votre unité du champ de bataille
+et placez-la en Réserve Stratégique. Si l’unité
+est en dessous de son Effectif Initial, restituez
+toutes les figurines détruites (sauf les figurines
+de Personnage) à l’unité.
+
+9
+
+COTERIE DE CORSAIRES
+Toujours à l’affût des opportunités, les Corsaires Aeldari sillonnent l’espace en quête de cibles de
+valeur, en opérant souvent en partis de raid restreints appelés coteries. Bien que légèrement armées
+et protégées, ces forces sont rusées et motivées, possèdent des talents, des connaissances et ont de
+l’expérience à revendre. Ces attributs leur permettent de venir à bout d’ennemis supérieurs en nombre
+et de veiller à avoir récupéré les trésors convoités au moment où le dernier coup est porté. Déployés par
+des glisseurs rapides et élégants, ou bondissant depuis les sas de vaisseaux spatiaux, des Écumeurs
+Célestes ailés mènent l’assaut, frappant et sonnant l’adversaire avant qu’il réagisse. Dans la brèche
+ainsi ouverte se précipite le reste des forces corsaires, qui repousse l’ennemi grâce à l’élan de l’assaut
+initial. Les Aeldari pillent ainsi sous le nez de l’adversaire avant de s’évanouir dans le vide sidéral, en
+laissant leurs victimes chancelantes après un assaut meurtrier aussi stupéfiant que destructeur.
+
+RÈGLE DE DÉTACHEMENT
+PILLARDS IMPLACABLES
+
+Si les Anhrathes repèrent un butin de
+valeur, ils ne reculeront devant rien pour
+s’en emparer, et lutteront férocement pour
+protéger leur acquisition.
+Tant qu’un pion d’objectif est sous votre
+contrôle, chaque fois qu’une unité ennemie
+finit un mouvement Normal, d’Avance,
+de Retraite ou de Charge à portée de ce
+pion d’objectif, jetez 1 D6 : sur 2+, l’unité
+ennemie subit D3 blessures mortelles.
+Les unités Anhrathes de votre armée ont
+l’aptitude suivante :
+Voleurs de l’Espace : À la fin d’une
+phase, si cette unité est à portée d’un pion
+d’objectif que vous contrôlez, ce pion
+d’objectif reste sous votre contrôle jusqu’à
+ce que le niveau de contrôle adverse sur
+ce pion soit supérieur au vôtre à la fin
+d’une phase.
+
+VÉTÉRANS DE L’ESPACE
+
+Aucune bande de guerriers anhrathes
+ne se ressemble. Chacune possède une
+expérience qu’un commandant habile
+saura mettre à profit contre l’ennemi.
+
+10
+
+Chaque fois que vous ajoutez une
+unité Anhrathe à votre armée, elle
+peut recevoir jusqu’à 1 Optimisation
+de Corsaire (voir ci-contre). Chaque
+Optimisation de Corsaire incluse dans
+votre armée doit être unique. Si une unité
+reçoit une Optimisation de Corsaire,
+vous devez augmenter le coût en points
+de l’unité du montant indiqué (voir
+Inventaire du Munitorum). Si cela fait
+dépasser votre armée de la limite en
+points pour la bataille que vous jouez,
+vous ne pouvez pas inclure l’unité dans
+votre armée.
+
+OPTIMISATIONS DE CORSAIRE
+
+INFAMIE (AURA)
+
+Ces infâmes pillards sont redoutés à juste titre, et tirent
+parti de leur réputation avec une livrée et des insignes
+facilement identifiables.
+Unité Anhrathe seulement. Tant qu’une unité
+ennemie est à 3” de cette unité, soustrayez 1 à la
+caractéristique de Contrôle d’Objectif des figurines
+de l’unité (jusqu’à un minimum de 1).
+
+PIERRE DES VOIES DE LA TOILE
+
+Cet objet lisse contient la topographie ésotérique des
+saillies locales de la Toile. Quand il est activé par
+impulsion psychique, il projette une carte mentale de
+ces routes dans l’esprit du porteur, lui permettant de
+localiser les portails cachés, contourner l’ennemi et
+s’emparer des trésors qu’il convoite.
+Unité Anhrathe seulement. Les figurines de cette unité
+ont l’aptitude Frappe en Profondeur. De plus, une fois
+par bataille, à la fin du tour adverse, si cette unité n’est à
+Portée d’Engagement d’aucune unité ennemie, elle peut
+utiliser cette aptitude. Dans ce cas, retirez cette unité du
+champ de bataille et placez-la en Réserve Stratégique.
+
+ARCHIPILLARD
+
+Maître des attaques éclair, ce commandant semble
+prescient dans sa capacité à confondre l’ennemi.
+Unité de Personnage Anhrathe seulement. Au début
+de la bataille, choisissez 1 figurine de Personnage de
+cette unité. Cette figurine a l’aptitude suivante :
+Seigneur de la Duperie (Aura) : Chaque fois que
+votre adversaire cible une unité de son armée avec un
+Stratagème, si l’unité est à 12” de cette figurine, augmentez de 1PC le coût de cette utilisation de ce Stratagème.
+
+PIERRE DU NÉANT
+
+Arraché à une tombe xéno, cet artefact d’obsidienne
+semble absorber la lumière. Il offre au porteur et à son
+unité une protection contre les attaques les plus terribles.
+Unité d’Infanterie Anhrathe seulement. Les figurines
+de cette unité ont une sauvegarde invulnérable de 5+.
+
+1PC
+
+TRIBUT DES PIRATES
+
+DANS LA BRÈCHE
+
+COTERIE DE CORSAIRES – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+COTERIE DE CORSAIRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Dans leur poursuite de richesses, les guerriers
+anhrathes combattent avec fureur.
+QUAND : À la phase de Combat.
+
+1PC
+
+CIBLE : 1 unité Aeldari de votre armée qui n’a pas
+été choisie pour combattre à cette phase.
+
+Les Corsaires sont prompts à exploiter les failles
+dans la ligne ennemie et avancer vers leurs objectifs.
+QUAND : À votre phase de Tir, juste après qu’une unité
+Anhrathe de votre armée a détruit une ou plusieurs
+unités ennemies.
+CIBLE : Cette unité Anhrathe.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait une attaque, relancez
+tout jet de Blessure de 1. Si votre unité a le mot-clé
+Anhrathe, jusqu’à la fin de la phase, chaque fois
+qu’une figurine de votre unité fait une attaque qui
+cible une unité ennemie à portée d’un pion d’objectif,
+vous pouvez relancer le jet de Blessure à la place.
+
+EFFET : Après avoir résolu toutes les attaques de tir
+de votre unité, elle peut faire un mouvement Normal
+de D6+1" maximum.
+
+TÉNÈBRES ET TROMPERIE
+COTERIE DE CORSAIRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+RUSE LÉTALE
+COTERIE DE CORSAIRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+1PC
+
+Dans un dernier déluge de tirs, de coups de lame et
+d’explosifs, ces guerriers feignent la retraite avant
+de frapper à nouveau avec une agressivité intacte.
+
+CIBLE : Cette unité Aeldari.
+
+EFFET : Jusqu’à la fin de la phase, les figurines de
+votre unité ont l’aptitude Discrétion et votre unité
+peut être choisie comme cible d’une attaque de tir
+seulement si la figurine attaquante est à 18".
+
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour déclarer une charge à un tour où elle a Battu
+en Retraite. Si c’est une unité Anhrathe, choisissez
+également 1 unité ennemie dont votre unité était à
+Portée d’Engagement au début de la phase, et jetez
+six D6 : pour chaque résultat de 4+, l’unité ennemie
+subit 1 blessure mortelle.
+
+COTERIE DE CORSAIRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Les pillards anhrathes trouvent souvent un terrain
+d’entente avec les autres errants aeldari, qui utilisent
+la diversion de l’assaut meurtrier des Corsaires pour
+prendre des ennemis imprudents en embuscade.
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité de Rangers ou de Coureurs
+Mirages de votre armée qui n’a pas été choisie pour
+tirer à cette phase.
+EFFET : Jusqu’à la fin de la phase, les armes de tir
+dont sont équipées les figurines de votre unité ont
+les aptitudes [IGNORE LE COUVERT] et [TIR RAPIDE 1],
+et jusqu’à la fin de la phase, améliorez de 1 la caractéristique de Pénétration d’Armure de ces armes.
+
+11
+
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité d’Infanterie Aeldari de votre
+armée qui est à portée d’un pion d’objectif que vous
+contrôlez et qui a été choisie comme cible d’une ou
+plusieurs attaques de l’unité attaquante.
+
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité Aeldari de votre armée a Battu en Retraite.
+
+EMBUSCADE D’ERRANTS
+
+Après s’être emparés de leur trésor, les Anhrathes se
+fondent dans les ombres, et l’ennemi tire dans le vide.
+
+PEINE VENGERESSE
+COTERIE DE CORSAIRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Les Anhrathes tissent des liens étroits au combat.
+La perte d’un des leurs engendre chagrin et fureur.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a tiré.
+CIBLE : 1 unité d’Infanterie Aeldari de votre
+armée, si une ou plusieurs figurines de l’unité ont été
+détruites à cause de ces attaques, et si cette unité
+Aeldari n’est ni Ébranlée ni à Portée d’Engagement
+d’une ou plusieurs unités ennemies.
+EFFET : Votre unité peut faire un mouvement d’Élan.
+Dans ce cas, jetez 1 D6 et ajoutez 1 au jet : les
+figurines de votre unité se déplacent d’autant de
+pouces que le résultat, mais votre unité doit finir
+ce mouvement aussi près que possible de l’unité
+ennemie la plus proche (Aérodynes exclus).
+Ce faisant, ces figurines peuvent être déplacées
+à Portée d’Engagement de l’unité ennemie.
+
+CHEVALIERS DRAGONS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+5
+
+4+
+
+4
+
+7+
+
+2
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+Lance Laser [ASSAUT]
+
+6"
+
+1
+
+3+
+
+6
+
+-2
+
+3
+
+Carabine Solaire [TIR RAPIDE 2]
+
+18"
+
+2
+
+3+
+
+4
+
+0
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Crocs et Griffes de Dracodestrier [ATTAQUES BONUS]
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-1
+
+1
+
+Lance Laser [LANCE]
+
+Mêlée
+
+3
+
+3+
+
+6
+
+-2
+
+3
+
+OPTIONS D’ÉQUIPEMENT
+▪ Par tranche de 3 figurines dans l'unité, elle peut être équipée de 2 Drakolithes.
+
+COMPOSITION D’UNITÉ
+▪ 1 figurine de Meneur Chevalier Dragon
+▪ 2-5 figurines de Chevalier Dragon
+Chaque figurine est équipée de : 1 Crocs et Griffes de Dracodestrier ; 1 Lance Laser ; 1 Carabine Solaire.
+
+MOTS-CLÉS : MONTÉ ; AELDARI ; EXODITE ; MOBILE
+
+RÈGLES D’ARMÉE
+
+Transe Guerrière
+
+APTITUDES
+En Chasse : Quand cette unité est choisie pour faire un mouvement
+de retraite, ce dernier ne l'empêche pas d'être éligible pour tirer et
+éligible pour déclarer une charge.
+Allonge Agile : Quand cette unité est choisie pour combattre, les
+armes de mêlée dont sont équipées les figurines non engagées de
+cette unité qui sont à 3" ou moins d'une unité ennemie elle-même
+engagée avec cette unité peuvent cibler ladite unité ennemie.
+Drakolithe (Une fois par bataille, par pion) : Quand une unité
+ennemie finit un mouvement à 8" ou moins de cette unité,
+si cette dernière est non engagée ou si ladite unité ennemie
+a fini ce mouvement engagée avec elle, vous pouvez utiliser
+cette aptitude. Dans ce cas, jetez un D6:
+▪ Sur 3+, l'unité ennemie subit 1 blessure mortelle.
+Placez un pion de Drakolithe à côté de l'unité pour chaque
+Drakolithe dont elle est équipée, et retirez-en un chaque fois
+que cette aptitude est utilisée.
+
+MOTS-CLÉS DE FACTION :
+ASURYANI
+
+TRAQUEUR TELLURIEN
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+5
+
+4+
+
+4
+
+7+
+
+2
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES DE BASE Agent Solitaire, Discrétion, Éclaireur 9"
+
+36"
+
+2
+
+2+
+
+6
+
+-2
+
+3
+
+RÈGLES D’ARMÉE
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Crocs et Griffes de Dracodestrier [ATTAQUES BONUS]
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-1
+
+1
+
+Lames de Chasse
+
+Mêlée
+
+2
+
+3+
+
+3
+
+-1
+
+1
+
+ARMES DE TIR
+Long Fusil [BLESSURES DÉVASTATRICES: ≠ MONSTRE/
+VÉHICULE, PRÉCISION]
+
+COMPOSITION D’UNITÉ
+▪ 1 figurine de Traqueur Tellurien
+Cette figurine est équipée de : 2 Drakolithes ; 1 Crocs et Griffes de Dracodestrier ; 1 Long Fusil ;
+1 Lames de Chasse.
+
+Transe Guerrière
+
+APTITUDES
+Gibier Paniqué : À votre phase de Tir, quand cette unité a tiré,
+choisissez une unité ennemie (unités de MONSTRE/VÉHICULE
+exclues) touchée par ces attaques. L'unité ennemie choisie fait un
+jet d'ébranlement, avec -1 à ce jet.
+Drakolithe (Une fois par bataille, par pion) : Quand une unité
+ennemie finit un mouvement à 8" ou moins de cette unité,
+si cette dernière est non engagée ou si ladite unité ennemie
+a fini ce mouvement engagée avec elle, vous pouvez utiliser
+cette aptitude. Dans ce cas, jetez un D6:
+▪ Sur 3+, l'unité ennemie subit 1 blessure mortelle.
+Placez un pion de Drakolithe à côté de l'unité pour chaque
+Drakolithe dont elle est équipée, et retirez-en un chaque fois
+que cette aptitude est utilisée.
+
+MOTS-CLÉS : MONTÉ ; AELDARI ; EXODITE ; MOBILE ; PERSONNAGE
+
+MOTS-CLÉS DE FACTION :
+ASURYANI
+
+CHANTEUR DE PIERRE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+5
+
+4+
+
+4
+
+7+
+
+2
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES DE BASE Appui
+
+Chant du Déclin [ANTI-MONSTRE/VÉHICULE 3+,
+PSYCHIQUE]
+
+24"
+
+3
+
+3+
+
+4
+
+-2
+
+3
+
+RÈGLES D’ARMÉE
+
+Carabine Solaire [TIR RAPIDE 2]
+
+18"
+
+2
+
+3+
+
+4
+
+0
+
+1
+
+Venin de Cracheur à Crête [ANTI- ≠ MONSTRE/VÉHICULE 3+,
+DÉFLAGRATION 1, TORRENT]
+
+APTITUDES
+
+12"
+
+3
+
+-
+
+3
+
+-2
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Crocs et Griffes de Dracodestrier [ATTAQUES BONUS]
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-1
+
+1
+
+Sceptre de Pierre [ANTI- ≠ MONSTRE/VÉHICULE 2+,
+PSYCHIQUE]
+
+Mêlée
+
+3
+
+3+
+
+3
+
+-1
+
+2
+
+Étreinte Élémentaire : À la fin de votre phase de Combat, si cette
+unité n'est pas ébranlée, vous pouvez utiliser cette aptitude. Dans
+ce cas, jetez un D6 :
+▪ Sur 1, cette unité est ébranlée.
+▪ Choisissez une unité de MONSTRE/VÉHICULE ennemie visible
+(unités TITANESQUES exclues) à 18" ou moins de cette unité.
+L'unité ennemie choisie est étreinte jusqu'au début de votre
+prochain tour:
+▫ Tant qu'une unité est étreinte, elle a -2" en M et ne peut
+pas être fixée.
+
+ARMES DE TIR
+
+Transe Guerrière
+
+COMPOSITION D’UNITÉ
+▪ 1 figurine de Chanteur de Pierre
+Cette figurine est équipée de : 1 Crocs et Griffes de Dracodestrier ;
+1 Chant du Déclin ; 1 Carabine Solaire ; 1 Sceptre de Pierre ; 1 Venin
+de Cracheur à Crête.
+
+MOTS-CLÉS : MONTÉ ; AELDARI ; EXODITE ; MOBILE ; PERSONNAGE ; PSYKER
+
+MOTS-CLÉS DE FACTION :
+ASURYANI
+
+LAME DE CLAN
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+5
+
+4+
+
+4
+
+6+
+
+2
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES DE BASE Meneur
+
+18"
+
+2
+
+3+
+
+4
+
+0
+
+1
+
+RÈGLES D’ARMÉE
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Crocs et Griffes de Dracodestrier [ATTAQUES BONUS]
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-1
+
+1
+
+Lames Lunaires [JUMELÉ, TOUCHES FATALES]
+
+Mêlée
+
+5
+
+2+
+
+4
+
+-2
+
+2
+
+Lame des Clans : Les attaques de mêlée de cette unité ont
+[TOUCHE SOUTENUE 1].
+
+ARMES DE TIR
+Carabine Solaire [TIR RAPIDE 2]
+
+Transe Guerrière
+
+Proie Acculée : Quand une unité ennemie engagée avec cette
+unité est choisie pour faire un mouvement de retraite, ladite unité
+ennemie doit utiliser le mode fuite désespérée. Si l'unité ennemie
+est ébranlée, elle a -1 à ces jets de risque.
+
+COMPOSITION D’UNITÉ
+▪ 1 figurine de Lame de Clan
+Cette figurine est équipée de : 1 Crocs et Griffes de Dracodestrier ;
+1 Lames Lunaires ; 1 Carabine Solaire.
+
+MOTS-CLÉS : MONTÉ ; AELDARI ; EXODITE ; MOBILE ; PERSONNAGE
+
+MOTS-CLÉS DE FACTION :
+ASURYANI
+
+PRINCE YRIEL
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+7"
+
+3
+
+3+
+
+5
+
+6+
+
+1
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Œil de la Colère [ASSAUT, PISTOLET]
+
+6"
+
+3
+
+2+
+
+6
+
+-2
+
+2
+
+BASE : Meneur, Éclaireurs 7"
+
+Pistolet shuriken [ASSAUT, PISTOLET]
+
+12"
+
+1
+
+2+
+
+4
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Lance du Crépuscule [LANCE]
+
+Mêlée
+
+5
+
+2+
+
+7
+
+-3
+
+3
+
+FACTION : Transe Guerrière
+Héros Pirate : Tant que cette figurine mène une unité, à
+chaque attaque d’une figurine de l’unité, l’attaque a l’aptitude
+[TOUCHES SOUTENUES 1] et ajoutez 1 au jet de Touche.
+Prince des Corsaires : Après que les deux joueurs ont déployé
+leur armée, si cette unité est sur le champ de bataille (ou
+si un Transport dans lequel elle est embarquée est sur le
+champ de bataille), choisissez jusqu’à trois unités Aeldari de
+votre armée et redéployez-les. Ce faisant, vous pouvez placer
+ces unités en Réserve Stratégique, quel que soit le nombre
+d’unités s’y trouvant déjà.
+
+MOTS-CLÉS : Infanterie, Aeldari, Personnage, Héros Épique, Anhrathe,
+Prince Yriel
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+PRINCE YRIEL
+Noble héritier du Vaisseau-monde Iyanden, le Prince Yriel a arpenté
+maintes voies. Expert dans le commandement d'armada et d'ost
+de pillards anhrathes, c'est également un combattant chevronné.
+Yriel manie la Lance du Crépuscule avec une grâce et une dextérité
+inégalable, et il peut percer la garde des plus fines lames.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 Prince Yriel – Héros Épique
+Cette figurine est équipée de : Œil de la Colère ;
+pistolet shuriken ; Lance du Crépuscule.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes :
+Corsaires Néantari, Corsaires Néanti
+
+MOTS-CLÉS : Infanterie, Aeldari, Personnage, Héros Épique, Anhrathe,
+Prince Yriel
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+KHARSETH
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+7"
+
+3
+
+6+
+
+4
+
+6+
+
+1
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+24"
+
+D6+2
+
+3+
+
+3
+
+-2
+
+1
+
+BASE : Meneur, Éclaireurs 7"
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Sceptre des voies [ANTI-INFANTERIE 2+, PSYCHIQUE]
+
+Mêlée
+
+3
+
+2+
+
+3
+
+0
+
+3
+
+Effroi du Néant Profond [ANTI-INFANTERIE 2+,
+DÉFLAGRATION, À RISQUE, IGNORE LE COUVERT, PSYCHIQUE]
+
+FACTION : Transe Guerrière
+Sens Éthérique (Psychique) : Les unités ennemies placées
+sur le champ de bataille depuis les Réserves ne peuvent pas
+être placées à 12" de cette figurine.
+Fureur du Néant (Psychique) : À votre phase de Tir, après
+que l’unité de cette figurine a tiré, choisissez 1 unité ennemie
+touchée par une ou plusieurs attaques d'Effroi du Néant
+Profond de cette figurine. Jusqu’à la fin du tour, l’unité
+touchée est fracturée. Chaque fois qu'une figurine Aeldari
+de votre armée fait une attaque qui cible une unité fracturée,
+ajoutez 1 à la caractéristique de Force de l’attaque.
+
+MOTS-CLÉS : Infanterie, Aeldari, Personnage, Héros Épique, Psyker,
+Anhrathe, Kharseth
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+KHARSETH
+Rêveur du Néant le plus doué ayant jamais vécu, Kharseth peut
+sentir les fluctuations les plus infimes dans la trame de la réalité.
+Il détecte ainsi les translations depuis le Warp et autres perturbations
+empyréennes afin de diriger les tirs de ses alliés avec précision, mais il
+est tout aussi capable de déchaîner l'énergie du néant sur ses ennemis.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 Kharseth – Héros Épique
+Cette figurine est équipée de : Effroi du Néant Profond ;
+Sceptre des voies.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes :
+Corsaires Néantari, Corsaires Néanti
+
+MOTS-CLÉS : Infanterie, Aeldari, Personnage, Héros Épique, Psyker,
+Anhrathe, Kharseth
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+VYPER
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+14"
+
+6
+
+3+
+
+6
+
+7+
+
+2
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Lance ardente
+
+36"
+
+1
+
+3+
+
+12
+
+-3
+
+D6+2
+
+BASE : Destruction Néfaste 1
+
+Lance-missiles - trait stellaire
+
+48"
+
+1
+
+3+
+
+10
+
+-2
+
+D6
+
+Lance-missiles - éruption solaire [DÉFLAGRATION]
+
+48"
+
+D6
+
+3+
+
+4
+
+-1
+
+1
+
+Rayonneur laser [TOUCHES SOUTENUES 2]
+
+36"
+
+6
+
+3+
+
+5
+
+0
+
+1
+
+Canon shuriken [TOUCHES FATALES]
+
+24"
+
+3
+
+3+
+
+6
+
+-1
+
+2
+
+Canon stellaire
+
+36"
+
+2
+
+2+
+
+8
+
+-3
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Coque de moelle spectrale
+
+Mêlée
+
+3
+
+4+
+
+6
+
+0
+
+1
+
+FACTION : Transe Guerrière
+Tir de Harcèlement : À votre phase de Tir, après que cette
+unité a tiré, choisissez 1 unité ennemie touchée par une
+ou plusieurs de ces attaques. Jusqu’au début de votre
+prochain tour, l’unité ennemie est pilonnée. Tant qu’une unité
+est pilonnée, à chaque attaque d’une figurine de l’unité,
+soustrayez 1 au jet de Touche.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Véhicule, Aeldari, Vol, Vyper
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+VYPER
+Ces glisseurs élégants sont un compromis idéal entre la vitesse d’une
+motojet et l’armement lourd d’un char antigrav. Les escadrons Vyper
+exercés se déplacent à vitesse vertigineuse, en esquivant avec une grâce
+impensable tandis que leurs artilleurs visent les points vulnérables à
+l’arrière des blindés, ou harcèlent les flancs des escouades d’infanterie.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Chaque figurine (n’importe quel nombre) peut remplacer sa lance ardente par 1 des choix suivants :
+◦ 1 rayonneur laser
+◦ 1 canon stellaire
+
+■ 1-2 Vyper
+Chaque figurine est équipée de : canon shuriken ;
+lance ardente ; coque de moelle spectrale.
+
+■ Chaque figurine (n’importe quel nombre) peut remplacer son canon shuriken par 1 lance-missiles.
+
+MOTS-CLÉS : Véhicule, Aeldari, Vol, Vyper
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+CROCS STELLAIRES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+14"
+
+6
+
+3+
+
+6
+
+7+
+
+2
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+36"
+
+3
+
+3+
+
+6
+
+-3
+
+2
+
+BASE : Destruction Néfaste 1, Éclaireurs 7"
+
+36"
+
+D3
+
+3+
+
+6
+
+-3
+
+2
+
+FACTION : Transe Guerrière
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Coque de moelle spectrale
+
+Mêlée
+
+3
+
+4+
+
+6
+
+0
+
+1
+
+Grenades Hallucinogènes : À votre phase de Tir, une fois
+que cette unité a tiré, vous pouvez choisir une seule unité
+ennemie (unités de MONSTRE/VÉHICULE exclues) touchée
+par ces attaques de Lance-grenades Croc Stellaire. Ladite
+unité ennemie hallucine jusqu’au début de votre prochain tour :
+
+Canon désintégrateur [ASSAUT]
+Lance-grenades de Croc Stellaire
+[ASSAUT, DÉFLAGRATION]
+
+Tant qu’une unité hallucine, ses attaques de tir ont ‑6" de P
+(jusqu’à un minimum de 6" de P).
+
+MOTS-CLÉS : Véhicule, Aeldari, Anhrathe, Vol, Fumée, Grenades,
+Crocs Stellaires
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+CROCS STELLAIRES
+Le Croc Stellaire combine la silhouette gracile et l'armure de moelle
+spectrale du Vyper asuryani avec la technologie des armes commorrites.
+Armé d'un canon désintégrateur de tourelle et d'un lance-grenades de
+Croc Stellaire en position ventrale, ce glisseur rapide fournit aux partis
+de raid des Anhrathes une puissance de feu fort bienvenue.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1-2 Crocs Stellaires
+Chaque figurine est équipée de : canon désintégrateur ;
+lance-grenades de Croc Stellaire ; coque de moelle spectrale.
+
+MOTS-CLÉS : Véhicule, Aeldari, Anhrathe, Vol, Fumée, Grenades,
+Crocs Stellaires
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+ÉCUMEURS CÉLESTES CORSAIRES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+3
+
+5+
+
+1
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Disloqueur [ASSAUT]
+
+18"
+
+1
+
+3+
+
+8
+
+-4
+
+D6+1
+
+BASE : Frappe en Profondeur, Éclaireurs 7"
+
+Pistolet disloqueur [ASSAUT, PISTOLET]
+
+6"
+
+1
+
+3+
+
+8
+
+-3
+
+D3
+
+Lance-flammes [ASSAUT, IGNORE LE COUVERT, TORRENT]
+
+12"
+
+D6
+
+N/A
+
+4
+
+0
+
+1
+
+Fusil à fusion [ASSAUT, FUSION 2]
+
+12"
+
+1
+
+3+
+
+8
+
+-4
+
+D6
+
+Neuro disrupteur [ANTI-INFANTERIE 2+, ASSAUT, PISTOLET]
+
+12"
+
+1
+
+3+
+
+4
+
+-2
+
+1
+
+Lacérateur [ASSAUT, TORRENT]
+
+18"
+
+D6
+
+N/A
+
+6
+
+0
+
+1
+
+Pistolet shuriken [ASSAUT, PISTOLET]
+
+12"
+
+1
+
+3+
+
+4
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Lame de Corsaire
+Arme de corps à corps
+
+Mêlée
+Mêlée
+
+3
+3
+
+3+
+3+
+
+4
+3
+
+-2
+0
+
+1
+1
+
+MOTS-CLÉS : Infanterie, Aeldari, Anhrathe, Réacteur Dorsal, Vol, Grenades,
+Écumeurs Célestes Corsaires
+
+FACTION : Transe Guerrière
+Piller et Se Dérober : À la fin de la phase de Combat, si cette
+unité était éligible pour combattre à cette phase, et si elle
+n’est à Portée d’Engagement d’aucune unité ennemie, elle
+peut faire un mouvement Normal de D3+3" maximum. Sinon,
+si cette unité était éligible pour combattre à cette phase, elle
+peut faire un mouvement de Retraite de D3+3" maximum.
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+ÉCUMEURS CÉLESTES CORSAIRES
+Équipés de réacteurs dorsaux ailés, les Écumeurs Célestes Corsaires
+sont employés par les commandants anhrathes en tant que troupes de
+choc mobiles. Plongeant en mêlée, ils déchaînent un arsenal fabuleux,
+en mettant à profit la vitesse, l'agilité et l'audace pour esquiver les
+ripostes et tailler leurs adversaires en lambeaux.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Le Felarque Écumeur Céleste peut remplacer son pistolet shuriken par 1 des choix suivants :
+◦ 1 pistolet disloqueur
+◦ 1 neuro disrupteur
+
+■ 1 Felarque Écumeur Céleste
+■ 4-9 Écumeurs Célestes
+
+■ Par tranche de 5 figurines dans l'unité, jusqu’à 2 figurines d'Écumeur Céleste peuvent chacune
+remplacer leur pistolet shuriken et leur lame de Corsaire par 1 des choix suivants* :
+◦ 1 disloqueur et 1 arme de corps à corps
+◦ 1 lance-flammes et 1 arme de corps à corps
+◦ 1 fusil à fusion et 1 arme de corps à corps
+◦ 1 lacérateur et 1 arme de corps à corps
+
+Chaque figurine est équipée de : pistolet shuriken ;
+lame de Corsaire.
+
+* Vous ne pouvez pas choisir la même option plus d’une fois par unité sauf si elle inclut 10 figurines,
+auquel cas vous ne pouvez pas choisir la même arme plus de deux fois par unité.
+
+MOTS-CLÉS : Infanterie, Aeldari, Anhrathe, Réacteur Dorsal, Vol, Grenades,
+Écumeurs Célestes Corsaires
+
+MOTS-CLÉS DE FACTION :
+Asuryani
+
+AELDARI
+
+MISES À JOUR DE RÈGLES
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu de
+tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D'ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Manœuvres Agiles, Frappe Soudaine
+Remplacez par :
+“DÉCLENCHEUR : Quand une unité éligible de votre armée finit un
+mouvement de charge.
+EFFECT : Jusqu’à la fin du tour, chaque fois qu’une figurine de l’unité fait
+un mouvement d’insertion ou de consolidation, elle peut se déplacer
+de 6" maximum au lieu de 3" maximum.”
+Manœuvres Agiles, Moteurs Stellaires
+Remplacez par :
+“DÉCLENCHEUR : Quand une unité de VÉHICULE éligible de votre armée
+est choisie pour faire un mouvement d'Avance.”
+“EFFET : Jusqu'à la fin du tour, les armes de tir dont est équipée cette
+unité ont l'aptitude [ASSAUT].”
+
+DÉTACHEMENT D'OST ASPECT
+Stratagème Sanctuaire Aéroporté, Sections Cible et Effet
+Remplacez par :
+“CIBLE : Une unité ASURYANI non engagée de votre armée qui était
+éligible pour combattre à cette phase et un TRANSPORT ami dans lequel
+elle peut embarquer.
+EFFET : Si votre unité ASURYANI est entièrement à 6" ou moins de ce
+TRANSPORT, elle peut y embarquer”
+
+DÉTACHEMENT DE DÉVOTS D’YNNEAD
+Règle de Détachement Force des Morts
+Remplacez Dessein Létal par :
+“À la fin de la phase de Tir adverse, si une ou plusieurs unités YNNARI
+de votre armée ont été détruites à cette phase, choisissez 1 unité YNNARI
+d’INFANTERIE ou YNNARI MONTÉE de votre armée qui était à 6” ou
+moins de votre unité détruite. L’unité choisie peut faire un mouvement
+Normal de 7" maximum.”
+Remplacez Élan Létal par :
+“Une fois par tour, quand une unité YNNARI de votre armée effectue la
+Manœuvre Agile Se Replier, elle peut faire un mouvement d’élan de
+D6+1” maximum au lieu d’un mouvement normal.”
+Stratagème Ouvrir le Voile, Coût en PC
+Remplacez par “1PC”.
+
+DÉTACHEMENT DE FANTÔMES DE LA TOILE
+Section Comédiens Itinérants
+Ajoutez la puce :
+“Quand vous rassemblez votre armée, vous pouvez choisir une figurine
+de PERSONNAGE ARLEQUIN ami pour être votre SEIGNEUR DE GUERRE.”
+Stratagème Réplique du Trompeur, Section Cible
+Remplacez 9" par 8"
+
+DÉTACHEMENT DE CONSEIL DES PRESCIENTS
+Stratagème Vérité Dévoilée, Sections Cible et Effet
+Remplacez par :
+“CIBLE : Une unité d’INFANTERIE ASURYANI de votre armée (unités de
+CHÂSSES FANTÔMES exclues) qui n’a pas été choisie pour se déplacer
+à cette phase, qui n’a pas été placée sur le champ de bataille à cette
+phase, et qui est à 9" ou moins d’une ou plusieurs figurines de PSYKERS
+ASURYANI amies.
+EFFET :
+▪ Placez votre unité en réserve stratégique.
+▪ Votre unité a Frappe en Profondeur.
+▪ Votre unité doit faire un mouvement d’arrivée à cette phase
+(y compris à votre premier tour).”
+
+DÉTACHEMENT DE CONCLAVE SPECTRAL
+Optimisation Devoir Supérieur
+Remplacez par :
+“Figurine de SPIRITE seulement. À la phase de Mouvement adverse,
+quand une unité ennemie finit un mouvement à 8” ou moins du
+porteur, si l’unité du porteur n’est à Portée d’Engagement d’aucune
+unité ennemie, elle peut faire un mouvement Normal de 6” maximum.”
+
+DÉTACHEMENT D’OST DE GUERRE
+Stratagème Sanctuaire Aéroporté, Sections Cible et Effet
+Remplacez par :
+“CIBLE : Une unité ASURYANI non engagée de votre armée qui était
+éligible pour combattre à cette phase et un TRANSPORT ami dans lequel
+elle peut embarquer.
+EFFET : Si votre unité ASURYANI est entièrement à 6” ou moins de ce
+TRANSPORT, elle peut y embarquer”
+Stratagème Tirer et Disparaître, section Restrictions
+Remplacez par :
+“Jusqu’à la fin du tour, votre unité n’est pas éligible pour déclarer une
+charge ou embarquer dans un TRANSPORT.”
+
+DÉTACHEMENT D'OST DE GARDIENS DU VENT
+Stratagème Survol
+Remplacez par :
+“QUAND : À la fin de votre phase de Tir ou à la fin de la phase
+de Combat.
+CIBLE : 1 unité ASURYANI MONTÉE de votre armée qui a détruit une ou
+plusieurs unités ennemies à cette phase.
+EFFET : Votre unité peut faire un mouvement Normal de 7" maximum.”
+Stratagème Cavaliers Audacieux, Section Effet
+Remplacez 9" par 8"
+
+FICHES TECHNIQUES
+Autarque, Autarque Sautevoie, Eldrad Ulthran, Prince Yriel –
+Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Faucon, Plateforme de Canon à Distorsion, Plateforme de Canon
+à Vibrations, Plateforme de Tisseur de Ténèbres, Prisme de Feu,
+Saccageur Ynnari, Serpent Ondoyant, Tisseur de Nuit, Tisseurs
+Célestes, Tisseur du Néant, Tisseur Stellaire, Venom Ynnari – Section
+Mots-clés
+Ajoutez “CHÂSSIS”.
+Faucheurs Noirs, Vengeurs Lugubres, Dragons Flamboyans, Banshees
+Huantes, Scorpions Foudroyant, Éperviers Voltigeurs, Araignées
+Spectrales - Aptitude de Pion de Temple Aspect
+Remplacez par :
+“Une fois par bataille pour chaque pion de Temple Aspect que possède
+cette unité, vous pouvez changer le résultat d’un jet de Touche ou un jet
+de Blessure pour une de ses figurines (figurines de PERSONNAGE exclues)
+en 6 non modifié.”
+Asurmen, Aptitude Main d’Asuryan
+Remplacez par :
+“Une fois par bataille, quand cette figurine est choisie pour tirer, elle
+peut utiliser cette aptitude. Dans ce cas, jusqu’à la fin de la phase, son
+arme Jumelles Sanglantes a une caractéristique de Dégâts de 3 et les
+aptitudes [ANTI‑INFANTERIE 5+] et [BLESSURES DÉVASTATRICES].”
+Autarque, Autarque Sautevoie, Aptitude Voie du Commandement
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Baharroth, Aptitude Foulée Nébuleuse
+Remplacez par :
+“Tant que cette figurine mène une unité, à la fin du tour adverse,
+si l’unité n’est à Portée d’Engagement d’aucune unité ennemie,
+vous pouvez la retirer du champ de bataille et la placer en Réserve
+Stratégique. De plus, tant que cette figurine mène une unité, quand
+l’unité est placée sur le champ de bataille en utilisant l’aptitude Frappe
+en Profondeur, à votre phase de Mouvement, elle peut utiliser cette
+aptitude. Dans ce cas, l’unité peut être placée n’importe où sur le champ
+de bataille à plus de 6" à l’horizontale des figurines ennemies, mais
+jusqu’à la fin du tour, elle n’est pas éligible pour déclarer une charge.”
+Corsaires Neantari,
+▪ Aptitudes de Faction : Ajoutez “Transe Guerrière”.
+▪ Options d’Équipement, troisième puce : Remplacez par “Chaque
+Corsaire Neantari (n’importe quel nombre) de cette unité
+peut remplacer son pistolet shuriken et son épée énergétique par
+1 fusil shuriken.”
+
+Chasseur Écarlate, Chasseur Fantôme Conium
+▪ Profil : Remplacez M et CO par “-”.
+Eldrad Ulthran, Section Meneur
+Remplacez par :
+“Cette figurine peut être attachée aux unités suivantes : GARDIENS
+DÉFENSEURS, GARDIENS DE CHOC, CONCLAVE DE PSYCHARQUES
+Si cette figurine n’est pas déjà attachée à une unité, vous pouvez l’attacher
+à une unité, même si une unité de PSYCHARQUES lui est déjà attachée.”
+Eldrad Ulthran, Aptitude Devin des Possibles
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Faucon, Section Transport
+Remplacez par :
+“Cette figurine a une capacité de transport de 6 figurines d’INFANTERIE
+AELDARI. Chaque figurine de CHÂSSE FANTÔME occupe la place de
+2 figurines. Cette figurine ne peut pas transporter de figurines à
+RÉACTEUR DORSAL ni de figurines YNNARI (figurines d’ASURYANI,
+YVRAINE et LE VISARQUE exclues).”
+Grand Prophète, Section Meneur
+Remplacez le premier paragraphe par :
+“Cette figurine peut être attachée aux unités suivantes : GARDIENS
+DÉFENSEURS, GARDIENS DE CHOC, CONCLAVE DE PSYCHARGUES.”
+Supprimez le deuxième paragraphe.
+Rangers, Aptitude Voie de l'Errant
+Remplacez par : “À la phase de Mouvement adverse, quand une unité
+ennemie termine un mouvement à 8" ou moins de cette unité, si cette
+dernière n'est à Portée d'Engagement d'aucune unité ennemie, elle peut
+faire un mouvement Normal de D6" maximum.”
+Prophète de l'Ombre, Options d'Équipement
+Remplacez par :
+“Cette figurine peut remplacer son pistolet shuriken par 1 neuro
+disrupteur.”
+Tisseurs Célestes, Aptitude Grâce d’Acrobate
+Remplacez par :
+▪ Cette unité a Discrétion.
+▪ Les attaques de mêlée qui ciblent cette unité ont ‑1 aux jets de touche.
+Tisseur Stellaire, Section Aptitudes
+▪ Ajoutez une nouvelle aptitude :
+“Fuite Acrobatique : Quand une unité embarquée dans cette unité
+est choisie pour faire un mouvement de débarquement d’urgence,
+ajoutez +1 aux jets de risque afférents.”
+▪ Embarquement Rapide : Ajoutez “L 'unité peut embarquer dans ce
+TRANSPORT lors d'un tour où elle a débarqué de ce TRANSPORT.”
+Le Visarque, section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”.
+L’Yncarne, Aptitude Mort Inéluctable
+Remplacez par :
+“Une fois à chaque tour adverse, si cette figurine est sur le champ de
+bataille quand une autre unité AELDARI amie est détruite, juste après avoir
+retiré la dernière figurine de l’unité, vous pouvez retirer cette figurine du
+champ de bataille et la placer aussi près que possible de là où la figurine
+a été détruite et hors de Portée d’Engagement des unités ennemies.
+Cela n’empêche pas cette figurine d’être éligible pour se déplacer.”
+
+Vyper, Aptitude Tir de Harcèlement
+Remplacez par :
+“À votre phase de Tir, une fois que cette unité a tiré, si elle est non
+engagée, vous pouvez utiliser cette aptitude. Dans ce cas :
+▪ Cette unité peut faire un mouvement normal de D6" maximum.
+▪ Cette unité n’est pas éligible pour déclarer une charge jusqu’à la fin
+du tour.”
+Psycharque
+▪ Section Aptitudes de Base : Retirez “Meneur”, ajoutez “Appui”.
+▪ Aptitude Runes de Fortune : Remplacez par :Chaque fois qu’une
+unité ennemie déclare une charge, si une ou plusieurs unités avec
+cette aptitude sont choisies comme cibles de cette charge, soustrayez
+1 au jet de Charge.”
+Conclave de Psycharques
+▪ Section Aptitudes de Base : Retirez “Meneur”, ajoutez “Appui”.
+▪ Section Meneur : Retirez cette section.
+▪ Section Mots-clés : supprimez “PERSONNAGE”.
+Psycharques Coureurs Célestes
+▪ Section Aptitudes de Base : Retirez “Meneur”, ajoutez “Appui”.
+▪ Section Meneur : Retirez cette section.
+▪ Section Mots-clés : supprimez “PERSONNAGE”.
+Serpent Ondoyant, Section Transport
+Remplacez par :
+“Cette figurine a une capacité de transport de 12 figurines d’INFANTERIE
+AELDARI. Elle ne peut transporter aucune figurine à RÉACTEUR DORSAL,
+et ne peut transporter aucune figurine YNNARI (figurines d’ASURYANI/
+YVRAINE/LE VISARQUE exclues). Chaque figurine de CHÂSSE FANTÔME
+occupe la place de 2 figurines.”
+Chevalier Fantôme
+▪ Ames de Tir : Mise à jour des armes suivantes :
+Canon Fantôme Lourd [BLESSURES DÉVASTATRICES]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+2
+
+3+
+
+20
+
+-4
+
+D6+4
+
+Canon Solaire [DÉFLAGRATION 2]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+48"
+
+8
+
+3+
+
+10
+
+-3
+
+3
+
+▪ Aptitude Dévastation à Bout Portant : Remplacez par :
+‘Fusillade Implacable : Quand cette unité est choisie pour faire un
+mouvement de retraite, ce dernier ne l’empêche pas d’être éligible
+pour tirer.”
+Chevalier Fantôme avec Sabre Spectral, Armes de Tir et de Mêlée
+Mise à jour des armes suivantes :
+Canon Fantôme Lourd [BLESSURES DÉVASTATRICES]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+2
+
+3+
+
+20
+
+-4
+
+D6+4
+
+Sabre Spectral Titanesque [ABATTAGE 2, BLESSURES DÉVASTATRICES]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+8
+
+3+
+
+14
+
+-3
+
+5
+
+Archonte Ynnari, Aptitude Tête Pensante des Exhumés
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+
+Incubes Ynnari, Armes de Mêlée
+Mise à jour des armes suivantes :
+Demiklaives - lame unique
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+3+
+
+5
+
+-2
+
+2
+
+Demiklaives - lames jumelles [JUMELÉ]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+6
+
+3+
+
+4
+
+-2
+
+1
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-2
+
+2
+
+Klaive
+
+Venom Ynnari
+▪ Aptitude Embarquement Agile : Ajoutez : “L'unité peut embarquer
+dans ce TRANSPORT lors d'un tour où elle a débarqué de ce TRANSPORT.”
+▪ Section Transport, deuxième paragraphe
+Remplacez par :
+“Avant la bataille, au début de l’étape Déclarer les Formations de
+Combat, vous pouvez choisir une unité de GUERRIERS KABALITES
+YNNARI ou de CÉRASTES YNNARI de votre armée qui n’a pas déjà été
+scindée. Dans ce cas, l’unité est scindée en deux unités, chacune
+comptant un nombre de figurines aussi égal que possible (quand
+vous scindez une unité de la sorte, notez quelles figurines contient
+chacune des deux nouvelles unités). Une de ces unités doit
+commencer la bataille embarquée dans ce TRANSPORT; l’autre peut
+commencer la bataille embarquée dans un autre TRANSPORT, ou elle
+peut être déployée comme unité séparée.”
+Yvraine, Aptitude Héraut d’Ynnead
+Remplacez par :
+“Héraut d’Ynnead : Au début de la phase de Combat, choisissez une
+unité ennemie à Portée d’Engagement de cette figurine. Jusqu’à la fin de
+la phase, chaque fois qu’une figurine AELDARI amie fait une attaque qui
+cible l’unité, cette attaque peut :
+▪ Relancer les jets de touche de 1.
+▪ Relancer les jets de blessure de 1.”
+
+FAQ
+
+Q : Les Chevaliers Dragons peuvent-ils utiliser plusieurs pions de Drakolithe
+contre la même unité qui a fini un mouvement à 8" ou moins ?
+R : Oui.
+Q : Si j’utilise le Détachement de Ost de Gardiens du Vent, est-ce que la
+règle de Détachement Chevauche le Vent permet aux unités MONTÉES
+ASURYANI ou VYPER de mon armée de faire un mouvement d’arrivée
+au premier round de bataille ?
+R : Oui.
+Q : L’Yncarne peut-il utiliser l’aptitude Mort Inéluctable au premier tour
+adverse ?
+R : Oui.
+Q : Après avoir utilisé l’Optimisation Torque de Morai-Heg, si mon
+adversaire n’a pas assez de PC pour le Stratagème choisi, que se passe-til ?
+R : Aucun PC n’est dépensé et les effets de ce Stratagème ne sont pas
+résolus (mais ce Stratagème compte quand même comme ayant été
+utilisé à cette phase).
+Q : Quand j’utilise l’aptitude Enveloppe Éthérée de l’Yncarne, puis-je
+choisir qu’il regagne moins de points de vie perdus que le nombre
+généré par le D3 ?
+R : Non.
+Q : Après avoir utilisé l’Optimisation Torque de Morai-Heg, mon
+adversaire doit-il continuer d’utiliser le Stratagème choisi au coût
+augmenté s’il lui reste assez de PC ?
+R : Oui.
+

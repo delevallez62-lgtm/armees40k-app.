@@ -1,0 +1,1162 @@
+CHEVALIERS DU CHAOS
+PACK DE FACTION : VERSION 1.3
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+▪ Détachement de Bastions de Tyrannie, Règle de Détachement
+Annihilation des Indignes : Remplacez par :
+“Les attaques des unités de CHEVALIER TYRAN amies qui ciblent une
+unité en dessous de son effectif initial ont +1 aux jets de touche.”
+▪ Détachement de Meute de Dogues de Chasse : Supprimez l'étiquette
+“Unique : Dogues”.
+▪ Détachement de Meute de Dogues de Chasse, Règle de
+Détachement Limiers de la Peur : Remplacez par :
+"Les unités de DOGUE amies ont l'aptitude suivante :
+Limiers de la Peur : À votre phase de Tir, vous pouvez choisir une
+unité ennemie visible à 24" ou moins de cette unité. L'unité ennemie
+choisie est flairée :
+▫ Tant qu'une unité est flairée, elle a +3" en portée de détection.
+Ce détachement a l'étiquette DOGUES et ne peut pas être pris avec un
+autre détachement de DOGUES.”
+▪ Détachement de Lance de Traque Infernale, Règle de Détachement
+Maîtres de la Meute
+Remplacez par :
+“Si une unité TITANESQUE de CHEVALIERS DU CHAOS de votre armée
+a une aptitude d’Aura qui affecte les unités de DOGUES amies, tant
+qu’une ou plusieurs figurines de DOGUES amies sont à portée de
+l’aptitude d’Aura de cette unité TITANESQUE de CHEVALIERS DU CHAOS,
+cette dernière est affectée par son aptitude d’Aura également.
+Exemple : Une ou plusieurs figurines de DOGUES amies sont à 9" d’un
+CHEVALIER PROFANATEUR quand il est choisi pour tirer. Ainsi, l’aptitude
+Tyrannique du CHEVALIER PROFANATEUR l’affecte également, même
+s’il n’a pas le mot-clé DOGUE, donc, chaque fois que ce CHEVALIER
+PROFANATEUR fait une attaque de tir, les jets de Touche de 1 sont relancés.”
+▪ Détachement de Lance de Traque Infernale, Optimisation Aspet de
+la Bête : Remplacez par :
+“Figurine de CHEVALIER DU CHAOS, seulement. Le porteur a l'aptitude
+suivante :
+▫ Aspect de la Bête (Aura): Tant qu'une unité de DOGUE amie est à
+9" ou moins de cette unité, les attaques de l'unité amie peuvent
+relancer les jets de blessure de 1.”
+▪ Détachement de Lance de Traque Infernale, Stratagème Fusillade
+Sans Pitié, Section Effet : Remplacez par :
+“Choisissez une unité ennemie qui est une cible pour chacune de
+ces unités de CHEVALIERS DU CHAOS. Jusqu’à la fin de la phase, chaque
+fois qu’une de ces unités de CHEVALIERS DU CHAOS est choisie pour
+tirer ou combattre, les attaques qui ciblent ladite unité ennemie ont
+[TOUCHES SOUTENUES 1].”
+▪ Détachement de Lance de Traque Infernale, Stratagème Débusquer
+la Proie, Sections Cible et Effet : Remplacez par :
+“CIBLE : Une unité TITANESQUE de CHEVALIERS DU CHAOS de votre
+armée et jusqu'à trois unités de DOGUES amies à 9" ou moins de cette
+unité TITANESQUE.
+EFFET : Vos unités de DOGUES ont le mot-clé MOBILE.”
+
+▪ Chevalier Cerastus Achéron du Chaos
+▫ Canon à flammes Achéron: Remove [IGNORE LE COUVERT],
+Remplacez les A par D6+6, remplacez la PA par -2.
+▫ Poing tronçonneur Reaper – frappe : Remplacez les A par 5.
+▫ Poing tronçonneur Reaper – balayage : Remplacez les A par 15.
+▪ Chevalier Cerastus Castigateur du Chaos
+▫ Canon à bolts Castigateur: Ajoutez [IGNORE LE COUVERT]
+▫ Lame de Guerre Tempest – frappe: Remplacez les A par 5.
+▫ Lame de Guerre Tempest – balayage: Remplacez les A par 15.
+▪ Chevalier Acastus Astérius du Chaos, Chevalier Acastus Porphyrion
+du Chaos – Section Mots-clés : Ajoutez “PERSONNAGE”.
+▪ Chevalier Acastus Astérius du Chaos, Chevalier Acastus Porphyrion
+du Chaos – Section Aptitudes: Ajoutez une nouvelle aptitude :
+“Une Classe à Part : Cette unité ne peut recevoir aucune optimisation,
+sauf mention contraire.”
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Bastions de Tyrannie���������������������������������������������������������������������������������2
+Meute de Dogues de Chasse�������������������������������������������������������������������3
+Fief Iconoclaste�������������������������������������������������������������������������������������������4
+Lance de Traque Infernale������������������������������������������������������������������������5
+Mises à Jour de Règles������������������������������������������������������������������7
+
+BASTIONS DE TYRANNIE
+PAR LEURS SALVES IMPIES, LES CHEVALIERS TYRANS FONT MONTRE D’UNE MÉPRISE ARROGANTE POUR LES FAIBLES
+
+RÈGLES DE DÉTACHEMENT
+
+ANNIHILATION DES INDIGNES
+L’arsenal maudit d’un Chevalier Tyran porte son attention cruelle sur
+ceux que son pilote méprise pour leur faiblesse.
+Les attaques des unités de CHEVALIER TYRAN amies qui ciblent une
+unité en dessous de son effectif initial ont +1 aux jets de touche.
+
+OPTIMISATIONS
+
+COLONIE DE PTERROMBRES
+Les protubérances gothiques et mutées de ce Chevalier Tyran sont le
+perchoir de vols de pterrombes parasites. Depuis son trône, le Noble
+Déchu a fini par déduire une signification fragmentaire du chœur
+dément de ces volatiles, suffisamment pour savoir quand leurs sens
+surnaturels ont repéré une proie à annihiler.
+Figurine de CHEVALIER TYRAN seulement. Quand cette unité est
+choisie pour tirer, choisissez une unité ennemie à 24" ou moins
+d’elle. L’unité ennemie choisie a +6" en portée de détection jusqu’à
+ce que votre unité ait tiré.
+
+DOMINATION PAR LA HAINE
+Cet arrogant despote a lié l’esprit de ses armes à sa volonté par la
+seule force de sa haine. Chacune de ses salves est l’expression de sa
+malveillance et de sa tyrannie.
+Figurine de CHEVALIER TYRAN seulement. Cette unité peut relancer
+les jets pour déterminer les A d’une arme.
+
+BASTION AUX RUNES MAUDITES
+
+1PC
+
+STRATAGÈME BASTIONS DE TYRANNIE
+Les plus imposants Chevaliers du Chaos sont couverts de
+maléfices capables de les protéger des armes puissantes et de
+repousser les assauts ésotériques.
+
+QUAND : À n’importe quelle phase, quand une unité de CHEVALIER
+TYRAN amie subit une blessure mortelle.
+CIBLE : Cette unité de CHEVALIER TYRAN.
+EFFET : Votre unité a Insensible à la Douleur 5+ contre les
+blessures mortelles.
+
+CONCENTRATION IMPITOYABLE
+
+1PC
+
+STRATAGÈME BASTIONS DE TYRANNIE
+Impatient de déchaîner la puissance au bout de ses doigts, le
+noble déchu d’un Chevalier Tyran ne laissera rien entraver son
+arsenal dévastateur.
+
+QUAND : À votre phase de Mouvement, quand une unité de
+CHEVALIER TYRAN amie est choisie pour faire un mouvement
+de retraite.
+CIBLE : Cette unité de CHEVALIER TYRAN.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour tirer.
+
+RAPPEL INTIMIDANT
+STRATAGÈME BASTIONS DE TYRANNIE
+D’une rafale cinglante, un Chevalier Tyran rappelle à ses
+ennemis que l’effroi et la stupeur sont les seules attitudes
+acceptables en présence d’un individu de sa puissance.
+
+QUAND : À votre phase de Tir, quand une unité de CHEVALIER TYRAN
+amie a tiré.
+CIBLE : Cette unité de CHEVALIER TYRAN.
+EFFET : Choisissez une unité ennemie touchée par ces attaques.
+L’unité ennemie est neutralisée jusqu’au début de votre prochaine
+phase de Commandement :
+▪ Tant qu’une unité est neutralisée, ses attaques ont -1 aux jets
+de touche.
+
+1PC
+
+MEUTE DE DOGUES DE CHASSE
+LES DOGUES TRAQUENT LEURS PROIES ET LES EXÉCUTENT LORS DE PARTIES DE CHASSE À GRANDE VITESSE
+
+RÈGLES DE DÉTACHEMENT
+
+LIMIERS DE LA PEUR
+Les pilotes corrompus des armures Dogue méprisent la couardise
+et la peur de l’ennemi, lesquelles trahissent sa cachette.
+Les unités de DOGUE amies ont l’aptitude suivante :
+
+SOIF DE SANG INSENSÉE
+Pris d’une fièvre meurtrière et à portée de la proie, un Dogue
+ignore les dégâts infligés grâce au frisson de la chasse.
+
+QUAND : À la phase de Combat, quand une unité ennemie cible une
+unité de DOGUE amie.
+CIBLE : Cette unité de DOGUE.
+
+Limiers de la Peur : À votre phase de Tir, vous pouvez choisir
+une unité ennemie visible à 24” ou moins de cette unité. L’unité
+ennemie choisie est flairée :
+
+EFFET : Votre unité a Insensible à la Douleur 5+.
+
+Tant qu’une unité est flairée, elle a +3” en portée de détection.
+
+STRATAGÈME MEUTE DE DOGUES DE CHASSE
+
+OPTIMISATIONS
+
+AUSPICATEUR D’ÂMES AMÉLIORATION
+Ces Chasseurs ont été bénis d’un appareil démoniaque sensible à
+l’âme de la proie et qui leur permet d’effectuer des tirs mortels à
+portée extrême.
+
+TENUS EN LAISSE
+
+QUAND : À votre phase de Tir, quand une unité de DOGUE amie a tiré.
+CIBLE : Cette unité de DOGUE.
+EFFET : Ces attaques n’empêchent pas votre unité d’être éligible pour
+entreprendre une action.
+
+TRAQUE CONCENTRÉE
+
+RIVALITÉ GROGNANTE AMÉLIORATION
+
+Une fois leur proie à leur merci, les Dogues ont tendance à se
+déplacer à couvert pour éviter qu’elle les repère.
+
+Unité d’EXÉCUTEUR seulement. Les attaques de tir de cette unité ont
+[IGNORE LE COUVERT].
+
+1PC
+
+Serré au collier neural d’un Heaume Mechanicum, le pilote d’un
+Dogue peut voir son instinct sanguinaire supplanté par les
+opérations cruciales exigées par leurs maîtres.
+
+Unité de CHASSEUR seulement. Les attaques de tir de cette unité ont
++6" en P.
+
+Les meilleurs Exécuteurs sont des experts du meurtre à longue
+portée. Ils rivalisent férocement pour le nombre de victimes
+massacrées et éviscèrent avidement les ennemis retranchés pour
+prouver leur talent.
+
+1PC
+
+STRATAGÈME MEUTE DE DOGUES DE CHASSE
+
+STRATAGÈME MEUTE DE DOGUES DE CHASSE
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité de DOGUE amie à portée d’un objectif.
+CIBLE : Cette unité de DOGUE.
+EFFET : Les attaques de tir qui ciblent votre unité ont ‑1 en PA jusqu’à
+ce que cette unité ennemie ait attaqué.
+
+1PC
+
+FIEF ICONOCLASTE
+DES HÉRÉTIQUES SERVENT LEURS MAÎTRES IMPOSANTS, QU’ILS IDOLÂTRENT AU POINT DE SE SACRIFIER SI NÉCESSAIRE
+
+RÈGLES DE DÉTACHEMENT
+
+SERFS MISÉRABLES
+Des serfs mortels se rassemblent pour combattre dans l’ombre
+titanesque de leurs idoles mécaniques, en scandant des prières et
+braillant des défis.
+▪ Vous pouvez inclure des unités DAMNÉES dans votre armée (voir
+Codex : Chaos Space Marines). Le coût en points combiné de ces
+unités ne peut pas dépasser 500 points.
+▪ Les unités DAMNÉES amies peuvent relancer les jets
+de commandement.
+
+OPTIMISATIONS
+
+MAÎTRE AU FOUET CRUEL (AURA)
+Ce Noble Déchu insensible dirige ses hordes de serfs à une cadence
+effrénée pour submerger ses proies avec des cibles de piètre valeur.
+Figurine de CHEVALIER DU CHAOS seulement. Tant qu’une unité
+DAMNÉE amie est à 6" ou moins de cette figurine, quand l’unité
+amie est choisie pour faire un mouvement normal/d’avance/de
+retraite elle a +2" en M jusqu’à la fin de la phase.
+
+IDOLE ICONOCLASTE (AURA)
+Des serfs mortels ont dédié leur vie et leur âme à la protection de ce
+Chevalier du Chaos, et ils se jettent sur quiconque menace l’objet de
+leur idolâtrie.
+Figurine de CHEVALIER DU CHAOS seulement. Tant qu’une unité
+DAMNÉE amie est à 6" ou moins de cette figurine, quand vous ciblez
+l’unité avec le stratagème Intervention Héroïque, cette utilisation
+se fait à ‑1 PC.
+
+VENGEZ LES MAÎTRES !
+
+1PC
+
+STRATAGÈME FIEF ICONOCLASTE
+Alors que l’objet de leur adulation est consumé par les flammes,
+les adorateurs mortels sont plongés dans un état de fureur
+désespérée, et cherchent à venger leur seigneur défunt.
+
+QUAND : À n’importe quelle phase, quand une unité de CHEVALIERS
+DU CHAOS amie est détruite par une unité ennemie.
+CIBLE : Cette unité ennemie.
+EFFET : Cette unité ennemie est marquée jusqu’à la fin de la bataille.
+▪ Les attaques des unités DAMNÉES amies qui ciblent une unité
+marquée ont [TOUCHES FATALES].
+
+SOMBRE SACRIFICE
+
+1PC
+
+STRATAGÈME FIEF ICONOCLASTE
+Les pilotes de Chevaliers corrompus exigent une offrande
+rituelle de la part de leurs serfs. Leur monture mécanique se
+repaît ainsi de la peur et de la force vitale des victimes.
+
+QUAND : À votre phase de Commandement.
+CIBLE : Une unité DAMNÉE amie (unités de CULTISTES MAUDITS
+exclues) à 9" ou moins d’une figurine de CHEVALIER DU CHAOS amie.
+EFFET : Choisissez une figurine de CHEVALIER DU CHAOS amie à 9" ou
+moins de votre unité et jetez un D3+3 :
+▪ Votre unité DAMNÉE subit autant de blessures mortelles que
+le résultat.
+▪ Cette figurine de CHEVALIER DU CHAOS soigne autant de PV que
+le résultat.
+
+SERFS RABATTEURS
+STRATAGÈME FIEF ICONOCLASTE
+Des serfs mortels hurlent et sonnent des cors pour signaler une
+proie cachée à leurs maîtres imposants.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité DAMNÉE amie.
+EFFET : Choisissez une unité ennemie visible et à 12" ou moins de
+votre unité. L’unité ennemie est traquée :
+▪ Tant qu’une unité est traquée, elle a +6" en portée de détection.
+
+1PC
+
+LANCE DE TRAQUE INFERNALE
+Quand les maisons de Chevaliers du Chaos vont en chasse, leur proie vit un cauchemar. Des lentilles
+oculaires brillent dans l’obscurité. Des boucliers ioniques luisent comme des spectres. Le hurlement
+de cors vox annonce le début de la chasse. Des Dogues mènent la charge, telles des bêtes courant
+à grandes enjambées dans les terrains les plus denses pour repousser à découvert des guerriers
+devenus gibier. Derrière eux avancent leurs maîtres, des nobles déchus diaboliques et leurs montures
+monstrueuses. Ils ricanent avec mépris, verrouillent leur proie sur les viseurs de leurs Chevaliers avant
+de l’éliminer avec la précision clinique de chasseurs émérites. Pendant ce temps, les Dogues harcèlent
+l’ennemi, grognent des données de triangulation à leurs maîtres par liaison neurale, et redoublent
+leurs efforts à chaque coup de fouet de ces derniers. Bientôt, l’ennemi est réduit en tas de cadavres
+et en épaves incendiées. Ne s’arrêtant que pour choisir un trophée à enchaîner sur la coque des
+Chevaliers, la chasse repart en quête d’une autre proie.
+
+RÈGLE DE DÉTACHEMENT
+MAÎTRES DE LA MEUTE
+
+En exerçant leur volonté tyrannique sur
+leurs Dogues subalternes, les maîtres de la
+chasse les poussent à fournir des données
+sensorielles en permanence. Cet afflux
+supplémentaire de ciblage, de pistage
+et d’analyse omnisensitive améliore la
+capacité des nobles déchus à chasser aux
+côtés de leurs limiers cuirassés rugissants.
+Si une unité Titanesque de Chevaliers
+du Chaos de votre armée a une aptitude
+d’Aura qui affecte les unités de Dogues
+amies, tant qu’une ou plusieurs figurines
+de Dogues amies sont à portée de
+l’aptitude d’Aura de cette unité Titanesque
+de Chevaliers du Chaos, cette dernière est
+affectée par son aptitude d’Aura également.
+Exemple : Une ou plusieurs figurines
+de Dogues amies sont à 9" d’un
+Chevalier Profanateur quand il
+est choisi pour tirer. Ainsi, l’aptitude
+Tyrannique du Chevalier Profanateur
+l’affecte également, même s’il n’a pas le
+mot-clé Dogue, donc, chaque fois que
+ce Chevalier Profanateur fait une
+attaque de tir, les jets de Touche de 1
+sont relancés.
+
+OPTIMISATIONS
+
+HEAUME DU CHASSEUR
+
+Ce masque infernal, forgé par les Magi Noirs cannibales
+de Ghanarkh, confère à un Chevalier une faim vorace.
+Figurine de Chevalier du Chaos seulement. Vous
+pouvez relancer les jets d’Avance et de Charge pour
+l’unité du porteur.
+
+OCTOGRAMME DE CONJURATION
+
+Cet octogramme attire les spectres du Warp et les
+envoie hanter les proies désignées par une rune dédiée.
+Figurine de Chevalier Abominable seulement.
+Le porteur a l’aptitude suivante :
+Octograme de Conjuration (Aura) : Tant qu’une figurine de Dogue amie est à 9" de cette figurine, après que
+cette figurine de Dogue a tiré, vous pouvez choisir 1 unité
+ennemie touchée par une ou plusieurs de ces attaques.
+L’unité ennemie doit faire un test d’Ébranlement.
+
+TRÔNE TYRANNICUS
+
+L’imposante signature psychoneurale de ce Trône
+Mechanicum va jusqu’à dominer les autres nobles et
+leurs Chevaliers, alors même qu’ils dirigent les Dogues.
+Figurine Titanesque de Chevalier du Chaos seulement.
+À votre phase de Commandement, choisissez 1 autre
+figurine de Personnage Chevalier du Chaos à 9" du
+porteur. Si le porteur a une ou plusieurs aptitudes d’Aura
+qui affectent les unités de Dogues amies, jusqu’au
+début de votre prochaine phase de Commandement,
+la figurine de Personnage Chevalier du Chaos choisie
+est affectée par ces aptitudes d’Aura également.
+
+ASPECT DE LA BÊTE
+
+Cette armure est possédée par un esprit prédateur issu
+du Warp, dont l’aura terrifiante s’étend tel un suaire.
+Figurine de Chevalier du Chaos, seulement. Le porteur
+a l’aptitude suivante :
+
+5
+
+ spect de la Bête (Aura): Tant qu’une unité de Dogues
+A
+amie est à 9" ou moins de cette unité, les attaques de
+l’unité amie peuvent relancer les jets de blessure de 1.
+
+1PC
+
+ARROGANCE FÉROCE
+
+DÉBUSQUER LA PROIE
+
+LANCE DE TRAQUE INFERNALE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+LANCE DE TRAQUE INFERNALE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Ce Chevalier du Chaos ignore même les coups les
+plus dévastateurs, comme s’ils étaient indignes de
+lui, un puissant prédateur renforcé par le Warp.
+
+1PC
+
+Poussés par leurs maîtres, les Dogues se pressent
+dans les terrains les plus denses.
+QUAND : Au début de votre phase de Mouvement.
+
+QUAND : À n’importe quelle phase, juste après
+qu’une blessure mortelle est allouée à une unité de
+Chevaliers du Chaos de votre armée.
+
+CIBLE : 1 unité Titanesque de Chevaliers du Chaos
+de votre armée et jusqu’à trois unités de Dogues
+amies à 9" ou moins de cette unité Titanesque.
+
+CIBLE : Cette unité de Chevaliers du Chaos.
+
+EFFET : Vos unités de Dogues ont le mot-clé Mobile.
+
+EFFET : Jusqu’à la fin de la phase, les figurines de
+votre unité ont l’aptitude Insensible à la Douleur 5+
+contre les blessures mortelles.
+
+SALVES MÉPRISANTES
+LANCE DE TRAQUE INFERNALE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+FUSILLADE SANS PITIÉ
+LANCE DE TRAQUE INFERNALE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité de Chevaliers du Chaos de votre
+armée a Battu en Retraite.
+
+QUAND : Au début de votre phase de Tir ou au début
+de la phase de Combat.
+
+CIBLE : Cette unité de Chevaliers du Chaos.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer et déclarer une charge à un tour où elle a
+Battu en Retraite.
+
+CIBLE : 1 unité Titanesque de Chevaliers du Chaos
+de votre armée et jusqu’à deux unités de Dogues
+amies, qui n’ont pas été choisies pour tirer ou
+combattre à cette phase.
+
+MANIFESTATION DE PEAU DE BÊTE
+LANCE DE TRAQUE INFERNALE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+La puissance bestiale du Warp fait pousser sur ce
+Chevalier des écailles épaisses et une couche de
+peau mutante en réaction aux attaques.
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+CIBLE : 1 unité de Chevaliers du Chaos de votre
+armée qui a été choisie comme cible d’une ou
+plusieurs attaques de l’unité attaquante.
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une attaque cible votre unité, dégradez de 1 la
+caractéristique de Pénétration d’Armure de l’attaque.
+
+6
+
+Aucune proie insignifiante se faufilant entre ses
+pattes n’empêchera ce noble d’ajuster ses tirs.
+
+Les nobles asservissent les armes de leurs serviteurs
+et déchaînent une véritable tempête de feu.
+
+EFFET : Choisissez une unité ennemie qui est une
+cible pour chacune de ces unités de Chevaliers du
+Chaos. Jusqu’à la fin de la phase, chaque fois qu’une
+de ces unités de Chevaliers du Chaos est choisie
+pour tirer ou combattre, les attaques qui ciblent
+ladite unité ennemie ont [TOUCHES SOUTENUES 1].
+
+1PC
+
+1PC
+
+BÊTE ATTISÉE
+LANCE DE TRAQUE INFERNALE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Tirer sur des monstres adamantins ne fait qu’attiser
+leur fureur sanguinaire.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a tiré.
+CIBLE : 1 unité de Chevaliers du Chaos de votre
+armée qui a perdu un ou plusieurs PV à cause de
+ces attaques.
+EFFET : Votre unité peut faire un mouvement d’Élan.
+Dans ce cas, jetez 1 D6 : les figurines de votre unité
+se déplacent d’un nombre de pouces maximum égal
+au résultat, mais votre unité doit finir ce mouvement
+aussi près que possible de l’unité ennemie la plus
+proche (Aérodynes exclus). Ce faisant, ces figurines
+peuvent être déplacées à Portée d’Engagement de
+l’unité ennemie qui a tiré.
+
+CHEVALIERS DU CHAOS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D'ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Règle d’Armée Messagers de l'Effroi
+Remplacez par :
+“Si votre Faction d’Armée est CHEVALIERS DU CHAOS, chaque unité de
+votre armée ayant cette aptitude a des aptitudes d’Effroi, en fonction
+de celles qui sont actives pour votre armée (voir ci-contre). L’aptitude
+Terreur Mortelle est active pour votre armée dès le début de la bataille.
+De plus, au début du premier, du deuxième et du quatrième round
+de bataille, vous pouvez soit choisir une des autres aptitudes d’Effroi,
+soit déterminer au hasard deux aptitudes d’Effroi afin qu’elles soient
+actives pour votre armée en jetant deux D6, en relançant les résultats
+identiques, et en appliquant les résultats obtenus, selon les numéros
+attribués ci-contre.
+
+Règle d’Armée Messager de l’effroi, Aptitudes d’Effroi
+Remplacez par :
+TERREUR MORTELLE (AURA)
+Tant qu’une unité ennemie est à 9” ou moins de cette unité, dégradez
+de 1 la caractéristique de Commandement des figurines de l’unité amie.
+DÉSESPOIR (AURA)
+À votre phase de Commandement, vous pouvez choisir une unité
+ennemie à 12" ou moins d’une unité de PERSONNAGE amie qui a cette
+aptitude. Ladite unité ennemie fait un jet d’ébranlement.
+RUINE
+Chaque fois qu’une figurine de cette unité fait une attaque qui cible une
+unité Ébranlée, ajoutez 1 au jet de Blessure.
+TÉNÈBRES
+À la phase de Tir adverse, quand une unité ennemie est choisie pour
+tirer, les unités de CHEVALIERS DU CHAOS amies à plus de 12" de ladite
+unité ennemie ont Discrétion jusqu’à ce qu’elle ait tiré..
+DÉSARROI (AURA)
+À l’étape d’Ébranlement de la phase de Commandement adverse,
+chaque unité ennemie en dessous de son Effectif Initial et à 9" ou moins
+de cette figurine doit faire un test d’Ébranlement.
+
+Les aptitudes d’Effroi qui ont été sélectionnées sont actives pour
+votre armée jusqu’à la fin de la bataille. Vous ne pouvez pas choisir la
+même aptitude plus d’une fois par bataille, et les résultats identiques
+(lorsqu’ils sont déterminés au hasard) n’ont aucun effet additionnel.”
+
+DÉLIRE (AURA)
+Tant qu’une unité ennemie qui est en Dessous de son Demi-effectif est
+à 9" ou moins de cette figurine, chaque fois que ladite unité ennemie
+rate un test d’Ébranlement, elle subit D3 blessures mortelles.
+
+Remplacez par :
+“Cette figurine a Discrétion.”
+
+DOMINATION
+Ajoutez 3” à la portée des aptitudes d’Aura de cette figurine.
+
+Marcheur Super-lourd
+Remplacez par :
+“Chaque fois qu’une unité avec cette aptitude fait un mouvement
+normal/d’avance/de retraite:
+▪ Les figurines de cette unité peuvent se déplacer à travers des
+figurines ennemies (y compris les figurines de MONSTRE/VÉHICULE,
+sauf les figurines TITANESQUES) et peuvent se déplacer à l’horizontale
+à travers les sections d’éléments de terrain dont la hauteur de
+dépasse pas 4".
+▪ Avant de déplacer l’unité, vous pouvez choisir que toutes ses figurines
+aient le mot-clé MOBILE jusqu’à la fin de ce mouvement. Dans ce
+cas, une fois que ce mouvement est fini, jetez un D6 : sur un jet de 1,
+l’unité subit D3 blessures mortelles.”
+
+DÉTACHEMENT DE LANCE HORDEDOGUE
+Règle de Détachement Proie Désignée
+Remplacez par :
+“À votre phase de Commandement, vous pouvez choisir une unité
+ennemie. L’unité choisie est la proie désignée jusqu’à la fin du tour :
+▪ Quand une unité de DOGUESS amie est choisie pour attaquer, ses
+attaques qui ciblent une unité de proie désignée ont :
+▫ [TOUCHES FATALES].
+▫ Ou : [TOUCHES SOUTENUES 1].’
+Détachement de Lance Hordedogue, Règle de Détachement Proie
+Désignée, 3e puce
+Remplacez par :
+“Quand vous rassemblez votre armée, choisissez trois unités de DOGUE
+de votre armée. Jusqu’à la fin de la bataille, ces unités ont le mot-clé
+PERSONNAGE et la règle d’armée Commandant Stratégique.”
+
+Rage Canidée, section Quand
+Remplacez par :
+“À la phase de Tir adverse ou à la phase de Combat, juste après qu’une
+unité de DOGUE de votre armée qui n’a pas encore été choisie pour
+combattre à cette phase a été détruite.”
+Stratagème Chiens Harceleurs, section Cible
+Remplacez 9" par 8"
+
+DÉTACHEMENT DE LANCE INFERNALE
+Règle de Détachement Déferlante Maléfique
+Remplacez Ténacité Surnaturelle par : “Quand cette unité est choisie
+comme cible d’une attaque, choisissez une des options suivantes à
+appliquer jusqu’à la fin de la phase :
+▪ Les figurines de cette unité ont une sauvegarde invulnérable de 5+.
+▪ Les figurines de cette unité ont l’aptitude Insensible à la Douleur 6+.”
+Stratagème Construction Infernale, Section Effet
+Remplacez par :
+“Jusqu'à ce que l'unité attaquante a fini de faire ses attaques, chaque
+fois qu'une attaque cible votre unité, dégradez de 1 la caractéristique
+de Pénétration d'Armure de cette attaque.”
+
+DÉTACHEMENT DE SEIGNEURS DE L’EFFROI
+Stratagème Pris au Nom des Dieux Sombres, section Quand
+Remplacez par :
+“À la fin de votre phase de Commandement.”
+Optimisation Miroir des Possibles
+Remplacez par :
+“Figurine de CHEVALIER DU CHAOS seulement. Une fois par tour, quand
+votre adversaire cible une unité de son armée à 12” ou moins de
+cette figurine avec un stratagème, vous pouvez utiliser cette aptitude.
+Dans ce cas, augmentez de 1PC le coût en PC de cette utilisation de
+ce stratagème.”
+
+DÉTACHEMENT DE LANCE TRAITORIS
+Règle de Détachement Parangons de Terreur
+Remplacez par :
+“Au lieu de choisir des aptitudes d’Effroi dans le cadre de la règle
+d’armée Messager de l’effroi, au début du premier round de bataille,
+toutes les aptitudes d’Effroi sont actives pour votre armée.”
+Optimisation Héraldique Maléfique
+Remplacez par :
+“Figurine de CHEVALIER DU CHAOS seulement. Tant qu’une unité ennemie
+est à 9" ou moins de cette unité, l’unité ennemie a -1 en Cd.”
+Stratagème Tempête de Ténèbres, Sections Quand et Effet
+Remplacez par :
+“QUAND: À la phase de Tir adverse ou à la phase de Combat, juste après
+qu’une unité ennemie a choisi ses cibles.
+EFFET :
+▪ Votre unité a Discrétion.
+▪ Les attaques de mêlée qui ciblent votre unité ont ‑1 aux jets
+de touche.”
+Avance Impérieuse, section Effet
+Remplacez par :
+“Jusqu’à la fin de la phase, chaque fois qu’une figurine d’une de vos
+unités effectue un mouvement Normal, d’Avance ou de Charge, elle
+peut passer à travers les figurines et les éléments de terrain. Ce faisant,
+elle peut passer à Portée d’Engagement de ces figurines, mais à moins
+qu’elle n’effectue une Charge, elle ne peut pas finir ce mouvement
+à Portée d’Engagement d’elles, et tout test de Fuite Désespérée est
+automatiquement réussi (l’aptitude Marcheur Super-lourd ne s’applique
+pas lors de l’utilisation de ce Stratagème).”
+
+FICHES TECHNIQUES
+Chevalier Acastus Astérius du Chaos, Chevalier Acastus Porphyrion
+du Chaos, Chevalier Cerastus Achéron du Chaos, Chevalier Cerastus
+Atrapos du Chaos, Chevalier Cerastus Castigateur du Chaos, Chevalier
+Cerastus Lancier du Chaos, Chevalier Questoris Magaera du Chaos,
+Chevalier Questoris Styrix du Chaos, Chevalier Abominable, Chevalier
+Profanateur, Chevalier Pillard, Chevalier Saccageur, Chevalier Ruineur,
+Chevalier Tyran – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Chevalier Abominable
+▪ Arme Crémateur Volkite
+Remplacez par :
+Crémateur Volkite [IGNORE LE COUVERT, BLESSURES
+ÉVASTATRICES]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+30"
+
+12
+
+3+
+
+12
+
+0
+
+3
+
+▪ Aptitude Tempêtes Warp
+Remplacez par :
+“À la fin de votre phase de Mouvement, jetez 1 D6 pour chaque unité
+ennemie à 9" ou moins d’une ou plusieurs figurines ayant cette
+aptitude : sur 3+, cette unité ennemie subit D3 blessures mortelles.”
+Chevalier Profanateur
+▪ Armes Destructeur laser Profanateur, Tronçonneuse Reaper
+et Griffe Foudrewarp
+Remplacez par :
+Destructeur laser Profanateur
+[BLESSURES DÉVASTATRICES: MONSTRE/VÉHICULE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+72"
+
+3
+
+2+
+
+18
+
+-4
+
+D6+3
+
+Tronçonneuse Reaper - frappe
+PORTÉE
+
+A
+
+CC
+
+S
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+14
+
+-4
+
+6
+
+Tronçonneuse Reaper - balayage
+PORTÉE
+
+A
+
+CC
+
+S
+
+PA
+
+D
+
+Mêlée
+
+15
+
+3+
+
+9
+
+-3
+
+2
+
+Griffe Foudrewarp - frappe
+PORTÉE
+
+A
+
+CC
+
+S
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+20
+
+-3
+
+8
+
+Griffe Foudrewarp - balayage
+PORTÉE
+
+A
+
+CC
+
+S
+
+PA
+
+D
+
+Mêlée
+
+10
+
+3+
+
+10
+
+-2
+
+3
+
+ ptitude Cruauté Obsessionnelle
+A
+Remplacez par :
+“Les attaques de tir de cette unité qui ciblent une unité de MONSTRE/
+VÉHICULE peuvent ignorer les modificateurs :
+▫ À la CT et à la CC de cette unité.
+▫ Aux jets de touche et jets de blessure de cette unité.”
+
+Chevalier Pillard
+▪ Armes Tronçonneuse Reaper et Griffe Foudrewarp
+Remplacez par :
+Tronçonneuse Reaper - frappe
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+14
+
+-4
+
+6
+
+Tronçonneuse Reaper - balayage
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+15
+
+3+
+
+9
+
+-3
+
+2
+
+Griffe Foudrewarp - frappe
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+20
+
+-3
+
+8
+
+Griffe Foudrewarp - balayage
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+10
+
+3+
+
+10
+
+-2
+
+3
+
+Chevalier Ruineur
+▪ Armes Lance Sombreflamme, Missile Pulseterreur et Maleforeuse
+Remplacez par :
+Lance Sombreflamme [IGNORE LE COUVERT, TORRENT]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+D6+6
+
+N/A
+
+8
+
+-2
+
+2
+
+Missile Pulseterreur [BLAST]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+D6+6
+
+3+
+
+10
+
+-2
+
+2
+
+Maleforeuse - frappe [ANTI-MONSTRE 2+, ANTI-VÉHICULE 2+]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+14
+
+-3
+
+6
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+10
+
+3+
+
+10
+
+-2
+
+2
+
+Maleforeuse - balayage
+
+Chevalier Tyran
+▪ Aptitude Égide Infernale
+Remplacez par : “Les unités de DOGUE amies à 6" de cette unité ont
+Insensible à la Douleur 6+.’
+▪ Armes Canon Sombreflamme et Décimateur à ectoplasma
+Remplacez par :
+Canon Sombreflamme [IGNORE LE COUVERT, TORRENT]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+D6+6
+
+N/A
+
+10
+
+-2
+
+2
+
+Décimateur à ectoplasma - standard [DÉFLAGRATION]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+D6+3
+
+3+
+
+9
+
+-3
+
+2
+
+Décimateur à ectoplasma - supercharge [DÉFLAGRATION,
+À RISQUE]
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+D6+3
+
+3+
+
+10
+
+-4
+
+3
+

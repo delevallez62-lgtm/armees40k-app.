@@ -1,0 +1,2650 @@
+ASTRA MILITARUM
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+▪ Commissaire Yarrick
+▫ Section Mots-clés : Ajoutez “COMMISSAIRE”.
+▫ Aptitudes de Faction : Ajoutez “Commandant Stratégique”.
+▫ Section Aptitudes : Retirez l’aptitude “Héros de la Ruche Hadès ;
+Contre-stratège/Ordre Décisif/Héros Galvanisant sont toutes à
+présent des aptitudes de fiche technique, avec des effets mis
+à jour.
+▪ Commissaire Graves
+▫ Section Mots-clés : Ajoutez ‘COMMISSAIRE”.
+▫ Section Aptitudes :
+- Ajoutez une nouvelle aptitude : “Tous sur eux ! : À votre phase
+de Mouvement, vous pouvez choisir une unité de RÉGIMENT amie
+visible et à 9” ou moins de cette figurine. L’unité choisie a +1 aux
+jets d’avance/de charge jusqu’à la fin du tour.”
+- Ajoutez une nouvelle aptitude : “Réseau Vox : Chaque fois que
+cette figurine donne un Ordre, elle peut le donner à une unité
+éligible à 12” ou moins.”
+- Aptitude Fer de Lance Mécanisé : Remplacez “à 6” ou moins”
+par “à 12" ou moins”.
+▪ Commissar Graves à Pied
+▫ Section Mots-clés : Ajoutez “COMMISSAIRE”.
+▫ Section Aptitudes : Ajoutez une nouvelle aptitude : “Tous sur eux ! :
+À votre phase de Mouvement, vous pouvez choisir une unité de
+RÉGIMENT amie visible et à 9” ou moins de cette figurine. L’unité
+choisie a +1 aux jet d’avance/de charge jusqu’à la fin du tour.”
+▪ Détachement d’Auxiliaires Abhumains, Règle de Détachement
+Principes Absolutistes : Ajoutez ce qui suit :
+“Les unités de COMMISSAIRE/RATLINGS amies ont l’aptitude suivante :
+▫ Position Ennemie Identifiée (Une fois par phase, par armée) :
+À votre phase de Tir, vous pouvez choisir une unité ennemie
+visible à 18" ou moins de cette unité. Les attaques de tir des
+unités de l’ASTRA MILITARUM amies qui ciblent l’unité ennemie
+choisie ont [IGNORE LE COUVERT].”
+▪ Détachement de Frappe de Tête de Pont, Règle de Détachement
+Nettoyage de la Zone de Feu : Ajoutez ce qui suit :
+“Les unités d’ ESCOUADE D’ÉTAT-MAJOR DU MILITARUM TEMPESTUS
+amies ont l’aptitude suivante :
+▫ Position Ennemie Identifiée (Une fois par phase, par armée) :
+À votre phase de Tir, vous pouvez choisir une unité ennemie
+visible à 18" ou moins de cette unité. Les attaques de tir des
+unités de l’ASTRA MILITARUM amies qui ciblent l’unité ennemie
+choisie ont [IGNORE LE COUVERT].”
+
+▪ Détachement de Force d’Assignation : Supprimez l’étiquette
+“Unique : Reconnaissance.
+▪ Détachement de Force d’Assignation, Règle de Détachement Cibles
+Assignées : Remplacez par :
+“Les unités de SENTINELLE DE RECONNAISSANCE ou d’INFANTERIE de
+l’ASTRA MILITARUM avec le mot-clé FUMÉE amies ont les aptitudes
+suivantes :
+▫ Fusées Éclairantes : À votre phase de Tir, cette unité peut choisir
+une unité ennemie visible à 24" ou moins. L’unité ennemie
+choisie est désignée :
+• Tant qu’une unité es désignée, elle a +3" en portée de détection.
+▫ Position Ennemie Identifiée (Une fois par phase, par armée) :
+À votre phase de Tir, vous pouvez choisir une unité ennemie
+visible à 18” ou moins de cette unité. Les attaques de tir des
+unités de l’ASTRA MILITARUM amies qui ciblent l’unité ennemie
+choisie ont [IGNORE LE COUVERT].”
+Ce détachement a l’étiquette RECONNAISSANCE et ne peut pas être pris
+avec un autre détachement de RECONNAISSANCE.”
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Auxiliaires Abhumains�������������������������������������������������������������������������������2
+Frappe de Tête de Pont������������������������������������������������������������������������������3
+Force d'Assignation������������������������������������������������������������������������������������4
+Marteau d'Acier��������������������������������������������������������������������������������������������5
+Infanterie Mécanisée���������������������������������������������������������������������������������7
+Compagnie de Briscards���������������������������������������������������������������������������9
+Fiches Techniques�����������������������������������������������������������������������11
+Escouade de Reconnaissance Cadienne������������������������������������������11
+Commissaire Yarrick��������������������������������������������������������������������������������13
+Commissaire Graves�������������������������������������������������������������������������������15
+Commissaire Graves à Pied�������������������������������������������������������������������17
+VBC Hippogriff�������������������������������������������������������������������������������������������19
+VFR Centaur�����������������������������������������������������������������������������������������������21
+Mises à Jour de Règles����������������������������������������������������������������23
+Fiches Techniques Legends��������������������������������������������������������26
+Ciaphas Cain����������������������������������������������������������������������������������������������26
+
+UNIQUE : ABHUMAIN
+
+AUXILIAIRES ABHUMAINS
+LES TALENTS DES SOLDATS OGRYNS ET RATLINGS SONT D’UNE EFFICACITÉ STUPÉFIANTE
+
+RÈGLES DE DÉTACHEMENT
+
+PRINCIPES ABSOLUTISTES
+Les Commissaires doués d’une expérience dans la supervision des
+pelotons d’auxiliaires font montre d’une volonté féroce et de la
+vigilance requise pour veiller à ce que les soldats les plus patauds
+ou rebelles, quelle que soit leur taille, accomplissent leur devoir.
+▪ Les unités d’ESCOUADE DE TAUROGRYNS/ESCOUADE D’OGRYNS/
+RATLINGS amies ont le mot-clé ABHUMAINS.
+▪ Les figurines de COMMISSAIRE amies peuvent :
+▫ Donner l’ordre En joue !
+▫ Donner 1 Ordre à une unité d’ABHUMAINS amie.
+▪ Les unités de COMMISSAIRE/RATLINGS amies ont l'aptitude
+suivante :
+▫ Position Ennemie Identifiée (Une fois par phase, par
+armée) : À votre phase de Tir, vous pouvez choisir une unité
+ennemie visible à 18" ou moins de cette unité. Les attaques
+de tir des unités de l’ASTRA MILITARUM amies qui ciblent
+l’unité ennemie choisie ont [IGNORE LE COUVERT].
+Ce détachement a l’étiquette ABHUMAIN et ne peut pas être pris avec
+un autre détachement ABHUMAIN.
+
+OPTIMISATIONS
+
+YEUX PERÇANTS, MAINS HABILES AMÉLIORATION
+La vision naturellement perçante de ces Ratlings est augmentée
+par diverses lunettes, des appareils d'écoute et autre équipement de
+détection mystérieusement apparu en leur possession.
+Unité de RATLINGS seulement. Quand cette unité est choisie pour
+tirer, les unités ennemies ont +6" en portée de détection jusqu’à
+ce que cette unité ait tiré.
+
+MODÈLE DE COURAGE AMÉLIORATION
+La plainte de bioniques cachés, d’horribles cicatrices, voire le
+raclement de poumons érodés à chaque ordre aboyé dénotent un
+vétéran dont la dévotion lui a permis de survivre non seulement à
+l’ennemi, mais à la proximité des soldats les plus musculeux.
+Figurine de COMMISSAIRE seulement. Cette figurine a Insensible à la
+Douleur 4+.
+
+OBSTINATION BORNÉE
+
+1PC
+
+STRATAGÈME AUXILIAIRES ABHUMAINS
+Une fois l’ordre donné de tenir la ligne, les auxiliaires ogryns
+résisteront jusqu’au bout au feu le plus nourri avec dévouement
+et obstination.
+
+QUAND : À la phase de Tir adverse ou à la phase de Combat, quand
+une unité ennemie cible une unité d’ESCOUADE DE TAUROGRYNS/
+ESCOUADE D’OGRYNS amie qui est à portée d’un objectif.
+CIBLE : Cette unité d’ESCOUADE DE TAUROGRYNS/ESCOUADE D’OGRYNS.
+EFFET : Les attaques qui ciblent votre unité ont -1 en PA jusqu'à ce
+que cette unité ennemie ait attaqué.
+
+DISCRETS AU POSSIBLE
+
+1PC
+
+STRATAGÈME AUXILIAIRES ABHUMAINS
+Les tireurs ratlings repèrent avec soin les emplacements les
+plus avantageux depuis lesquels dispenser leurs tirs mortels,
+des positions dans lesquelles leur petit gabarit et leur
+capacité troublante à rester immobiles les rendent difficiles
+à repérer.
+
+QUAND : À votre phase de Tir, quand une unité de RATLINGS amie a tiré.
+CIBLE : Cette unité de RATLINGS.
+EFFET : Ces attaques de tir n’empêchent pas votre unité d’être cachée.
+
+POUSSÉS À L’ACTION
+STRATAGÈME AUXILIAIRES ABHUMAINS
+L’ennemi qui parvient à percer le corps dense des Ogryns ne
+réussit bien souvent qu’à attirer leur attention et devenir
+l’objet d’une ruée soudaine et écrasante.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie qui a
+ciblé une unité d’ESCOUADE DE TAUROGRYNS/ESCOUADE D’OGRYNS amie
+non engagée a tiré.
+CIBLE : Cette unité d’ESCOUADE DE TAUROGRYNS/ESCOUADE D’OGRYNS.
+EFFET : Votre unité peut faire un mouvement d’élan de
+D6" maximum.
+
+1PC
+
+FRAPPE DE TÊTE DE PONT
+DES SOLDATS D’ÉLITE BIEN ÉQUIPÉS LANCENT DES OFFENSIVES RAPIDES POUR SÉCURISER DES POINTS CLÉS
+
+RÈGLES DE DÉTACHEMENT
+
+NETTOYAGE DE LA ZONE DE FEU
+Le succès de la mission repose sur la prompte élimination des
+défenses ennemies grâce à un déploiement soudain et des
+fusillades précises. Ainsi, qu’ils soient aéroportés ou déployés par
+transports blindés, les soldats de cette formation sont entraînés à
+trouver leur cible et ouvrir le feu à l’instant où l’ennemi est en vue.
+▪ Si une figurine d’OFFICIER du MILITARUM TEMPESTUS amie est
+votre SEIGNEUR DE GUERRE, les unités de PUPILLES DU TEMPESTUS
+amies ont :
+▫ Le mot-clé LIGNE.
+▫ +1 en CO.
+▪ Quand une unité du MILITARUM TEMPESTUS amie est choisie pour
+tirer, si elle a été placée à ce tour, ses attaques de tir ont +1 aux
+jets de touche.
+▪ Les unités d’ ESCOUADE D’ÉTAT-MAJOR DU MILITARUM TEMPESTUS
+amies ont l’aptitude suivante :
+▫ Position Ennemie Identifiée (Une fois par phase, par
+armée) : À votre phase de Tir, vous pouvez choisir une unité
+ennemie visible à 18" ou moins de cette unité. Les attaques
+de tir des unités de l’ASTRA MILITARUM amies qui ciblent
+l’unité ennemie choisie ont [IGNORE LE COUVERT].
+
+OPTIMISATIONS
+
+UNITÉ VOX DE CLASSE BOMBAST
+Porté par un officier spécialiste des transmissions, cet appareil
+est un précieux exemplaire d’unité vox de maître omnifréquence
+manufacturé sur le monde-forge perdu d’Urvax. Il facilite la
+transmission rapide d’ordres dans toute la force de frappe.
+Figurine d’OFFICIER du MILITARUM TEMPESTUS seulement.
+quand cette figurine donne un Ordre, si cette unité a l’aptitude
+d’équipement Vox de Maître, cette figurine peut donner cet Ordre à
+trois unités de RÉGIMENT différentes maximum, au lieu d’une seule.
+
+BALISE DE LARGAGE PRIORITAIRE
+Verrouillée sur les runes de désignation de l’appareil de largage de
+cet officier et lourdement protégée contre les interférences, cette
+balise déployée au préalable veille à ce que l’officier atterrisse
+rapidement sur sa cible.
+Figurine d’OFFICIER du MILITARUM TEMPESTUS seulement. À
+votre première phase de Mouvement, cette unité peut faire un
+mouvement d’arrivée.
+
+SUR MA POSITION
+
+1PC
+
+STRATAGÈME FRAPPE DE TÊTE DE PONT
+Des chasseurs de l’Aeronautica Imperialis volent en cercle,
+prêts à attaquer au passage si l’offensive s’enlise. En cas
+extrême, on peut appeler ces éléments à intervenir sur des
+positions menacées d’être submergées, en accordant aux soldats
+l’ultime dignité d’emporter l’ennemi avec eux.
+
+QUAND : À la fin de la phase de Charge adverse.
+CIBLE : Une unité de RÉGIMENT amie engagée.
+EFFET : Jetez un D6 pour chaque unité ennemie engagée avec votre
+unité :
+▪ Sur 2+ l’unité ennemie concernée subit D6 blessures mortelles.
+Puis, votre unité subit 3D3 blessures mortelles.
+
+TIR EN SURCHAUFFE
+
+2PC
+
+STRATAGÈME FRAPPE DE TÊTE DE PONT
+On peut ponctuellement surcharger les armes radiantes laser au
+risque d’épuiser définitivement leurs paquetages d’alimentation,
+mais cela permet d’augmenter leur impact à un moment crucial.
+
+QUAND : À votre phase de Tir, quand une unité du MILITARUM
+TEMPESTUS/KASRKINS amie est choisie pour tirer.
+CIBLE : Cette unité du MILITARUM TEMPESTUS/KASRKINS.
+EFFET : Les Carabines Radiantes Laser, Fusils Radiants Laser, Pistolets
+Radiants Laser, Fusils de Sniper Radiants, Fusils radiants à Salve et
+Fusils radiants à Salve de Sentinelle de votre unité qui ont ciblé une
+unité ennemie à 12" ou moins ont +1 en F et en PA.
+
+SERVO-DÉSIGNATEURS
+STRATAGÈME FRAPPE DE TÊTE DE PONT
+Lâchés en altitude depuis un Valkyrie modifié, des servocrânes
+de haute altitude analysent les données de ciblage de
+l’affrontement en cours et fournissent des solutions de
+tir aux troupes terrestres.
+
+QUAND : À votre phase de Tir, quand une unité du MILITARUM
+TEMPESTUS amie a tiré.
+CIBLE : Cette unité du MILITARUM TEMPESTUS .
+EFFET : Choisissez une unité ennemie touchée par ces attaques de
+tir. Les attaques de tir des unités du MILITARUM TEMPESTUS amies qui
+ciblent l’unité ennemie choisie ont [IGNORE LE COUVERT].
+
+1PC
+
+FORCE D’ASSIGNATION
+DES ÉLÉMENTS DE RECONNAISSANCE DISSIMULÉS IDENTIFIENT LES OBSTACLES ENNEMIS POUR LES ÉRADIQUER
+
+RÈGLES DE DÉTACHEMENT
+
+CIBLES ASSIGNÉES
+Les éclaireurs souvent non conventionnels d’un régiment sont
+déployés pour fournir des données sur les dispositions adverses.
+En combinant des lunettes de visée et l’instinct de survie chèrement
+gagné en première ligne, ils peuvent déchaîner un feu nourri sur des
+menaces rampantes.
+Les unités de SENTINELLE DE RECONNAISSANCE ou d’INFANTERIE de
+l’ASTRA MILITARUM avec le mot-clé FUMÉE amies ont les aptitudes
+suivantes :
+▪ Fusées Éclairantes : À votre phase de Tir, cette unité peut choisir
+une unité ennemie visible à 24" ou moins. L’unité ennemie
+choisie est désignée :
+▫ Tant qu’une unité est désignée, elle a +3" en portée de détection
+▪ Position Ennemie Identifiée (Une fois par phase, par armée) :
+À votre phase de Tir, vous pouvez choisir une unité ennemie
+visible à 18" ou moins de cette unité. Les attaques de tir des
+unités de l’ASTRA MILITARUM amies qui ciblent l’unité ennemie
+choisie ont [IGNORE LE COUVERT].”
+
+OPTIMISATIONS
+
+ÉCLAIREUR LONGUE DISTANCE AMÉLIORATION
+Les pilotes vétérans de Sentinel de Reconnaissance ont une
+réputation de francs-tireurs ou de solitaires, mais leur talent à
+manœuvrer leur marcheur camouflé en territoire hostile est inégalé.
+Unité de SENTINEL DE RECONNAISSANCE seulement. Cette unité
+a Infiltrateurs.
+
+ÉTOILE DE LA RECONNAISSANCE AMÉLIORATION
+Les soldats qui ont mérité cette décoration ont affûté leurs talents
+en s’aventurant discrètement dans les no man’s land les plus
+dangereux, loin aux devants de la ligne de front, pour frapper
+derrière les lignes ennemies.
+Unité de PELOTON d’INFANTERIE de l’ASTRA MILITARUM seulement.
+À votre première phase de Mouvement, cette unité peut faire un
+mouvement d’arrivée.
+
+DÉTECTION À COURTE PORTÉE
+
+1PC
+
+STRATAGÈME FORCE D’ASSIGNATION
+Par un repérage audacieux dangereusement proche de l’ennemi
+caché, les soldats peuvent fournir des rapports précis sur les
+positions adverses.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité de SENTINEL DE RECONNAISSANCE/INFANTERIE de
+l’ASTRA MILITARUM amie.
+EFFET : Tant qu’une unité ennemie visible est à 6" ou moins de votre
+unité, l’unité ennemie a +3" en portée de détection.
+
+ALERTES DÉCLENCHÉES
+
+1PC
+
+STRATAGÈME FORCE D’ASSIGNATION
+Alertés par les collets de proximité disposés par les équipes de
+repérage, des soldats préparés peuvent se soustraire à l’ennemi
+qui rôde et établir de nouvelles lignes de tir.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie finit un mouvement à 8" ou moins d’une unité
+d’INFANTERIE de l’ASTRA MILITARUM amie non engagée.
+CIBLE : Cette unité d’INFANTERIE de l’ASTRA MILITARUM.
+EFFET : Votre unité peut faire un mouvement normal de
+D3+3" maximum.
+
+ÉCRAN DE FUMÉE HUILEUSE
+STRATAGÈME FORCE D’ASSIGNATION
+Ainsi nommés en raison de la puanteur et de l’épaisseur de leur
+fumée, des agents chimiques infects et variés sont portés par
+des éclaireurs d’élite afin de confondre la visée de l’ennemi.
+
+QUAND : Au début de la phase de Tir de votre adversaire
+CIBLE : Une unité d'INFANTERIE de l'ASTRA MILITARUM amie avec le
+mot-clé FUMÉE.
+EFFET : Quand une attaque cible votre unité ou une unité qui n’est
+pas entièrement visible de la figurine attaquante à cause d’une ou
+plusieurs figurines de votre unité, la cible a le bénéfice du couvert
+contre cette attaque.
+
+1PC
+
+MARTEAU D’ACIER
+Si l’infanterie constitue l’épine dorsale de nombreuses forces de l’Astra Militarum, les blindés lourds
+servent souvent de poing ganté de fer. De vénérables chars de combat foncent sur le champ de bataille,
+propulsés par des moteurs qui engloutissent des centaines de litres de prométhium, leurs chenilles
+d’acier broyant tous les obstacles, même les plus redoutables. Les plus imposantes monstruosités
+mécaniques, commandées par des officiers chevronnés souvent élevés au rang d’as, sont de véritables
+mastodontes, des véhicules super-lourds protégés par un blindage renforcé et dotés d’armes capables
+de réduire en cendres les armées ennemies. Avec ces géants de métal en première ligne, l’avant-garde
+de l’Astra Militarum franchit les lignes de tranchées sous un feu nourri, écrasant l’infanterie sous ses
+chenilles et réduisant les engins ennemis en morceaux de ferraille tordue. Devant une telle vague de
+fureur métallique, l’adversaire est frappé de terreur et voit ses positions fortifiées réduites à néant.
+
+RÈGLE DE DÉTACHEMENT
+CANONNADE INCESSANTE
+
+Les véhicules lourds de l’Astra Militarum
+sont des mastodontes au blindage
+adamantin quasi impénétrable.
+Les équipages de ces engins colossaux
+peuvent compter sur la robustesse de leurs
+véhicules au point de tirer leurs munitions
+les plus destructrices à bout portant.
+Chaque fois qu’une unité Titanesque
+de l’Astra Militarum ou d’Escadron de
+l’Astra Militarum de votre armée est
+choisie pour tirer, les figurines de l’unité
+peuvent cibler des unités ennemies à
+Portée d’Engagement d’elles (y compris
+avec des armes à Déflagration), à
+condition qu’aucune autre unité ami ne
+soit également à Portée d’Engagement
+de l’unité ennemie. Ce faisant, ces
+figurines ne subissent pas de pénalité à
+leurs jets de Touche pour être à Portée
+d’Engagement d’une ou plusieurs unités
+ennemies (sauf les attaques faites avec
+des armes à Tir Indirect).
+MOTS-CLÉS 
+
+À l’étape Rassembler les Armées, vous
+pouvez choisir une ou plusieurs unités
+Titanesques de l’Astra Militarum de votre
+armée pour gagner le mot-clé Personnage.
+Note de Conception : Cela signifie
+que les unités choisies peut recevoir des
+Optimisations, et que l’une d’elles peut
+être choisie pour être votre Seigneur
+de Guerre.
+
+5
+
+OPTIMISATIONS
+
+CHEF DE BATAILLON
+
+Les officiers supérieurs des régiments blindés peuvent
+utiliser des chars super-lourds comme véhicules de
+commandement, leurs ordres retentissant depuis des
+haut-parleurs ou crépitant sur des canaux vox internes.
+Figurine de Personnage Titanesque de l’Astra
+Militarum seulement. Le porteur a l’aptitude
+Commandement Verbal et le mot-clé Officier, et peut
+donner jusqu’à 2 Ordres aux unités Titanesques de
+l’Astra Militarum et d’Escadrons de l’Astra Militarum.
+
+TUEUR DE TITANS
+
+Cherchant à ajouter un autre trophée à sa collection,
+ce chef de char avide de gloire recherche et engage
+uniquement les engins ennemis les plus lourds.
+Figurine de Personnage Titanesque de l’Astra
+Militarum seulement. Chaque fois que le porteur
+fait une attaque de tir, vous pouvez relancer le jet
+de Dégâts.
+
+MURMURE-AUX-MOTEURS
+
+Intimement en phase avec l’esprit de la machine de ses
+véhicules, ce technaugure célèbre des rites et des rituels
+pour améliorer les performances des moteurs.
+Figurine de Technaugure de l’Astra Militarum
+seulement. Chaque fois que le porteur utilise son
+aptitude Bénédiction de l’Omnimessie, jusqu’au début
+de votre prochaine phase de Commandement, ajoutez
+3" à la caractéristique de Mouvement de la figurine de
+Véhicule choisie.
+
+TRAPPES D’ASSAUT
+
+Des rampes et des trappes s’ouvrent de tous les côtés
+de ce véhicule titanesque, permettant à l’infanterie
+de surgir et de submerger l’ennemi.
+Figurine de Personnage de Transport Titanesque de
+l’Astra Militarum seulement. Chaque fois qu’une unité
+débarque du porteur après qu’il a fait un mouvement
+Normal, elle est quand même éligible pour déclarer
+une charge à ce tour.
+
+1PC
+
+MACHINE DE COLÈRE
+
+SALVE ANNIHILATRICE
+
+MARTEAU D’ACIER – STRATAGÈME DE FAIT ÉPIQUE
+
+MARTEAU D’ACIER – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Véritable engin de destruction, ce char super-lourd
+fonce en écrasant les ennemis sous ses chenilles.
+QUAND : À la phase de Combat.
+
+QUAND : À votre phase de Tir, juste après qu’une unité
+Titanesque de l’Astra Militarum de votre armée
+a tiré.
+
+EFFET : Choisissez 1 unité ennemie à Portée
+d’Engagement de votre unité. Jusqu’à la fin de la
+phase, ajoutez 6 à la caractéristique d’Attaques des
+armes de mêlée dont sont équipées les figurines
+de votre unité, améliorez de 2 la caractéristique de
+Pénétration d’Armure de ces armes, et chaque fois
+qu’une figurine de votre unité combat, elle peut
+seulement cibler cette unité ennemie.
+
+CIBLE : Cette unité Titanesque de l’Astra Militarum.
+
+MARTEAU D’ACIER – STRATAGÈME DE RUSE STRATÉGIQUE
+
+EFFET : Choisissez 1 unité ennemie touchée par une
+ou plusieurs de ces attaques. Jusqu’à la fin de la
+phase, l’unité ennemie ne peut pas avoir le Bénéfice
+du Couvert.
+
+ÉRODER PAR LE FEU
+MARTEAU D’ACIER – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+L’arrivée d’un char super-lourd peut rapidement
+renverser le cours du combat.
+
+MARTEAU D’ACIER – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Les barricades, les tranchées, les bunkers et les
+ruines : tous ces obstacles sont réduits en poussière
+sous les chenilles des blindés de l’Astra Militarum.
+QUAND : À votre phase de Mouvement ou à votre
+phase de Charge.
+CIBLE : 1 unité Véhicule de l’Astra Militarum de
+votre armée qui n’a pas été choisie pour se déplacer
+ou charger à cette phase.
+EFFET : Jusqu’à la fin de la phase, chaque fois que
+votre unité fait un mouvement Normal, d’Avance
+ou de Charge, elle peut se déplacer à l’horizontale
+à travers les éléments de terrain.
+
+6
+
+QUAND : À votre phase de Tir, juste après qu’une unité
+de Véhicule de l’Astra Militarum de votre armée
+a tiré.
+EFFET : Choisissez 1 unité ennemie touchée par une
+ou plusieurs de ces attaques. L’unité ennemie doit
+faire un test d’Ébranlement, en soustrayant 1 à ce test.
+
+EFFET : Placez votre unité sur le champ de bataille,
+entièrement à 8" du bord du champ de bataille et
+à plus de 6" à l’horizontale des unités ennemies.
+
+BÉHÉMOTH ADAMANTIN
+
+Soumis à une volée tonitruante d’obus explosifs
+et de balles, les ennemis commencent à vaciller.
+
+CIBLE : Cette unité de Véhicule de l’Astra Militarum.
+
+QUAND : À l’étape des Renforts de votre phase de
+Mouvement, à partir du deuxième round de bataille.
+CIBLE : 1 unité Titanesque de l’Astra Militarum
+de votre armée qui est en Réserve.
+
+1PC
+
+Les tourelles déclenchent une tempête de feu qui
+disloque les fortifications et laisse les ennemis
+étourdis et blessés exposés aux tirs suivants.
+
+CIBLE : 1 unité Titanesque de l’Astra Militarum de
+votre armée qui n’a pas été choisie pour combattre
+à cette phase.
+
+ARRIVÉE IMPOSANTE
+
+1PC
+
+1PC
+
+PRÉCIS MALGRÉ LA PRESSION
+MARTEAU D’ACIER – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+2PC
+
+Seuls les soldats et les équipages de véhicules les
+plus disciplinés peuvent conserver la précision de
+leurs tirs dans la confusion assourdissante d’un
+affrontement blindé.
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité de l’Astra Militarum de votre armée
+qui n’a pas été choisie pour tirer à cette phase.
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait une attaque, vous pouvez
+relancer le jet de Touche.
+
+INFANTERIE MÉCANISÉE
+Le cliquetis des chenilles et le grondement des canons annoncent l’avancée de l’infanterie blindée.
+Ces forces sont parfaitement adaptées pour s’emparer d’objectifs stratégiques, renforcer les lignes
+impériales défaillantes, répondre aux attaques ennemies ou capitaliser sur des gains tactiques.
+L’efficacité d’une infanterie bien entraînée et équipée embarquée dans des transports blindés n’est
+plus à démontrer : les véhicules offrent à leurs passagers une vitesse et une portée opérationnelle
+bien supérieures à celles de l’infanterie à pied, assurent une protection jusqu’au champ de bataille et
+fournissent un appui-feu une fois leurs passagers débarqués. En retour, les soldats peuvent tenir le
+terrain et protéger leurs transports de l’infanterie ennemie. Le plus souvent, l’Astra Militarum déploie
+ses éléments d’infanterie blindée à l’effectif d’une compagnie. Elle travaille soit en collaboration avec
+des formations de chars, soit en unités d’assaut qui, avec un soutien adéquat, peuvent réduire en
+miettes n’importe quel adversaire et sécuriser le terrain.
+
+RÈGLE DE DÉTACHEMENT
+ESCADRON DE
+COMMANDEMENT
+
+Les officiers en charge des formations
+mécanisées sont versés dans le combat blindé
+comme dans les opérations d’infanterie.
+Ajoutez Escadron à la liste des unités
+auxquelles chaque unité d’Officier de
+votre armée peut donner des ordres.
+Ajoutez l’Ordre ci-dessous à ceux de
+l’aptitude Commandement Verbal.
+ORDRE
+
+À MON SIGNAL!
+
+Les commandants les plus efficaces savent
+comment et quand utiliser au mieux la
+vitesse de leurs véhicules blindés.
+Cet Ordre peut seulement être donné
+aux unités de Blindés Légers (voir
+ci-dessous). Chaque fois qu’une unité
+ennemie finit un mouvement Normal ou
+d’Avance à 8" de cette unité, cette unité
+peut faire un mouvement Normal de
+D6" maximum. Chaque unité ne peut
+se déplacer de la sorte qu’une seule fois
+par tour.
+MOTS-CLÉS 
+
+Les unités d’Escadron de l’Astra Militarum
+de votre armée ont le mot-clé Blindé Léger
+(sauf les unités d’Artillerie et les unités
+contenant une ou plusieurs figurines avec
+une caractéristique de Points de Vie de 13
+ou plus).
+
+7
+
+OPTIMISATIONS
+
+OFFICIER EXEMPLAIRE
+
+Doté d’un esprit initiative et d’une grande autorité,
+cet officier gère ses unités avec efficacité.
+Figurine d’Officier d’Infanterie seulement.
+Chaque fois que le porteur donne un Ordre à sa
+propre unité, vous pouvez choisir jusqu’à deux autres
+unités de Peloton à 3" de l’unité du porteur. Cet Ordre
+est également donné à chacune de ces unités.
+
+MAÎTRE DE LA MANŒUVRE
+
+La formation à l’académie et l’expérience du champ
+de bataille ont inculqué à cet officier la maîtrise de
+la guerre mobile. Sous ses ordres, soldats et véhicules
+blindés œuvrent à l’unisson.
+Figurine d’Officier d’Infanterie seulement.
+À la fin de la phase de Combat adverse, si l’unité
+du porteur n’est à Portée d’Engagement d’aucune
+unité ennemie et que chaque figurine de l’unité est
+à 3" d’un Transport de l’Astra Militarum de votre
+armée, elle peut embarquer dans ce Transport.
+
+ONGUENTS DE L’OMNIMESSIE (AURA)
+
+Les Technoprêtres de l’Adeptus Mechanicus emportent
+divers huiles et liquides de protection sanctifiés avec
+lesquels bénir les œuvres divines du Dieu-machine.
+Figurine de Technaugure de l’Astra Militarum seulement.
+Tant qu’une unité de Blindé Léger amie est à 3" du
+porteur, l’unité a l’aptitude Insensible à la Douleur 5+.
+
+GRAND STRATÈGE
+
+Capable d’avoir une vision stratégique, cet officier
+expérimenté déploie ses ressources avec parcimonie
+et une précision maîtrisée.
+Figurine d’Officier seulement. Après que les deux
+joueurs ont déployé leur armée, si l’unité du porteur
+(ou un Transport dans lequel elle est embarquée)
+est sur le champ de bataille, choisissez jusqu’à deux
+unités avec les mots-clés Régiment ou Escadron de
+votre armée et redéployez-les. Ce faisant, vous pouvez
+placer ces unités en Réserve Stratégique, quel que soit
+le nombre d’unités s’y trouvant déjà.
+
+1PC
+
+ORDONNER D’AVANCER
+
+ARTILLERIE D’APPUI
+
+INFANTERIE MÉCANISÉE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+INFANTERIE MÉCANISÉE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Quand ils en reçoivent l’ordre, les blindés et
+l’infanterie avancent de concert, utilisant la vitesse
+et leur feu pour se rapprocher des objectifs.
+
+1PC
+
+QUAND : Au début de votre phase de Mouvement.
+
+QUAND : À votre phase de Tir.
+
+CIBLE : 1 unité d’Officier de l’Astra Militarum de
+votre armée.
+
+CIBLE : 1 unité de Blindé Léger de votre armée qui
+n’a pas été choisie pour tirer à cette phase.
+
+EFFET : Choisissez une ou plusieurs unités de l’Astra
+Militarum amies à 6" de votre unité ; jusqu’à la fin
+de la phase, vous pouvez relancer les jets d’Avance
+pour ces unités.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait une attaque qui cible une
+unité de Monstre ou de Véhicule visible, vous
+pouvez relancer le jet de Touche.
+
+FEU COMBINÉ
+
+BASE D’APPUI MOBILE
+
+INFANTERIE MÉCANISÉE– STRATAGÈME DE TACTIQUE DE BATAILLE
+
+INFANTERIE MÉCANISÉE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Les véhicules de combat blindés et les transports
+suivent le rythme de l’infanterie, soutenant sa
+progression en faisant office de plates-formes
+de tir mobiles.
+
+1PC
+
+CIBLE : Cette unité de Blindé Léger.
+EFFET : Choisissez 1 unité ennemie touchée par une
+ou plusieurs de ces attaques. Jusqu’à la fin de la
+phase, l’unité ennemie ne peut pas avoir le Bénéfice
+du Couvert, et chaque fois qu’une unité de Blindé
+Léger de votre armée fait une attaque qui cible
+l’unité ennemie, améliorez de 2 la caractéristique
+de Force de l’attaque.
+
+CIBLE : Cette unité de Blindé Léger.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer à un tour où elle a Avancé ou Battu
+en Retraite.
+
+ÉLAN VIGOUREUX
+INFANTERIE MÉCANISÉE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+SALVE D’OUVERTURE
+
+Poussant les corps ou les moteurs à la limite de
+leurs possibilités, ces guerriers poursuivent leur
+progression rapide.
+QUAND : À la fin de votre phase de Mouvement.
+CIBLE : 1 unité de l’Astra Militarum de votre armée
+qui n’est pas Restée Immobile ou arrivée depuis les
+Réserves à cette phase.
+EFFET : Votre unité peut faire un mouvement Normal
+de D6" maximum.
+
+L’équipage de ce transport partage des solutions
+de tir avec les alliés proches, permettant un tir
+concentré qui anéantit l’infanterie ennemie et peut
+même percer les blindages.
+QUAND : À votre phase de Tir, juste après qu’une unité
+Blindé Léger de votre armée a tiré.
+
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité de Blindé Léger de votre armée
+Avance ou Bat en Retraite.
+
+1PC
+
+Les armes lourdes de ce véhicule soutiennent
+l’infanterie légèrement équipée, neutralisent les
+blindés ennemis et abattent les gros monstres.
+
+INFANTERIE MÉCANISÉE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+Surgissant de leurs transports blindés, les soldats
+lourdement armés ouvrent le feu avant que les
+ennemis ne puissent se mettre à couvert et se
+préparer à résister à la fusillade.
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité de l’Astra Militarum de votre armée
+qui a débarqué d’un Transport à ce tour et qui n’a
+pas été choisie pour tirer à cette phase.
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait une attaque, ajoutez 1 au
+jet de Blessure.
+
+8
+
+COMPAGNIE
+DE BRISCARDS
+Issus de mondes-forteresse ou de planètes ravagées par la guerre permanente, les soldats
+de cette compagnie ont lutté sur la ligne de front pendant de longs mois sanglants. Alors que
+d’autres formations se sont effondrées sous la pression incessante du conflit, ces vétérans à
+la volonté de fer ont conservé une discipline féroce. Ils exécutent les ordres décisifs de leurs
+officiers impitoyables avec une détermination nourrie par la fierté et le zèle.
+
+RÈGLE DE DÉTACHEMENT
+DISCIPLINE IMPITOYABLE
+
+Les officiers de cette compagnie sont des
+vétérans rusés et déterminés, à la fois
+respectés et craints par les troupes sous
+leur commandement. Lorsqu’ils aboient
+un ordre, même les soldats les plus éreintés
+redoublent d’efforts.
+
+OPTIMISATIONS
+
+ABHUMAINS RATTACHÉS
+
+Les Ogryns sont enclins à servir de garde rapprochée
+à ce Commissaire dont ils respectent la discipline.
+Figurine de Commissaire seulement. Ajoutez le motclé Ogryn à la liste d’unités à laquelle cette figurine
+peut donner des Ordres (voir sa fiche technique).
+
+Ajoutez 1 au nombre d’Ordres que
+chaque figurine d’Officier de l’Astra
+Militarum de votre armée peut donner,
+comme stipulé sur leur fiche technique.
+
+À l’étape Déclarer les Formations de Bataille,
+le porteur peut être attaché à une Escouade d’Ogryns
+ou une Escouade de Taurogryns.
+
+Tant qu’une unité de l’Astra Militarum de
+votre armée est affectée par un Ordre, à
+chaque attaque d’une figurine de l’unité,
+relancez tout jet de Touche de 1. Si la
+cible de l’attaque est à portée d’un pion
+d’objectif, relancez tout jet de Blessure
+de 1 également.
+
+Cette lentille bionique incorpore un auspex sensible à la
+moindre faille dans les protections ennemies.
+
+ŒIL DE L’AQUILA
+
+Figurine d’officier de l’Astra Militarum seulement.
+Chaque fois que vous choisissez un Ordre à donner
+par le porteur, vous pouvez choisir l’Ordre ci-dessous :
+Visez le Point Faible (Ordre) : À chaque attaque de
+tir d’une figurine de cette unité qui cible une unité
+ennemie à 12", améliorez de 1 la caractéristique de
+Pénétration d’Armure de l’attaque.
+
+VÉTÉRAN D’OPÉS SPÉCIALES
+
+Cet officier commando sait partager son expertise.
+Figurine d’officier de l’Astra Militarum seulement.
+Chaque fois que vous choisissez un Ordre à donner
+par le porteur, vous pouvez choisir l’Ordre ci-dessous :
+Déplacement dans l’Ombre (Ordre) : Chaque fois
+qu’une attaque de tir cible cette unité, les figurines de
+cette unité ont l’aptitude Discrétion jusqu’à ce que ces
+attaques soient résolues.
+
+LAUDAPHONE
+
+Cet appareil amplifie la voix du porteur, ce qui permet
+à ces ordres d’être entendus malgré le tumulte.
+
+9
+
+Figurine d’officier de l’Astra Militarum seulement.
+Chaque fois que vous choisissez une unité pour que
+cette figurine d’Officier lui donne un Ordre, l’unité
+choisie peut être à 12" au lieu de 6".
+
+1PC
+
+ET QUE ÇA SAUTE
+
+FEU PURIFICATEUR
+
+COMPAGNIE DE BRISCARDS – STRATAGÈME
+
+COMPAGNIE DE BRISCARDS – STRATAGÈME
+
+Cet officier comprend le déroulement de la bataille
+et réagit en accord ; ses ordres doivent être suivis
+sur-le-champ !
+
+1PC
+
+QUAND : Au début de n’importe quelle phase.
+
+Nettoyez la zone et défendez vos objectifs. Ne faites
+pas de prisonniers.
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité de l’Astra Militarum de votre armée
+affectée par un Ordre et qui n’a pas été choisie pour
+tirer à cette phase.
+
+CIBLE : 1 unité d’Officier de l’Astra Militarum
+de votre armée.
+EFFET : La figurine d’Officier de votre unité
+peut donner 1 Ordre comme si c’était votre phase
+de Commandement.
+
+EFFET : Si votre unité est à portée d’un pion d’objectif,
+jusqu’à la fin de la phase, les armes de tir dont
+sont équipées les figurines de votre unité ont
+l’aptitude [TOUCHES FATALES].
+
+PAS DE REPLI !
+
+1PC
+
+COMPAGNIE DE BRISCARDS – STRATAGÈME
+
+INSTANT MORDIEN
+
+Zélés et endurcis par les combat, les soldats d’élite
+de la compagnie de briscards donneront volontiers
+leur vie en l’honneur de l’Empereur.
+
+COMPAGNIE DE BRISCARDS – STRATAGÈME
+
+QUAND : À votre phase de Commandement.
+
+1PC
+
+CIBLE : 1 unité de l’Astra Militarum de votre armée
+affectée par l’Ordre Devoir et honneur !.
+
+Nommé d’après les soldats de Mordian, cet
+exercice de tir rapide requiert une précision et une
+coordination exceptionnelles, avec pour résultat de
+rendre même l’humble fusil laser redoutable.
+QUAND : À votre phase de Tir.
+
+EFFET : Si votre unité est à portée d’un pion d’objectif
+que vous contrôlez, ce pion d’objectif reste sous
+votre contrôle, même si vous n’avez aucune figurine
+à portée de lui, jusqu’à ce que votre adversaire le
+contrôle au début ou à la fin d’une phase.
+
+CIBLE : 1 unité d’Infanterie de l’Astra Militarum
+de votre armée affectée par l’Ordre Premier rang, feu!
+Deuxième rang, feu!.
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, améliorez de 1
+la caractéristique de Force de l’attaque.
+
+TIREURS D’ÉLITE VÉTÉRANS
+
+1PC
+
+COMPAGNIE DE BRISCARDS – STRATAGÈME
+
+PROTECTIONS SUPPLÉMENTAIRES
+
+Le tir de précision est un talent qui ne fait que
+s’affûter avec l’expérience.
+
+COMPAGNIE DE BRISCARDS – STRATAGÈME
+
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité de l’Astra Militarum de votre armée
+qui n’a pas été choisie pour tirer à cette phase.
+EFFET : Jusqu’à la fin de la phase, les armes de tir
+dont sont équipées les figurines de votre unité ont
+l’aptitude [IGNORE LE COUVERT].
+
+1PC
+
+Les soldats vétérans connaissent la valeur d’une
+couche de protection supplémentaire, qu’elle soit
+sur les véhicules ou portée sous les armures.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité de l’Astra Militarum de votre armée
+qui a été choisie comme cible d’une ou plusieurs
+attaques de l’unité attaquante.
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une attaque cible votre unité, dégradez de 1 la
+caractéristique de Pénétration d’Armure de l’attaque.
+
+10
+
+ESCOUADE DE RECONNAISSANCE CADIENNE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+5+
+
+1
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Mitrailleuse [TIR RAPIDE 3]
+
+24"
+
+3
+
+4+
+
+4
+
+0
+
+1
+
+BASE : Infiltrateurs, Discrétion
+
+Fusil laser [ASSAUT, TIR RAPIDE 1]
+
+24"
+
+1
+
+4+
+
+3
+
+0
+
+1
+
+Pistolet laser [PISTOLET]
+
+12"
+
+1
+
+4+
+
+3
+
+0
+
+1
+
+Fusil laser long [LOURD, PRÉCISION]
+
+36"
+
+1
+
+4+
+
+4
+
+-2
+
+2
+
+Fuseur [FUSION 2]
+
+12"
+
+1
+
+4+
+
+9
+
+-4
+
+D6
+
+Lance-missiles – Frag [DÉFLAGRATION, LOURD]
+
+48"
+
+D6
+
+5+
+
+4
+
+0
+
+1
+
+Lance-missiles – Krak [LOURD]
+
+48"
+
+1
+
+5+
+
+9
+
+-2
+
+D6
+
+Fusil à plasma – standard [TIR RAPIDE 1]
+
+24"
+
+1
+
+4+
+
+7
+
+-2
+
+1
+
+Fusil à plasma – surcharge [À RISQUE, TIR RAPIDE 1]
+
+24"
+
+1
+
+4+
+
+8
+
+-3
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Arme de corps à corps
+
+Mêlée
+
+1
+
+4+
+
+3
+
+0
+
+1
+
+Agents Indépendants : Chaque fois qu’un Ordre est donné
+à cette unité, il l’affecte jusqu’à ce qu’un autre Ordre lui soit
+donné, jusqu’à ce qu’elle devienen Ébranlée, ou jusqu’à ce
+que la bataille prenne fin (selon ce qui advient en premier).
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Grenades, Fumée, Imperium, Régiment,
+Escouade de Reconnaissance Cadienne
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+ESCOUADE DE RECONNAISSANCE CADIENNE
+Constituées de soldats vétérans ayant vécu assez longtemps pour recevoir une
+formation en furtivité, repérage et embuscade, les Escouades de Reconnaissance
+Cadiennes sont un atout pour n’importe quel régiment. Douées de ruse acquise
+à la dure, elles sont dotées des meilleurs armes disponibles et fournissent à
+leurs officiers un flux continu de renseignements stratégiques.
+
+OPTIONS D’ÉQUIPEMENT
+
+APTITUDES D’ÉQUIPEMENT
+
+■ 1 Fantassin de Reconnaissance peut remplacer son fusil laser par 1 mitrailleuse.
+■ 1 Fantassin de Reconnaissance peut remplacer son fusil laser par 1 des choix suivants :
+◦ 1 fusil à plasma
+◦ 1 fuseur
+
+Émetteur Vox : Chaque fois que vous ciblez l’unité du porteur
+avec un Stratagème, jetez 1 D6, en ajoutant 1 au résultat s’il
+y a une ou plusieurs figurines d’Officier amies à 6" : sur 5+,
+vous gagnez 1PC.
+
+■ Jusqu’à 1 Fantassin de Reconnaissance peut remplacer son fusil laser par 1 fusil laser long.
+■ 1 Fantassin de Reconnaissance équipé de 1 fusil laser peut être équipé de 1 émetteur vox et 1 baliserelais vox (le fusil laser de la figurine ne peut pas être remplacé).
+■ Vous pouvez choisir 1 des choix suivants options :
+◦ Jusqu’à 1 Fantassin de Reconnaissance peut remplacer son fusil laser par 1 fusil laser long.
+◦ 2 Fantassins de Reconnaissance, chacun équipé d’un fusil laser peuvent former une équipe
+d’arme lourde. Dans ce cas, l’une desfigurines remplace son fusil laser par 1 pistolet laser et l’autre
+remplace son fusil laser par 1 lance-missiles et 1 pistolet laser.
+
+Balise-relais Vox : Au début de la bataille, vous pouvez placer
+1 pion de Balise-relais Vox pour cette unité n’importe où sur
+le champ de bataille hors de la zone de déploiement adverse.
+Tant qu’une unité de Régiment de l’Astra Militarum amie est
+à 6" de ce pion, les unités d’Officier de votre armée peuvent
+donner des ordres à cette unité de Régiment comme si l’unité
+d’Officier était à 6" d’elle. À la fin de chaque phase, si une
+unité ennemie est à 1" d’un pion de Balise-relais Vox que vous
+avez placé, ce pion est retiré du champ de bataille.
+
+COMPOSITION D’UNITÉ
+■ 1 figurine de Sergent de Reconnaissance
+■ 9 figurines de Fantassin de Reconnaissance
+Chaque figurine est équipée de : fusil laser ;
+arme de corps à corps.
+
+MOTS-CLÉS : Infanterie, Grenades, Fumée, Imperium, Régiment,
+Escouade de Reconnaissance Cadienne
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+COMMISSAIRE YARRICK
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+4
+
+4+
+
+5
+
+6+
+
+1
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Mauvais Zœil [PRÉCISION]
+
+12"
+
+2
+
+2+
+
+6
+
+-2
+
+D3+1
+
+BASE : Meneur
+
+Pistolet laser [PISTOLET]
+
+12"
+
+1
+
+2+
+
+3
+
+0
+
+1
+
+Bolter Tempête [TIR RAPIDE 2]
+
+24"
+
+2
+
+2+
+
+4
+
+0
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Pince Énergétik’
+
+Mêlée
+
+4
+
+2+
+
+8
+
+-2
+
+2
+
+Épée énergétique
+
+Mêlée
+
+6
+
+2+
+
+4
+
+-2
+
+1
+
+FACTION : Commandement Verbal, Commandant Stratégique
+Volonté de Fer : La première fois que cette figurine est
+détruite, retirez-la du jeu, puis, à la fin de la phase, jetez
+1 D6 : sur 2+, replacez cette figurine sur le champ de bataille
+aussi près que possible de l’endroit où elle a été détruite,
+hors de Portée d’Engagement des unités ennemies, avec
+3 PV restants.
+
+OPTIONS D’ÉQUIPEMENT
+■ Aucune.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Imperium, Officer,
+Commissaire, Commissaire Yarrick
+
+SUITE DES APTITUDES EN PAGE SUIVANTE…
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+COMMISSAIRE YARRICK
+Rares sont les champions de l’Imperium à galvaniser la soldatesque comme
+le Commissaire Sebastian Yarrick. Il peut par ailleurs ravager ses ennemis
+grâce à la pince énergétique qu’il a récupérée comme trophée, les cribler
+avec son bolter Tempête, ou les transpercer de décharges laser tirées par
+son augmétique oculaire, le fameux Mauvais Zœil.
+
+APTITUDES (SUITE)
+
+COMPOSITION D’UNITÉ
+
+Contre-stratège : À la phase de Mouvement adverse, si cette unité est non engagée,quand une unité
+ennemie finit un mouvement à 8" ou moins de cette unité, vous pouvez utiliser cette aptitude. Dans ce
+cas, cette unité peut :
+
+■ 1 Commissaire Yarrick – Héros Épique
+
+■ Faire un mouvement normal de D3+3" maximum.
+■ Ou : Faire un mouvement d’élan de D6" maximum.
+■ Ou : Tirer sur une unité ennemie en utilisant le tir au jugé.
+Ordre Décisif : (Une fois par round de bataille, par armée): Quand cette figurine donne un Ordre à
+une unité amie, vous pouvez utiliser cette aptitude. Dans ce cas, l’Ordre est donné à toutes les unités
+éligibles à 6" ou moins de l’unité amie.
+Héros Galvanisant (Aura) : Les unités de l’Astra Militarum amies à 6" ou moins de cette figurine
+peuvent relancer les jets de commandement.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Imperium, Officer,
+Commissaire, Commissaire Yarrick
+
+Cette figurine est équipée de : 1 Bolter Tempête ; 1 pistolet
+laser ; 1 Mauvais Zœil ; 1 Pince Énergétik’ ; 1 épée énergétique.
+
+ORDRES
+Cet Officer peut donner 2 Ordres maximum aux unités
+Titanesque, de Régiment, ou d’Escadron.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes :
+Troupes de Choc Cadiennes, Combattants des Jungles de
+Catachan, Death Korps de Krieg, Kasrkins, Sapeurs de
+Krieg, Pupilles du Tempestus.
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+COMMISSAIRE GRAVES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+8
+
+3+
+
+12
+
+6+
+
+5
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Canon gatling Chiron
+
+24"
+
+12
+
+3+
+
+5
+
+0
+
+1
+
+BASE : Destruction Néfaste D3
+
+Mitrailleuse Prefectus [TIR RAPIDE 3]
+
+36"
+
+3
+
+3+
+
+5
+
+0
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Coque blindée [ATTAQUES BONUS]
+
+Mêlée
+
+3
+
+4+
+
+6
+
+0
+
+1
+
+Équipage de Prévots [ATTAQUES BONUS]
+
+Mêlée
+
+10
+
+4+
+
+3
+
+0
+
+1
+
+Épée énergétique et Manus Mortis [LANCE]
+
+Mêlée
+
+5
+
+2+
+
+6
+
+-2
+
+2
+
+APTITUDES D’ÉQUIPEMENT
+Proue Aquiline : Chaque fois que cette unité finit un mouvement de Charge, vous pouvez choisir
+1 unité ennemie à Portée d’Engagement d’elle, puis jetez 1 D6 : sur 2-3, l’unité ennemie subit
+D3 blessures mortelles ; sur 4-5, l’unité ennemie subit 3 blessures mortelles ; sur 6, l’unité
+ennemie subit D3+3 blessures mortelles.
+
+APTITUDES (SUITE)
+Réseau Vox : Chaque fois que cette figurine donne un Ordre, elle peut le donner à une unité éligible à 12"
+ou moins.
+
+MOTS-CLÉS : Véhicule, Escadron, Personnage, Châssis, Héros Épique,
+Imperium, Officier, Commissaire, Commissaire Graves
+
+FACTION : Commandement Verbal
+Fer de Lance Mécanisé : À votre phase de Mouvement,
+chaque fois qu’une unité de Regiment de l’Astra Militarum
+amie débarque d’un Transport qui est à 12" ou moins de
+cette figurine, après que l’unité a été placée, cette figurine
+peut donner 1 Ordre à cet unité de Régiment, quel que soit le
+nombre d’Ordres déjà donnés par cette figurine à ce tour.
+Discipline Intransigeante : Une fois par tour, au début
+de n’importe quelle phase, vous pouvez choisir 1 unité
+d’Infanterie de l’Astra Militarum amie (sauf les unités
+contenant seulement 1 figurine) qui est Ébranlée, à 24" ou
+moins et visible de cette figurine. Dans ce cas, 1 figurine de
+l’unité est détruite, et l’unité n’est plus Ébranlée.
+Tous sur eux ! : À votre phase de Mouvement, vous pouvez
+choisir une unité de Régiment amie visible et à 9” ou moins
+de cette figurine. L’unité choisie a +1 aux jets d’avance/de
+charge jusqu’à la fin du tour.
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+COMMISSAIRE GRAVES
+Tueurs au regard froid toujours prêts à exécuter les soldats à la moindre
+faute perçue, Graves et sa suite exigent une loyauté absolue et un
+dévouement total. Du haut de Vigilance, son VFR Centaur modifié,
+Graves intercepte et contre les ordres qu’elle estime lâches, tout
+en agissant comme figure de proue redoutable et galvanisante.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 Commissaire Graves – Héros Épique
+
+ORDRES
+
+Cette figurine est équipée de : 1 canon gatling Chiron ;
+2 Mitrailleuses Prefectus ; 1 épée énergétique et Manus
+Mortis ; 1 équipage de Prévots ; 1 coque blindée ;
+1 proue aquiline.
+
+Cet Officer peut donner 1 Ordre aux unités de Régiment ou d’Escadron. Cet Officer peut seulement
+donner les Ordres Allez ! Allez ! Allez !, Devoir et honneur ! et Baïonnettes aux canons !
+
+MOTS-CLÉS : Véhicule, Escadron, Personnage, Châssis, Héros Épique,
+Imperium, Officier, Commissaire, Commissaire Graves
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+COMMISSAIRE GRAVES À PIED
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+4+
+
+4
+
+6+
+
+1
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Pistolet bolter [PISTOLET]
+
+12"
+
+1
+
+2+
+
+4
+
+0
+
+1
+
+BASE : Meneur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : Commandement Verbal
+
+Épée énergétique et Manus Mortis
+
+Mêlée
+
+5
+
+2+
+
+6
+
+-2
+
+2
+
+Icône de Discipline : L’unité de cette figurine est éligible pour
+tirer et déclarer une Charge à un tour où elle a Battu en Retraite.
+
+ORDRES
+Cet Officer peut donner 1 Ordre aux unités de Régiment. Cet Officer peut seulement donner les
+Ordres Allez ! Allez ! Allez !, Devoir et honneur ! et Baïonnettes aux canons !
+
+Discipline Intransigeante : Une fois par tour, au début
+de n’importe quelle phase, vous pouvez choisir 1 unité
+d’Infanterie de l’Astra Militarum amie (sauf les unités
+contenant seulement 1 figurine) qui est Ébranlée et à 12"
+ou moins de cette figurine. Dans ce cas, 1 figurine de l’unité
+est détruite, et l’unité n’est plus Ébranlée.
+Tous sur eux ! : À votre phase de Mouvement, vous pouvez
+choisir une unité de Régiment amie visible et à 9" ou moins
+de cette figurine. L’unité choisie a +1 aux jets d’avance/de
+charge jusqu’à la fin du tour.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Imperium, Officier,
+Commissaire, Commissaire Graves à Pied
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+COMMISSAIRE GRAVES À PIED
+Incarnation d’intolérance intransigeante, la Commissaire Thenia
+Graves inspire autant de peur que de respect. Elle exige une
+obéissance absolue et une agressivité sacrificielle aux officiers
+comme aux soldats, et n’hésitera pas à exécuter quiconque
+ne se montre pas à la hauteur de ses exigences.
+
+OPTIONS D’ÉQUIPEMENT
+
+UNITÉ COMPOSITION
+
+■ Aucune.
+
+■ 1 Commissaire Graves à Pied – Héros Épique
+
+UTILSATION DE LA COMMISSAIRE GRAVES
+
+Cette figurine est équipée de : 1 pistolet bolter ;
+1 épée énergétique et Manus Mortis.
+
+Votre armée peut seulement inclure 1 unité de Commissaire Graves ou de Commissaire Graves à Pied.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes : Troupes de Choc Cadiennes,
+Combattants des Jungles de Catachan, Escouade d’État-Major, Death Korps de Krieg,
+Kasrkins, Sapeurs de Krieg, Pupilles du Tempestus.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Imperium, Officier,
+Commissaire, Commissaire Graves à Pied
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+VBC HIPPOGRIFF
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+8
+
+3+
+
+7
+
+7+
+
+2
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Canon gatling Chiron [ASSAUT]
+
+24"
+
+12
+
+4+
+
+5
+
+0
+
+1
+
+BASE : Destruction Néfaste 1
+
+Mitrailleuse [ASSAUT, TIR RAPIDE 3]
+
+36"
+
+3
+
+4+
+
+4
+
+0
+
+1
+
+Canon Vigilator [ASSAUT, DÉFLAGRATION]
+
+36"
+
+D6
+
+4+
+
+8
+
+-1
+
+2
+
+Canon à fusion [ASSAUT, FUSION 2]
+
+18"
+
+2
+
+4+
+
+9
+
+-4
+
+D6
+
+Canon laser [ASSAUT]
+
+48"
+
+1
+
+4+
+
+12
+
+-3
+
+D6+1
+
+Fuseur [ASSAUT, FUSION 2]
+
+12"
+
+1
+
+4+
+
+9
+
+-4
+
+D6
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Coque blindée
+
+Mêlée
+
+3
+
+4+
+
+5
+
+0
+
+1
+
+MOTS-CLÉS : Véhicule, Imperium, Fumée, Escadron, Châssis, VBC Hippogriff
+
+Véhicule d’Escorte de Convoi : À votre phase de Tir, après que
+cette unité a tiré, elle peut faire un mouvement Normal de D6"
+maximum. Dans ce cas, jusqu’à la fin du tour, cette unité n’est
+pas éligible pour déclarer une charge.
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+VBC HIPPOGRIFF
+Le Véhicule Blindé de Combat Hippogriff combine la vitesse et l’agilité
+avec une gamme d’armes montées sur tourelle capables de faire face à
+n’importe quelle situation. Excellents véhicules de riposte rapide adaptés
+aux missions d’escorte, de reconnaissance en force, et de contre-charge
+blindée, ils sont le fléau d’ennemis au gabarit bien supérieur au leur.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Chaque figurine (n’importe quel nombre) peut remplacer sa mitrailleuse par 1 fuseur.
+■ Chaque figurine (n’importe quel nombre) peut remplacer son Canon Vigilator par 1 des choix suivants :
+
+■ 1-2 VBC Hippogriff
+
+◦ 1 canon gatling Chiron
+◦ 1 canon à fusion
+◦ 1 canon laser
+
+MOTS-CLÉS : Véhicule, Imperium, Fumée, Escadron, Châssis, VBC Hippogriff
+
+Chaque figurine est équipée de : 1 mitrailleuse ;
+1 canon Vigilator ; 1 coque blindée.
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+VFR CENTAUR
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+7
+
+3+
+
+10
+
+7+
+
+2
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+36"
+
+3
+
+4+
+
+4
+
+0
+
+1
+
+BASE : Destruction Néfaste D3, Pont de Tir 12
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Coque blindée
+
+Mêlée
+
+3
+
+4+
+
+6
+
+0
+
+1
+
+Véhicule de Frappe Rapide : Tant qu’une ou plusieurs unités
+sont embarquée dans cette figurine, sauf si cette figurine
+est Ébranlée, ajoutez 1 à la caractéristique de Contrôle
+d’Objectif de cette figurine par tranche de 3 figurines
+(en arrondissant à l’inférieur) embarquée à son bord.
+
+Mitrailleuse sur pivot [TIR RAPIDE 3]
+
+MOTS-CLÉS : Véhicule, Imperium, Fumée, Escadron, Châssis, Transport,
+Transport Assigné, VFR Centaur
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+VFR CENTAUR
+Le Véhicule de Frappe Rapide Centaur fonce sur le champ de bataille
+avec toute une escouade d’infanterie de l’Astra Militarum dans son
+compartiment de transport. Robuste et épuré, ce transport renonce
+à la puissance de feu en faveur de son rôle principal : amener ses
+passagers à destination indemnes et le plus rapidement possible.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 VFR Centaur
+Cette figurine est équipée de : 1 mitrailleuse sur pivot ;
+1 coque blindée.
+
+TRANSPORT
+Cette figurine a une capacité de transport de 12 figurines
+d’Infanterie de l'Astra Militarum. Chaque figurine d’Ogryn
+occupe la place de 3 figurines. Cette figurine ne peut pas
+transporter de figurines d’Artillerie.
+
+MOTS-CLÉS : Véhicule, Imperium, Fumée, Escadron, Châssis, Transport,
+Transport Assigné, VFR Centaur
+
+MOTS-CLÉS DE FACTION :
+Astra Militarum
+
+ASTRA MILITARUM
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu de
+tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Règle d’Armée Commandement Verbal, 3e Paragraphe
+Remplacez par :
+“Jusqu’au début de votre prochaine phase de Commandement, l’unité
+choisie est affectée par cet Ordre. Sauf mention contraire, une unité
+peut être affectée par un seul Ordre à la fois (tout Ordre donné par la
+suite à cette unité remplace l’actuel). On ne peut pas donner d’Ordres
+aux unités Ébranlées, et si une unité affectée par un Ordre devient
+Ébranlée, l’Ordre cesse de l’affecter.”
+
+DÉTACHEMENT DE FORCES COMBINÉES
+Optimisation Commandement Instructeur
+Remplacez par :
+“Figurine d’OFFICIER seulement. Ajoutez 1 au nombre d’Ordres que cet
+OFFICIER peut donner, et il peut donner des Ordres aux :
+▪ Unités de RÉGIMENT.
+▪ Unités d’ESCADRON.
+▪ Unités TITANESQUES.”
+Optimisation Commandement Réactif
+Remplacez 9" par 8".
+
+DÉTACHEMENT D'ASSAUT MOTORISÉ
+Prompte Interception, section Cible
+Remplacez par :
+“1 unité de TRANSPORT de votre armée (unités d’AÉRODYNE et
+TITANESQUES exclues) qui n’est à Portée d’Engagement d’aucune unité
+ennemie, et qui est à 8" ou moins de l’unité ennemie qui vient de finir
+ce mouvement.”
+
+DÉTACHEMENT D'ÉLÉMENT DE RECO
+Règle de Détachement Maîtres du Camouflage
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie est choisie pour
+tirer, les unités de l’ASTRA MILITARUM amies (unités TITANESQUES
+exlues) à plus de 12” de l’unité ennemie ont Discrétion jusqu’à ce que
+cette unité ait tiré.”
+Optimisation Fils de Détente
+Remplacez 9" par 8".
+Stratagème Attirer l'Ennemi, Section Cible
+Remplacez 9" par 8"
+
+Stratagème Grenades d'Entrave, section Effet
+Remplacez par :
+“Choisissez 1 unité ennemie visible à 12" ou moins de votre unité. Quand
+cette unité ennemie déclare une charge, elle a -1 aux jets de charge.”
+
+DÉTACHEMENT DE RÉGIMENT DE SIÈGE
+Règle de Détachement Appui d’Artillerie, Barrage Roulant
+Remplacez par :
+“Jetez 1 D6 pour chaque unité ennemie à plus de 12" des unités des
+figurines de votre armée qui sont sur le champ de bataille  : Sur
+5+, jusqu’à la fin du round de bataille, l’unité ennemie est secouée.
+Tant qu’une unité est secouée, soustrayez 2" à sa caractéristique de
+Mouvement et soustrayez 2 à ses jets de Charge. Le nombre maximum
+d’unités pouvant être secouées par cette règle à chaque round de
+bataille dépend du format de la bataille, comme indiqué ci-dessous.”
+
+FICHES TECHNIQUES
+Castellan Cadien, Commissaire Yarrick, Commandant de Leman Russ,
+Seigneur-Maréchal Dreir, Seigneur Solaire Léontus, Commandant de
+Rogal Dorn, Ursula Creed – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Baneblade, Banehammer, Banesword, Basilisk, Char de Combat
+Leman Russ, Char de Combat Rogal Dorn, Chimera, Commandant de
+Leman Russ, Commandant de Rogal Dorn, Deathstrike, Doomhammer,
+Hellhammer, Hellhound, Hydra, Leman Russ Demolisher, Leman Russ
+Eradicator, Leman Russ Executioner, Leman Russ Exterminator, Leman
+Russ Punisher, Leman Russ Vanquisher, Ligne de Défense Aegis,
+Manticore, Shadowsword, Stormlord, Stormsword, Taurox, Taurox
+Primus, Wyvern – section Mots-clés
+Ajoutez “CHÂSSIS”.
+Troupes de Choc Cadiennes, Combattants des Jungles de Catachan,
+Death Korps de Krieg – section Composition d’Unité
+Supprimez la dernière phrase dans ce qui suit :
+“Cette unité peut avoir jusqu’à deux unités de Meneur attachées à elle,
+à condition que pas plus de 1 de ces unités ne soit une unité ESCOUADE
+D’ÉTAT-MAJOR. Si c’est le cas, et si cette unité de Gardes du Corps est
+détruite, les unités de Meneur qui lui sont attachées deviennent des
+unités séparées, avec leurs Effectifs Initiaux d’origine.”
+Escouade d'État-major Cadienne, Aptitude Cadia Tient!
+Remplacez par :
+“Tant que cette unité inclut une ou plusieurs figurines d'OFFICIERS,
+et qu'elle est à portée d'un objectif, cette unité peut relancer les jets
+d'ébranlement.”
+Basilisk, Aptitude Obus Earthshaker
+Remplacez par : “À votre phase de Tir, après que cette figurine a tiré, si
+une ou plusieurs de ces attaques faites avec son canon Earthshaker ont
+causé une touche contre une unité d’ INFANTERIE ennemie, jusqu’au
+début de votre prochaine phase de Tir, l’unité ennemie est secouée.
+Tant qu’une unité est secouée, soustrayez 2" à sa caractéristique
+de Mouvement et soustrayez 2 à ses jets de Charge.”
+
+Escouade d'État-major de Catachan, Tableau d'Armes de Tir
+Ajoutez les profils suivants :
+Pistolet Bolter [PISTOLET]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+12"
+
+1
+
+4+
+
+4
+
+0
+
+1
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+24"
+
+1
+
+4+
+
+4
+
+0
+
+1
+
+Bolter [TIR RAPIDE 1]
+
+Death Korps de Krieg
+• Tableau d'Armes de Tir : ajoutez le profil suivant :
+Bolter [TIR RAPIDE 1]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+24"
+
+1
+
+4+
+
+4
+
+0
+
+1
+
+• Options d’Équipement, quatrième puce : remplacez par “Chaque
+Maître du Guet du Death Korps (n’importe quel nombre) peut
+remplacer son pistolet laser et son épée tronçonneuse par 1 bolter et 1
+arme de corps à corps.”
+Cavaliers de Krieg, Aptitude Ligne Tampon
+Remplacez par :
+“À la phase de Mouvement adverse, si une unité ennemie finit un
+mouvement à 8" ou moins de cette unité, si cette unité n’est à Portée
+d’Engagement d’aucune unité ennemie, elle peut faire un mouvement
+Normal de jusqu’à 6".”
+Fantômes de Gaunt, aptitude Équipe Clandestine Furtive
+Remplacez par :
+“À la fin du tour adverse, si cette unité est non engagée, vous pouvez
+utiliser cette aptitude. Dans ce cas :
+▪ Placez cette unité en réserve stratégique.
+▪ Cette unité a Frappe en Profondeur jusqu’au début de votre
+prochaine phase de Tir.
+▪ Cette unité doit faire un mouvement d’arrivée à votre prochaine
+phase de Mouvement (y compris à votre premier tour).”
+Kasrkins, Tableaux d'Armes
+Supprimez le profil “arme énergétique”, et ajoutez les profils suivants :
+Pistolet à Plasma - Standard [PISTOLET]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+12"
+
+1
+
+3+
+
+7
+
+-2
+
+1
+
+Pistolet à Plasma - Surcharge [À RISQUE, PISTOLET]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+12"
+
+1
+
+3+
+
+8
+
+-3
+
+2
+
+Épée Tronçonneuse
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+4+
+
+3
+
+0
+
+1
+
+Sapeurs de Krieg, Aptitude Mine Télécommandée
+Remplacez par : “Une fois par bataille, au début de votre phase de Tir,
+vous pouvez choisir 1 unité ennemie à 9" ou moins et visible du porteur
+et jeter 1 D6 : sur 3+, cette unité ennemie subit D3 blessures mortelles,
+ou 2D3 blessures mortelles à la place si c’est une unité de VÉHICULE ou
+de FORTIFICATIONS.”
+
+Escouade d’État-major de Krieg,
+• Tableau d’Armes de Tir, pistolet bolter : Ajoutez “[PISTOLET]”.
+• Options d’Équipement, cinquième puce : Remplacez par “1 Garde
+Impérial Vétéran qui n’est pas équipé de contre-agents alchymiques
+peut remplacer son pistolet laser par 1 des choix suivants :
+▪ 1 pistolet bolter
+▪ 1 pistolet à plasma”
+Escouade d’Armes Lourdes de Krieg
+• Armes de Tir, pistolet laser : Remplacez la caractéristique de Portée
+par : “12"”
+• Aptitude Ultime Devoir : Remplacez par “Tant que la figurine de
+Coordinateur de Tir est sur le champ de bataille, chaque fois qu’une
+figurine de Tireur d’Armes Lourdes est détruite, jetez 1 D6  : sur 3+, ne la
+retirez pas du jeu. La figurine détruite peut tirer après que l’unité de la
+figurine attaquante a résolu ses attaques, puis elle est retirée du jeu.”
+Commandant de Leman Russ, Mort Digne d’un Officier
+Remplacez par :
+“À la phase de Tir adverse, quand cette unité est détruite, avant son jet
+de destruction néfaste, jetez un D6 :
+▪ Sur 2+, ne retirez pas cette figurine du champ de bataille. Une fois
+que l’unité attaquante a tiré, cette unité peut tirer en utilisant le tir
+normal, mais ce faisant, elle peut seulement cibler l’unité ennemie en
+question. Une fois que cette unité a tiré, ou à la fin de la phase (selon
+ce qui advient en premier), résolvez le jet de destruction néfaste de
+cette unité, puis retirez-la du champ de bataille.”
+Seigneur Solaire Léontus, Aptitude Seigneur Solaire
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Seigneur Solaire Leontus, Section Ordres
+Remplacez par :
+“Cet OFFICIER peut donner jusqu’à 3 Ordres aux unités :
+▪ RÉGIMENT
+▪ ESCADRON
+▪ TITANESQUES”
+Escouade d’État-major du Militarum Tempestus
+• Aptitudes de Faction : Ajoutez “Commandement Verbal”.
+• Mots-clés : Supprimez “RÉGIMENT”
+Garde du Corps Ogryn
+• Section Protecteur Loyal : Ajoutez “Cette figurine ne peut pas être
+choisie pour être votre SEIGNEUR DE GUERRE et elle ne peut recevoir
+aucune Optimisation.”
+• Mots-clés : Ajoutez “PERSONNAGE”
+Pupilles du Tempestus
+• Armes de Tir : Remplacez par “3+” la caractéristique de CT du “Pistolet
+bolter”, du “Pistolet à plasma – standard” et du “Pistolet à plasma
+– surcharge”.
+• Aptitudes de Base : Ajoutez “Frappe en Profondeur”
+
+Aquilons du Tempestus
+• Armes de Tir, Pistolet bolter : Remplacez la caractéristique de CT par
+“3+”
+• Aptitude Servosentinelle : Remplacez par “Quand cette unité est
+placée sur le champ de bataille en utilisant l’aptitude Frappe en
+Profondeur, le Tempestor Aquilon peut tirer avec son arme de
+sentinelle (son lance-flammes de sentinelle, lance-grenades de
+sentinelle ou fusil radiant à salve de sentinelle).”
+• Aptitude Saut Précis : Remplacez par “À votre phase de Mouvement,
+Quand cette unité est placée sur le champ de bataille en utilisant
+l’aptitude Frappe en Profondeur, elle peut effectuer un saut précis.
+En ce cas, cette unité peut être placée n’importe où sur le champ de
+bataille à plus de 6" à l’horizontale des unités ennemies, mais jusqu’à
+la fin du tour, elle n’est pas éligible pour déclarer une charge.”
+Ursula Creed, Aptitude Génie Tactique
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Valkyrie
+▪ Profil : Remplacez la valeur de M par “14"” et celle de CO par “-”.
+▪ Mots-clés : Retirez “AÉRODYNE”.
+
+FAQ
+
+Q : Une unité de KASRKINS qui n’est pas ébranlée peut-elle utiliser
+l’aptitude Guerriers d’Élite pour choisir un Ordre ?
+R : Oui.
+Q : Peut-on utiliser le Stratagème “Renforts !” sur une unité Ébranlée ?
+R : Non.
+Q : Si une unité contient deux figurines équipées d’un émetteur vox, puisje tenter de générer 1PC deux fois lorsque l’unité du porteur est ciblée par
+un Stratagème ?
+R : Non.
+Q : Puis-je tenter de générer 1PC d’une unité contenant un émetteur vox,
+lorsque je cible cette unité avec le Stratagème “Renforts !” ?
+R : Non.
+Q : Quand on utilise l’aptitude Barrage Roulant, comment détermine-t-on
+le nombre maximum d’unités pouvant être secouées ?
+R : Vous jetez 1 D6 pour chaque unité ennemie à plus de 12" des
+figurines de votre armée qui sont sur le champ de bataille, dans l’ordre
+de votre choix, une à la fois. Une fois que le nombre maximum d’unités
+ennemies pour le format de la bataille ont été secouées, ne jetez plus
+de dés pour des unités supplémentaires.
+Q : Quand un Garde du Corps Ogryn rejoint une Escouade d’État-major
+du Militarum Tempestus, est-ce que l’unité peut être placée en utilisant
+l’aptitude Frappe en Profondeur ?
+R : Non, car la figurine de Garde du Corps Ogryn n’a pas l’aptitude Frappe
+en Profondeur.
+Q : Si une unité devient affectée par le même Ordre plusieurs fois, est-ce
+que ces Ordres affectent cette unité plusieurs fois ?
+R : Non.
+
+WA R HA M M E R L E G E N D S
+
+CIAPHAS CAIN
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+4+
+
+5
+
+6+
+
+3
+
+SVIN
+
+5+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES DE BASE Meneur, Discrétion
+
+Pistolets Laser [PRÉCISION]
+
+12"
+
+2
+
+2+
+
+3
+
+-1
+
+1
+
+RÈGLES D’ARMÉE
+
+Fuseur [FUSION 2]
+
+12"
+
+1
+
+2+
+
+9
+
+-4
+
+D6
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Épée tronçonneuse et Crosse
+
+Mêlée
+
+6
+
+2+
+
+3
+
+-1
+
+1
+
+ARMES DE TIR
+
+Commandement Verbal
+
+APTITUDES
+Héros de l’Imperium (Aura) : Tant qu’une unité de l’ASTRA
+MILITARUM amie est à 6" de cette figurine, l’unité peut relancer
+les jets d’ébranlement.
+Piégé par ses Prétextes : À l’étape Déployer les Armées, vous devez
+placez cette unité sur le champ de bataille ou embarquée dans une
+unité de TRANSPORT elle-même placée sur le champ de bataille.
+Les aptitudes qui vous permettent de redéployer une unité ou de
+placer une unité en réserve stratégique ne peuvent pas affecter
+cette unité, ni une unité de TRANSPORT dans laquelle cette unité
+est embarquée.
+Néant Psychique : Cette figurine a Insensible à la Douleur 4+
+contre les attaques psychiques et les blessures mortelles.
+Chance Incomparable (Une fois par bataille, per armée) : Au début
+d’une phase, vous pouvez utiliser cette aptitude. Dans ce cas, cette
+figurine a une SvIn de 2+.
+
+MOTS-CLÉS : INFANTERIE; PERSONNAGE; COMMISSAIRE; HÉROS ÉPIQUE; IMPERIUM; OFFICIER
+
+MOTS-CLÉS DE FACTION :
+ASTRA MILITARUM
+
+CIAPHAS CAIN
+
+WA R HA M M E R L E G E N D S
+
+COMPOSITION D’UNITÉ
+▪ 1 figurine de Ciaphas Cain
+Cette figurine est équipée de : 1 Épée tronçonneuse et Crosse ;
+1 Pistolets Laser ; 1 Fuseur.
+Cette figurine peut être assemblée sur un socle individuel ou comme
+deux figurines – Ciaphas Cain et Jurgen – sur des socles séparés. Si
+vous assemblez les figurines séparément, La figurine de Ciaphas Cain
+a les présentes règles et celle de Jurgen est traitée comme un pion.
+
+EMBARQUEMENT
+Tant qu’elle est embarquée dans un TRANSPORT, cette figurine
+occupe la place de 2 figurines.
+
+ORDRES
+Cet OFFICIER peut donner jusqu’à 2 Ordres aux unités de RÉGIMENT.
+Cet OFFICIER peut seulement donner les Ordres Devoir et honneur!,
+Allez ! Allez ! Allez ! et À couvert !.
+
+MOTS-CLÉS : INFANTERIE; PERSONNAGE; COMMISSAIRE; HÉROS ÉPIQUE; IMPERIUM; OFFICIER
+
+MOTS-CLÉS DE FACTION :
+ASTRA MILITARUM
+

@@ -1,0 +1,456 @@
+COMPAGNON DE RENCONTRE
+WARHAMMER
+DOMINATUS
+VERSION 1.1
+QUOI DE NEUF ?
+
+CONSEILS DE RENCONTRE
+WARHAMMER DOMINATUS
+
+▪ Section Générer des Points de Commandement
+(ci-dessous)
+
+Une Rencontre Warhammer Dominatus utilise les
+règles de la pile Dominatus, avec les recommandations
+suivantes :
+
+INTRODUCTION
+
+Bienvenue dans le Compagnon de Rencontre
+Warhammer Dominatus ! Ce document vise à
+vous aider à organiser et disputer une rencontre
+Dominatus. Il utilise le pack Dominatus et la pile de
+Missions de Sceau Capitulaire la plus récente pour
+offrir la meilleure expérience à tous les hobbyistes.
+
+RESOURCES
+
+▪ Chaque joueur doit avoir un pack Dominatus.
+
+MAÎTRE DE GUERRE
+
+▪ L’organisateur de la Rencontre Warhammer est
+le Maître de Guerre.
+
+Les recommendations se présentent comme suit :
+
+▪ Au début de chaque phase de campagne,
+le Maître de Guerre peut choisir le Lieu de cette
+phase, au lieu de le déterminer par un jet de dé.
+
+▪ Conseils de Rencontre Warhammer Dominatus :
+Des recommendations pour adapter le pack
+Dominatus pour une rencontre organisée.
+▪ Séquence de Mission de Rencontre Warhammer
+Dominatus : Des ajustements aux étapes que les
+joueurs suivent normalement pour générer une
+mission et préparer le champ de bataille.
+▪ Appariements : Des conseils pour apparier les joueurs
+équitablement.
+
+▪ Le Maître de Guerre peut demander à un joueur
+de changer d’Alliance (voir Rassembler les Armées,
+plus loin).
+
+CHANGEMENTS À LA FIN DE PHASE DE CAMPAGNE
+▪ Les étapes Acquérir des Reliques et Défausser à la fin
+de chaque phase de campagne sont résolues à l’étape
+Déterminer la Mission de la première bataille de la
+phase de campagne suivante, et non comme décrit
+dans le pack Dominatus.
+
+Note de Conception : Ce compagnon est utilisé aux côtés du
+Compagnon de Rencontre Warhammer, qui contient des conseils sur
+la meilleure utilisation de la Pile de Mission de Sceau Capitulaire lors
+d’une Rencontre Warhammer, ainsi que des dispositions de terrain
+recommandées. Il se trouve sur warhammer-community.com.
+
+▪ Les bonus de lieux Ravitaillement Récent et Mise
+à l’Épreuve sont résolus à l’étape Déterminer la
+Mission de la première bataille de la phase de
+campagne suivante, et non comme décrit dans
+le pack Dominatus.
+
+GÉNÉRER DES POINTS
+DE COMMANDEMENT
+
+À l'exclusion des PC de Base, chaque joueur gagne un
+maximum de 1PC par round de bataille (y compris le PC
+gagné quand un joueur défausse une carte de Mission
+Secondaire active).
+
+▪ Le bonus de lieu Augures Favorables est résolu
+comme décrit dans le pack Dominatus, mais nous
+recommandons que chaque joueur le fasse en
+présence d’un joueur d’une autre Alliance.
+
+1
+
+SÉQUENCE DE MISSION DE
+RENCONTRE WARHAMMER
+DOMINATUS
+
+4
+
+CRÉER LE CHAMP DE BATAILLE
+
+5
+
+DÉTERMINER L’ATTAQUANT ET LE DÉFENSEUR
+
+Avant de se rendre à une Rencontre Warhammer
+Dominatus, chaque joueur achève l’étape suivante :
+
+1
+
+RASSEMBLER LES ARMÉES
+ assemblez les armées comme décrit dans
+R
+l’appli Warhammer 40,000, avec l’exception
+suivante : une fois qu’un joueur a rassemblé
+son armée, il choisit une carte de Disposition
+des Forces qui lui est accessible et une Alliance,
+comme décrit dans le pack Dominatus, puis il le
+note sur sa feuille d’armée.
+
+6
+
+DÉTERMINER LA MISSION
+
+▪ Lisez à voix haute les règles de zone de
+guerre pour cette phase sur votre carte de
+Lieu – elles s’appliquent à la bataille à venir.
+▪ Si les deux joueurs souhaitent tenter des Intentions
+lors de la bataille (sinon, voir Renoncer aux Intentions,
+ci-dessous), n’utilisez pas les Missions Principales de
+votre pile de missions. À la place, après avoir révélé les
+cartes de Disposition des Forces, les joueurs utilisent
+leur carte de Briefing d’Alliance actuelle et le tableau
+qu’elle contient pour comparer leur Disposition des
+Forces à celle de leur adversaire. Cette combinaison
+indiquera une carte d’Intention, qui précisera la
+Mission Principale à utiliser à cette bataille.
+
+CHOISIR LES MISSIONS SECONDAIRES
+L es cartes de Mission Secondaire détaillent
+des façons supplémentaires de marquer des
+PdV. Chaque joueur note à présent en secret
+s’il utilisera les Missions Secondaires Tactiques
+ou Fixes. S’il choisit les Missions Fixes, il doit
+également noter les deux Missions Fixes qu’il
+utilisera (voir ci-dessous). Les joueurs révèlent
+ensuite ces choix.
+
+MISSIONS FIXES
+L es Missions Fixes sont marquées du symbole
+ci-contre. Si vous les utilisez, placez les cartes de
+Missions Fixes que vous avez choisies faces visibles.
+Les Missions Fixes ne peuvent pas être défaussées
+et sont actives tout au long de la bataille.
+
+MISSIONS TACTIQUES
+
+Note de Conception : Que les joueurs souhaitent ou non
+tenter des Intentions, les cartes de Disposition des Forces
+sont utilisées pour déterminer une disposition du terrain,
+comme décrit ci-dessous.
+
+Si vous utilisez les Missions Tactiques, mélangez votre
+pile de Missions Secondaires et posez-la face cachée.
+▪ Au début de votre phase de Commandement, piochez
+deux cartes de votre pile de Missions Secondaires
+et posez-les faces visibles ; ces deux Missions
+Secondaires sont actives pour vous.
+▪ (Une fois par Bataille) À la fin de votre phase de
+Commandement, vous pouvez dépenser 1PC pour
+défausser une de vos cartes de Mission Secondaire
+actives et en piocher une nouvelle.
+
+RENONCER AUX INTENTIONS
+Si un ou les deux joueurs renoncent à tenter des
+Intentions lors d’une bataille, déterminez les Missions
+Principales en comparant les cartes de Disposition
+des Forces. Chaque joueur trouve le symbole de
+Disposition des Forces adverse sur sa carte de
+Disposition des Forces La Mission Principale listée en
+dessous de ce symbole est la Mission Principale de ce
+joueur, qui décrit comment marquer des PdV. Seul un
+joueur qui a renoncé aux Intentions peut marquer des
+PdV grâce à cette Mission Principale. Un joueur qui a
+opté pour une Intention ne peut pas marquer de PdV
+de cette Mission Principale et doit utiliser à la place
+la Mission Princiaple sur sa carte d’Intentions.
+
+3
+
+L es joueurs consultent l’agencement choisi
+et s’accordent pour déterminer quels bords
+du champ de bataille qu'ils ont agencé
+correspondent aux bords du champ de bataille
+d’Attaquant et de Défenseur notés sur la carte.
+Tirez au dé : le gagnant décide qui sera
+l’Attaquant et qui sera le Défenseur.
+
+Une bataille de Rencontre Warhammer Dominatus est
+alors jouée en achevant les étapes suivantes :
+
+2
+
+L es missions sont jouées sur des champs de
+bataille rectangulaires mesurant 44" par 60". Les
+joueurs placent des zones de terrain comme
+indiqué sur l’agencement choisi, puis ils placent
+des éléments de terrain sur ces zones de terrain
+comme indiqué sur l’agencement choisi.
+
+ACCOMPLIR DES MISSIONS SECONDAIRES
+À la fin du tour de chaque joueur, chaque joueur fait ce
+qui suit, en commençant par le joueur dont c’est le tour :
+▪ Tout d’abord, si vous remplissez les conditions d’une
+ou plusieurs de vos Missions Secondaires, vous
+pouvez gagner les PdV spécifiés sur la carte concernée.
+Dans ce cas, si vous utilisez les Missions Secondaires
+Tactiques, défaussez cette carte de Mission
+Secondaire : elle est accomplie.
+▪ Puis, si c’est votre tour et si vous utilisez les Missions
+Secondaires Tactiques, vous pouvez défausser une ou
+plusieurs de vos Missions Secondaires actives. Dans ce
+cas, vous gagnez 1PC.
+
+DETERMINER UN AGENCEMENT
+C haque combinaison de Missions Principales a
+trois agencements recommandés, notés A, B et C.
+Ils se trouvent dans l’Appli Warhammer 40,000
+et le Compagnon de Rencontre Warhammer.
+Selon les directives du Maître de Guerre, les
+joueurs utilisent un agencement spécifié ou tiré
+au sort.
+
+2
+
+7
+
+DÉCLARER LES FORMATIONS DE COMBAT
+
+14
+
+L es joueurs notent en secret et dans cet ordre:
+▪ Les 3 cartes d’Amélioration maximum qu’ils ont
+gagnées pendant la campagne, et les unités amies
+auxquelles chacune de ces cartes a été attribuée
+jusqu’à la fin de la bataille (une unité donnée peut
+avoir une seule carte d’Amélioration maximum).
+▪ Lesquelles de leurs unités commenceront la bataille
+embarquées dans quels TRANSPORTS.
+▪ Lesquelles de leurs unités commenceront la bataille
+en réserve stratégique.
+
+DÉTERMINER LE VAINQUEUR
+C haque joueur marque 10PdV si son armée est
+peinte au standard Paré au Combat. À la fin de
+la bataille, le joueur qui a marqué le plus de
+PdV est déclaré vainqueur. Si les joueurs en ont
+marqué le même nombre, la bataille est une
+égalité. Le maximum de PdV qu’on peut marquer
+depuis chaque source est détaillé ci-dessous.
+Tout PdV marqué au-delà de ces maximums
+est ignoré.
+SOURCE DE PdV
+
+PdV MAXIMUM
+
+MISSION PRINCIPALE
+
+45PdV
+Jusqu’à 15PdV par
+round de bataille
+
+MISSIONS SECONDAIRES
+
+45PdV
+Jusqu’à 15PdV par
+round de bataille*
+
+ARMÉE PARÉE AU COMBAT
+
+10PdV
+
+Les deux joueurs révèlent ensuite leurs choix.
+
+8
+
+9
+
+DÉPLOYER LES ARMÉES
+L es joueurs placent à tour de rôle leurs unités
+(sauf celles qui sont en réserve stratégique),
+une à la fois, entièrement dans leur zone de
+déploiement, en commençant par le Défenseur.
+Si un joueur place une unité TITANESQUE quand
+c’est son tour de placer une unité, il passe son
+tour suivant pour placer une unité. Si un joueur
+a terminé de déployer ses unités, son adversaire
+déploie alors le reste de ses unités.
+
+* De plus, vous pouvez gagner un maximum de
+20PdV par carte de Mission Secondaire Fixe.
+Une fois qu’un vainqueur est déterminé, chaque
+joueur qui a choisi de tenter une Intention
+lors de la bataille vérifie les conditions de sa
+carte d’Intention. Si elles sont remplies, ce
+joueur prend le nombre de cartes d’Intention
+Accomplie indiqué.
+
+REDÉPLOYER DES UNITÉS
+C ertaines règles autorisent de redéployer
+certaines unités après le déploiement des
+armées. Sauf mention contraire, résolvez ces
+règles à cette étape. Les joueurs résolvent
+ces règles tour à tour, en commençant par
+l’Attaquant. Les unités placées en réserve
+stratégique à cette étape ne comptent pas
+dans la valeur en points combinée de vos
+unités de réserve stratégique.
+
+PENDANT LES PHASES DE CAMPAGNE 1 ET 2
+Le vainqueur pioche au hasard 1 carte d’Honneur de
+Bataille de la pile de cette phase, et son adversaire
+pioche au hasard 1 carte de Talent de Bataille. Si la
+bataille est une égalité, les deux joueurs piochent au
+hasard une carte de Talent de Bataille.
+
+10
+
+DÉTERMINER LE PREMIER TOUR
+
+11
+
+RÉSOUDRE LES APTITUDES DE PRÉBATAILLE
+L es joueurs résolvent à tour de rôle les règles de
+prébataille que peuvent avoir les unités de leur
+armée, en commençant par le joueur qui prend
+le premier tour.
+
+Si un joueur a gagné une ou plusieurs carte d’Intention
+Accomplie de la bataille, il pioche au hasard 1 carte
+supplémentaire du même type au même moment. Ce
+joueur choisit alors 1 des cartes piochées à conserver, et
+repose les autres dans leurs piles respectives.
+
+12
+
+COMMENCER LA BATAILLE
+
+PENDANT LA PHASE DE CAMPAGNE 3
+
+Le premier round de bataille commence.
+
+13
+
+TERMINER LA BATAILLE
+
+Le vainqueur gagne la carte d’Honneur de Bataille de la
+phase 3, Voie de la Conquête.
+
+Tirez au dé : le gagnant prend le premier tour.
+
+L a bataille prend fin après que cinq rounds de
+bataille ont été résolus. Si un joueur n’a pas de
+figurines restantes dans son armée au début de
+son tour, l’autre joueur peut continuer de jouer
+ses tours jusqu’à ce que la bataille se termine.
+
+3
+
+NOTES DE CONCEPTION
+
+CONDITIONS “CUMULATIF” ET “OU”
+
+Certaines cartes incluent une condition notée “cumulatif” qui suit une condition
+normale. Si un joueur remplit la condition cumulative, il gagne les PdV pour celle-ci
+et pour la condition normale.
+Certaines cartes incluent une ou plusieurs conditions notées “ou” qui suivent une
+condition normale. Un joueur peut gagner des PdV d’une seule de ces conditions
+ou de la condition normale.
+
+QUITTER LE CHAMP DE BATAILLE
+
+Certaines cartes se réfèrent à une unité ou des unités quittant le champ de bataille.
+Une unité quitte le champ de bataille si elle est détruite, si elle embarque dans un
+TRANSPORT, ou si une règle retire cette unité du champ de bataille (ex. pour la placer
+en réserve stratégique).
+
+UN(E)
+
+Quand une carte stipule “un(e)”, souligné, cela signifie un(e) seul(e), pas un(e)
+ou plusieurs.
+
+PDV JUSQU’À UNE CERTAINE LIMITE
+
+Certaines cartes accordent des PdV jusqu’à une certaine limite, ex. (jusqu’à 5VP).
+En pareil cas, les PdV marqués au-delà de cette limite sont ignorés.
+
+LORSQUE PIOCHÉE
+
+Certaines cartes de Mission Secondaire commencent par une section “Lorsque
+Piochée”. Notez que cette section s’applique seulement si vous utilisez les Missions
+Secondaires Tactiques.
+
+4
+
+APPARIEMENTS
+
+Il y a mille et une façons de gérer une Rencontre
+Warhammer. Les grands concepts comme l’appariement
+des joueurs de score égal sont simples, mais les
+nuances d’un tournoi de Warhammer réussi sont
+l’objet de maints débats et sujettes à évolution.
+Lors d’un événement Dominatus, les joueurs seront
+appariés avec un joueur de l’autre Alliance, mais par
+ailleurs, ces principes sous-tendent la plupart des
+rencontres officielles Games Workshop, et servent à les
+rendre les plus équitables et agréables possibles pour
+tous participants.
+
+APPARIER LES JOUEURS
+
+Si dans la plupart des tournois l’appariement de la
+première ronde est aléatoire, le reclassement peut se
+faire de plusieurs manières. Le premier critère doit
+presque toujours être le palmarès actuel du joueur, c.à-d. qu’un joueur à 3-1 rencontrera un autre joueur à 3-1
+et ainsi de suite. Or, à la plupart des rondes les joueurs
+seront nombreux à avoir le même palmarès, donc les
+critères d’appariement secondaires qu’on peut retenir
+pour un événement peuvent avoir un impact sensible
+sur le ressenti des joueurs. Nous recommandons
+d’apparier les joueurs selon les critères suivants :
+▪ En premier – au palmarès (c.-à-d. le nombre de
+victoires, défaites et égalités).
+▪ En deuxième – au parcours (c.-à-d. selon les rondes
+auxquelles un joueur a gagné ou perdu ses parties).
+▪ En troisième – en tirant au sort entre les joueurs sont
+les premiers et deuxièmes critères sont identiques.
+
+PARCOURS
+Le "parcours" d’un joueur ne recense pas ses
+victoires et défaites, mais le moment auquel elles
+sont survenues. L’appariement au parcours tend
+à faire se rencontrer des joueurs en fonction de
+leur expérience commune, ce qui contribue au bon
+moment que passent tous les participants.
+Prenons par exemple deux joueurs à 3-1. L’un a
+perdu sa première partie, suite à quoi il n’espère
+sans doute plus guère finir en tête du classement
+final, mais il est probablement de bonne humeur
+s’il vient de remporter trois victoires coup sur coup.
+L’autre a gagné ses trois premières parties, puis il
+a perdu la quatrième, une déception après avoir
+été à 3-0. Si ces deux joueurs s’affrontent, le plaisir
+qu’ils en retirent peut être très différent de par leur
+état émotionnel du moment. Grâce au parcours,
+les joueurs abordent leur partie en ayant vécu
+une expérience récente analogue, ce qui rend leur
+nouvelle partie de Warhammer bien plus amicale.
+
+5
+

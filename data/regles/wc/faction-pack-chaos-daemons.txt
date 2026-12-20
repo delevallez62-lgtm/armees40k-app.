@@ -1,0 +1,9257 @@
+DÉMONS DU CHAOS
+PACK DE FACTION : VERSION 1.3
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Règles d'Armée: Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent
+orchestrer de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude
+est votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+▪ Détachement de Légion de l'Ombre, Règle de Détachement Premier
+Prince du Chaos, Aptitude Marionnettes Pénombrales : Remplacez par :
+“Unités de TZEENTCHde la LÉGION DE L’OMBRE seulement.
+▫ À la phase de Tir adverse, quand une unité ennemie est choisie
+pour tirer, les unités de TZEENTCH de la LÉGION DE L’OMBRE amies
+à plus de 12" de ladite unité ennemie ont Discrérion jusqu’à
+ce qu'elle ait tiré.
+▫ Les attaques de mêlée qui ciblent cette unité ont -1 aux
+jets de touche.”
+
+▪ Prince Démon du Chaos, Aptitude de Fiche Technique Prince des
+Ténèbres : Remplacez par :
+“Tant qu'une unité des LEGIONES DAEMONICA amie est à 6" ou moins
+de cette unité, l'unité amie est dissimulée:
+▫ Tant qu’une unité est dissimulée, quand une unité ennemie est
+choisie pour tirer, les unités amies dissimulée à plus de 12" de
+ladite unité ennemie ont Discrétion jusqu'à ce qu'elle ait tiré.”
+▪ Kairos Fateweaver, Aptitude Une Tête Regarde Vers l'Avenir :
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) :
+Quand vous ciblez cette unité avec un stratagème de base, cette
+utilisation coûte -1 PC.”
+▪ Be’lakor, Buveur de Sang, Grand Immonde, Kairos Fateweaver,
+Gardien des Secrets, Duc du Changement, Rotigus, Shalaxi Helbane,
+Skarbrand – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+
+SOMMAIRE
+
+Index : Démons du Chaos��������������������������������������������������������������2
+Détachements���������������������������������������������������������������������������120
+Cavalcade du Chaos����������������������������������������������������������������������������� 120
+Seigneurs du Warp�������������������������������������������������������������������������������� 121
+Marée Warp��������������������������������������������������������������������������������������������� 122
+Légions du Sang������������������������������������������������������������������������������������ 123
+Légions Scintillantes���������������������������������������������������������������������������� 125
+Légion de la Peste��������������������������������������������������������������������������������� 127
+Légion de l'Excès����������������������������������������������������������������������������������� 129
+Mises à Jour de Règles��������������������������������������������������������������130
+
+DÉMONS DU CHAOS
+
+RÈGLE D’ARMÉE
+Quand les démons se déversent dans l’espace réel, des maelströms d’énergie warp déferlent dans leur sillage.
+Les émotions se manifestent et des forces cauchemardesques refaçonnent le paysage tandis que les mortels
+sombrent dans la folie. Être englouti dans ces tempêtes revient à vivre dans des conditions anathèmes aux lois
+de la physique, et suscite une terreur primordiale qui n’épargne personne.
+
+L’OMBRE DU CHAOS
+Si votre Faction d’Armée est Legiones Daemonica,
+certaines zones du champ de bataille sont
+considérées comme étant dans l’Ombre du Chaos
+de votre armée, comme suit :
+■ Votre zone de déploiement est toujours dans
+l’Ombre du Chaos de votre armée.
+■ Au début de n’importe quelle phase, si vous
+contrôlez au moins la moitié des pions d’objectif
+dans le No Man’s Land, jusqu’à la fin de cette phase,
+le No Man’s Land est dans l’Ombre du Chaos de
+votre armée.
+■ Au début de n’importe quelle phase, si vous
+contrôlez au moins la moitié des pions d’objectif
+dans la zone de déploiement adverse, jusqu’à la fin
+de cette phase, la zone de déploiement adverse est
+dans l’Ombre du Chaos de votre armée.
+
+MANIFESTATION DÉMONIAQUE
+Tant qu’une unité Legiones Daemonica de votre
+armée est dans l’Ombre du Chaos de votre armée,
+chaque fois que l’unité fait un jet d’ébranlement, elle
+a +1 à ce jet et, s’il est réussi, une figurine de l’unité
+soigne D3 points de vie (à la place, si l’unité est de
+Ligne et si ce jet est réussi, vous pouvez restituer
+D3 figurines détruites (figurines de Personnage
+exclues) maximum).
+
+TERREUR DÉMONIAQUE
+Tant qu’une unité ennemie est dans l’Ombre du
+Chaos de votre armée, et/ou est à 6" d’une ou
+plusieurs unités Buveur de Sang, Grand Immonde,
+Kairos Fateweaver, Gardien des Secrets, Duc
+du Changement, Rotigus, Shalaxi Helbane ou
+Skarbrand de votre armée, chaque fois que cette
+unité fait un test d’Ébranlement, soustrayez 1 à ce
+test et, si ce test est raté, cette unité ennemie subit
+D3 blessures mortelles.
+
+DÉMONS DU CHAOS
+
+RÈGLE D’ARMÉE
+PACTES DÉMONIAQUES
+
+COMMANDANT STRATÉGIQUE
+
+Quand les séides mortels des Dieux Sombres
+vont en guerre, les plus favorisés d’entre eux sont
+accompagnés d’entités démoniaques.
+
+Par l’expérience, l’instinct ou l’artifice, certains
+chefs peuvent orchestrer de magistrales
+conquêtes stratégiques.
+
+Si toutes les figurines de votre armée ont le mot-clé
+Chevalier du Chaos ou Hereticus Astartes, vous
+pouvez inclure des unités Legiones Daemonica
+dans votre armée, même si elles n’ont pas le mot-clé
+de Faction que vous avez choisi à l’étape Choisir
+une Faction d’Armée. La somme des coûts en points
+des unités que vous pouvez ainsi inclure dépend du
+format de la bataille :
+
+Au début du round de bataille, si une figurine avec
+cette aptitude est votre Seigneur de Guerre,
+gagnez 1PC.
+
+■ Incursion		
+■ Force de Frappe
+■ Offensive		
+
+Jusqu’à 250 pts
+Jusqu’à 500 pts
+Jusqu’à 750 pts
+
+Aucune de ces figurines ne peut être votre
+Seigneur de Guerre, et elles ne peuvent pas
+recevoir d’Optimisations.
+De plus, pour chacun des mots-clés suivants,
+le nombre d’unités non-Ligne ayant ce mot-clé
+que vous incluez de cette façon ne peut pas être
+supérieur au nombre d’unités Ligne ayant ce mot-clé
+que vous incluez de cette façon :
+■ Khorne
+■ Tzeentch
+■ Nurgle
+■ Slaanesh
+
+DÉMONS DU CHAOS – INCURSION DÉMONIAQUE
+
+RÈGLE DE DÉTACHEMENT
+Si votre Faction d’Armée est Legiones Daemonica,
+vous pouvez utiliser cette règle de Détachement
+d’Incursion Démoniaque.
+
+FAILLES WARP
+Les légions démoniaques éventrent la trame
+de l’espace réel et des entités maléfiques se
+manifestent comme autant de fantômes issus de
+cauchemars indicibles. Pire encore, la terreur et
+la panique se répandent sur leurs victimes, et les
+mortels n’en deviennent que des proies plus faciles
+pour les entités venues du warp.
+Chaque fois qu’une unité Legiones Daemonica
+de votre armée est placée sur le champ de bataille
+en utilisant l’aptitude Frappe en Profondeur, si elle
+est placée entièrement dans l’Ombre du Chaos de
+votre armée, et/ou si elle est placée entièrement
+à 6" d’une ou plusieurs unités Buveur de Sang,
+Grand Immonde, Kairos Fateweaver, Gardien des
+Secrets, Duc du Changement, Rotigus, Shalaxi
+Helbane ou Skarbrand amies avec qui elle a le
+mot-clé Khorne, Tzeentch, Nurgle ou Slaanesh
+en commun, elle peut être placée n’importe où à
+plus de 6" à l’horizontale des figurines ennemies,
+au lieu d’à plus de 9".
+
+DÉMONS DU CHAOS – INCURSION DÉMONIAQUE
+
+STRATAGÈMES
+Si vous utilisez la règle de Détachement d’Incursion Démoniaque, vous pouvez utiliser ces Stratagèmes
+d’Incursion Démoniaque.
+
+1PC
+
+CORROMPRE L’ESPACE RÉEL
+
+BREUVAGE DE TERREUR
+
+INCURSION DÉMONIAQUE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+INCURSION DÉMONIAQUE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Les démons éprouvent le besoin de
+profaner et corrompre le moindre recoin
+de l’espace réel pour entretenir leur
+enveloppe contre-nature.
+
+La peur des proies mortelles est telle un
+élixir enivrant pour les démons, dont chaque
+gorgée revigore les corps et appelle même
+de nouvelles entités par-delà le voile.
+
+QUAND : Au début de n’importe quelle
+phase de Commandement.
+
+QUAND : À votre phase de Tir ou à la phase
+de Combat.
+
+CIBLE : 1 unité Legiones Daemonica de
+votre armée qui est à portée d’un pion
+d’objectif que vous contrôlez.
+
+CIBLE : 1 unité Legiones Daemonica de
+votre armée qui n’a pas été choisie pour
+tirer ou combattre à cette phase.
+
+EFFET : Ce pion d’objectif est considéré
+comme Corrompu et reste sous votre
+contrôle, même si vous n’avez pas de
+figurine à portée de lui, jusqu’à ce que
+votre adversaire le contrôle au début ou
+à la fin de n’importe quel tour. De plus,
+tant qu’un pion d’objectif est Corrompu
+et sous votre contrôle, la zone du champ
+de bataille à 6" de ce pion d’objectif est
+considérée comme étant dans l’Ombre
+du Chaos de votre armée.
+
+EFFET : Jusqu’à la fin de la phase, améliorez
+de 1 la caractéristique de Pénétration
+d’Armure des armes dont sont équipées les
+figurines de cette unité. De plus, jusqu’à la
+fin de la phase, chaque fois qu’une de ces
+armes cible une unité qui est Ébranlée,
+vous pouvez relancer le jet de Blessure.
+
+REGAIN WARP
+INCURSION DÉMONIAQUE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+1PC
+
+Les vents du warp soufflent fort,
+renforçant les démons et leur conférant
+une vitesse et une férocité surnaturelles.
+QUAND : À votre phase de Charge.
+CIBLE : 1 unité Legiones Daemonica
+de votre armée qui est dans l’Ombre du
+Chaos de votre armée.
+EFFET : Jusqu’à la fin de la phase, votre
+unité est éligible pour déclarer une charge
+à un tour où elle a Avancé.
+
+RÉSIDENTS DU WARP
+INCURSION DÉMONIAQUE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Toujours à l’affût dans le warp, les démons
+attendront que les barrières entre les
+royaumes s’amoindrissent afin de
+s’insinuer dans l’espace réel.
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité Legiones Daemonica de
+votre armée qui arrive en utilisant l’aptitude
+Frappe en Profondeur à cette phase.
+EFFET : Votre unité peut être placée
+n’importe où sur le champ de bataille
+à plus de 6" à l’horizontale des
+figurines ennemies.
+
+DÉMONS DU CHAOS – INCURSION DÉMONIAQUE
+
+STRATAGÈMES
+Si vous utilisez la règle de Détachement d’Incursion Démoniaque, vous pouvez utiliser ces Stratagèmes
+d’Incursion Démoniaque.
+
+1PC
+
+LE ROYAUME DU CHAOS
+
+INVULNÉRABILITÉ DÉMONIAQUE
+
+INCURSION DÉMONIAQUE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+INCURSION DÉMONIAQUE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Quand l’énergie du warp sourde dans
+l’espace réel, les Legiones Daemonica
+peuvent faire apparaître des portails flottant
+dans l’air pour retourner dans leur enfer
+avant de se rematérialiser au cœur des lignes
+ennemies un cillement plus tard.
+
+Les démons sont la démence manifestée.
+Leur corps est fait de la substance même
+du warp, et il est bien difficile de les détruire
+selon les méthodes conventionnelles.
+
+QUAND : À la fin de la phase de
+Combat adverse.
+CIBLE : Jusqu’à 2 unités Legiones
+Daemonica de votre armée qui sont dans
+l’Ombre du Chaos de votre armée, ou 1 autre
+unité Legiones Daemonica de votre armée.
+EFFET :
+• Placez votre unité en
+réserve stratégique.
+• Votre unité doit faire un mouvement
+d’arrivée à votre prochaine phase
+de Mouvement (y compris à votre
+premier tour).
+RESTRICTIONS : Vous ne pouvez pas cibler
+d’unités qui sont à Portée d’Engagement
+d’une ou plusieurs unités ennemies avec
+ce Stratagème.
+
+1PC
+
+QUAND : À la phase de Tir adverse, juste
+après qu’une unité ennemie a choisi
+ses cibles.
+CIBLE : 1 unité Legiones Daemonica
+de votre armée qui a été choisie comme
+cible d’au moins 1 attaque de cette
+unité ennemie.
+EFFET : Jusqu’à la fin de la phase, à
+chaque jet de sauvegarde invulnérable
+pour une figurine de votre unité, relancez
+tout jet de sauvegarde de 1.
+
+DÉMONS DU CHAOS – INCURSION DÉMONIAQUE
+
+OPTIMISATIONS
+
+Si vous utilisez la règle de Détachement d’Incursion Démoniaque, vous pouvez utiliser ces Optimisations
+d’Incursion Démoniaque.
+
+A’RGATH, LE ROI DES LAMES
+
+LE DON SANS FIN
+
+Lorsqu’un démon est lié à une arme par son maître
+infernal, il se soumet rarement volontiers à cette
+terrible incarcération. On ne peut pas en dire autant
+d’A’rgath. Une vie de massacre et de dévouement
+récompensa ce boucher du statut de démon. Sa
+dévotion à Khorne était telle qu’au lieu d’accepter
+l’immortalité comme Prince Démon, il choisit de
+prendre la forme d’une lame afin de pouvoir répandre
+le sang des plus grands ennemis de Seigneur des
+Batailles. Guidé par l’esprit d’A’rgath, le porteur de
+l’arme devient presque invincible. Les champions
+rivaux et les héros mortels ayant péri sous son
+tranchant sont innombrables.
+
+Seuls les démons de la peste les plus accomplis
+bénéficient du Don Sans Fin. Cette maladie d’une
+indicible malveillance et d’une bienfaisance
+répugnante, voit sa virulence osciller d’un extrême
+à l’autre. Sa seule constante est sa capacité à suturer
+les plaies, même les plus profondes. À certains
+moments, des bactéries infernales se multiplient
+jusqu’à combler les entailles de chair démoniaque.
+À d’autres, des vapeurs pestilentielles s’élèvent de la
+gueule du démon, voilant sa silhouette ravagée avant
+de se dissiper pour révéler une forme guérie de toutes
+ses blessures récentes.
+
+Figurine Legiones Daemonica Khorne seulement.
+Ajoutez 1 aux caractéristiques d’Attaques et de Force
+des armes de mêlée du porteur. Tant que le porteur
+est dans l’Ombre du Chaos de votre armée, ajoutez 2
+aux caractéristiques d’Attaques et de Force des armes
+de mêlée du porteur à la place.
+
+LE SCEPTRE ÉTERNEL
+Ce bâton luit d’intenses flammes warp. Dès que
+son maître s’en saisit, il se drape lui aussi de
+feu démoniaque. Depuis sa fournaise magenta,
+le porteur démoniaque du Sceptre Éternel peut
+projeter de cinglantes gerbes de feu rose de Tzeentch.
+Il réduit ainsi les armures en cendres et immole
+voire transmute irrévocablement la chair en dessous.
+Figurine Legiones Daemonica Tzeentch seulement.
+Ajoutez 1 à la caractéristique de Force des armes de
+tir du porteur et augmentez de 3" la caractéristique
+de Portée de ces armes. Tant que le porteur est dans
+l’Ombre du Chaos de votre armée, ajoutez 2 à la
+caractéristique de Force des armes de tir du porteur
+et augmentez de 6" la caractéristique de Portée de
+ces armes à la place.
+
+Figurine Legiones Daemonica Nurgle seulement.
+Le porteur a l’aptitude Insensible à la Douleur 5+.
+
+VOLEUSE D’ÂMES
+Cette lame avide engloutit les âmes de ses victimes
+pour insuffler ensuite leur énergie vitale à son porteur.
+Son appétit dévorant provient du Gardien des Secrets
+piégé à l’intérieur de l’arme, une entité arrogante qui
+chercha jadis à dévorer suffisamment d’âmes aeldari
+pour être en mesure de défier Slaanesh. Afin de le
+punir pour son orgueil, Slaanesh l’incarcéra dans
+cette lame, le condamnant à nourrir d’autres démons
+avec son appétit sans fin, sans jamais pouvoir
+se sustenter lui-même.
+Figurine Legiones Daemonica Slaanesh seulement.
+Chaque fois que le porteur détruit une figurine
+ennemie avec une attaque de mêlée, jetez 1 D6, en
+ajoutant 1 au résultat si le porteur est dans l’Ombre
+du Chaos de votre armée. Sur 4+, le porteur récupère
+1 PV perdu.
+
+DÉMONS DU CHAOS – LÉGION DE L’OMBRE
+
+RÈGLE DE DÉTACHEMENT
+Si votre Faction d’Armée est Legiones Daemonica, vous pouvez utiliser cette règle de Détachement de Légion de l’Ombre.
+
+PREMIER PRINCE DU CHAOS
+Élevé au rang de Prince Démon par le pouvoir combiné des quatre Dieux Sombres du Chaos, Be’lakor dégage
+une puissance inimaginable.
+Les unités de votre armée ont les aptitudes qui leur correspondent, présentées ci-dessous.
+
+CARESSE DE L’OMBRE
+L’ombre du Maître des Ténèbres s’étend sur
+ses serfs et dissimule leur approche.
+Unités de Slaanesh de la Légion de l’Ombre
+seulement. Les unités ennemies ne peuvent pas
+cibler cette unité avec des attaques de tir au jugé.
+
+MARIONNETTES
+PÉNOMBRALES
+Les agents mutants du changement invoquent une
+magie illusoire qui plonge l’ennemi dans la confusion.
+Unités de Tzeentch de la Légion de l’Ombre seulement.
+■ In your opponent’s Shooting phase, when an
+enemy unit is selected to shoot, friendly Shadow
+Legion Tzeentch units more than 12” from that
+enemy unit have Stealth until that unit has shot.
+■ Les attaques de mêlée qui ciblent cette unité ont -1
+aux jets de touche.
+
+POURRITURE
+CRÉPUSCULAIRE
+Porté par les volutes d’ombre de Be’lakor, ce fléau
+cause une atrophie musculaire et un flétrissement
+de la peau, ce qui affaiblit grandement ses victimes.
+Unités de Nurgle de Légion de l’Ombre seulement.
+À chaque attaque qui cible cette unité, si la caracté­
+ristique de Force de l’attaque est supérieure à
+la caractéris­tique d’Endurance de cette unité,
+soustrayez 1 au jet de Blessure.
+
+CAPUCHE DU MEURTRIER
+Les plus meurtriers ne se cachent pas
+sous le voile du Maître des Ténèbres. L’ombre s’étend
+devant eux, en leur offrant ainsi une route rapide
+jusqu’au massacre.
+Unités de Khorne de la Légion de l’Ombre
+seulement. Cette unité est éligible pour tirer et
+déclarer une charge à un tour où elle a Avancé.
+
+DISCIPLES OF BE’LAKOR
+L’ego de Be’lakor attire à lui ceux qui ne
+se sont pas encore voués à un seul Dieu du Chaos.
+Leurs pactes de haine sont conclus avec le panthéon
+impie dans son ensemble, et les bienfaits qu’ils
+reçoivent les conduisent au beau milieu de l’ennemi
+en empruntant les chemins de la nuit perpétuelle.
+Unités Universelles de la Légion de
+l’Ombre seulement.
+■ Cette unité a la règle d’armée Sombres Pactes, et
+peut l’utiliser comme décrit dans le Codex : Chaos
+Space Marines, même si votre Faction d’Armée
+n’est pas Hereticus Astartes. Si cette unité est
+Be’lakor, elle réussit automatiquement le test de
+Commandement requis pour les Sombres Pactes.
+■ Les figurines de l’Hereticus Astartes de cette
+unité de la Légion de l’Ombre ont l’aptitude
+Frappe en Profondeur.
+
+DÉMONS DU CHAOS – LÉGION DE L’OMBRE
+
+RÈGLE DE DÉTACHEMENT
+SERFS DU PREMIER PRINCE 
+
+MOTS-CLÉS 
+
+Quand vous rassemblez votre armée, vous ne
+pouvez inclure aucune unité Prince Démon, Prince
+Démon ailé ni unités de Héros Épique (hormis
+Be’lakor), mais vous pouvez inclure les unités
+de l’Hereticus Astartes suivantes :
+
+Be’lakor et les unités de l’Hereticus Astartes
+de votre armée gagnent les mots-clés Légion de
+l’Ombre et Universel.
+
+■ Apôtre Noir
+■ Élus
+■ Escouade Terminator du Chaos
+■ Havocs
+■ Légionnaires
+■ Maître de la Possession
+■ Possédés
+■ Rapaces
+■ Seigneur du Chaos
+■ Seigneur du Chaos à Réacteur Dorsal
+■ Seigneur du Chaos en Armure Terminator
+■ Serres du Warp
+■ Sorcier
+■ Sorcier en Armure Terminator
+■ Unités Damnées
+La valeur en points combinée de ces unités dépend
+du format de la bataille, comme indiqué ci-dessous.
+■ Incursion : Jusqu’à 500 pts
+■ Force de Frappe : Jusqu’à 1000 pts
+■ Offensive : Jusqu’à 1500 pts
+
+Les unités des Legiones Daemonica de votre armée
+gagnent le mot-clé Légion de l’Ombre.
+
+DÉMONS DU CHAOS – LÉGION DE L’OMBRE
+
+STRATAGÈMES
+Si vous utilisez la règle de Détachement de Légion de l’Ombre, vous pouvez utiliser ces Stratagèmes
+de Légion de l’Ombre.
+
+1PC
+
+TRÉPAS FIELLEUX
+
+COURROUX CANALISÉ
+
+LÉGION DE L’OMBRE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+LÉGION DE L’OMBRE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Malveillants jusqu’au bout, les séides de
+Be’lakor consacrent leurs dernières forces
+corporelles et empyréenne à la vengeance,
+et libèrent des torrents d’énergie mortelle
+dans toutes les directions.
+
+Khorne à beau ne pas se soucier de la
+provenance du sang qui coule, Be’lakor est
+plus regardant. Il dirige ses partisans ivres
+de massacre pour qu’ils se déchaînent sur
+les cibles les plus pressantes.
+
+1PC
+
+QUAND : À n’importe quelle phase, juste
+après qu’une unité de la Légion de
+l’Ombre de votre armée a été détruite,
+avant de retirer du champ de bataille
+la dernière figurine de l’unité et avant
+de jeter le moindre dé pour l’aptitude
+Destruction Néfaste.
+
+QUAND : À la phase de Combat.
+CIBLE : 1 unité de la Légion de l’Ombre
+de votre armée qui n’a pas été choisie pour
+combattre à cette phase.
+EFFET : Jusqu’à la fin de la phase, les
+armes de mêlée dont sont équipées les
+figurines de votre unité ont l’aptitude
+[LANCE]. Si votre unité a le mot-clé Khorne,
+jusqu’à la fin de la phase, améliorez de 1
+la caractéristique de Pénétration d’Armure
+de ces armes également.
+
+CIBLE : Cette unité de la Légion de
+l’Ombre. Vous pouvez utiliser ce
+Stratagème sur l’unité même si elle
+vient d’être détruite.
+EFFET : Jetez 1 D6 pour chaque unité
+ennemie qui est à Portée d’Engagement
+de la dernière figurine de votre unité,
+en ajoutant 2 au résultat si votre
+unité a le mot-clé Slaanesh : sur 4-5,
+l’unité ennemie subit D3 blessures
+mortelles ; sur 6+, l’unité ennemie
+subit 3 blessures mortelles.
+
+REFUS DE MOURIR
+LÉGION DE L’OMBRE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+Même la mort ne saurait libérer quiconque
+de la poigne de Be’lakor. Ceux qui le
+mécontentent sont parfois tirés à travers
+le voile pour avoir une ultime chance
+d’impressionner leur maître ou d’affronter
+son courroux.
+QUAND : À votre phase de Commandement.
+CIBLE : 1 unité de la Légion de l’Ombre
+de votre armée.
+EFFET : 1 figurine de votre unité récupère
+jusqu’à 3 PV perdus. De plus, Si votre
+unité a le mot-clé Tzeentch, restituez
+jusqu’à 1 figurine détruite (figurines de
+Personnage exclues) à votre unité avec
+tous ses PV initiaux.
+
+DÉMONS DU CHAOS – LÉGION DE L’OMBRE
+
+STRATAGÈMES
+Si vous utilisez la règle de Détachement de Légion de l’Ombre, vous pouvez utiliser ces Stratagèmes
+de Légion de l’Ombre.
+
+1PC
+
+TÉNÈBRES ENVAHISSANTES
+
+OMBRES LIÉES
+
+LÉGION DE L’OMBRE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+LÉGION DE L’OMBRE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+L’aura de Be’lakor s’étire sur le champ de
+bataille en menant ses serviteurs mortels
+et démoniaques au combat, ces nouveaux
+arrivants combinent leurs tirs pour semer
+la mort chez l’ennemi à couvert.
+QUAND : À votre phase de Tir.
+CIBLE : Jusqu’à 1 unité de l’Hereticus
+Astartes de la Légion de l’Ombre de votre
+armée et jusqu’à 1 unité des Legiones
+Daemonica de la Légion de l’Ombre
+de votre armée. Vous pouvez seulement
+choisir des unités qui sont arrivées depuis
+les Réserves à ce tour.
+EFFET : Jusqu’à la fin de la phase, les armes
+dont sont équipées les figurines de vos unités
+choisies ont l’aptitude [IGNORE LE COUVERT].
+
+CHEMIN D’OMBRE
+LÉGION DE L’OMBRE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+2PC
+
+Une ombre glaciale recouvre l’ennemi qui
+s’approche. Ceux qui parviennent à s’en
+extraire sont transis de terreur lorsque les
+ténèbres s’évanouissent et que l’horrible
+nature de leurs adversaires est révélée.
+QUAND : À la phase de Charge adverse,
+juste après qu’une unité ennemie a déclaré
+une charge.
+CIBLE : 1 unité de la Légion de l’Ombre de
+votre armée qui a été choisie comme cible
+de cette charge.
+EFFET : Jusqu’à la fin de la phase,
+soustrayez 2 aux jets de Charge pour l’unité
+ennemie. De plus, si votre unité a le mot-clé
+Nurgle, l’unité ennemie doit faire un
+test d’Ébranlement.
+
+1PC
+
+Liés par des volutes d’énergie ombrale,
+les partisans mortels et démoniaques de
+Be’lakor sont raflés par sa cape comme des
+pions revenant dans la main de leur maître.
+QUAND : À la fin de la phase de
+Combat adverse.
+CIBLE : Jusqu’à 1 unité de l’Hereticus
+Astartes de la Légion de l’Ombre
+de votre armée et jusqu’à 1 unité des
+Legiones Daemonica de la Légion de
+l’Ombre de votre armée. Vous pouvez
+seulement choisir des unités qui ne
+sont à Portée d’Engagement d’aucune
+unité ennemie.
+EFFET : Retirez ces unités choisies
+du champ de bataille et placez-les en
+Réserve Stratégique.
+
+DÉMONS DU CHAOS – LÉGION DE L’OMBRE
+
+OPTIMISATIONS
+
+Si vous utilisez la règle de Détachement de Légion de l’Ombre, vous pouvez utiliser ces Optimisations de Légion
+de l’Ombre.
+
+OMBRES BONDISSANTES
+
+SE FONDRE DANS LES TÉNÈBRES
+
+Visible par intermittence, ce guerrier traverse
+les ténèbres avec une célérité et une furtivité
+surnaturelles, et en émerge là où on ne l’attend pas.
+
+Après avoir massacré sa proie, ce serf du Maître des
+Ténèbres ouvre un portail par lequel il retourne dans
+d’obscurité pour préparer son prochain assaut.
+
+Figurine de la Légion de l’Ombre seulement.
+Les figurines de l’unité du porteur ont l’aptitude
+Éclaireurs 9".
+
+Figurine de la Légion de l’Ombre seulement. À la fin
+de la phase de Combat, si l’unité du porteur a détruit
+une ou plusieurs unités ennemies à cette phase et
+n’est à Portée d’Engagement d’aucune unité ennemie,
+vous pouvez retirer l’unité du porteur du champ
+de bataille et la placer en Réserve Stratégique.
+
+MANTEAU D’OBSCURITÉ (AURA)
+Ce guerrier est drapé de l’effroyable énergie de
+l’immaterium. D’une pensée, il peut détacher de
+son manteau d’obscurité des volutes de ténèbres
+dont le contact glacé peut éroder la confiance des
+champions les plus déterminés.
+Figurine de la Légion de l’Ombre seulement. Tant
+qu’une unité ennemie est à Portée d’Engagement de
+l’unité du porteur, soustrayez 1 à la caractéristique de
+Contrôle d’Objectif des figurines de l’unité ennemie.
+
+MALVEILLANCE INCARNÉE
+Ce champion du Chaos se sert de son esprit noir
+comme d’une arme en projetant des serres éthériques
+de folie et de fureur qui lacèrent le corps, l’esprit
+et l’âme.
+Figurine de la Légion de l’Ombre seulement.
+Au début de la phase de Combat, choisissez
+1 unité ennemie à Portée d’Engagement de l’unité
+du porteur et jetez 1 D6 : sur 2-5, l’unité ennemie subit
+D3 blessures mortelles ; sur 6, l’unité ennemie subit
+3 blessures mortelles.
+
+SKARBRAND
+M
+
+E
+
+10" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+20
+
+6+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+2D6
+
+N/A
+
+8
+
+-1
+
+1
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Commandant Stratégique
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Massacre et Carnage – frappe
+
+Mêlée
+
+8
+
+2+
+
+16
+
+-4
+
+6
+
+Massacre et Carnage – balayage
+
+Mêlée
+
+16
+
+2+
+
+8
+
+-2
+
+2
+
+Démon Majeur de Khorne (Aura): Tant qu’une unité Legiones
+Daemonica Khorne amie est à 6" de cette figurine, l’unité est
+dans l’Ombre du Chaos de votre armée.
+
+Hurlement de fureur infinie
+[IGNORE LE COUVERT, TORRENT]
+
+ENDOMMAGÉ : 1-7 PV RESTANTS
+Tant que cette figurine a 1-7 PV restants, ajoutez 2 à la caractéristique d’Attaques de Massacre et Carnage
+de cette figurine.
+
+Rage Incarnée (Aura) : Tant qu’une unité Legiones Daemonica
+Khorne amie est à 6" de cette figurine, ajoutez 1 à la
+caractéristique d’Attaques des armes de mêlée dont sont
+équipées les figurines de l’unité.
+Soif de Meurtre (Aura) : Cette unité est éligible pour déclarer
+une charge à un tour où elle a Avancé.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Chaos, Démon, Khorne,
+Skarbrand
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+SKARBRAND
+Sans jamais s’arrêter ni s’apaiser, Skarbrand sillonne l’espace réel en
+taillant en pièces tout ennemi assez malchanceux pour croiser son
+chemin. Pire encore, tous ceux qui se trouvent en présence du démon
+sont saisis par sa soif de meurtre, une folie qui balaye toute forme
+de stratégie pour ne laisser qu’une sauvagerie primitive à la place.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Skarbrand – Héros Épique
+Cette figurine est équipée de : hurlement de fureur infinie ;
+Massacre et Carnage.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Chaos, Démon, Khorne,
+Skarbrand
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+BUVEUR DE SANG
+M
+
+E
+
+12" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+18
+
+6+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Fléau de sang [BLESSURES DÉVASTATRICES]
+
+12"
+
+1
+
+2+
+
+16
+
+-3
+
+D6+1
+
+Souffle de feu d’enfer [IGNORE LE COUVERT, TORRENT]
+
+12"
+
+D6
+
+N/A
+
+5
+
+-1
+
+1
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Commandant Stratégique
+
+Fouet de Khorne
+
+12"
+
+6
+
+2+
+
+8
+
+-1
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Hache de Khorne – frappe
+
+Mêlée
+
+8
+
+2+
+
+14
+
+-4
+
+D3+1
+
+Hache de Khorne – balayage
+
+Mêlée
+
+16
+
+2+
+
+8
+
+-2
+
+1
+
+Grande hache de Khorne – frappe
+
+Mêlée
+
+7
+
+2+
+
+16
+
+-4
+
+D6+2
+
+Grande hache de Khorne – balayage
+
+Mêlée
+
+14
+
+2+
+
+10
+
+-2
+
+2
+
+ENDOMMAGÉ : 1-6 PV RESTANTS
+Tant que cette figurine a 1-6 PV restants, à chaque attaque de cette figurine, soustrayez 1 au jet de
+Touche de cette figurine.
+
+FACTION : L’Ombre du Chaos
+Démon Majeur de Khorne (Aura): Tant qu’une unité Legiones
+Daemonica Khorne amie est à 6” de cette figurine, l’unité est
+dans l’Ombre du Chaos de votre armée.
+Seigneur Démon de Khorne (Aura) : Tant qu’une unité
+Legiones Daemonica Khorne amie est à 6" de cette figurine,
+à chaque attaque de mêlée d’une figurine de l’unité, ajoutez 1
+au jet de Touche.
+Carnage Implacable : À la fin de la phase de Combat, vous
+pouvez choisir 1 unité ennemie à Portée d’Engagement de
+cette figurine et jetez huit D6 : pour chaque résultat de 4+,
+cette unité ennemie subit 1 blessure mortelle.
+
+SAUVEGARDE INVULNÉRABLE
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Vol, Chaos, Démon, Khorne, Buveur de Sang
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+BUVEUR DE SANG
+Les Buveurs de Sang sont des guerriers suprêmes, des incarnations de
+la rage et de la soif meurtrière de Khorne. Commandants et champions
+des légions démoniaques, les Buveurs de Sang sont doués d’une
+habileté martiale incomparable. Ce sont des armes baroques d’une
+puissance effrayante, qui massacrent tout sur leur passage.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ La grande hache de Khorne de cette figurine peut être remplacée par 1 hache de Khorne
+et 1 des choix suivants :
+◦ 1 fléau de sang
+◦ 1 fouet de Khorne
+
+■ 1 Buveur de Sang
+
+MOTS-CLÉS : Monstre, Personnage, Vol, Chaos, Démon, Khorne, Buveur de Sang
+
+Cette figurine est équipée de : souffle de feu d’enfer ;
+grande hache de Khorne
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+PRENEUR DE CRÂNES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+4
+
+4+
+
+5
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Épée du Tueur [BLESSURES DÉVASTATRICES, PRÉCISION]
+
+Mêlée
+
+6
+
+2+
+
+6
+
+-2
+
+3
+
+BASE : Frappe en Profondeur, Meneur
+FACTION : L’Ombre du Chaos
+Seigneur Décapiteur : Tant que cette figurine mène une unité,
+les armes de mêlée dont sont équipées les figurines de l’unité
+ont l’aptitude [BLESSURES DÉVASTATRICES].
+Des Crânes pour Khorne : À chaque attaque de cette figurine
+qui cible une unité Personnage, vous pouvez relancer le jet
+de Touche et vous pouvez relancer le jet de Blessure. Chaque
+fois que cette figurine détruit une unité Personnage ennemie,
+vous gagnez 1PC.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Chaos, Démon, Khorne,
+Preneur de Crânes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+PRENEUR DE CRÂNES
+Le Preneur de Crânes est le bourreau de Khorne. Armé de la terrifiante
+Épée du Tueur, chacun de ses coups décapite un ennemi. Combattant
+à la tête de la Cohorte du Sang, ost terrifiant des plus puissants
+Sanguinaires, le Preneur de Crânes récolte un nombre toujours
+plus grand de crânes pour Khorne.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Preneur de Crânes – Héros Épique
+Cette figurine est équipée de : Épée du Tueur.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Sanguinaires
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Chaos, Démon, Khorne,
+Preneur de Crânes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+MAÎTRE DU SANG
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+4
+
+5+
+
+4
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Lame de sang
+
+Mêlée
+
+5
+
+2+
+
+6
+
+-2
+
+3
+
+BASE : Frappe en Profondeur, Meneur
+FACTION : L’Ombre du Chaos
+Maître du Sang : Tant que cette figurine mène une unité, à chaque
+attaque d’une figurine de l’unité, ajoutez 1 au jet de Blessure.
+Un Chemin Sanglant : Chaque fois que l’unité de cette figurine
+Consolide, elle peut se déplacer de jusqu’à 6" au lieu de
+jusqu’à 3".
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Démon, Khorne, Maître du Sang
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+MAÎTRE DU SANG
+Sortis victorieux de l’horrible Fosse des Crânes, les Maîtres du Sang
+dirigent les osts de Sanguinaires. La présence de ces énormes
+bouchers démoniaques pousse leurs disciples infernaux vers des
+sommets de fureur et de force, alors même que les Maîtres du Sang
+se taillent un chemin sanglant à travers leurs malheureux ennemis.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Maître du Sang
+Cette figurine est équipée de : lame de sang.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Sanguinaires
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Démon, Khorne, Maître du Sang
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+MAÎTRE DES CRÂNES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+7
+
+3+
+
+6
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Lame de sang
+
+Mêlée
+
+5
+
+2+
+
+6
+
+-2
+
+3
+
+BASE : Frappe en Profondeur, Meneur
+
+Corne ferrée de Juggernaut [ATTAQUES BONUS, LANCE]
+
+Mêlée
+
+4
+
+4+
+
+6
+
+-1
+
+1
+
+FACTION : L’Ombre du Chaos
+Fureur du Maître des Crânes : Tant que cette figurine mène
+une unité, chaque fois que l’unité finit un mouvement de
+Charge, jusqu’à la fin du tour, les cornes ferrées de Juggernaut
+dont sont équipées les figurines de l’unité ont l’aptitude
+[BLESSURES DÉVASTATRICES].
+
+Charge Dévastatrice : Chaque fois que l’unité de cette figurine
+finit un mouvement de Charge, chaque unité ennemie à Portée
+d’Engagement de l’unité de cette figurine doit faire un test
+d’Ébranlement.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Personnage, Chaos, Démon, Khorne, Maître des Crânes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+MAÎTRE DES CRÂNES
+Les Maîtres des Crânes chevauchent des montures démoniaques
+appelées Juggernauts. Montés sur ces bêtes d’airain et de fureur en
+fusion, ils mènent la charge de la cavalerie de Khorne au cœur des
+lignes ennemies, taillant, décapitant, empalant et écrasant. Rares
+sont les ennemis capables de résister à cet assaut dévastateur.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Maître des Crânes
+Cette figurine est équipée de : lame de sang ; corne ferrée
+de Juggernaut.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes :
+■ Équarrisseurs
+
+MOTS-CLÉS : Monté, Personnage, Chaos, Démon, Khorne, Maître des Crânes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+MUTILEUR SUR TRÔNE DE SANG
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+9
+
+4+
+
+9
+
+7+
+
+3
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Lames infernales de servants [ATTAQUES BONUS]
+
+Mêlée
+
+4
+
+3+
+
+5
+
+-2
+
+2
+
+BASE : Frappe en Profondeur
+
+Lame de sang
+
+Mêlée
+
+5
+
+2+
+
+6
+
+-2
+
+3
+
+FACTION : L’Ombre du Chaos
+Trône de Sang : Au début de la phase de Combat, choisissez
+1 unité ennemie à 18" et visible de cette figurine. Jusqu’à la fin
+de la phase, chaque fois qu’une unité Legiones Daemonica
+Khorne amie fait une attaque qui cible cette unité ennemie,
+améliorez de 1 les caractéristiques de Force, de Pénétration
+d’Armure et de Dégâts de l’attaque.
+Tueur de Champions : À chaque attaque de cette figurine de
+mêlée qui cible une unité Personnage ou Monstre, vous
+pouvez relancer le jet de Blessure. Chaque fois que cette
+figurine détruit une unité Personnage ou Monstre ennemie,
+cette figurine récupère jusqu’à D6 PV perdus.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Personnage, Chaos, Démon, Khorne,
+Mutileur sur Trône de Sang
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+MUTILEUR SUR TRÔNE DE SANG
+Les plus grands hérauts de Khorne sont les Mutileurs, traversant la bataille
+sur des Machines-démons appelées Trônes de sang. La sagesse infernale
+suggère que ces engins sont façonnés à partir d’éclats du trône du Dieu
+du Sang, et que partout où ils étrillent l’ennemi, les légions de Khorne
+combattent sous le regard du Seigneur des Batailles.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Mutileur sur Trône de Sang
+Cette figurine est équipée de : lames infernales de servants ;
+lame de sang.
+
+MOTS-CLÉS : Monté, Personnage, Chaos, Démon, Khorne,
+Mutileur sur Trône de Sang
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+KARANAK
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+4
+
+7+
+
+5
+
+7+
+
+3
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D6+3
+
+N/A
+
+5
+
+-1
+
+1
+
+BASE : Frappe en Profondeur, Meneur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Crocs perce-âmes [ANTI-PERSONNAGE 3+, PRÉCISION]
+
+Mêlée
+
+6
+
+2+
+
+6
+
+-2
+
+2
+
+Chef de Meute : Tant que cette figurine mène une unité, vous
+pouvez relancer les jets d’Avance et de Charge pour l’unité.
+
+Rugissement ardent [IGNORE LE COUVERT, TORRENT]
+
+Proie du Dieu du Sang : Au début du premier round de bataille,
+choisissez 1 unité ennemie comme proie de cette figurine. Chaque
+fois qu’une figurine de l’unité de cette figurine fait une attaque de
+mêlée qui cible sa proie, vous pouvez relancer le jet de Blessure.
+Chaque fois que la proie de cette figurine est détruite, choisissez
+1 nouvelle unité ennemie comme proie de cette figurine.
+
+APTITUDES D’ÉQUIPEMENT
+Collier d’Airain du Châtiment : Le porteur a l’aptitude
+Insensible à la Douleur 3+ contre les attaques Psychiques
+et les blessures mortelles.
+
+SAUVEGARDE INVULNÉRABLE
+MOTS-CLÉS : Bête, Personnage, Héros Épique, Chaos, Démon, Khorne, Karanak
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+KARANAK
+Karanak piste ceux qui insultent Khorne. Flairant sa proie à travers
+le temps et l’espace, c’est un prédateur implacable. Les hurlements
+incorporels de Karanak convoquent la Chasse Sanglante de Khorne
+pour qu’elle l’accompagne dans sa traque, une cavalcade de démons
+féroces ivres de ravages et de massacres.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Karanak – Héros Épique
+Cette figurine est équipée de : rugissement ardent, crocs
+perce-âmes ; Collier d’Airain du Châtiment.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Molosses de Khorne
+
+MOTS-CLÉS : Bête, Personnage, Héros Épique, Chaos, Démon, Khorne, Karanak
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+SANGUINAIRES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+4
+
+7+
+
+1
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Lame infernale
+
+Mêlée
+
+2
+
+3+
+
+5
+
+-2
+
+2
+
+BASE : Frappe en Profondeur
+FACTION : L’Ombre du Chaos
+Fléau des Couards : Chaque fois qu’une unité ennemie (Monstres
+et Véhicules exclus) à Portée d’Engagement d’une ou plusieurs
+unités de votre armée ayant cette aptitude Bat en Retraite,
+les figurines de l’unité ennemie doivent faire les tests de Fuite
+Désespérée. Ce faisant, si l’unité ennemie est également Ébranlée, soustrayez 1 à chacun de ces tests de Fuite Désespérée.
+
+APTITUDES D’ÉQUIPEMENT
+Icône démoniaque : Les figurines de l’unité du porteur ont
+une caractéristique de Commandement de 6+.
+Instrument du Chaos : Ajoutez 1 aux jets de Charge pour
+l’unité du porteur.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Ligne, Chaos, Démon, Khorne, Sanguinaires
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+SANGUINAIRES
+Les Sanguinaires personnifient la haine et la violence. Attaquant en
+meutes enragées ou en rangs disciplinés, ils découpent leurs victimes
+avec d’infâmes lames infernales. Ces armes rougeoient de la fureur
+de leur porteur, et la moindre blessure infligée peut saigner à blanc
+la victime en quelques secondes.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 Sanguinaire qui n’est pas équipé d’une icône démoniaque peut être équipé de 1 instrument du Chaos.
+■ 1 Sanguinaire qui n’est pas équipé d’un instrument du Chaos peut être équipé de 1 icône démoniaque.
+
+■ 1 Faucheur Sanglant
+■ 9 Sanguinaires
+Chaque figurine est équipée de : lame infernale.
+
+MOTS-CLÉS : Infanterie, Ligne, Chaos, Démon, Khorne, Sanguinaires
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+ÉQUARRISSEURS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+7
+
+3+
+
+4
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Lame infernale
+
+Mêlée
+
+2
+
+3+
+
+5
+
+-2
+
+2
+
+BASE : Frappe en Profondeur
+
+Corne ferrée de Juggernaut [ATTAQUES BONUS, LANCE]
+
+Mêlée
+
+4
+
+4+
+
+6
+
+-1
+
+1
+
+FACTION : L’Ombre du Chaos
+Piétinement d’Airain : Chaque fois que cette unité finit un
+mouvement de Charge, choisissez 1 unité ennemie à Portée
+d’Engagement de votre unité et jetez 1 D6 pour chaque
+figurine de votre unité : pour chaque 4+, l’unité ennemie
+subit D3 blessures mortelles.
+
+APTITUDES D’ÉQUIPEMENT
+Icône démoniaque : Les figurines de l’unité du porteur ont
+une caractéristique de Commandement de 6+.
+Instrument du Chaos : Ajoutez 1 aux jets de Charge pour
+l’unité du porteur.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Chaos, Démon, Khorne, Équarrisseurs
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+ÉQUARRISSEURS
+Fusion impie de démon et de machine, les Juggernauts de Khorne
+sont des bêtes inarrêtables au sang de feu et à la charge de tonnerre.
+À la bataille, montés par les Sanguinaires, ils servent de cavalerie
+lourde, fonçant sur leurs victimes comme des béliers. Lorsqu’ils
+percutent leurs cibles, la destruction qui s’ensuit est effroyable.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 Équarrisseur qui n’est pas équipé d’une icône démoniaque peut être équipé de 1 instrument du Chaos.
+■ 1 Équarrisseur qui n’est pas équipé d’un instrument du Chaos peut être équipé de 1 icône démoniaque.
+
+■ 1 Abatteur
+■ 2-5 Équarrisseurs
+Chaque figurine est équipée de : lame infernale ;
+corne ferrée de Juggernaut.
+
+MOTS-CLÉS : Monté, Chaos, Démon, Khorne, Équarrisseurs
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+MOLOSSES DE KHORNE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+4
+
+7+
+
+2
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D6
+
+N/A
+
+4
+
+0
+
+1
+
+BASE : Frappe en Profondeur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Crocs ensanglantés
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-1
+
+1
+
+Chasseurs Venus du Warp : À la fin du tour adverse, si cette
+unité n’est à Portée d’Engagement d’aucune unité ennemie,
+vous pouvez la retirer du champ de bataille et la placer en
+Réserve Stratégique.
+
+Rugissement brûlant [IGNORE LE COUVERT, TORRENT]
+
+APTITUDES D’ÉQUIPEMENT
+Collier de Khorne : Le porteur a l’aptitude Insensible
+à la Douleur 3+ contre les attaques Psychiques.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Bête, Chaos, Démon, Khorne, Molosses de Khorne
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+MOLOSSES DE KHORNE
+Ces chiens de chasse démoniaques pistent les bribes de terreur de
+leur proie à travers les golfes interstellaires. Leurs colliers d’airain
+repoussent même les sortilèges les plus puissants, lancés par leurs
+victimes désespérées avant que les Molosses de Khorne ne sautent
+sur elles en dévoilant des griffes acérées et des crocs démesurés.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Molosse de Sang
+■ 4-9 Molosses de Khorne
+Le Molosse de Sang est équipé de : rugissement
+brûlant ; crocs ensanglantés ; collier de Khorne.
+Chaque Molosse de Khorne est équipé de :
+crocs ensanglantés ; collier de Khorne.
+
+MOTS-CLÉS : Bête, Chaos, Démon, Khorne, Molosses de Khorne
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+CANON À CRÂNES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+9
+
+4+
+
+9
+
+7+
+
+3
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+48"
+
+D6+2
+
+3+
+
+9
+
+-1
+
+2
+
+BASE : Frappe en Profondeur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Lames infernales de servants [ATTAQUES BONUS]
+
+Mêlée
+
+4
+
+3+
+
+5
+
+-2
+
+2
+
+Gueule mordante
+
+Mêlée
+
+2
+
+4+
+
+6
+
+0
+
+2
+
+Crânes des Vaincus : À votre phase de Tir, après que cette
+figurine a tiré, choisissez 1 unité ennemie qui a été touchée
+par une ou plusieurs de ces attaques. Cette unité ennemie
+doit faire un test d’Ébranlement.
+
+Canon à crânes [DÉFLAGRATION]
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Chaos, Démon, Khorne, Canon à crânes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+CANON À CRÂNES
+Grotesques engins d’airain qui grondent vers la bataille avec une hâte
+abjecte, les Canons à Crânes sont nourris de cadavres pour alimenter
+leur fureur carnassière. Lorsqu’elles tirent, ces armes infernales
+crachent des crânes enflammés qui fendent les airs comme des
+météores avant d’exploser à l’impact avec une violence terrifiante.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Canon à crânes
+Cette figurine est équipée de : canon à crânes ;
+lames infernales de servants ; gueule mordante.
+
+MOTS-CLÉS : Monté, Chaos, Démon, Khorne, Canon à crânes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+AUTEL DES CRÂNES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+-
+
+12
+
+3+
+
+10
+
+7+
+
+0
+
+APTITUDES
+BASE : Infiltrateurs
+FACTION : L’Ombre du Chaos
+Ombre de Khorne (Aura) : La zone du champ de bataille à 6" de cette Fortification est
+considérée comme étant dans l’Ombre du Chaos de votre armée. De plus, tant qu’une
+unité Legiones Daemonica Khorne amie est à 6" de cette Fortification, chaque fois
+que vous faites un test d’Ébranlement pour l’unité, vous pouvez relancer le test.
+Couvert : à chaque attaque de tir qui cible une figurine, si la figurine n’est pas
+entièrement visible de chaque figurine de l’unité attaquante à cause de cette
+Fortification, la figurine a le Bénéfice du Couvert contre l’attaque.
+Fortification : Tant qu’une unité ennemie est seulement à Portée d’Engagement
+d’une ou plusieurs Fortifications de votre armée :
+■ L’unité peut quand même être choisie comme cible d’attaques de tir, mais à
+chacune de ces attaques, à moins qu’elle soit faite avec un Pistolet, soustrayez
+1 au jet de Touche.
+■ Les figurines de l’unité n’ont pas besoin de faire de tests de Fuite Désespérée en
+vertu du fait de Battre en Retraite en étant Ébranlées, mis à part celles qui vont
+se déplacer par-dessus des figurines ennemies ce faisant.
+
+MOTS-CLÉS : Fortification, Chaos, Démon, Khorne, Autel des Crânes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+AUTEL DES CRÂNES
+Émergeant du sol torturé dans des geysers de sang et de
+crânes, ces autels grotesques mutilent la terre partout où les
+démons de Khorne avancent. Ce sont des lieux de sacrifice,
+et le sang versé sur leur structure répand la haine et la
+destruction sur le champ de bataille.
+
+COMPOSITION D’UNITÉ
+■ 1 Autel des Crânes
+Cette figurine est équipée de : néant.
+
+OPTIONS D’ÉQUIPEMENT
+■ Aucune
+
+MOTS-CLÉS : Fortification, Chaos, Démon, Khorne, Autel des Crânes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+KAIROS FATEWEAVER
+M
+
+E
+
+12" 10
+
+SV
+
+PV
+
+CD
+
+CO
+
+6+
+
+20
+
+6+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+24"
+
+D6+3
+
+2+
+
+9
+
+-2
+
+D3
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Commandant Stratégique
+
+24"
+
+D3+6
+
+2+
+
+9
+
+-2
+
+3
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Bâton du Lendemain [PSYCHIQUE]
+
+Mêlée
+
+5
+
+3+
+
+8
+
+-2
+
+2D3
+
+Portail Infernal – feu sorcier
+[DÉFLAGRATION, TIR INDIRECT, PSYCHIQUE]
+
+Portail Infernal – feu sorcier focalisé
+[DÉFLAGRATION, TIR INDIRECT, À RISQUE, PSYCHIQUE]
+
+ENDOMMAGÉ : 1-7 PV RESTANTS
+Tant que cette figurine a 1-7 PV restants, à chaque attaque de cette figurine, soustrayez 1 au jet
+de Touche.
+
+FACTION : L’Ombre du Chaos
+Démon Majeur de Tzeentch (Aura) : Tant qu’une unité
+Legiones Daemonica Tzeentch amie est à 6" de cette figurine,
+l’unité est dans l’Ombre du Chaos de votre armée.
+Meneur Tacticien (Une fois par round de bataille, par armée) :
+Quand vous ciblez cette unité avec un stratagème de base,
+cette utilisation coûte -1 PC.
+Une Tête Regarde vers le passé : Une fois par tour, quand
+votre adversaire cible une unité de son armée à 12" ou moins
+de cette figurine avec un stratagème, vous pouvez utiliser
+cette aptitude. Dans ce cas, majorez de 1PC le coût de cette
+utilisation de ce stratagème.
+
+SAUVEGARDE INVULNÉRABLE
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Vol, Psyker, Chaos, Démon,
+Tzeentch, Kairos Fateweaver
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+KAIROS FATEWEAVER
+Maniant le Bâton du Lendemain forgé dans le warp, et capable de
+prédire tout ce se passera tout en sachant tout ce qui est déjà arrivé,
+Kairos Fateweaver compte parmi les meilleurs stratèges de la galaxie.
+Ce démon compense ses faiblesses physiques et martiales par une
+ruse typique de Tzeentch.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Kairos Fateweaver – Héros Épique
+Cette figurine est équipée de : Portail Infernal ;
+Bâton du Lendemain.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Vol, Psyker, Chaos, Démon,
+Tzeentch, Kairos Fateweaver
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+DUC DU CHANGEMENT
+M
+
+E
+
+12" 10
+
+SV
+
+PV
+
+CD
+
+CO
+
+6+
+
+18
+
+6+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Bâton de sorcellerie [PSYCHIQUE]
+
+18"
+
+6
+
+2+
+
+8
+
+-1
+
+2
+
+Éclair du Changement – feu sorcier [PSYCHIQUE]
+Éclair du Changement – feu sorcier focalisé
+
+18"
+
+9
+
+2+
+
+9
+
+-1
+
+1
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Commandant Stratégique
+
+18"
+
+9
+
+2+
+
+9
+
+-2
+
+3
+
+FACTION : L’Ombre du Chaos
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Épée funeste [ATTAQUES BONUS]
+
+Mêlée
+
+3
+
+3+
+
+7
+
+-2
+
+3
+
+Démon Majeur de Tzeentch (Aura): Tant qu’une unité
+Legiones Daemonica Tzeentch amie est à 6” de cette figurine,
+l’unité est dans l’Ombre du Chaos de votre armée.
+
+Bâton de Tzeentch [PSYCHIQUE]
+
+Mêlée
+
+5
+
+3+
+
+6
+
+-1
+
+3
+
+[À RISQUE, PSYCHIQUE]
+
+ENDOMMAGÉ : 1-7 PV RESTANTS
+Tant que cette figurine a 1-7PV restants, à chaque attaque de cette figurine, soustrayez 1 au jet
+de Touche.
+
+Seigneur Démon de Tzeentch (Aura) : Tant qu’une unité
+Legiones Daemonica Tzeentch amie est à 6" de cette
+figurine, à chaque attaque de tir d’une figurine de l’unité,
+ajoutez 1 à la caractéristique de Force de l’attaque.
+Maître de la Magie (Psychique) : À votre phase de Tir,
+choisissez 1 des aptitudes suivantes : [IGNORE LE COUVERT] ;
+[TOUCHES FATALES] ; [TOUCHES SOUTENUES D3]. Jusqu’à la fin de
+la phase, l’Éclair du Changement de cette figurine a cette aptitude.
+
+SAUVEGARDE INVULNÉRABLE
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Vol, Psyker, Chaos, Démon, Tzeentch,
+Duc du Changement
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+DUC DU CHANGEMENT
+Ces démons majeurs de Tzeentch sont des sorciers à l’astuce infinie et
+des manipulateurs invétérés. Leur regard malveillant dévoile les âmes
+de leurs victimes et balaie la raison des mortels les plus robustes,
+tandis que leurs armes et leur magie refaçonnent violemment
+la réalité en des formes mutantes.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Cette figurine peut être équipée de 1 des choix suivants :
+◦ 1 bâton de sorcellerie
+◦ 1 épée funeste
+
+■ 1 Duc du Changement
+
+MOTS-CLÉS : Monstre, Personnage, Vol, Psyker, Chaos, Démon, Tzeentch,
+Duc du Changement
+
+Cette figurine est équipée de : Éclair du Changement ;
+bâton de Tzeentch.
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+LE MYSTIFICATEUR
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+7+
+
+5
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D6
+
+N/A
+
+6
+
+-1
+
+1
+
+BASE : Frappe en Profondeur, Agent Solitaire, Discrétion
+
+12"
+
+D6+3
+
+N/A
+
+6
+
+-1
+
+D3
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Bâton du Trompeur [PSYCHIQUE]
+
+Mêlée
+
+3
+
+4+
+
+4
+
+-1
+
+D3
+
+Flammes Infernales – feu sorcier
+[IGNORE LE COUVERT, PSYCHIQUE, TORRENT]
+
+Flammes Infernales – feu sorcier focalisé
+[IGNORE LE COUVERT, À RISQUE, PSYCHIQUE, TORRENT]
+
+FACTION : L’Ombre du Chaos
+Horreur Amorphe : Chaque fois qu’une unité ennemie
+souhaite choisir cette figurine comme cible d’une attaque,
+l’unité doit tout d’abord faire un test d’Ébranlement. En cas
+d’échec à ce test, en plus d’être Ébranlée, l’unité ennemie
+ne peut pas cibler cette figurine à cette phase.
+Malice et Confusion : Au début de la phase de Tir adverse,
+choisissez 1 unité ennemie à 12" et visible de cette figurine
+et jetez 1 D6 : sur 2-5, jusqu’à la fin de la phase, à chaque
+attaque d’une figurine de cette unité ennemie, soustrayez 1
+au jet de Touche ; sur 6, cette unité ennemie n’est pas éligible
+pour tirer à cette phase.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Psyker, Chaos, Démon,
+Tzeentch, Le Mystificateur
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+LE MYSTIFICATEUR
+Aussi appelé Trompeur de Tzeentch, le Mystificateur peut changer
+sa forme à volonté pour imiter des êtres mortels, du plus petit insecte
+au plus grand monstre. Le jeu favori de ce démon consiste à incarner
+de grands dirigeants et héros mortels avant de répandre la malice
+en abusant de leur pouvoir.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Le Mystificateur – Héros Épique
+Cette figurine est équipée de : Flammes Infernales ;
+Bâton du Trompeur.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Psyker, Chaos, Démon,
+Tzeentch, Le Mystificateur
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+FORTUNARQUE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+7
+
+6+
+
+9
+
+7+
+
+3
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+3
+
+3+
+
+5
+
+-1
+
+D3
+
+BASE : Frappe en Profondeur, Meneur
+
+18"
+
+3
+
+3+
+
+6
+
+-2
+
+D3
+
+FACTION : L’Ombre du Chaos
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Arme de mêlée de Héraut [PSYCHIQUE]
+Morsures de Hurleurs
+
+Mêlée
+
+3
+
+4+
+
+4
+
+-1
+
+1
+
+Fortunarque : Tant que cette figurine mène une unité,
+les armes de mêlée dont sont équipées les figurines
+de l’unité ont l’aptitude [TOUCHES FATALES].
+
+Mêlée
+
+6
+
+3+
+
+6
+
+-2
+
+2
+
+Boule de Feu Mystique – feu sorcier [PSYCHIQUE]
+Boule de Feu Mystique – feu sorcier focalisé
+[BLESSURES DÉVASTATRICES, À RISQUE, PSYCHIQUE]
+
+[ATTAQUES BONUS, ANTI-MONSTRE 4+, ANTI-VÉHICULE 4+]
+
+Porté par les Vents de l’Immaterium : Une fois par bataille,
+à la fin du tour adverse, si l’unité de cette figurine n’est
+à Portée d’Engagement d’aucune unité ennemie, vous
+pouvez retirer cette unité du champ de bataille et la placer
+en Réserve Stratégique.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monté, Personnage, Vol, Psyker, Chaos, Démon, Tzeentch,
+Fortunarque
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+FORTUNARQUE
+Ces démons montent des Chariots Ardents, des constructions
+magiques forgées dans l’énergie des mauvais présages. Ils foncent
+selon des trajectoires anarchiques et illogiques qui défient les lois
+de la physique, souvent entourés de bancs d’entités démoniaques
+prédatrices renforcées par la présence du héraut.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Fortunarque
+Cette figurine est équipée de : Boule de Feu Mystique ;
+arme de mêlée de Héraut ; morsures de Hurleurs.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Hurleurs
+
+MOTS-CLÉS : Monté, Personnage, Vol, Psyker, Chaos, Démon, Tzeentch,
+Fortunarque
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+FLUCTUARQUE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+4
+
+6+
+
+4
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+3
+
+3+
+
+5
+
+-1
+
+D3
+
+BASE : Frappe en Profondeur, Meneur
+
+18"
+
+3
+
+3+
+
+6
+
+-2
+
+D3
+
+FACTION : L’Ombre du Chaos
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Fluctuarque :
+
+Arme de mêlée de Héraut [PSYCHIQUE]
+
+Mêlée
+
+3
+
+4+
+
+4
+
+-1
+
+1
+
+Boule de Feu Mystique – feu sorcier [PSYCHIQUE]
+Boule de Feu Mystique – feu sorcier focalisé
+[BLESSURES DÉVASTATRICES, À RISQUE, PSYCHIQUE]
+
+■ Cette unité a Discrétion.
+■ Les attaques de mêlée qui ciblent cette unité ont ‑1 aux jets
+de touche.
+Réalité Altérée (Psychique) : Une fois par round de bataille,
+après un jet de Touche, un jet de Blessure ou un jet de
+sauvegarde pour cette figurine, vous pouvez changer
+le résultat de ce jet en 6.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monté, Personnage, Vol, Psyker, Chaos, Démon, Tzeentch,
+Fluctuarque
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+FLUCTUARQUE
+Les Fluctuarques sont des Hérauts de Tzeentch glissant sur des
+Disques démoniaques. Ils filent dans les airs comme des comètes
+scintillantes, traçant un sillage de réalité déformée dans laquelle
+le destin favorise les serviteurs de Tzeentch, couronnant leurs
+entreprises de succès.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Fluctuarque
+Cette figurine est équipée de : Boule de Feu Mystique ;
+arme de mêlée de Héraut.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes :
+■ Horreurs Roses
+■ Horreurs Bleues
+
+MOTS-CLÉS : Monté, Personnage, Vol, Psyker, Chaos, Démon, Tzeentch,
+Fluctuarque
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+LES SCRIBES BLEUS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+4
+
+6+
+
+6
+
+8+
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Plumes affûtées [ANTI-PSYKER 2+]
+
+Mêlée
+
+4
+
+5+
+
+2
+
+0
+
+1
+
+BASE : Frappe en Profondeur, Agent Solitaire
+FACTION : L’Ombre du Chaos
+Drain Magique de P’tarix (Aura) : Tant qu’une unité ennemie
+est à 12" de cette figurine, à chaque Attaque Psychique d’une
+figurine de l’unité ennemie, soustrayez 1 au jet de Blessure.
+Barrage Magique de Xirat’p (Psychique) : À la fin de votre
+phase de Mouvement, jetez 1 D6 pour chaque unité ennemie
+à 6" de cette figurine : sur 2-3, l’unité ennemie subit 1 blessure
+mortelle ; sur 4-5, elle subit D3 blessures mortelles ; sur 6,
+elle subit D6 blessures mortelles.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Personnage, Héros Épique, Vol, Chaos, Démon, Tzeentch,
+Les Scribes Bleus
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+LES SCRIBES BLEUS
+Ces démons querelleurs parcourent l’espace et le temps sur leur
+Disque fulgurant, cherchant les fragments éparpillés de la sagesse
+de Tzeentch. P’tarix vampirise les secrets et pouvoirs des sorciers
+ennemis, tandis que Xirat’p déchaîne des tempêtes de destruction
+depuis leur pile de savoir ésotérique.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Les Scribes Bleus – Héros Épique
+Cette figurine est équipée de : plumes affûtées.
+
+MOTS-CLÉS : Monté, Personnage, Héros Épique, Vol, Chaos, Démon, Tzeentch,
+Les Scribes Bleus
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+FALSIFICATEUR
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+6+
+
+3
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+3
+
+3+
+
+5
+
+-1
+
+D3
+
+BASE : Frappe en Profondeur, Meneur
+
+18"
+
+3
+
+3+
+
+6
+
+-2
+
+D3
+
+FACTION : L’Ombre du Chaos
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Arme de mêlée de Héraut [PSYCHIQUE]
+
+Mêlée
+
+3
+
+4+
+
+4
+
+-1
+
+1
+
+Falsificateur : Tant que cette figurine mène une unité, les
+armes de tir dont sont équipées les figurines de l’unité ont
+l’aptitude [TOUCHES SOUTENUES 1].
+
+Boule de Feu Mystique – feu sorcier [PSYCHIQUE]
+Boule de Feu Mystique – feu sorcier focalisé
+[BLESSURES DÉVASTATRICES, À RISQUE, PSYCHIQUE]
+
+Tempête de Sorcellerie Mutante (Psychique) : À votre phase
+de Tir, après que cette figurine a tiré, choisissez 1 unité
+Infanterie ennemie touchée par une ou plusieurs de ces
+attaques. Cette unité ennemie doit faire un test d’Ébranlement.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Personnage, Psyker, Chaos, Démon, Tzeentch,
+Falsificateur
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+FALSIFICATEUR
+Gambadant parmi des hordes d’Horreurs Démoniaques, ces Hérauts
+sont de puissants sorciers dont la présence intensifie les flammes des
+autres démons. Les Falsificateurs déchaînent des tempêtes de magie
+mutagène sur leurs ennemis, caquetant en répandant un chaos
+sanguinolent dans les lignes ennemies.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Falsificateur
+Cette figurine est équipée de : Boule de Feu Mystique ;
+arme de mêlée de Héraut.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes :
+■ Horreurs Bleues
+■ Horreurs Roses
+
+MOTS-CLÉS : Infanterie, Personnage, Psyker, Chaos, Démon, Tzeentch,
+Falsificateur
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+HORREURS BLEUES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+7+
+
+1
+
+8+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Flammes Scintillantes Bleues [PISTOLET, PSYCHIQUE]
+
+18"
+
+2
+
+4+
+
+3
+
+-1
+
+1
+
+BASE : Frappe en Profondeur, Infiltrateurs
+
+Flammes Scintillantes Jaunes [PISTOLET, PSYCHIQUE]
+
+18"
+
+2
+
+5+
+
+2
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Griffes bleues
+
+Mêlée
+
+1
+
+5+
+
+3
+
+0
+
+1
+
+Griffes jaunes
+
+Mêlée
+
+2
+
+5+
+
+2
+
+0
+
+1
+
+FACTION : L’Ombre du Chaos
+Division : Chaque fois qu’une figurine Horreur Bleue de cette unité
+est détruite, après que l’unité attaquante a résolu ses attaques, si
+cette unité n’est pas détruite, jetez 1 D6 pour cette figurine détruite.
+Sur 4+, ajoutez 1 figurine Horreur Sulfureuse à cette unité.
+Malveillance Renfrognée (Aura) : Tant qu’une unité ennemie
+est à 6" de cette unité, si cette unité inclut une ou plusieurs
+figurines Horreur Bleue, dégradez de 1 la caractéristique
+de Commandement des figurines de l’unité ennemie.
+Horreurs Explosives : Chaque fois que cette unité est choisie
+pour combattre, vous pouvez choisir 1 unité ennemie à Portée
+d’Engagement d’elle, puis choisir une ou plusieurs figurines
+Horreur Sulfureuse de cette unité. Pour chaque figurine
+Horreur Sulfureuse que vous avez choisie, jetez 1 D6 : sur 4+,
+la figurine est détruite et l’unité ennemie subit 1 blessure mortelle.
+
+SAUVEGARDE INVULNÉRABLE
+MOTS-CLÉS – TOUTES LES FIGURINES : Infanterie, Ligne, Chaos, Démon, Tzeentch,
+Horreurs | HORREURS BLEUES : Bleues | HORREURS SULFUREUSES : Sulfureuses
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+HORREURS BLEUES
+Les Horreurs Bleues sont des entités maussades et malveillantes,
+aussi promptes à étrangler leurs victimes de leurs doigts mous par
+pure méchanceté que de les liquéfier dans un torrent de flammes
+warp. Si un de ces êtres est abattu, il se volatilise en un nuage de
+fumée dont émergent une paire d’Horreurs Sulfureuses caquetantes.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 10 Horreurs Bleues
+Chaque Horreur Bleue est équipée de : Flammes Scintillantes
+Bleues ; griffes bleues.
+Chaque Horreur Sulfureuse ajoutée à cette unité en utilisant
+l’aptitude Division est équipée de : Flammes Scintillantes
+Jaunes ; griffes jaunes.
+
+MOTS-CLÉS – TOUTES LES FIGURINES : Infanterie, Ligne, Chaos, Démon, Tzeentch,
+Horreurs | HORREURS BLEUES : Bleues | HORREURS SULFUREUSES : Sulfureuses
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+HORREURS ROSES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+7+
+
+1
+
+7+
+
+2
+
+HORREUR ROSE
+
+6"
+
+3
+
+7+
+
+1
+
+8+
+
+1
+
+HORREUR BLEUE/HORREUR SULFUREUSE
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Flammes Scintillantes Roses [PISTOLET, PSYCHIQUE]
+
+18"
+
+2
+
+3+
+
+4
+
+-1
+
+1
+
+BASE : Frappe en Profondeur
+
+Flammes Scintillantes Bleues [PISTOLET, PSYCHIQUE]
+
+18"
+
+2
+
+4+
+
+3
+
+-1
+
+1
+
+Flammes Scintillantes Jaunes [PISTOLET, PSYCHIQUE]
+
+18"
+
+2
+
+5+
+
+2
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Griffes roses
+
+Mêlée
+
+1
+
+4+
+
+3
+
+0
+
+1
+
+Griffes bleues
+
+Mêlée
+
+1
+
+5+
+
+3
+
+0
+
+1
+
+Griffes jaunes
+
+Mêlée
+
+2
+
+5+
+
+2
+
+0
+
+1
+
+FACTION : L’Ombre du Chaos
+Division : Chaque fois qu’une figurine Horreur Rose ou Horreur
+Bleue de cette unité est détruite, après que l’unité attaquante a
+résolu ses attaques, si cette unité n’est pas détruite, jetez 1 D6 pour
+cette figurine détruite. Sur 4+, si c’était une Horreur Rose, ajoutez
+2 figurines Horreur Bleue à cette unité, et c’était une Horreur
+Bleue, ajoutez 1 figurine Horreur Sulfureuse à cette unité.
+
+APTITUDES D’ÉQUIPEMENT
+Icône démoniaque : Les figurines de l’unité du porteur ont
+une caractéristique de Commandement de 6+.
+Instrument du Chaos : Ajoutez 1 aux jets de Charge pour
+l’unité du porteur.
+
+SAUVEGARDE INVULNÉRABLE
+MOTS-CLÉS – TOUTES LES FIGURINES : Infanterie, Ligne, Chaos, Démon, Tzeentch, Horreurs |
+HORREURS ROSES : Rose |HORREURS BLEUES : Bleue | HORREURS SULFUREUSES : Sulfureuse
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+HORREURS ROSES
+Incarnations de magie pure, ces aberrations projettent des boules
+de feu warp dans les rangs ennemis où elles métamorphosent leurs
+victimes. Les Horreurs Roses gloussent et gambadent, leur liesse ne
+prenant fin que lorsque leur enveloppe physique est détruite et donne
+naissance à deux Horreurs Bleues.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 Horreur Rose qui n’est pas équipée d’une icône démoniaque peut être équipée
+de 1 instrument du Chaos.
+
+■ 10 Horreurs Roses
+
+■ 1 Horreur Rose qui n’est pas équipée d’un instrument du Chaos peut être équipée
+de 1 icône démoniaque.
+
+Chaque Horreur Rose est équipée de :
+Flammes Scintillantes Roses ; griffes roses.
+Chaque Horreur Bleue ajoutée à cette unité en utilisant
+l’aptitude Division est équipée de : Flammes Scintillantes
+Bleues ; griffes bleues.
+Chaque Horreur Sulfureuse ajoutée à cette unité en utilisant
+l’aptitude Division est équipée de : Flammes Scintillantes
+Jaunes ; griffes jaunes.
+
+LES HORREURS SONT ROSES. LES HORREURS SONT
+BLEUES. LÀ OÙ IL Y EN AVAIT UNE, IL Y EN A DEUX.
+Si, n’importe quand, cette unité n’inclut aucune figurine
+Horreur Rose, utilisez la fiche technique des Horreurs
+Bleues pour cette unité.
+Note des Concepteurs : Tant que cette unité inclut une ou
+plusieurs figurines Horreur Rose, les aptitudes Malveillance
+Renfrognée et Horreurs Explosives de la fiche technique
+des Horreurs Bleues ne s’appliquent pas à cette unité.
+
+MOTS-CLÉS – TOUTES LES FIGURINES : Infanterie, Ligne, Chaos, Démon, Tzeentch, Horreurs |
+HORREURS ROSES : Rose |HORREURS BLEUES : Bleue | HORREURS SULFUREUSES : Sulfureuse
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+INCENDIAIRES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+9"
+
+4
+
+7+
+
+3
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D6
+
+N/A
+
+4
+
+-1
+
+1
+
+BASE : Frappe en Profondeur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Bouches d’Incendiaire
+
+Mêlée
+
+3
+
+4+
+
+4
+
+0
+
+1
+
+Flammes Vacillantes
+[IGNORE LE COUVERT, PSYCHIQUE, TORRENT]
+
+FACTION : L’Ombre du Chaos
+Bonds : Cette unité est éligible pour tirer à un tour où elle
+a Battu en Retraite.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Vol, Chaos, Démon, Tzeentch, Incendiaires
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+INCENDIAIRES
+Ces étranges démons bondissent dans les airs en se tortillant.
+Les flammes warp qui dégoulinent de leurs nombreuses gueules
+bouillonnent de la puissance brute du changement. Vomies en un
+torrent rugissant, elles causent chez leurs victimes des mutations
+effroyables, qui altèrent leur corps jusqu’au point de rupture.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Pyrobole
+■ 2-5 Incendiaires
+Chaque figurine est équipée de : Flammes Vacillantes ;
+bouches d’Incendiaire.
+
+MOTS-CLÉS : Infanterie, Vol, Chaos, Démon, Tzeentch, Incendiaires
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+INCENDIAIRE EXALTÉ
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+9"
+
+4
+
+7+
+
+6
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+3
+
+3+
+
+9
+
+-3
+
+3
+
+BASE : Frappe en Profondeur, Meneur
+
+12"
+
+2D6
+
+N/A
+
+5
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Bouches d’Incendiaire
+
+Mêlée
+
+4
+
+4+
+
+5
+
+0
+
+1
+
+Feu de Tzeentch – feu bleu
+[IGNORE LE COUVERT, PSYCHIQUE]
+
+Feu de Tzeentch – feu rose
+[IGNORE LE COUVERT, PSYCHIQUE, TORRENT]
+
+FACTION : L’Ombre du Chaos
+Feu Warp Dévorant (Psychique) : Tant que cette figurine
+mène une unité, les armes de tir dont sont équipées les
+figurines de l’unité ont l’aptitude [ASSAUT].
+Flammes du Changement (Psychique) : À votre phase de Tir,
+après que cette figurine a tiré, choisissez 1 unité ennemie
+(hormis les Monstres et Véhicules) touchée par une ou
+plusieurs de ces attaques, et jetez 1 D6. Sur 4+, jusqu’à la
+fin du prochain tour adverse, l’unité ennemie est en feu. Tant
+qu’une unité est en feu, soustrayez 2" à sa caractéristique de
+Mouvement et soustrayez 2 à ses jets d’Avance et de Charge.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Personnage, Vol, Chaos, Démon, Tzeentch,
+Incendiaire Exalté
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+INCENDIAIRE EXALTÉ
+Les Incendiaires Exaltés mènent des meutes d’entités mineures au
+combat. Certains montent sur des Chariots Ardents, déchaînant des
+jets concentrés de feu bleu, ou des averses aveugles de feu rose qui
+colle et se répand comme l’incarnation de la panique jusqu’à ce qu’il
+ne reste plus que des cendres luisantes.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Incendiaire Exalté
+Cette figurine est équipée de : Feu de Tzeentch ;
+bouches d’Incendiaire.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Incendiaires
+
+MANIFESTATION DE DESTRUCTION
+Cette figurine ne peut pas être votre Seigneur de Guerre
+et ne peut pas recevoir d’Optimisations.
+
+MOTS-CLÉS : Infanterie, Personnage, Vol, Chaos, Démon, Tzeentch,
+Incendiaire Exalté
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+HURLEURS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+14"
+
+4
+
+6+
+
+3
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+Morsure de lamproie
+[ANTI-MONSTRE 4+, ANTI-VÉHICULE 4+]
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Mêlée
+
+3
+
+3+
+
+6
+
+-2
+
+2
+
+BASE : Frappe en Profondeur
+FACTION : L’Ombre du Chaos
+Plongeon Lacérateur : À votre phase de Mouvement, après
+que cette unité a fini un mouvement Normal, vous pouvez
+choisir 1 unité ennemie par-dessus laquelle elle s’est
+déplacée durant ce mouvement et jeter 1 D6 pour chaque
+figurine de cette unité : pour chaque résultat de 4+, l’unité
+ennemie subit 1 blessure mortelle.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Bête, Vol, Chaos, Démon, Tzeentch, Hurleurs
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+HURLEURS
+Ces démons prédateurs frappent comme un changement soudain et
+inéluctable. Ils poussent des cris surnaturels en plongeant sur leurs
+proies sur des courants de sorcellerie, découpant leurs victimes avec
+leurs nageoires tranchantes et s’y accrochant avec leurs gueules
+hérissées dont coule une énergie corrosive.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 3-6 Hurleurs
+Chaque figurine est équipée de : morsure de lamproie.
+
+MOTS-CLÉS : Bête, Vol, Chaos, Démon, Tzeentch, Hurleurs
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+CHAR ARDENT
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+8
+
+7+
+
+9
+
+7+
+
+3
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+3
+
+3+
+
+9
+
+-3
+
+3
+
+BASE : Frappe en Profondeur
+
+12"
+
+2D6
+
+N/A
+
+5
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Bouches d’Incendiaire
+Morsures de Hurleurs
+
+Mêlée
+
+6
+
+4+
+
+5
+
+0
+
+1
+
+Mêlée
+
+6
+
+3+
+
+6
+
+-2
+
+2
+
+Feu de Tzeentch – feu bleu
+[IGNORE LE COUVERT, PSYCHIQUE]
+
+Feu de Tzeentch – feu rose
+[IGNORE LE COUVERT, PSYCHIQUE, TORRENT]
+
+[ATTAQUES BONUS, ANTI‑MONSTRE 4+, ANTI‑VÉHICULE 4+]
+
+FACTION : L’Ombre du Chaos
+Flammes Ésotériques (Psychique) : À votre phase de Tir, après
+que cette figurine a tiré, choisissez 1 unité ennemie qui a été
+touchée par une ou plusieurs de ces attaques. Jusqu’à la fin
+de la phase, l’unité ne peut pas avoir le Bénéfice du Couvert.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monté, Vol, Chaos, Démon, Tzeentch, Char Ardent
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+CHAR ARDENT
+Les Chars Ardents de Tzeentch sont souvent aperçus dans les
+visions et les cauchemars des mortels comme des signes brûlant de
+malheur. Sur le champ de bataille, ces avertissements deviennent
+des prophéties autoréalisatrices, les machines de guerre ésotériques
+agissant comme agents de la dévastation.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Char Ardent
+Cette figurine est équipée de : Feu de Tzeentch ;
+bouches d’Incendiaire ; morsures de Hurleurs.
+
+MOTS-CLÉS : Monté, Vol, Chaos, Démon, Tzeentch, Char Ardent
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+ROTIGUS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+7"
+
+12
+
+5+
+
+22
+
+6+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+2D6
+
+N/A
+
+8
+
+-2
+
+1
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Insensible à la Douleur 6+, Commandant Stratégique
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Broussin – frappe [TOUCHES FATALES, PSYCHIQUE]
+
+Mêlée
+
+7
+
+2+
+
+10
+
+-3
+
+3
+
+Broussin – balayage [TOUCHES FATALES, PSYCHIQUE]
+
+Mêlée
+
+14
+
+2+
+
+8
+
+-1
+
+1
+
+Démon Majeur de Nurgle (Aura) : Tant qu’une unité Legiones
+Daemonica Nurgle amie est à 6" de cette figurine, l’unité est
+dans l’Ombre du Chaos de votre armée.
+
+Gerbes d’humeur saumâtre
+[BLESSURES DÉVASTATRICES, IGNORE LE COUVERT, TORRENT]
+
+ENDOMMAGÉ : 1-7 PV RESTANTS
+Tant que cette figurine a 1-7 PV restants, à chaque attaque de cette figurine, soustrayez 1 au jet
+de Touche.
+
+Don de Contagion (Psychique) : Au début de la phase de
+Combat, vous pouvez choisir 1 unité ennemie à 24" et visible
+de cette figurine. Jusqu’à la fin de la phase, chaque fois
+qu’une attaque faite par une figurine Legiones Daemonica
+Nurgle est allouée à une figurine de l’unité, ajoutez 1 à la
+caractéristique de Dégâts de l’attaque.
+Déluge de Nurgle (Aura) : Tant qu’une unité ennemie est
+à 6" de cette figurine, soustrayez 2 à la caractéristique de
+Mouvement et soustrayez 1 à la caractéristique de Contrôle
+d’Objectif des figurines de l’unité.
+
+SAUVEGARDE INVULNÉRABLE
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Psyker, Chaos, Démon,
+Nurgle, Rotigus
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+ROTIGUS
+Rotigus le Père des Pluies marche au combat en vomissant des
+torrents de crasse corrosive et gorgée de pestes sur tous ceux qui
+se tiennent sur son chemin. Dans son poing bouffi, il tient un broussin,
+tandis qu’un déluge d’infections l’accompagne, capable de noyer,
+de corrompre et de faire muter tout ce qu’il touche.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Rotigus – Héros Épique
+Cette figurine est équipée de : gerbes d’humeur saumâtre ;
+broussin.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Psyker, Chaos, Démon,
+Nurgle, Rotigus
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+GRAND IMMONDE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+7"
+
+12
+
+5+
+
+20
+
+6+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Fléau de la peste
+
+6"
+
+D6+1
+
+3+
+
+7
+
+-2
+
+2
+
+Vomi putride [IGNORE LE COUVERT, TORRENT]
+
+12"
+
+D6+3
+
+N/A
+
+5
+
+-2
+
+1
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Insensible à la Douleur 6+, Commandant Stratégique
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Épée bilieuse – frappe [TOUCHES FATALES]
+
+Mêlée
+
+6
+
+2+
+
+10
+
+-2
+
+D6+1
+
+Épée bilieuse – balayage [TOUCHES FATALES]
+
+Mêlée
+
+12
+
+2+
+
+6
+
+-1
+
+1
+
+Lame bilieuse [ATTAQUES BONUS, TOUCHES FATALES]
+Cloche de l’apocalypse
+
+Mêlée
+
+3
+
+2+
+
+6
+
+-2
+
+2
+
+Démon Majeur de Nurgle (Aura) : Tant qu’une unité Legiones
+Daemonica Nurgle amie est à 6" de cette figurine, l’unité est
+dans l’Ombre du Chaos de votre armée.
+
+Mêlée
+
+6
+
+2+
+
+7
+
+-1
+
+2
+
+[TOUCHES FATALES, CONVOCATIONS RÉSONNANTES]
+
+Convocations Résonnantes : Chaque fois qu’une figurine est détruite par cette arme, vous pouvez
+choisir 1 unité Portepestes amie à 12" du porteur et restituer 1 figurine de Portepeste détruite à l’unité.
+
+ENDOMMAGÉ : 1-7 PV RESTANTS
+Tant que cette figurine a 1-7 PV restants, à chaque attaque de cette figurine, soustrayez 1 au jet
+de Touche.
+
+Seigneur Démon de Nurgle (Aura) : Tant qu’une unité Legiones
+Daemonica Nurgle amie est à 6" de cette figurine, ajoutez 1 à
+la caractéristique d’Endurance des figurines de l’unité.
+Pourriture de Nurgle (Psychique) : À la fin de votre phase de
+Mouvement, vous pouvez choisir 1 unité ennemie à 12" de
+cette figurine. Jusqu’au début de votre prochaine phase de
+Mouvement, soustrayez 1 à la caractéristique d’Endurance
+des figurines de l’unité.
+
+SAUVEGARDE INVULNÉRABLE
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Psyker, Chaos, Démon, Nurgle,
+Grand Immonde
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+GRAND IMMONDE
+Ces Démon Majeurs partagent le même désir de corrompre avec
+la vitesse et la virulence d’une pandémie. Leurs voix tonitruantes
+résonnent sur le champ de bataille, et leur jovialité cruelle, ainsi
+que la fierté perverse qu’ils tirent des méfaits de leurs sous-fifres,
+tranchent avec le malheur et le désespoir qu’ils sèment.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Le fléau de la peste de cette figurine peut être remplacé par 1 lame bilieuse.
+
+■ 1 Grand Immonde
+
+■ L’épée bilieuse de cette figurine peut être remplacée par 1 cloche de l’apocalypse.
+
+Cette figurine est équipée de : fléau de la peste ; vomi putride ;
+épée bilieuse.
+
+MOTS-CLÉS : Monstre, Personnage, Psyker, Chaos, Démon, Nurgle,
+Grand Immonde
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+PORTE-VÉROLE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+5
+
+7+
+
+5
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Pestelame infecte [TOUCHES FATALES]
+
+Mêlée
+
+4
+
+3+
+
+5
+
+-2
+
+2
+
+BASE : Frappe en Profondeur, Insensible à la Douleur 5+, Meneur
+FACTION : L’Ombre du Chaos
+Porte-vérole : Tant que cette figurine mène une unité,
+à chaque attaque d’une figurine de l’unité, un jet de Touche
+réussi non modifié de 5+ cause une Touche Critique.
+Désespoir Répugnant (Aura, Psychique) : Tant qu’une unité
+ennemie est à 6" de cette figurine, chaque fois que l’unité fait
+un test d’Ébranlement, soustrayez 1 au test.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Psyker, Chaos, Démon, Nurgle,
+Porte-vérole
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+PORTE-VÉROLE
+Les Porte-vérole comptent parmi les plus imposants et les plus
+répugnants des Portepestes, Leurs silhouettes imbues d’une vigueur
+abjecte exsudent un désespoir putride, et la brume de miasmes
+qui plane au-dessus d’eux imprègne les épées de la peste de leurs
+camarades pour renforcer leur virulence.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Porte-vérole
+Cette figurine est équipée de : pestelame infecte.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Portepestes
+
+MOTS-CLÉS : Infanterie, Personnage, Psyker, Chaos, Démon, Nurgle,
+Porte-vérole
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+SCRIBE AVARIEUR
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+5
+
+7+
+
+5
+
+6+
+
+1
+
+ARMES DE TIR
+Éternuements écœurants [PISTOLET, TORRENT]
+
+ARMES DE MÊLÉE
+Épée de la peste et mâchoire distendue
+[TOUCHES FATALES]
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+6"
+
+D6
+
+N/A
+
+3
+
+0
+
+1
+
+BASE : Frappe en Profondeur, Meneur
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Mêlée
+
+6
+
+3+
+
+5
+
+-1
+
+1
+
+Continuez à Compter ! : Tant que cette figurine mène une
+unité, les armes de mêlée dont sont équipées les figurines
+de l’unité ont l’aptitude [TOUCHES SOUTENUES 1].
+Atteignez vos Quotas ! : Tant que cette figurine mène une
+unité, ajoutez 1 à la caractéristique de Contrôle d’Objectif
+des figurines de l’unité.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Démon, Nurgle, Scribe Avarieur
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+SCRIBE AVARIEUR
+Fielleux et pédants, ces démons sont chargés de vérifier les
+décomptes de maladies effectués par les Portepestes. La présence
+des Avarieurs est une pression constante pour leurs camarades.
+De plus, ils peuvent trancher un ennemi d’un seul coup de dents ou
+le noyer dans le mucus ignoble qui suinte de leurs gueules distendues.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Scribe Avarieur
+Cette figurine est équipée de : éternuements écœurants ;
+épée de la peste et mâchoire distendue.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Portepestes
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Démon, Nurgle, Scribe Avarieur
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+EPIDEMIUS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+5
+
+6+
+
+8
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+Pestelame infecte et servants Nurglings
+[TOUCHES FATALES]
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Mêlée
+
+D6+3
+
+3+
+
+5
+
+-2
+
+2
+
+BASE : Frappe en Profondeur, Meneur
+FACTION : L’Ombre du Chaos
+Béni par le Dieu de la Peste : Tant que cette figurine mène une
+unité, les figurines de l’unité ont une sauvegarde invulnérable
+de 4+.
+Décompte de Pestilence : Tenez le compte du nombre de
+figurines ennemies détruites par des figurines Nurgle
+Legiones Daemonica de votre armée durant la bataille.
+Au début de votre phase de Commandement, si ce compte
+est de 7 ou plus, vous gagnez 1PC et ce compte est remis à 0.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Chaos, Démon, Nurgle,
+Epidemius
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+EPIDEMIUS
+Porté sur son trône par une nuée grouillante de Nurglings,
+Epidemius passe son temps à inventorier les pestes et maladies
+libérées dans l’espace réel par les disciples de Nurgle. Plus
+son décompte est élevé, plus le Dieu de la Peste couvre ses
+serviteurs de ses faveurs.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Epidemius – Héros Épique
+Cette figurine est équipée de : pestelame infecte
+et servants Nurglings.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Portepestes
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Chaos, Démon, Nurgle,
+Epidemius
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+COMIQUE TRIPIER
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+5
+
+7+
+
+5
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Marotte morbide [TOUCHES FATALES]
+
+Mêlée
+
+4
+
+3+
+
+5
+
+0
+
+1
+
+BASE : Frappe en Profondeur, Meneur
+FACTION : L’Ombre du Chaos
+Cornepanse Entraînante : Tant que cette figurine mène
+une unité, ajoutez 1 à la caractéristique de Mouvement des
+figurines de l’unité et vous pouvez relancer les jets d’Avance
+pour l’unité.
+Liesse Contagieuse (Aura) : Au début de la phase de Combat,
+Chaque unité ennemie (hormis les Monstres et Véhicules)
+à 6" de cette figurine doit faire un test d’Ébranlement.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Démon, Nurgle, Comique Tripier
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+COMIQUE TRIPIER
+Infectés par la Fièvre Gloussante, ces démons au large sourire
+cabriolent et lancent des boutades tout en jouant des chants funèbres
+discordants sur leurs ignobles cornepanses. Leurs facéties amusent ou
+agacent leurs camarades démons à tel point qu’ils se ruent au combat
+tandis que les mortels contaminés meurent littéralement de rire.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Comique Tripier
+Cette figurine est équipée de : marotte morbide.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Portepestes
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Démon, Nurgle, Comique Tripier
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+HORTICULOUS SLIMUX
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+10
+
+3+
+
+10
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Gueule acide [BLESSURES DÉVASTATRICES, ATTAQUES BONUS]
+
+Mêlée
+
+2
+
+4+
+
+7
+
+-4
+
+3
+
+BASE : Frappe en Profondeur, Meneur
+
+Cisailles débroussailleuses [TOUCHES FATALES]
+
+Mêlée
+
+4
+
+3+
+
+6
+
+-2
+
+3
+
+FACTION : L’Ombre du Chaos
+Dresseur de Bêtes : Tant que cette figurine mène une
+unité, vous pouvez relancer les jets de Charge pour l’unité.
+De plus, une fois par bataille, vous pouvez cibler l’unité avec
+le Stratagème Intervention Héroïque pour 0PC, et vous pouvez
+le faire même si vous avez déjà utilisé ce Stratagème sur une
+unité différente à cette phase.
+Ensemencez le Jardin de Nurgle : À la fin de votre phase de
+Mouvement, si cette figurine est dans 1 élément de Zone de
+Terrain, jusqu’à la fin de la bataille, cet élément de Zone de
+Terrain est considéré comme étant dans l’Ombre du Chaos
+de votre armée.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Personnage, Héros Épique, Chaos, Démon, Nurgle,
+Horticulous Slimux
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+HORTICULOUS SLIMUX
+Horticulous Slimux, le Grand Cultivateur, sillonne l’espace réel pour
+semer les germes de la corruption sur toutes les terres indemnes.
+Juché sur l’énorme démon Mulch aux allures d’escargot, Slimux guide
+des hordes de bêtes de la peste au combat tout en fauchant les têtes
+des mortels de ses cisailles débroussailleuses.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Horticulous Slimux – Héros Épique
+Cette figurine est équipée de : gueule acide ;
+cisailles débroussailleuses.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Bêtes de Nurgle
+
+MOTS-CLÉS : Monté, Personnage, Héros Épique, Chaos, Démon, Nurgle,
+Horticulous Slimux
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+PORTEPESTES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+5
+
+7+
+
+2
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Épée de la peste [TOUCHES FATALES]
+
+Mêlée
+
+2
+
+3+
+
+4
+
+-1
+
+1
+
+BASE : Frappe en Profondeur
+FACTION : L’Ombre du Chaos
+Éclosion d’Infection : Si vous contrôlez un pion d’objectif à la
+fin de votre phase de Commandement et si cette unité est à
+portée de ce pion d’objectif, ce pion d’objectif reste sous votre
+contrôle, même si vous n’avez aucune figurine à portée de lui,
+jusqu’à ce que votre adversaire le contrôle au début ou à la fin
+de n’importe quel tour.
+
+APTITUDES D’ÉQUIPEMENT
+Icône démoniaque : Les figurines de l’unité du porteur ont
+une caractéristique de Commandement de 6+.
+Instrument du Chaos : Ajoutez 1 aux jets de Charge pour
+l’unité du porteur.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Ligne, Chaos, Démon, Nurgle, Portepestes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+PORTEPESTES
+Conçus à partir des âmes de ceux qui ont succombé à la Pourriture
+de Nurgle, les Portepestes sont les fantassins de Nurgle. Ils manient
+des épées de la peste qui suintent d’une substance visqueuse et
+pathogène, et sont accompagnés d’un vrombissement constant
+tandis qu’ils comptent sans relâche les maladies du Dieu de la Peste.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 Portepeste qui n’est pas équipé d’une icône démoniaque peut être équipé de 1 instrument du Chaos.
+■ 1 Portepeste qui n’est pas équipé d’un instrument du Chaos peut être équipé de 1 icône démoniaque.
+
+■ 1 Pouacre
+■ 9 Portepestes
+Chaque figurine est équipée de : épée de la peste.
+
+MOTS-CLÉS : Infanterie, Ligne, Chaos, Démon, Nurgle, Portepestes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+NURGLINGS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+3
+
+7+
+
+4
+
+8+
+
+0
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Griffes et dents infectées [TOUCHES FATALES]
+
+Mêlée
+
+4
+
+5+
+
+2
+
+0
+
+1
+
+BASE : Frappe en Profondeur, Infiltrateurs
+FACTION : L’Ombre du Chaos
+Espièglerie (Aura) : Chaque fois qu’une unité ennemie
+(unités Titanesques exclues) à Portée d’Engagement d’une
+ou plusieurs unités ayant cette aptitude est choisie pour
+combattre, jusqu’à la fin de la phase, chaque fois qu’une
+figurine de l’unité ennemie fait une attaque de mêlée,
+soustrayez 1 au jet de Touche.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Nuée, Ligne, Chaos, Démon, Nurgle, Nurglings
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+6+
+
+NURGLINGS
+Les Nurglings sont de petits démons de la peste qui se ruent sur le champ
+de bataille en masses gloussantes. Ces ignobles créatures peuvent sembler
+presque amusantes de loin, mais cette illusion se brise lorsqu’elles déferlent
+pour ensevelir leurs victimes hurlantes sous une avalanche de crocs acérés,
+de serres crasseuses et de chair bouffie.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 3-9 Nuées de Nurglings
+Chaque figurine est équipée de : griffes et dents infectées.
+
+MOTS-CLÉS : Nuée, Ligne, Chaos, Démon, Nurgle, Nurglings
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+BÊTES DE NURGLE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+9
+
+6+
+
+7
+
+7+
+
+3
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Appendices putrides [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+6
+
+4+
+
+6
+
+-1
+
+2
+
+BASE : Destruction Néfaste 1, Frappe en Profondeur,
+Éclaireurs 6"
+FACTION : L’Ombre du Chaos
+Grotesque Régénération : À la fin de chaque phase, si une
+figurine de Bête de Nurgle de cette unité a perdu un ou
+plusieurs Points de Vie mais n’est pas détruite, la figurine
+récupère tous ses PV perdus.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Bête, Chaos, Démon, Nurgle, Bêtes de Nurgle
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+BÊTES DE NURGLE
+Les Bêtes de Nurgle font preuve d’une exubérance qui détonne avec leurs
+silhouettes cauchemardesques, et se comportent comme des chiots avides
+de jouer. Au combat, elles sont instinctivement attirées par les mortels, et
+prennent leurs cris désespérés pour des appels au jeu, du moins jusqu’à
+ce que leurs malheureux amis s’immobilisent dans une ultime convulsion.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1-2 Bêtes de Nurgle
+Chaque figurine est équipée de : appendices putrides.
+
+MOTS-CLÉS : Bête, Chaos, Démon, Nurgle, Bêtes de Nurgle
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+BOURDONS DE LA PESTE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+8
+
+6+
+
+5
+
+7+
+
+2
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D3
+
+4+
+
+4
+
+0
+
+1
+
+BASE : Frappe en Profondeur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Rostre infect [ATTAQUES BONUS, TOUCHES FATALES]
+
+Mêlée
+
+2
+
+4+
+
+5
+
+-1
+
+2
+
+Épée de la peste [TOUCHES FATALES]
+
+Mêlée
+
+2
+
+3+
+
+4
+
+-1
+
+1
+
+Têtes de Mort : À votre phase de Tir, après que cette unité a
+tiré, choisissez 1 unité ennemie touchée par une ou plusieurs
+de ces attaques. Jusqu’à la fin du tour, chaque fois qu’une
+unité Nurgle Legiones Daemonica amie fait une attaque
+qui cible cette unité ennemie, vous pouvez relancer le jet
+de Blessure.
+
+Têtes de mort [DÉFLAGRATION, TOUCHES FATALES]
+
+APTITUDES D’ÉQUIPEMENT
+Icône démoniaque : Les figurines de l’unité du porteur ont
+une caractéristique de Commandement de 6+.
+Instrument du Chaos : Ajoutez 1 aux jets de Charge pour
+l’unité du porteur.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Vol, Chaos, Démon, Nurgle, Bourdons de la Peste
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+BOURDONS DE LA PESTE
+Les Bourdons de la Peste montent de monstrueuses Mouches à Peste. Ces vils destriers
+fondent sur leurs proies et les mordent avant de les empaler sur d’immenses rostres
+dégoulinants ou d’arracher la tête de leurs victimes. Certains crânes sont récupérés et
+transformés en projectiles imprégnés de substance pathogène – les têtes de Mort –
+que les chevaliers démoniaques jettent sur leurs ennemis.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 Bourdon de la Peste qui n’est pas équipé d’une icône démoniaque peut être équipé
+de 1 instrument du Chaos.
+
+■ 1 Pestifère
+■ 2-5 Bourdons de la Peste
+
+■ 1 Bourdon de la Peste qui n’est pas équipé d’un instrument du Chaos peut être équipé
+de 1 icône démoniaque.
+
+Chaque figurine est équipée de : têtes de mort ; rostre infect ;
+épée de la peste.
+
+MOTS-CLÉS : Monté, Vol, Chaos, Démon, Nurgle, Bourdons de la Peste
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+GUEULE NOUEUSE IMMONDE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+-
+
+9
+
+4+
+
+9
+
+7+
+
+0
+
+APTITUDES
+BASE : Infiltrateurs
+FACTION : L’Ombre du Chaos
+Nuage de Mouches (Aura) : Tant qu’une unité Nurgle Legiones Daemonica amie
+est à 6" de cette Fortification, les figurines de l’unité ont l’aptitude Discrétion.
+Couvert Contaminé : à chaque attaque de tir qui cible une figurine, si la figurine
+n’est pas entièrement visible de chaque figurine de l’unité attaquante à cause
+de cette Fortification, la figurine a le Bénéfice du Couvert contre l’attaque.
+Fortification : Tant qu’une unité ennemie est seulement à Portée
+d’Engagement d’une ou plusieurs Fortifications de votre armée :
+■ L’unité peut quand même être choisie comme cible d’attaques de tir,
+mais à chacune de ces attaques, à moins qu’elle soit faite avec un
+Pistolet, soustrayez 1 au jet de Touche.
+■ Les figurines de l’unité n’ont pas besoin de faire de tests de Fuite
+Désespérée en vertu du fait de Battre en Retraite en étant Ébranlées,
+mis à part celles qui vont se déplacer par-dessus des figurines ennemies
+ce faisant.
+
+MOTS-CLÉS : Fortification, Chaos, Démon, Nurgle, Gueule Noueuse Immonde
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+GUEULE NOUEUSE IMMONDE
+Les Gueules Noueuses Immondes peuplent les étendues où règne la
+pire ignominie. Nés d’une flore démoniaque, ces chancres dans la chair
+de la réalité exsudent une aura délétère surnaturelle. Des nuages de
+mouches grasses bourdonnent autour d’eux, tandis que le tintement
+de leurs cloches de la peste attire des nuées de démons de Nurgle.
+
+COMPOSITION D’UNITÉ
+■ 1 Gueule Noueuse Immonde
+Cette figurine est équipée de : néant.
+
+OPTIONS D’ÉQUIPEMENT
+■ Aucune
+
+MOTS-CLÉS : Fortification, Chaos, Démon, Nurgle, Gueule Noueuse Immonde
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+SHALAXI HELBANE
+M
+
+E
+
+14" 10
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+20
+
+6+
+
+5
+
+ARMES DE TIR
+Fouet de Slaanesh [ASSAUT]
+Pavane de Slaanesh – feu sorcier
+[BLESSURES DÉVASTATRICES, PSYCHIQUE]
+
+Pavane de Slaanesh – feu sorcier focalisé
+[À RISQUE, BLESSURES DÉVASTATRICES, PSYCHIQUE,
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+6
+
+2+
+
+6
+
+-1
+
+2
+
+18"
+
+D6
+
+2+
+
+9
+
+-1
+
+D3
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Commandant Stratégique
+
+18"
+
+D6
+
+2+
+
+9
+
+-2
+
+D3
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+2+
+
+6
+
+-2
+
+3
+
+Mêlée
+
+6
+
+2+
+
+12
+
+-3
+
+D6+2
+
+FACTION : L’Ombre du Chaos
+
+TOUCHES SOUTENUES 3]
+
+ARMES DE MÊLÉE
+Griffes sécatrices
+[BLESSURES DÉVASTATRICES, ATTAQUES BONUS]
+
+Perce-âmes [PRÉCISION]
+
+ENDOMMAGÉ : 1-7 PV RESTANTS
+Tant que cette figurine a 1-7 PV restants, à chaque attaque de cette figurine, soustrayez 1 au jet
+de Touche.
+
+Démon Majeur de Slaanesh (Aura) : Tant qu’une unité
+Legiones Daemonica Slaanesh amie est à 6" de cette
+figurine, l’unité est dans l’Ombre du Chaos de votre armée.
+Nulle Proie ne Peut s’Échapper : Vous pouvez relancer les jets
+d’Avance et de Charge pour cette figurine.
+Monarque de la Chasse : Au début du premier round de
+bataille, choisissez 1 unité ennemie comme proie de cette
+figurine. À chaque attaque de mêlée de cette figurine qui cible
+sa proie, vous pouvez relancer le jet de Touche et vous pouvez
+relancer le jet de Blessure. Chaque fois que la proie de cette
+figurine est détruite, choisissez 1 nouvelle unité ennemie
+comme proie de cette figurine.
+
+SAUVEGARDE INVULNÉRABLE
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Psyker, Chaos, Démon,
+Slaanesh, Shalaxi Helbane
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+SHALAXI HELBANE
+Ses sabots fendus faisant trembler la terre, Shalaxi Helbane se rue
+sur sa proie en brandissant Perce-âmes. Nul ne peut échapper au
+Monarque de la Chasse, car le démon est obsédé par la destruction
+de ses victimes, par conséquent aucun mortel n’a la moindre
+chance de le distancer.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Shalaxi Helbane – Héros Épique
+Cette figurine est équipée de : fouet de Slaanesh ;
+Pavane de Slaanesh ; griffes sécatrices ; perce-âmes.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Psyker, Chaos, Démon,
+Slaanesh, Shalaxi Helbane
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+GARDIEN DES SECRETS
+M
+
+E
+
+14" 10
+
+SV
+
+PV
+
+CD
+
+CO
+
+5+
+
+18
+
+6+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+6
+
+2+
+
+6
+
+-1
+
+2
+
+18"
+
+6
+
+2+
+
+6
+
+-2
+
+1
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Commandant Stratégique
+
+18"
+
+9
+
+2+
+
+6
+
+-2
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Couteau rituel [ATTAQUES BONUS]
+Griffes sécatrices
+
+Mêlée
+
+3
+
+2+
+
+6
+
+-2
+
+2
+
+Mêlée
+
+4
+
+2+
+
+6
+
+-2
+
+3
+
+Mêlée
+
+6
+
+2+
+
+8
+
+-2
+
+3
+
+Fouet vivant [ASSAUT]
+Phantasmagorie – feu sorcier
+[BLESSURES DÉVASTATRICES, PSYCHIQUE]
+
+Phantasmagorie – feu sorcier focalisé
+[BLESSURES DÉVASTATRICES, À RISQUE, PSYCHIQUE]
+
+[BLESSURES DÉVASTATRICES, ATTAQUES BONUS]
+
+Épée débilitante
+
+FACTION : L’Ombre du Chaos
+
+ENDOMMAGÉ : 1-6 PV RESTANTS
+Tant que cette figurine a 1-6 PV restants, à chaque attaque de cette figurine, soustrayez 1 au jet
+de Touche.
+
+Démon Majeur de Slaanesh (Aura): Tant qu’une unité
+Legiones Daemonica Slaanesh amie est à 6" de cette
+figurine, l’unité est dans l’Ombre du Chaos de votre armée.
+Seigneur Démon de Slaanesh (Aura) : Tant qu’une unité
+Legiones Daemonica Slaanesh amie est à 6" de cette
+figurine, améliorez de 1 la caractéristique de Pénétration
+d’Armure des armes de mêlée de l’unité.
+Forme Hypnotisante : à chaque attaque qui cible cette figurine,
+soustrayez 1 au jet de Touche.
+
+APTITUDES D’ÉQUIPEMENT
+Égide Lustrée : Le porteur a une caractéristique
+de Sauvegarde de 3+.
+
+SAUVEGARDE INVULNÉRABLE
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Psyker, Chaos, Démon, Slaanesh,
+Gardien des Secrets
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+GARDIEN DES SECRETS
+Terriblement intelligent, affreusement rusé et mortel au combat,
+le Gardien des Secrets est le plus grand champion des légions
+démoniaques de Slaanesh. Il manie des armes magnifiquement
+corrompues et déchaîne une sorcellerie basée sur l’obsession
+et le tourment pour dévaster le champ de bataille.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Cette figurine peut être équipée de 1 des choix suivants :
+◦ Fouet vivant
+◦ Couteau rituel
+◦ Égide lustrée
+
+■ 1 Gardien des Secrets
+
+MOTS-CLÉS : Monstre, Personnage, Psyker, Chaos, Démon, Slaanesh,
+Gardien des Secrets
+
+Cette figurine est équipée de : Phantasmagorie ;
+griffes sécatrices ; épée débilitante.
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+SÉDUCTRICE INFERNALE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+9"
+
+3
+
+7+
+
+3
+
+7+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Harpe cordecœur – mélodie cacophonique [ASSAUT]
+
+18"
+
+6
+
+3+
+
+6
+
+0
+
+1
+
+BASE : Frappe en Profondeur, Meneur, Combat en Premier
+
+Harpe cordecœur – décharge euphonique [ASSAUT]
+
+24"
+
+1
+
+3+
+
+12
+
+-3
+
+D6+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Griffes ravageuses [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+5
+
+2+
+
+4
+
+-1
+
+1
+
+FACTION : L’Ombre du Chaos
+Alignement Harmonique : Tant que cette figurine mène
+une unité, à votre phase de Commandement, vous pouvez
+restituer D3 figurines de Gardes du Corps détruites à l’unité.
+Disruption Discordante (Aura) : Tant qu’une unité Psyker
+ennemie est à 12" de cette figurine, les armes Psychiques
+dont sont équipées les figurines de cette unité ennemie ont
+l’aptitude [À RISQUE].
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Démon, Slaanesh,
+Séductrice Infernale
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+SÉDUCTRICE INFERNALE
+La symphonie de douleur et la cacophonie d’extase de ces démons
+peuvent déchirer le corps et l’esprit de leurs victimes. Leur plus grand
+talent est cependant de rassembler l’énergie éparse des démons de
+Slaanesh pour invoquer sans cesse de nouvelles créatures au sein
+des rangs des osts démoniaques.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Séductrice Infernale
+Cette figurine est équipée de : harpe cordecœur ;
+griffes ravageuses.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Démonettes
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Démon, Slaanesh,
+Séductrice Infernale
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+LE MASQUE DE SLAANESH
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+9"
+
+3
+
+7+
+
+4
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Griffes dentelées [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+6
+
+2+
+
+4
+
+-1
+
+2
+
+BASE : Frappe en Profondeur, Combat en Premier, Agent Solitaire
+FACTION : L’Ombre du Chaos
+La Danse Éternelle : Au début de la phase de Combat, choisissez
+1 unité ennemie à 6" de cette figurine. Jusqu’à la fin de la phase :
+■ À chaque attaque de mêlée d’une figurine Legiones
+Daemonica Slaanesh amie qui cible cette unité ennemie,
+ajoutez 1 au jet de Blessure.
+■ À chaque attaque de mêlée d’une figurine de cette unité
+ennemie, soustrayez 1 au jet de Blessure.
+Acrobaties Éblouissantes : Cette figurine est éligible pour déclarer
+une charge à un tour où elle a Avancé ou Battu en Retraite.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Vol, Chaos, Démon,
+Slaanesh, Le Masque de Slaanesh
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+LE MASQUE DE SLAANESH
+Ayant eu jadis les faveurs du Prince du Chaos, ce démon fut maudit
+et condamné à danser éternellement à travers la réalité et au-delà
+à cause d’un affront imaginaire. Ses performances acrobatiques
+incessantes poussent ceux qui les voient à se joindre à la danse,
+même si cela met en péril leur survie.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Le Masque de Slaanesh – Héros Épique
+Cette figurine est équipée de : griffes dentelées.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Vol, Chaos, Démon,
+Slaanesh, Le Masque de Slaanesh
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+SYLL’ESSKE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+9"
+
+6
+
+6+
+
+9
+
+6+
+
+2
+
+ARMES DE TIR
+Chœur Cacophonique – feu sorcier
+[BLESSURES DÉVASTATRICES, IGNORE LE COUVERT,
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+12"
+
+D6
+
+N/A
+
+6
+
+-1
+
+1
+
+PSYCHIQUE, TORRENT]
+
+Chœur Cacophonique – feu sorcier focalisé
+
+BASE : Frappe en Profondeur, Meneur
+FACTION : L’Ombre du Chaos
+
+12"
+
+2D6
+
+N/A
+
+6
+
+-1
+
+1
+
+Fouet du fléau [ASSAUT]
+
+9"
+
+6
+
+3+
+
+4
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+[PSYCHIQUE, À RISQUE, IGNORE LE COUVERT, BLESSURES
+
+APTITUDES
+
+DÉVASTATRICES, TORRENT]
+
+Hache de Domination
+
+Mêlée
+
+6
+
+3+
+
+7
+
+-2
+
+3
+
+Fouet du fléau [ATTAQUES BONUS]
+
+Mêlée
+
+6
+
+2+
+
+4
+
+-1
+
+1
+
+Prince de Slaanesh : Tant que cette figurine mène une unité,
+à chaque attaque de mêlée d’une figurine de cette unité,
+un jet de Blessure non modifié de 5+ réussi cause une
+Blessure Critique.
+Délicieux Supplice : La première fois que cette figurine est
+détruite, jetez 1 D6 à la fin de la phase. Sur 2+, replacez cette
+figurine sur le champ de bataille, aussi près que possible de
+l’endroit où elle a été détruite et hors de Portée d’Engagement
+des unités ennemies, avec tous ses PV initiaux.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Psyker, Chaos, Démon,
+Slaanesh, Syll’esske
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+SYLL’ESSKE
+Ce couple formé par la héraut démoniaque Syll et l’imposant Prince
+Démon Esske s’est distingué de nombreuses fois au combat. Non
+seulement sèment-ils la mort parmi les rangs adverses, mais en plus
+leur présence pousse les démons de Slaanesh à des actes de cruauté
+et de violence toujours plus extrêmes.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Syll’Esske – Héros Épique
+Cette figurine est équipée de : Chœur Cacophonique ;
+fouet du fléau ; Hache de Domination.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Démonettes
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Psyker, Chaos, Démon,
+Slaanesh, Syll’esske
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+ÉPITOME TORTUEUX
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+9"
+
+6
+
+5+
+
+8
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Tentacules torsadés [ATTAQUES BONUS]
+
+Mêlée
+
+D6
+
+4+
+
+5
+
+-1
+
+2
+
+BASE : Frappe en Profondeur, Meneur, Combat en Premier
+
+Griffes ravageuses [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+8
+
+2+
+
+4
+
+-1
+
+1
+
+FACTION : L’Ombre du Chaos
+Absorption d’Énergie (Psychique) : Tant que cette figurine
+mène une unité, les figurines de l’unité ont l’aptitude
+Insensible à la Douleur 4+ contre blessures mortelles
+et Attaques Psychiques.
+Fascination Horrible (Psychique) : Au début de la phase
+de Tir adverse, 1 figurine Psyker de votre armée ayant cette
+aptitude peut l’utiliser. En ce cas, choisissez 1 unité ennemie
+à 12" et visible de votre figurine Psyker et jetez 1 D6 : sur 1,
+votre figurine Psyker subit D3 blessures mortelles ; sur 2-5,
+jusqu’à la fin de la phase, chaque fois qu’une figurine de
+l’unité ennemie choisie fait une attaque, soustrayez 1 au jet
+de Touche ; sur 6, cette unité ennemie n’est pas éligible pour
+tirer à cette phase.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Psyker, Chaos, SLaanesh,
+Épitome Tortueux
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+ÉPITOME TORTUEUX
+Ces horribles manifestations démoniaques se déplacent sur
+des tentacules métalliques et sont dirigées par des Démonettes.
+Le miroir reflète les plus sombres désirs de ceux qui y plongent
+le regard, et il absorbe aussi l’énergie environnante avant
+de la recracher sous la forme de traits empyréens.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Épitome Tortueux
+Cette figurine est équipée de : tentacules torsadés ;
+griffes ravageuses.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Démonettes
+
+MOTS-CLÉS : Infanterie, Personnage, Psyker, Chaos, SLaanesh,
+Épitome Tortueux
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+TOURMENTEUSE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+14"
+
+6
+
+5+
+
+12
+
+7+
+
+3
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+6
+
+2+
+
+4
+
+-1
+
+2
+
+BASE : Frappe en Profondeur, Meneur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Fouets de tourment [ANTI-INFANTERIE 3+, ATTAQUES BONUS]
+
+Mêlée
+
+6
+
+2+
+
+4
+
+-1
+
+2
+
+Langues de Veneuses [ATTAQUES BONUS, TOUCHES FATALES]
+
+Mêlée
+
+4
+
+4+
+
+4
+
+0
+
+1
+
+Griffes tailladeuses [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+8
+
+3+
+
+4
+
+-1
+
+1
+
+Fouets de tourment
+[ANTI-INFANTERIE 3+, ASSAUT, PISTOLET]
+
+FACTION : L’Ombre du Chaos
+Tourmenteuse (Aura) : Tant qu’une unité Legiones Daemonica
+Slaanesh amie est à 6" de cette figurine, les armes de mêlée
+de l’unité ont l’aptitude [TOUCHES SOUTENUES 1].
+Ferveur Hystérique : Chaque fois qu’une figurine de l’unité
+de cette figurine est détruite, si la figurine n’a pas combattu à
+cette phase, ne la retirez pas du jeu. La figurine détruite peut
+combattre après que l’unité attaquante a résolu ses attaques,
+puis elle est retirée du jeu.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Personnage, Psyker, Chaos, Démon, Slaanesh,
+Tourmenteuse
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+TOURMENTEUSE
+Se rendant au combat juchées sur leur char traqueur exalté, ces
+entités se délectent de plonger au cœur des rangs adverses pour
+arracher les âmes aux corps labourés par leurs lames. Elles essaient
+toujours d’aller plus vite, de frapper plus fort, au point que leurs
+homologues auriges jalousent leurs exploits.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Tourmenteuse
+Cette figurine est équipée de : fouets de tourment ;
+langues de Veneuses ; griffes tailladeuses.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Chars Écorcheurs
+
+MOTS-CLÉS : M
+ onté, Personnage, Psyker, Chaos, Démon, Slaanesh,
+Tourmenteuse
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+CHARS ÉCORCHEURS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+14"
+
+6
+
+5+
+
+7
+
+7+
+
+3
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+3
+
+3+
+
+4
+
+-1
+
+2
+
+BASE : Frappe en Profondeur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Fouets de tourment [ANTI-INFANTERIE 3+, ATTAQUES BONUS]
+
+Mêlée
+
+3
+
+3+
+
+4
+
+-1
+
+2
+
+Langues de Veneuses [ATTAQUES BONUS, TOUCHES FATALES]
+
+Mêlée
+
+4
+
+4+
+
+4
+
+0
+
+1
+
+Griffes tailladeuses [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+8
+
+3+
+
+4
+
+-1
+
+1
+
+Faucher l’Ennemi : À chaque attaque de mêlée d’une figurine
+de cette unité, si cette unité a fait un mouvement de Charge
+à ce tour, améliorez de 1 les caractéristiques de Force et de
+Dégâts de l’attaque.
+
+Fouets de tourment [ANTI-INFANTERIE 3+, ASSAUT, PISTOLET]
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Chaos, Démon, Slaanesh, Chars Écorcheurs
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+CHARS ÉCORCHEURS
+Les mythes des mortels disent que les Chars Écorcheurs de Slaanesh
+étaient à l’origine des charrues pour les odieux jardins des plaisirs du
+royaume du Prince du Chaos, mais que leur efficacité fut démontrée
+quand les démonettes qui les guidaient décidèrent de les utiliser sur
+les champs de bataille du monde réel.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1-2 Chars Écorcheurs
+Chaque figurine est équipée de : fouets de tourment ;
+langues de Veneuses ; griffes tailladeuses.
+
+MOTS-CLÉS : Monté, Chaos, Démon, Slaanesh, Chars Écorcheurs
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+TISSETRANSE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+9"
+
+3
+
+7+
+
+3
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Griffes ravageuses [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+6
+
+2+
+
+4
+
+-1
+
+1
+
+BASE : Frappe en Profondeur, Meneur, Combat en Premier
+FACTION : L’Ombre du Chaos
+Tissetranse : À chaque attaque d’une figurine de cette unité,
+relancez tout jet de Touche de 1. Si la cible de l’attaque est
+à portée d’un pion d’objectif, vous pouvez relancer le jet de
+Touche à la place.
+Symphonie de Souffrance (Psychique) : À la fin de votre
+phase de Mouvement, vous pouvez choisir 1 unité ennemie
+Ébranlée et à 12" de cette figurine. Jusqu’à la fin du tour,
+à chaque attaque d’une figurine Legiones Daemonica
+Slaanesh de votre armée qui cible cette unité ennemie,
+vous pouvez relancer le jet de Touche et vous pouvez
+relancer le jet de Blessure.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Personnage, Psyker, Chaos, Démon, Slaanesh,
+Tissetranse
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+TISSETRANSE
+Ces démons de Slaanesh tenus en haute estime sont les manifestations
+vibrantes de la cruauté et de l’excès débridés. Hérauts du Prince du
+Chaos, ils parcourent gracieusement le champ de bataille en poussant
+des cris de guerre extatiques qui exhortent les autres démons à faire
+preuve de toujours plus de sadisme.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Tissetranse
+Cette figurine est équipée de : griffes ravageuses.
+
+MENEUR
+Cette figurine peut être attachée à l’unité suivante :
+■ Démonettes
+
+MOTS-CLÉS : Infanterie, Personnage, Psyker, Chaos, Démon, Slaanesh,
+Tissetranse
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+DÉMONETTES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+9"
+
+3
+
+7+
+
+1
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Griffes tailladeuses [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+3
+
+3+
+
+4
+
+-1
+
+1
+
+BASE : Frappe en Profondeur, Combat en Premier
+FACTION : L’Ombre du Chaos
+Beauté Horrifiante : Au début de la phase de Combat, chaque
+unité ennemie à Portée d’Engagement d’une ou plusieurs
+unités de votre armée ayant cette aptitude doit faire un
+test d’Ébranlement, en soustrayant 1 au résultat si l’unité
+ennemie est En Dessous de son Demi-effectif.
+
+APTITUDES D’ÉQUIPEMENT
+Icône démoniaque : Les figurines de l’unité du porteur ont
+une caractéristique de Commandement de 6+.
+Instrument du Chaos : Ajoutez 1 aux jets de Charge pour
+l’unité du porteur.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Infanterie, Ligne, Chaos, Démon, Slaanesh, Démonettes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+DÉMONETTES
+Appelées demoiselles de Slaanesh par les mortels, ces démons
+sont un mélange de beauté et d’horreur, et sont particulièrement
+dérangeants. Les démonettes adorent le carnage de la bataille,
+et esquivent les coups malhabiles de l’ennemi tout en semant
+la mort avec leurs pinces laquées.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 Démonette qui n’est pas équipé d’une icône démoniaque peut être équipé de 1 instrument du Chaos.
+
+■ 1 Tentatrice
+■ 9 Démonettes
+
+■ 1 Démonette qui n’est pas équipé d’un instrument du Chaos peut être équipé de 1 icône démoniaque.
+
+Chaque figurine est équipée de : griffes tailladeuses.
+
+MOTS-CLÉS : Infanterie, Ligne, Chaos, Démon, Slaanesh, Démonettes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+CHARNELLES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+5
+
+7+
+
+4
+
+7+
+
+2
+
+ARMES DE MÊLÉE
+Queue barbelée et griffes disséquantes
+[BLESSURES DÉVASTATRICES]
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Mêlée
+
+5
+
+3+
+
+5
+
+-2
+
+2
+
+BASE : Frappe en Profondeur
+FACTION : L’Ombre du Chaos
+Musc Soporifique (Aura) : Chaque fois qu’une unité ennemie
+(Monstres et Véhicules exclus) à Portée d’Engagement
+d’une ou plusieurs unités de votre armée ayant cette aptitude
+Bat en Retraite, les figurines de l’unité ennemie doivent faire
+les tests de Fuite Désespérée. Ce faisant, si l’unité ennemie
+est également Ébranlée, soustrayez 1 à chacun de ces tests
+de Fuite Désespérée.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Bête, Chaos, Démon, Slaanesh, Charnelles
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+CHARNELLES
+Peu d’entités démoniaques sont aussi perturbantes que les Charnelles
+de Slaanesh. Ce sont des créatures prédatrices qui gloussent
+de plaisir en parcourant le champ de bataille. Ces abominations
+repoussantes exsudent un musc soporifique qui engourdit les sens,
+et laisse leurs proies à la merci de leurs griffes.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Assouvisseuse
+■ 2-5 Charnelles
+Chaque figurine est équipée de :
+queue barbelée et griffes disséquantes.
+
+MOTS-CLÉS : Bête, Chaos, Démon, Slaanesh, Charnelles
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+VENEUSES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+14"
+
+4
+
+7+
+
+2
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Langue flagellante [ATTAQUES BONUS, TOUCHES FATALES]
+
+Mêlée
+
+2
+
+4+
+
+4
+
+0
+
+1
+
+BASE : Frappe en Profondeur, Éclaireurs 9"
+
+Griffes tailladeuses [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+3
+
+3+
+
+4
+
+-1
+
+1
+
+FACTION : L’Ombre du Chaos
+Vitesse Impie : Vous pouvez relancer Les jets d’Avance et de
+Charge pour cette unité.
+
+APTITUDES D’ÉQUIPEMENT
+Icône démoniaque : Les figurines de l’unité du porteur ont
+une caractéristique de Commandement de 6+.
+Instrument du Chaos : Ajoutez 1 aux jets de Charge pour
+l’unité du porteur.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Monté, Chaos, Démon, Slaanesh, Veneuses
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+5+
+
+VENEUSES
+Juchées sur de prestes Coursiers de Slaanesh, les Veneuses
+poursuivent leurs proies avec une obsession délicieuse. Même
+les véhicules les plus rapides ne peuvent les distancer, alors que
+ceux qui choisissent de tenir leurs positions sont rapidement
+submergés par une charge de cavalerie cauchemardesque.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 Veneuse qui n’est pas équipée d’une icône démoniaque peut être équipée de 1 instrument du Chaos.
+
+■ 1 Arrache-cœur
+■ 4-9 Veneuses
+
+■ 1 Veneuse qui n’est pas équipée d’un instrument du Chaos peut être équipée de 1 icône démoniaque.
+
+Chaque figurine est équipée de : langue flagellante ;
+griffes tailladeuses.
+
+MOTS-CLÉS : Monté, Chaos, Démon, Slaanesh, Veneuses
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+BE’LAKOR
+M
+
+E
+
+12" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+20
+
+6+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+9
+
+2+
+
+5
+
+-2
+
+1
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Discrétion
+
+18"
+
+12
+
+2+
+
+6
+
+-3
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Lame des Ombres – frappe [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+7
+
+2+
+
+14
+
+-4
+
+D6+1
+
+Lame des Ombres – balayage [TOUCHES SOUTENUES 1]
+
+Mêlée
+
+14
+
+2+
+
+8
+
+-3
+
+1
+
+Ombres Traîtresses – feu sorcier
+[BLESSURES DÉVASTATRICES, IGNORE LE COUVERT, PSYCHIQUE]
+
+Ombres Traîtresses – feu sorcier focalisé
+[BLESSURES DÉVASTATRICES, À RISQUE, IGNORE LE COUVERT, PSYCHIQUE]
+
+FACTION : L’Ombre du Chaos
+Le Maître des Ténèbres (Aura) : La zone du champ de bataille à
+6" de cette figurine est dans l’Ombre du Chaos de votre armée.
+Forme Pénombrale : Au début du round de bataille, choisissez
+1 aptitude de Forme Pénombrale (voir au verso). Jusqu’à la fin
+du round de bataille, cette figurine a cette aptitude.
+
+ENDOMMAGÉ : 1-7 PV RESTANTS
+Tant que cette figurine a 1-7 PV restants, à chaque attaque
+de cette figurine, soustrayez 1 au jet de Touche.
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Psyker, Vol, Chaos, Démon,
+Be’lakor
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+BE’LAKOR
+Peu d’entités du warp sont aussi puissantes ou sournoises que
+Be’lakor. Drapé d’ombres et de lueurs ensorcelées, le Maître des
+Ténèbres répand la terreur et la souffrance. Chaque coup de la Lame
+des Ombres laisse derrière lui un corps vidé de son énergie vitale,
+celle-ci se dissolvant dans les ténèbres.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Be’lakor – Héros Épique
+
+APTITUDES DE FORME PÉNOMBRALE
+
+Cette figurine est équipée de : Ombres Traîtresses ;
+Lame des Ombres.
+
+Drapé d’Ombre (Aura, Psychique) : Tant qu’une unité Legiones Daemonica ou Légion de l’Ombre
+amie est à 6" de cette figurine, l’unité peut être ciblée par une attaque de tir seulement si la figurine
+attaquante est à 18".
+Suaire de Désespoir (Aura, Psychique) : À l’étape d’Ébranlement de la phase de Commandement
+adverse, si une unité ennemie qui est en dessous de son Effectif Initial est à 9" de cette figurine,
+elle doit faire un test d’Ébranlement. Au regard de cette aptitude, si une unité a un Effectif Initial de 1,
+elle est considérée comme étant en dessous de son Effectif Initial tant qu’elle a perdu au moins
+un PV. De plus, pour chaque unité ennemie qui rate un test d’Ébranlement à 9" de cette figurine,
+cette figurine récupère jusqu’à D3 PV perdus.
+Seigneur des Ombres (Aura, Psychique) : Tant qu’une unité Legiones Daemonica ou Légion de
+l’Ombre amie est à 6" de cette figurine, à chaque attaque d’une figurine de l’unité, relancez tout jet
+de Touche de 1.
+
+MOTS-CLÉS : Monstre, Personnage, Héros Épique, Psyker, Vol, Chaos, Démon,
+Be’lakor
+
+COMMANDANT SUPRÊME
+Si cette figurine est dans votre armée, elle doit être votre
+Seigneur de Guerre.
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+BROYEUR D’ÂMES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+11
+
+3+
+
+14
+
+7+
+
+5
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Canon moissonneur
+
+36"
+
+3
+
+3+
+
+10
+
+-1
+
+3
+
+BASE : Destruction Néfaste D3, Frappe en Profondeur
+
+Torrent de sang brûlant [IGNORE LE COUVERT, TORRENT]
+Bombardement de phlegme
+
+12"
+
+2D6
+
+N/A
+
+5
+
+-1
+
+1
+
+36"
+
+D6+1
+
+3+
+
+7
+
+-1
+
+2
+
+24"
+
+6
+
+3+
+
+9
+
+-2
+
+2
+
+48"
+
+D3
+
+3+
+
+12
+
+-2
+
+D6+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Griffe de fer
+
+Mêlée
+
+5
+
+3+
+
+16
+
+-3
+
+D6+2
+
+Griffe warp [ATTAQUES BONUS]
+
+Mêlée
+
+6
+
+3+
+
+8
+
+-1
+
+2
+
+Épée warp [ATTAQUES BONUS]
+
+Mêlée
+
+3
+
+3+
+
+8
+
+-2
+
+D6
+
+[DÉFLAGRATION, TIR INDIRECT, TOUCHES FATALES]
+
+Hurlement de désespoir
+[BLESSURES DÉVASTATRICES, TOUCHES SOUTENUES 1]
+
+Regard warp [DÉFLAGRATION]
+
+FACTION : L’Ombre du Chaos
+Marcheur Crapahuteur : Chaque fois que cette figurine fait
+un mouvement Normal ou d’Avance, elle peut se déplacer
+par-dessus les figurines Monstre et Véhicule amies et
+les éléments de terrain de 4" ou moins de haut comme s’ils
+n’étaient pas là.
+
+ENDOMMAGÉ : 1-5 PV RESTANTS
+Tant que cette figurine a 1-5 PV restants, à chaque attaque
+de cette figurine, soustrayez 1 au jet de Touche.
+
+SAUVEGARDE INVULNÉRABLE
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Démon, Broyeur d’Âmes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+BROYEUR D’ÂMES
+Les démons désireux de s’élever dans la hiérarchie peuvent passer
+un pacte mal avisé avec le Maître de la Forge des Âmes. Ils sont alors
+transformés en énormes machines de guerre appelées Broyeurs
+d’Âmes, capables de provoquer des massacres indicibles, sans
+toutefois jamais parvenir à rembourser leur dette…
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ L’épée warp de cette figurine peut être remplacée par 1 griffe warp.
+
+■ 1 Broyeur d’Âmes
+
+ALLÉGEANCE DÉMONIAQUE
+
+Cette figurine est équipée de : canon moissonneur ;
+griffe de fer ; épée warp.
+
+Quand vous choisissez cette figurine pour l’inclure dans votre armée, vous devez choisir 1 des mots-clés
+ci-dessous. Jusqu’à la fin de la bataille, cette figurine a ce mot-clé et l’équipement additionnel spécifié
+pour ce mot-clé ci-dessous.
+Khorne
+
+Cette figurine est en outre équipée de : torrent de sang brûlant
+
+Tzeentch
+
+Cette figurine est en outre équipée de : regard warp
+
+Nurgle
+
+Cette figurine est en outre équipée de : bombardement de phlegme
+
+Slaanesh
+
+Cette figurine est en outre équipée de : hurlement de désespoir
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Démon, Broyeur d’Âmes
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+PRINCE DÉMON DU CHAOS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+10
+
+2+
+
+10
+
+6+
+
+3
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Canon infernal
+
+24"
+
+3
+
+2+
+
+5
+
+-1
+
+2
+
+BASE : Destruction Néfaste D3, Frappe en Profondeur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Armes infernales – frappe
+
+Mêlée
+
+6
+
+2+
+
+8
+
+-2
+
+3
+
+Armes infernales – balayage
+
+Mêlée
+
+14
+
+2+
+
+6
+
+0
+
+1
+
+Seigneur Démoniaque : Tant que cette figurine est à 3” d’une
+ou plusieurs unités d’Infanterie des Legiones Daemonica
+amies, elle a l’aptitude Agent Solitaire.
+Prince des Ténèbres (Aura) : Tant qu’une unité des Legiones
+Daemonica amie est à 6” ou moins de cette unité, l’unité amie
+est dissimulée:
+■ Tant qu’une unité est dissimulée, quand une unité ennemie
+est choisie pour tirer, les unités amies dissimulée à plus de
+12" de ladite unité ennemie ont Discrétion jusqu’à ce qu’elle
+ait tiré.
+Vigueur Impie : Une fois par bataille, au début de n’importe
+quelle phase, cette figurine peut utiliser cette aptitude.
+Dans ce cas, jusqu’à la fin de la phase, cette figurine a une
+sauvegarde invulnérable de 3+.
+
+ALLÉGEANCE DÉMONIAQUE
+Prince Démon de Khorne : Si cette figurine a le mot-clé Khorne, ajoutez 2 à la caractéristique de Force
+des armes infernales de cette figurine.
+Prince Démon de Tzeentch : Si cette figurine a le mot-clé Tzeentch, ajoutez 3 à la caractéristique
+d’Attaques du canon infernal de cette figurine.
+Prince Démon de Nurgle : Si cette figurine a le mot-clé Nurgle, ajoutez 1 à la caractéristique
+d’Endurance de cette figurine.
+Prince Démon de Slaanesh : Si cette figurine a le mot-clé Slaanesh, ajoutez 2" à la caractéristique
+de Mouvement de cette figurine.
+
+SAUVEGARDE INVULNÉRABLE
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Chaos, Démon, Prince Démon du Chaos
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+PRINCE DÉMON DU CHAOS
+Récompensé par l’immortalité qui lui a permis de transcender son enveloppe
+mortelle, un Prince Démon est une entité monstrueuse à même de commander
+des légions cruelles au combat. Ses dons surnaturels sont aussi nombreux
+que variés, comme des pouvoirs mystiques, une endurance inouïe, des armes
+maudites, une rapidité fulgurante ou des entrailles brûlant d’une rage inextinguible.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Prince Démon du Chaos
+Cette figurine est équipée de : canon infernal ; armes infernales.
+
+ALLÉGEANCE DÉMONIAQUE
+Quand vous choisissez cette figurine pour l’inclure dans votre
+armée, vous devez choisir un des mots-clés suivants afin
+qu’elle le gagne :
+■ Khorne
+■ Tzeentch
+■ Nurgle
+■ Slaanesh
+Le mot-clé que vous choisissez affectera également les
+caractéristiques de cette figurine, comme spécifié au recto.
+
+MOTS-CLÉS : Monstre, Personnage, Chaos, Démon, Prince Démon du Chaos
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+PRINCE DÉMON DU CHAOS AILÉ
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+9
+
+2+
+
+10
+
+6+
+
+3
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Canon infernal
+
+24"
+
+3
+
+2+
+
+5
+
+-1
+
+2
+
+BASE : Destruction Néfaste D3, Frappe en Profondeur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre du Chaos
+
+Armes infernales – frappe
+
+Mêlée
+
+6
+
+2+
+
+8
+
+-2
+
+3
+
+Armes infernales – balayage
+
+Mêlée
+
+14
+
+2+
+
+6
+
+0
+
+1
+
+Destruction Maléfique : Une fois par bataille, au début de la
+phase de Combat, cette figurine peut utiliser cette aptitude.
+En ce cas, jusqu’à la fin de la phase, ajoutez 3 à la caractéristique
+d’Attaques des armes infernales de cette figurine.
+
+ALLÉGEANCE DÉMONIAQUE
+Prince Démon de Khorne : Si cette figurine a le mot-clé Khorne, ajoutez 2 à la caractéristique de Force
+des armes infernales de cette figurine.
+Prince Démon de Tzeentch : Si cette figurine a le mot-clé Tzeentch, ajoutez 3 à la caractéristique
+d’Attaques du canon infernal de cette figurine.
+Prince Démon de Nurgle : Si cette figurine a le mot-clé Nurgle, ajoutez 1 à la caractéristique
+d’Endurance de cette figurine.
+Prince Démon de Slaanesh : Si cette figurine a le mot-clé Slaanesh, ajoutez 2" à la caractéristique
+de Mouvement de cette figurine.
+
+Émissaire de la Mort : Chaque fois que cette figurine est choisie
+pour combattre, choisissez 1 des aptitudes suivantes. Jusqu’à
+la fin de la phase, les armes infernales de cette figurine ont
+cette aptitude :
+■ [TOUCHES FATALES]
+■ [PRÉCISION]
+■ [TOUCHES SOUTENUES 1]
+
+SAUVEGARDE INVULNÉRABLE
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Vol, Chaos, Démon,
+Prince Démon du Chaos ailé
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+4+
+
+PRINCE DÉMON DU CHAOS AILÉ
+L’avidité d’un Prince Démon à infliger toujours plus de destruction,
+de bain de sang et de malheurs se manifeste parfois sous la forme
+d’ailes hideuses qui lui permettent d’enchaîner les massacres.
+Un serviteur des Dieux Sombre ainsi nanti est un infâme émissaire
+de la mort issus des pires cauchemars.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Prince Démon du Chaos ailé
+Cette figurine est équipée de : canon infernal ; armes infernales.
+
+ALLÉGEANCE DÉMONIAQUE
+Quand vous choisissez cette figurine pour l’inclure dans votre
+armée, vous devez choisir un des mots-clés suivants afin
+qu’elle le gagne :
+■ Khorne
+■ Tzeentch
+■ Nurgle
+■ Slaanesh
+Le mot-clé que vous choisissez affectera également les
+caractéristiques de cette figurine, comme spécifié au recto.
+
+MOTS-CLÉS : Monstre, Personnage, Vol, Chaos, Démon,
+Prince Démon du Chaos ailé
+
+MOTS-CLÉS DE FACTION :
+Legiones Daemonica
+
+CAVALCADE DU CHAOS
+UNE IGNOBLE CAVALERIE DÉMONIAQUE S’ABAT SUR L’ENNEMI ET FAIT VOLER SES LIGNES EN ÉCLATS
+
+RÈGLES DE DÉTACHEMENT
+
+AVALANCHE IMPIE
+Imprégnés du pouvoir impie du Warp, des reflux de massacre
+temporaires peuvent muter en progressions démoniaques
+tonitruantes en un battement de cœur.
+Si une unité MONTÉE des LEGIONES DAEMONICA amie a fait un
+mouvement de retraite à ce tour, ce dernier ne l’empêche pas
+d’être éligible pour tirer/éligible pour déclarer une charge.
+
+OPTIMISATIONS
+
+DESTRIERS APOCALYPTIQUES AMÉLIORATION
+Les abominations démoniaques montées par ces guerriers se ruent
+au combat telle la manifestation des prophéties apocalyptiques de
+toutes les cultures depuis la nuit des temps.
+Unité MONTÉE des LEGIONES DAEMONICA seulement. Cette unité a +1"
+en M.
+
+CHARGE BRISEUSE D’ÂMES AMÉLIORATION
+L’impact de ces cavaliers terrifiants suffit à arracher l’âme du corps
+de leurs victimes, n’en laissant que des coquilles vides privées de
+leur essence.
+Unité MONTÉE des LEGIONES DAEMONICA seulement. Quand cette
+unité est choisie pour combattre, si elle a fait un mouvement de
+charge à ce tour, vous pouvez utiliser cette aptitude. Dans ce ca,
+lorsque vous déterminez quelles figurines de cette unité peuvent
+combattre, les figurines amies à 3" ou moins d’une ou plusieurs
+unités ennemies engagées avec cette unité peuvent cibler ces
+unités ennemies.
+
+PAR-DELÀ LE VOILE
+
+2PC
+
+STRATAGÈME CAVALCADE DU CHAOS
+Surgissant d’un portail warp ondulant, la cavalerie des Dieux du
+Chaos s’abat sur des ennemis stupéfaits comme si elle sortait
+ne nulle part.
+
+QUAND : À la fin de la phase de Mouvement, à partir du début de
+la bataille.
+CIBLE : Une unité MONTÉE des LEGIONES DAEMONICA amie en
+réserve stratégique.
+EFFET : Votre unité peut faire un mouvement d’arrivée.
+
+CHEVAUCHE-LE-WARP
+
+1PC
+
+STRATAGÈME CAVALCADE DU CHAOS
+Galopant sur les sentiers spectraux du Warp, ces cavaliers
+infernaux traversent la matière tangible tels les spectres d’une
+histoire de fantômes de Cosmomarins.
+
+QUAND : À votre phase de Mouvement, quand une unité MONTÉE des
+LEGIONES DAEMONICA amie est choisie pour se déplacer.
+CIBLE : Cette unité MONTÉE des LEGIONES DAEMONICA.
+EFFET : Votre unité a le mot-clé MOBILE.
+
+MANIFESTATIONS INÉLUCTABLES
+STRATAGÈME CAVALCADE DU CHAOS
+Il est peu aisé d’échapper à cette cavalcade engendrée par le
+Warp, et ceux qui s’y risquent ont toutes les chances de finir
+piétinés par ces démons hurlants.
+
+QUAND : À la phase de Mouvement adverse, quand une unité est
+choisie pour faire un mouvement de retraite, si elle est engagée
+avec une unité MONTÉE des LEGIONES DAEMONICA amie.
+CIBLE : Cette unité MONTÉE des LEGIONES DAEMONICA.
+EFFET : Quand une unité ennemie engagée avec votre unité est
+choisie pour faire un mouvement de retraite, l’unité ennemie doit
+utiliser le mode fuite désespérée. Si l’unité ennemie est ébranlée,
+elle a -1 à ces jets de risque.
+
+1PC
+
+SEIGNEURS DU WARP
+DES CHAMPIONS DES PUISSANCES DE LA RUINE SURGISSENT DU WARP À LA TÊTE DE LEURS MAUDITES SUITES
+
+RÈGLES DE DÉTACHEMENT
+
+FANAUX DE POUVOIR
+Bouillonnant de l’énergie de l’Immaterium, les sombres nobles des
+légions démoniaques se manifestent comme des incarnations du
+pouvoir de leurs dieux tutélaires dans l’espace réel.
+Les figurines de PERSONNAGE des LEGIONES DAEMONICA amies
+(figurines de MONSTRE exclues) ont +1 en Cd et en CO.
+
+OPTIMISATIONS
+
+BOUFFI DE PUISSANCE AMÉLIORATION
+Une énergie impie se déverse dans l’enveloppe corporelle
+de ce capitaine des légions démoniaques, lui conférant une
+puissance infernale.
+Figurine de PERSONNAGE des LEGIONES DAEMONICA seulement
+(unités de MONSTRE exclues). Cette figurine a +2 en PV.
+
+FESTIVAL DE L’EXCÈS
+
+1PC
+
+STRATAGÈME SEIGNEURS DU WARP
+Les serviteurs démoniaques de Slaanesh tourbillonnent en mêlée
+de façon jubilatoire tandis qu’ils rivalisent pour perpétrer la
+violence la plus excessive et élégante à la fois.
+
+QUAND : À la phase de Combat, quand une unité ennemie
+a combattu.
+CIBLE : Une unité de PERSONNAGE de SLAANESH des LEGIONES
+DAEMONICA amie (unités de MONSTRE exclues) qui n’a pas été choisie
+pour combattre à cette phase.
+EFFET : Votre unité a Combat en Premier et doit être la prochaine
+unité que vous choisissez pour combattre.
+
+APPEL MEURTRIER
+
+1PC
+
+STRATAGÈME SEIGNEURS DU WARP
+Le cri de guerre de ce champion jaillit de sa gueule tel le cor
+appelant les serviteurs de Khorne au combat.
+
+QUAND : À la phase de Combat, quand une unité de PERSONNAGE
+de KHORNE des LEGIONES DAEMONICA amie (unités de MONSTRE
+exclues) qui a fait un mouvement de charge à ce tour est choisie
+pour combattre.
+CIBLE : Cette unité de PERSONNAGE de KHORNE des
+LEGIONES DAEMONICA.
+EFFET : Les attaques de mêlée de votre unité ont +1 en A.
+
+BÉNÉDICTION BILIEUSE
+
+1PC
+
+STRATAGÈME SEIGNEURS DU WARP
+Dans un soulèvement péristaltique, ce champion démoniaque
+répugnant vomit un flot d’immondices sur l’ennemi.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité de PERSONNAGE de NURGLE des LEGIONES DAEMONICA
+amie (unités de MONSTRE exclues).
+EFFET : Choisissez une unité ennemie visible et à 8" ou moins de
+votre unité, puis jetez sept D6 :
+▪ Pour chaque jet de 4+, l’unité ennemie subit 1 blessure mortelle.
+
+MAGIE STRIDENTE
+SEIGNEURS DU WARP
+Une magie kaléidoscopique stridente saisie par les serres de
+cette entité est projetée en une gerbe de flammes empyréennes
+dont la caresse ouvre des plaies dans lesquelles la puissance
+mortelle du Warp peut se déverser.
+
+QUAND : À votre phase de Tir, quand une unité de PERSONNAGE de
+TZEENTCH des LEGIONES DAEMONICA amie (unités de MONSTRE exclues)
+est choisie pour tirer.
+CIBLE : Cette unité de PERSONNAGE de TZEENTCH des
+LEGIONES DAEMONICA.
+EFFET : Les attaques de tir de votre unité ont [TOUCHES FATALES].
+
+1PC
+
+MARÉE WARP
+UNE MARÉE DE GUERRIERS SE DÉVERSE SUR LE CHAMP DE BATAILLE PAR UNE FAILLE DANS LA RÉALITÉ
+
+RÈGLES DE DÉTACHEMENT
+
+FRÉMISSEMENT DU RÉEL
+Les manifestations physiques de ces démons vacillent dans et hors
+de la réalité comme une image projetée par un stroboscope. En un
+instant, ils passent de l’état de menace distante à celui d’adversaires
+en mêlée.
+Quand une unité de LIGNE des LEGIONES DAEMONICA amie est
+choisie pour faire un mouvement d’avance :
+▪ Les attaques de tir de l’unité ont [ASSAUT] jusqu’à la fin du tour.
+▪ Ce mouvement n’empêche pas l’unité d’être éligible pour
+déclarer une charge.
+
+OPTIMISATIONS
+
+ARMES DE MALEFORGE AMÉLIORATION
+Les armes de ces guerriers démoniaques irradient de maléfices et
+d’une énergie funeste qui est l’anathème de toute vie.
+Unité de LIGNE des LEGIONES DAEMONICA seulement. Les attaques
+de cette unité ont +1 en F.
+
+MASSACREURS ASSOIFFÉS D’ÂMES AMÉLIORATION
+Poussés par le besoin irrépressible de faucher des âmes mortelles
+pour maintenir leur propre manifestation corporelle, ces démons se
+jettent sur l’ennemi à la moindre occasion.
+Unité de LIGNE des LEGIONES DAEMONICA seulement. Quand vous
+ciblez cette unité avec le stratagème Intervention Héroïque/Tir en
+État d’Alerte, cette utilisation se fait à ‑1 PC.
+
+INFESTATION DÉMONIAQUE
+
+1PC
+
+STRATAGÈME MARÉE WARP
+Manifestés en grand nombre et grouillant les uns par-dessus les
+autres telle une seule entité impie, les fantassins des légions
+démoniaques semblent se trouver partout à la fois.
+
+QUAND : À votre phase de Commandement.
+CIBLE : Une unité de LIGNE des LEGIONES DAEMONICA amie (unités
+d’HORREURS ROSES exclues).
+EFFET : Votre unité soigne 3 points de vie.
+
+VISION SPIRITUELLE
+
+1PC
+
+STRATAGÈME MARÉE WARP
+Telle la lueur de bougies dansant dans une pièce sombre,
+l’âme des victimes des démons ne peut se soustraire à leur
+vision infernale.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité de LIGNE des LEGIONES DAEMONICA amie.
+EFFET : Choisissez une unité ennemie visible et à 12" ou moins de
+votre unité. L’unité ennemie choisie a +6" en portée de détection.
+
+ENTITÉS INCORPORELLES
+STRATAGÈME MARÉE WARP
+Qu’importe la puissance des armes tournées contre elles,
+les formes éphémères de ces démons semblent exister dans
+un plan de la réalité différent de celui des projectiles.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité de LIGNE des LEGIONES DAEMONICA amie.
+CIBLE : Cette unité de LIGNE des LEGIONES DAEMONICA.
+EFFET : Les attaques de tir qui ciblent votre unité avec une F
+supérieure à son E ont ‑1 aux jets de blessure.
+
+1PC
+
+LÉGION DU SANG
+Les légions démoniaques de Khorne pénètrent dans l’espace réel comme le sang jaillit d’une
+artère. Les Équarrisseurs font trembler le sol en tête de l’offensive, en percutant les lignes
+ennemies telle une avalanche. À leur suite se pressent les Molosses de Khorne écumants et
+les Sanguinaires dont les cors d’airain sonnent la charge. Dans le fracas des lames et les cris,
+un nouveau son fend l’air alors que des crânes enflammés, crachés par des Canons à Crânes,
+s’abattent et explosent dans les rangs ennemis. Puis l’ombre d’ailes immenses recouvre
+l’adversaire. Alors, dans un rugissement meurtrier, les Buveurs de Sang de Khorne fondent
+depuis le ciel pour faire un carnage sans nom parmi les guerriers mortels. Tandis que les têtes
+tombent dans une pluie de sang, l’ennemi est noyé dans le déluge d’une ruine carmin.
+
+RÈGLE DE DÉTACHEMENT
+L’APPEL DU MEURTRE
+
+Les démons de Khorne sont des
+manifestations physiques de rage, de haine
+et de l’irrépressible besoin de verser le
+sang. Tant que leur enveloppe physique
+reste dans l’espace réel, ils poursuivent
+inlassablement leurs ravages meurtriers.
+Chaque fois qu’une unité ennemie
+(Aérodynes exclus) finit un mouvement
+Normal ou d’Avance à 6" d’une ou
+plusieurs unités des Legiones Daemonica
+de Khorne de votre armée, une de ces
+unités des Legiones Daemonica de Khorne
+peut faire un mouvement d’élan vers cette
+unité ennemie. En ce cas, jetez un D6 :
+les figurines de votre unité se déplacent
+d’autant de pouces que le résultat, mais
+votre unité doit finir ce mouvement aussi
+près que possible de cette unité ennemie.
+Ce faisant, ces figurines peuvent être
+déplacées à Portée d’Engagement de cette
+unité ennemie. Une unité ne peut pas
+faire de mouvement d’Élan tant qu’elle est
+à Portée d’Engagement d’une ou plusieurs
+unités ennemies.
+
+SANG CORROMPU
+
+123
+
+OPTIMISATIONS
+
+SOIF DE MASSACRE (AURA)
+
+Ce serviteur de Khorne est une convergence sanguinaire
+ambulante, dont la présente attise la soif de meurtre des
+démons et aiguise le fil de leurs lames.
+Figurine des Legiones Daemonica de Khorne seulement.
+Tant qu’une unité des Legiones Daemonica de Khorne
+amie (Monstres exclus) est à 6" du porteur, les armes dont
+sont équipées les figurines de l’unité ont l’aptitude [LANCE].
+
+CAGE DE FUREUR
+
+Le Buveur de Sang lié à cette arme offre à son porteur
+un pouvoir immense tout en cherchant sans cesse à
+passer sa colère sur son geôlier.
+Figurine de Monstre des Legiones Daemonica de
+Khorne seulement. Chaque fois que le porteur
+est choisi pour combattre, il peut utiliser cette
+Optimisation. En ce cas, il subit D3+1 blessures
+mortelles, et jusqu’à la fin de la phase, chaque fois
+qu’il fait une attaque, vous pouvez relancer le jet de
+Touche et vous pouvez relancer le jet de Blessure.
+
+GUEULE D’AIRAIN
+
+La gueule et la gorge de ce démon sont en airain brûlant,
+et transforment ses cris de guerre en sons de cor assourdissants qui appellent les Légions du Sang à la guerre.
+
+Le sang versé par les démons de Khorne
+est corrompu par leur nature infernale,
+et noircit le sol de la souillure du meurtre.
+
+Figurine des Legiones Daemonica de Khorne seulement.
+Ajoutez 2 aux jets de Charge pour l’unité du porteur.
+
+À la fin d’une phase lors de laquelle
+une unité des Legiones Daemonica de
+Khorne de votre armée a détruit une
+unité ennemie qui était à portée d’un pion
+d’objectif au début de la phase, si votre
+unité a un niveau de contrôle supérieur
+sur ce pion d’objectif, ce dernier reste sous
+votre contrôle jusqu’à ce que le Niveau de
+Contrôle adverse sur ce pion d’objectif soit
+supérieur au vôtre à la fin d’une phase.
+
+Au sein de l’enveloppe de ce démon se trouve un portail
+vers les tréfonds du royaume de Khorne. Au trépas de
+son hôte, il s’ouvre en grand dans une gerbe de sang et
+s’étend telle une singularité pour aspirer tout ce qui se
+trouve à sa portée dans le maelström hurlant du Warp.
+
+PORTAIL VERS LA DAMNATION
+
+Figurine de Monstre des Legiones Daemonica de Khorne
+seulement. L’aptitude Destruction Néfaste du porteur
+inflige des blessures mortelles sur un jet d’un D6 de 2+
+au lieu de 6. De plus, si le porteur a détruit une ou
+plusieurs unités ennemies à cette bataille, il a l’aptitude
+Destruction Néfaste D3+3, au lieu de toute autre version
+de l’aptitude Destruction Néfaste sur sa Fiche Technique.
+
+1PC
+
+COLÈRE INCONTESTABLE
+
+LE SANG RAMÈNE DES CRÂNES
+
+LÉGION DU SANG – STRATAGÈME DE RUSE STRATÉGIQUE
+
+LÉGION DU SANG – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Même le bannissement ne peut empêcher les démons
+de Khorne de porter des coups vengeurs tandis que
+leur enveloppe se dissout hors de la réalité.
+
+1PC
+
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+
+La puanteur ferreuse du sang mortel qui palpite dans
+les veines des vivants attise les sens des démons de
+Khorne et les pousse à tuer au plus vite pour récolter
+des crânes au nom de Khorne.
+QUAND : À votre phase de Charge.
+
+CIBLE : 1 unité des Legiones Daemonica de Khorne
+de votre armée qui a été choisie comme cible d’une
+ou plusieurs attaques de l’unité attaquante.
+
+CIBLE : 1 unité des Legiones Daemonica de Khorne
+de votre armée qui n’a pas été choisie pour charger
+à cette phase.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité est détruite par une attaque de
+mêlée, si la figurine n’a pas combattu à cette phase,
+jetez 1 D6 : sur 4+, ne retirez pas la figurine détruite du
+jeu ; elle peut combattre après que l’unité attaquante
+a résolu ses attaques, puis elle est retirée du jeu.
+
+EFFET : Jusqu’à la fin de la phase, votre unité est
+éligible pour déclarer une charge à un tour où elle
+a Avancé.
+
+LA FUITE DES FOUS
+LÉGION DU SANG – STRATAGÈME DE RUSE STRATÉGIQUE
+
+OFFENSIVE SANGUIVORE
+LÉGION DU SANG – STRATAGÈME DE RUSE STRATÉGIQUE
+
+2PC
+
+La volonté de massacrer leurs proies permet aux
+démons de Khorne de traverser les obstacles
+physiques comme s’ils n’existaient pas, et de s’abattre
+sur leurs victimes tels des spectres sanglants.
+
+1PC
+
+QUAND : À la phase de Mouvement adverse, juste
+après qu’une unité ennemie a Battu en Retraite.
+CIBLE : 1 unité des Legiones Daemonica de Khorne
+de votre armée qui est à 6" de cette unité ennemie
+et qui serait éligible pour déclarer une charge contre
+cette unité ennemie.
+
+QUAND : À votre phase de Mouvement ou à votre
+phase de Charge.
+CIBLE : 1 unité des Legiones Daemonica de Khorne
+de votre armée.
+
+EFFET : Votre unité déclare à présent une charge
+qui cible seulement cette unité ennemie, et vous
+résolvez cette charge. Notez que même si cette
+charge est réussie, votre unité ne reçoit pas de
+bonus de Charge à ce tour.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait un mouvement, elle peut
+passer à travers éléments de terrain.
+
+LES CRÂNES RAMÈNENT DU SANG
+
+GAINÉ D’AIRAIN
+
+LÉGION DU SANG – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Arrachés au cou ravagé de champions mortels de
+valeur, ces crânes luisent d’un feu maléfique lorsque
+les démons de Khorne les projettent. Ils explosent
+parmi l’ennemi pour verser encore plus de sang pour
+le Dieu du Sang.
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité Montée des Legiones Daemonica de
+Khorne ou d’Infanterie des Legiones Daemonica
+de Khorne de votre armée (hormis les unités qui
+ont Battu en Retraite ce tour) qui n’est à Portée
+d’Engagement d’aucune unité ennemie.
+EFFET : Choisissez 1 unité ennemie qui n’est à Portée
+d’Engagement d’aucune unité de votre armée et qui
+est à 8" et visible de votre unité. Jetez six D6 : pour
+chaque résultat de 4+, cette unité ennemie subit
+1 blessure mortelle.
+
+124
+
+Les démons de Khorne n’ont que haine et mépris
+pour ceux qui fuient le combat et ils altéreront la
+réalité pour piéger les couards dans le combat
+sans fin dont ils comptaient s’échapper.
+
+LÉGION DU SANG – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+Le mépris de ces démons pour les tirs et les lames
+de leurs misérables ennemis se manifeste sous la
+forme d’une armure d’airain qui vient les recouvrir
+et détourner les attaques.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité des Legiones Daemonica de Khorne
+de votre armée qui a été choisie comme cible d’une
+ou plusieurs attaques de l’unité attaquante.
+EFFET : Jusqu’à la fin de la phase, les figurines de votre
+unité ont une caractéristique de Sauvegarde de 3+.
+
+LÉGION SCINTILLANTE
+Cabriolant et gloussant dans une métamorphose perpétuelle, les légions démoniaques de Tzeentch
+déchaînent une folie kaléidoscopique sur leurs ennemis. De malveillant Ducs du Changement
+aux nuances érodant la santé mentale usent de la magie comme ils respirent. Ils conduisent
+leurs hordes démentes tout en transformant des mortels hurlants en monceaux de chair mutante
+ou en mettant le feu à la réalité. Des Horreurs Roses, Bleues et Sulfureuses dansent au milieu
+des flammes, dans un bombardement de sorcellerie scintillante qui accompagne les décharges
+mutagènes des Incendiaires. Des Hurleurs effilés glissent dans le ciel en bancs malveillants,
+virevoltant près de Chars Ardents qui filent vers la ligne ennemie tels des comètes multicolores,
+tandis que la réalité se mue en une démence hurlante tout autour d’eux.
+
+RÈGLE DE DÉTACHEMENT
+DESTINS FLUCTUANTS
+
+En saisissant chaque opportunité de
+changement et chaque effilochement
+de l’écheveau du destin, les démons et
+leurs ennemis alimentent le pouvoir
+de Tzeentch, fût-ce involontairement.
+Vous commencez la bataille avec trois
+pions de Flux (nous vous conseillons
+d’utiliser un dé pour compter le nombre de
+pions de Flux que vous avez). Vous pouvez
+dépenser 1 pion de Flux juste après avoir
+fait un jet d’Avance, jet de Touche, jet de
+Blessure, jet de Dégâts, jet de sauvegarde
+ou test de Risque pour une figurine des
+Legiones Daemonica de Tzeentch ou une
+unité des Legiones Daemonica de Tzeentch
+de votre armée afin de relancer le résultat
+de ce jet ou test. Les pions de Flux peuvent
+aussi être dépensés pour améliorer l’effet
+de certains Stratagèmes. Chaque fois que
+vous dépensez un pion de Flux, réduisez
+de 1 votre nombre de pions de Flux et
+votre adversaire gagne 1 pion de Flux.
+Si votre adversaire a un ou plusieurs pions
+de Flux, il peut en dépenser un après avoir
+fait un jet d’Avance, jet de Touche, jet de
+Blessure ou jet de sauvegarde pour une
+figurine ou unité de son armée, afin de
+relancer le résultat de ce jet. Dans ce cas,
+réduisez de 1 le nombre de pions de Flux de
+votre adversaire et vous gagnez 1 pion de
+Flux. Ceci est ignoré si votre adversaire a la
+règle de Détachement Destins Fluctuants.
+À votre phase de Commandement, si
+votre adversaire a un ou plusieurs pions
+de Flux, vous gagnez un pion de Flux.
+
+125
+
+Note des Concepteurs : Quand on fait des
+jets de dés groupés, cette règle peut être utilisée
+pour dépenser des pions de Flux (limité par le
+maximum de pions que vous possédez), pour
+relancer autant de dés que le nombre dépensé,
+après avoir fait plusieurs jets à la fois.
+
+OPTIMISATIONS
+
+ŒIL INÉVITABLE
+
+Cette gemme révèle la myriade de futurs possibles.
+Figurine des Legiones Daemonica de Tzeentch seulement.
+À votre phase de Commandement, si le porteur est sur le
+champ de bataille et si votre adversaire a un ou plusieurs
+pions de Flux, vous gagnez 1 pion de Flux supplémentaire.
+
+MARIONNETTISTE INFERNAL
+
+Pour cette entité surpuissante, les démons mineurs ne
+sont que des prismes par lesquels brillent ses pouvoirs.
+Figurine de Monstre des Legiones Daemonica de
+Tzeentch seulement. À votre phase de Tir, quand
+cette unité est choisie pour tirer, tant qu’une
+unité ennemie est visible d’une unité des Legiones
+Daemonica de Tzeentch amie l’unité ennemie a +9" en
+portée de détection jusqu’à ce que cette unité ait tiré.
+
+LEURRELAME
+
+Cette arme démon se rit de la défense la plus déterminée.
+Figurine de Monstre des Legiones Daemonica de
+Tzeentch seulement. Améliorez de 2 la caractéristique
+de Force des armes de mêlée dont le porteur est équipé,
+améliorez de 1 les caractéristiques d’Attaques et de
+Pénétration d’Armure des armes de mêlée dont le
+porteur est équipé, et chaque fois que le porteur fait
+une attaque de mêlée, ajoutez 1 au jet de Touche.
+
+BOUCLIER IMPROBABLE (AURA)
+
+Des circonvolutions d’improbabilités entourent cette entité.
+Figurine des Legiones Daemonica de Tzeentch
+seulement. Tant qu’une unité des Legiones Daemonica
+de Tzeentch amie est à 6" du porteur, les figurines de
+l’unité ont l’aptitude Insensible à la Douleur 4+ contre
+les attaques Psychiques et les blessures mortelles.
+
+1PC
+
+ÉCLIPSE IMPOSSIBLE
+
+CAUCHEMARS FATIDIQUES
+
+LÉGION SCINTILLANTE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+LÉGION SCINTILLANTE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Répondant à l’appel de cette entité malveillante, des
+corps stellaires invisibles s’alignent et plongent le
+champ de bataille dans un crépuscule temporaire,
+où dansent d’étranges feux follets.
+
+Ni les portes barrées, ni les fenêtres renforcées, ni
+les murs ne peuvent faire obstacle aux enfants du
+Warp. On ne peut les distancer, ni se cacher d’eux,
+ni les arrêter.
+
+QUAND : À n’importe quelle phase.
+CIBLE : 1 unité de Monstre des Legiones Daemonica
+de Tzeentch de votre armée qui est sur le champ
+de bataille.
+
+1PC
+
+CIBLE : 1 unité des Legiones Daemonica de Tzeentch
+de votre armée.
+
+EFFET : Choisissez le No Man’s Land ou la zone de
+déploiement adverse, ou dépensez 1 pion de Flux
+pour choisir les deux. Jusqu’à la fin de la phase,
+les zones du champ de bataille choisies sont dans
+l’Ombre du Chaos de votre armée.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait un mouvement, elle peut
+passer à travers les éléments de terrain.
+
+FEU CAPRICIEUX
+LÉGION SCINTILLANTE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+PYROGENÈSE
+LÉGION SCINTILLANTE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Les flammes Warp sont aussi changeantes que les
+monstres qui les manipulent, capables de calciner à
+travers la céramite et les coques renforcées si désiré.
+
+1PC
+
+CIBLE : 1 unité des Legiones Daemonica de Tzeentch
+de votre armée qui est à Portée d’Engagement d’une
+ou plusieurs unités ennemies.
+
+CIBLE : 1 unité des Legiones Daemonica de Tzeentch
+de votre armée qui n’a pas été choisie pour tirer ou
+combattre à cette phase.
+
+EFFET : Jusqu’à la fin de la phase, les unités
+ennemies ne sont pas considérées comme étant
+à Portée d’Engagement de votre unité pour choisir
+des cibles ni pour résoudre des attaques, avec des
+armes de tir. Jusqu’à la fin de la phase, chaque fois
+qu’une figurine ennemie est détruite alors que son
+unité est à Portée d’Engagement de votre unité, jetez
+1 D6 : sur 5+, votre unité subit 1 blessure mortelle
+après que l’unité attaquante a résolu ses attaques.
+
+EFFET : Jusqu’à la fin de la phase, ajoutez 2 à la
+caractéristique de Force des armes dont sont équipées
+les figurines de votre unité, ou dépensez 1 pion de Flux
+et ajoutez 3 à la caractéristique de Force de ces armes
+et améliorez de 1 la caractéristique de Pénétration
+d’Armure de ces armes à la place.
+
+RÉALITÉ VACILLANTE
+
+DÉLIRE DISSIPÉ
+
+LÉGION SCINTILLANTE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+La trame de la réalité vacille comme la flamme d’une
+bougie dans le vent, ce qui frustre les épéistes les
+plus chevronnés alors qu’ils attaquent des illusions.
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité des Legiones Daemonica de
+Tzeentch de votre armée qui a été choisie
+comme cible d’une ou plusieurs attaques de
+l’unité attaquante.
+EFFET : Jetez un D6, puis vous pouvez dépenser
+1 pion de Flux pour relancer le résultat obtenu :
+jusqu’à la fin de la phase, chaque fois qu’une
+attaque cible votre unité, sur un jet de Touche non
+modifié (après toute relance) de ce résultat obtenu,
+la séquence d’attaque prend fin, même si le jet de
+Touche original eût été une Touche Critique.
+Exemple : Si vous obtenez 2 et choisissez de
+dépenser un pion de Flux pour relancer le résultat
+obtenu, et que votre relance donne 6, alors jusqu’à
+la fin de la phase, chaque fois qu’une attaque cible
+votre unité, sur un jet de Touche non modifié de 6, la
+séquence d’attaque prend fin, l’attaque ne parvient
+pas à toucher et aucun effet de Touche Critique (ex.
+Touches Fatales) n’est résolu.
+
+126
+
+Ces démons se soucient peu de ceux qu’ils noient
+dans leurs flammes infernales, seulement de la
+destruction et du chaos qu’ils provoquent.
+QUAND : À votre phase de Tir.
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+QUAND : À votre phase de Mouvement ou à votre
+phase de Charge.
+
+LÉGION SCINTILLANTE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Entre deux battements de cœur, les démons de
+Tzeentch s’évanouissent comme s’ils n’avaient
+jamais été là. Ce répit laisse tout juste le temps aux
+victimes de s’interroger sur leur santé mentale avant
+que l’offensive démoniaque ne reprenne de plus belle.
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : 1 unité des Legiones Daemonica de
+Tzeentch de votre armée qui n’est à Portée
+d’Engagement d’aucune unité ennemie.
+Alternativement, vous pouvez dépenser 1 pion de
+Flux quand vous utilisez ce Stratagème et cibler
+jusqu’à deux unités des Legiones Daemonica de
+Tzeentch de votre armée à la place (y compris
+celles à Portée d’Engagement d’une ou plusieurs
+unités ennemies).
+EFFET : Retirez vos unités du champ de bataille
+et placez-les en Réserve Stratégique.
+
+LÉGION DE LA PESTE
+La rationalité n’a plus cours lorsque se déchire le voile séparant l’espace réel et le Warp. Tel un
+bubon qui éclate, il s’en déverse les légions de démons de Nurgle. La désespérance se répand
+devant leur putrescence tel du vomi sur de la soie immaculée. Des nuages de miasmes entourent
+l’ennemi, en faisant cloquer la chair et rouiller le métal, tandis que la notion même d’espoir se
+décompose. Désorienté et étreint par la pénombre, l’adversaire est confronté à l’horreur, tout
+d’abord celle de rangs de Portepestes bossus, aiguillés par les silhouettes pachydermiques
+de Grands Immondes. Puis, dans une marée de Nurglings s’écoulant tel un effluent hérissé de
+crocs, des Bêtes de Nurgle percutent la ligne ennemie tels des rochers vivants, et alors que de
+malveillants Bourdons de la Peste descendent du ciel, le cauchemar ne fait que commencer.
+
+RÈGLE DE DÉTACHEMENT
+MIASMES MÉLANCOLIQUES
+
+Affronter les démons de Nurgle revient
+à résister à leurs assauts entropiques
+sur les champs de bataille physiques et
+spirituels. L’horreur de la décrépitude
+inéluctable racle l’âme des victimes alors
+même que les griffes gâtées des démons
+lacèrent leur chair, en prélude à une
+putréfaction cauchemardesque et une
+catastrophe imminente.
+Tant qu’une unité ennemie est à 9"
+d’une ou plusieurs unités des Legiones
+Daemonica de Nurgle de votre armée,
+cette unité ennemie est dans l’ombre
+du Chaos de votre armée. À la phase
+de commandement de chaque joueur,
+choisissez 1 unité ennemie dans l’ombre
+du Chaos de votre armée. L’unité choisie
+doit faire un test d’Ébranlement.
+
+OPTIMISATIONS
+
+FLÉAU DU CHANCRE (AURA)
+
+La présence de cette monstruosité corrosive suffit à faire
+pourrir la trame de la réalité et ceux qui s’y trouvent.
+Figurine des Legiones Daemonica de Nurgle seulement.
+Chaque fois qu’une unité ennemie (Monstres et
+Véhicules exclus) qui est à 6" du porteur rate un test
+d’Ébranlement, le porteur peut utiliser cette Optimisation. En ce cas, 1 figurine de l’unité est détruite (au choix
+du joueur qui la contrôle). Chaque fois que le porteur
+utilise cette Optimisation, aucune blessure mortelle n’est
+infligée par la règle Terreur Démoniaque de votre armée.
+
+GUEULES D’ASTICOTS
+
+La chair de ce démon est constellée d’orifices buccaux
+qui maudissent ceux qui écoutent leurs murmures.
+Figurine des Legiones Daemonica de Nurgle seulement.
+À votre phase de Tir, choisissez 1 unité ennemie à 6"
+du porteur ; elle doit faire un test d’Ébranlement. Puis
+jetez 1 D6 : sur 3+, l’unité ennemie subit D3 blessures
+mortelles. Chaque fois que le porteur utilise cette
+Optimisation, aucune blessure mortelle n’est infligée
+par la règle Terreur Démoniaque de votre armée.
+
+LINCEUL BOURDONNANT (AURA)
+
+Cette capuche consciente, constituée de mouches
+à peste, tourbillonne avec la force d’un cyclone et
+dissimule même les plus énormes et bouffis des démons.
+Figurine de Monstre des Legiones Daemonica de
+Nurgle seulement. Tant qu’une unité des Legiones
+Daemonica de Nurgle amie est à 6" du porteur, l’unité
+peut être ciblée par une attaque de tir seulement si
+la figurine attaquante est à 18".
+
+FONTAINE DE SPORES (AURA)
+
+Cette entité infecte exhale des nuages de spores qui
+rongent tout ce sur quoi elles se posent.
+
+127
+
+Figurine de Monstre des Legiones Daemonica de Nurgle
+seulement. Tant qu’une unité des Legiones Daemonica
+de Nurgle amie est à 6" du porteur, améliorez de 1 la
+caractéristique de Pénétration d’Armure des armes
+dont sont équipées les figurines de l’unité.
+
+1PC
+
+VIRULENCE SUINTANTE
+
+POURRISSEMENT ET RENOUVEAU
+
+LÉGION DE LA PESTE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+LÉGION DE LA PESTE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Un fluide répugnant suinte des armes des orifices
+et des plaies de ces démons, souillant l’ennemi en
+provoquant des infections dès qu’elle le contamine.
+
+Au lieu de se traîner sur le champ de bataille, ces
+démons se décomposent avant de jaillir de bourgeons
+chancreux qui éclosent où ils le souhaitent.
+
+QUAND : À la phase de Combat.
+
+QUAND : À votre phase de Mouvement ou à votre
+phase de Charge.
+
+CIBLE : 1 unité des Legiones Daemonica de
+Nurgle de votre armée qui n’a pas été choisie
+pour combattre à cette phase.
+
+1PC
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de l’unité, un jet de Touche non
+modifié de 5+ cause une Touche Critique.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait un mouvement, elle peut
+passer à travers les éléments de terrain.
+
+VISIONS FIÉVREUSES
+
+OMBRES TROUBLES
+
+LÉGION DE LA PESTE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+LÉGION DE LA PESTE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Des cauchemars ambulants traversent les rangs
+adverses, laissant les ennemis chancelants à cause
+de visions nauséabondes qui font pourrir la réalité.
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+CIBLE : 1 unité des Legiones Daemonica de Nurgle
+de votre armée.
+
+Le champ de bataille baigne dans la brume occultante
+de miasmes irréels, ce qui permet aux démons de Nurgle
+de se matérialiser à partir de nuages de mouches, voire
+de surgir des immondices sans prévenir.
+
+CIBLE : 1 unité des Legiones Daemonica de Nurgle
+de votre armée qui n’a pas été choisie pour tirer ou
+combattre à cette phase.
+
+QUAND : À votre phase de Mouvement.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, ajoutez 1 au jet de
+Touche. Après que votre unité a résolu ses attaques,
+choisissez 1 unité ennemie touchée par une ou
+plusieurs de ces attaques ; cette unité ennemie
+doit faire un test d’Ébranlement.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois que
+votre unité fait un mouvement Normal, ajoutez 5"
+à la caractéristique de Mouvement de ses figurines.
+
+CIBLE : 1 unité d’Infanterie des Legiones
+Daemonica de Nurgle de votre armée.
+
+PESTE DE MALHEURS
+LÉGION DE LA PESTE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+RÉSURGENCE FÉTIDE
+LÉGION DE LA PESTE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+2PC
+
+Tandis que le pouvoir du Dieu de la Peste imprègne
+le champ de bataille, une nouvelle vie démoniaque
+bourgeonne dans le marécage de cadavres
+bouillonnant qui recouvre le sol.
+QUAND : À votre phase de Commandement.
+CIBLE : 1 unité des Legiones Daemonica de Nurgle
+de votre armée qui est sur le champ de bataille.
+EFFET : Restituez à votre unité jusqu’à 1 figurine
+détruite (figurines de Personnage exclues) ou
+jusqu’à D3 figurines détruites à la place (figurines
+de Personnage exclues) si votre unité est de Ligne,
+avec tous leurs points de vie initiaux. Si votre unité
+est de Monstre, une seule de ses figurines récupère
+jusqu’à D3+1 PV perdus à la place.
+
+128
+
+1PC
+
+Alors même que des ennemis sombrent dans le
+désespoir, leur plainte se répand comme un virus
+dans l’esprit de leurs camarades, et les malheurs
+de l’ennemi se multiplient en un instant.
+QUAND : À la phase de Commandement adverse,
+avant de choisir des cibles pour la règle de
+Détachement Miasmes Mélancoliques.
+CIBLE : 1 unité des Legiones Daemonica de Nurgle
+de votre armée.
+EFFET : Jusqu’à la fin de la phase, après qu’une unité
+ennemie a fait un test d’Ébranlement à cause de
+la règle de Détachement Miasmes Mélancoliques,
+choisissez 1 autre unité ennemie à 9" de votre
+unité ; cette autre unité ennemie doit faire un
+test d’Ébranlement.
+
+LÉGION DE L’EXCÈS
+Les légions de Slaanesh se ruent au combat tel un carnaval dément maculé de sang. Chaque pan de
+soie diaphane est entrelacé d’âmes hurlantes, et chaque sourire magnifique s’étire en un rictus
+affamé aux dents cruelles. La présence de ces entités suffit à rendre fou les mortels tandis que
+l’horrible évidence qui s’offre à leurs yeux lutte contre leurs désirs inavouables telle une remontée
+de bile. Noyés dans une brume enivrante, ils peinent à lever leurs armes contre les Démonettes
+et les Charnelles dont les caresses sont autant de coups de rasoir. Dans une plainte extatique,
+ils tombent à genoux face à d’immenses Gardiens des Secrets, en implorant un supplice que les
+démons accordent de bon gré. Volontairement, ils se jettent sous les sabots des Veneuses et les
+faux des Chars Écorcheurs. Contre un adversaire aussi insidieux, quel espoir de victoire existe-t-il ?
+
+RÈGLE DE DÉTACHEMENT
+AURA ENVOÛTANTE
+
+Les Démons du Prince du Chaos peuvent
+ensorceler l’esprit de leurs ennemis, en
+apparaissant tel l’objet de leurs désirs
+les plus enfouis ou de l’affection la plus
+absolue. Les ennemis restent perplexes
+tandis que les démons exécutent autour
+d’eux leur danse sinueuse et provoquent
+des frissons avec leur chant de sirène.
+Les unités des Legiones Daemonica de
+Slaanesh de votre armée sont éligibles
+pour déclarer une charge à un tour où
+elles ont Battu en Retraite.
+
+MANŒUVRE DE SÉDUCTION
+
+La tentation est une arme mortelle de
+l’arsenal des démons de Slaanesh. Qu’ils
+attisent la fierté des guerriers par des
+visons de gloire martiale ou attirent les
+leurrés et les désespérés dans une étreinte
+acérée, ils se délectent de servir d’appât en
+feignant l’impuissance, avant de frapper
+sauvagement l’ennemi sorti du rang.
+Les unités des Legiones Daemonica de
+Slaanesh de votre armée ont l’aptitude
+suivante :
+Manœuvre de Séduction : Chaque fois
+que cette unité finit un mouvement de
+Charge, vous pouvez déclarer qu’elle va
+effectuer une Manœuvre de Séduction.
+Dans ce cas, jusqu’à la fin du tour, cette
+unité n’a pas l’aptitude Combat en
+Premier, mais à la place, à chaque attaque
+d’une figurine de cette unité, vous pouvez
+relancer le jet de Touche et vous pouvez
+relancer tout jet de Blessure de 1.
+
+129
+
+OPTIMISATIONS
+
+FAUSSE MAJESTÉ (AURA)
+
+Rôdant sur le champ de bataille avec une arrogance
+princière et des atours sublimes, ce démon suscite chez ses
+fidèles la jalousie nécessaire pour éclipser sa magnificence.
+Figurine des Legiones Daemonica de Slaanesh
+seulement. Tant qu’une unité des Legiones Daemonica
+de Slaanesh amie (Monstres exclus) est à 6" du
+porteur, à chaque attaque de mêlée d’une figurine
+de l’unité, ajoutez 1 au jet de Blessure.
+
+COURONNE ONIRIQUE (AURA)
+
+Ce diadème doré plonge les mortels dans un rêve éveillé
+assez intense pour enivrer et distraire les combattants
+les plus disciplinés et les plus étranges, afin d’en faire
+des proies faciles pour les démons de Slaanesh.
+Figurine des Legiones Daemonica de Slaanesh
+seulement. Tant qu’une unité des Legiones Daemonica
+de Slaanesh amie (Monstres exclus) est à 6" du
+porteur, à chaque attaque de mêlée d’une figurine
+de l’unité, ajoutez 1 au jet de Touche.
+
+AVATAR DE LA PERFECTION
+
+Cette entité est l’incarnation de l’arrogance égoïste,
+et elle combat d’autant mieux en solitaire.
+Figurine de Monstre des Legiones Daemonica de
+Slaanesh seulement. Au début de chaque phase, s’il n’y
+a aucune autre unité amie à 6" du porteur, vous pouvez :
+relancer les jets d’Avance pour le porteur ; relancer les
+jets de Charge pour le porteur ; ignorer certains ou tous
+les modificateurs à la caractéristique de Mouvement
+et aux jets d’Avance et/ou de Charge pour le porteur.
+
+AVALEUR D’ÂMES
+
+Ce seigneur démon fait des âmes son festin, et son
+enveloppe bouffie se régénère à chaque bouchée.
+Figurine de Monstre des Legiones Daemonica de
+Slaanesh seulement. À la fin de la phase de Combat,
+si une ou plusieurs figurines ennemies ont été détruites
+à cette phase à cause d’une ou plusieurs attaques du
+porteur, il peut utiliser cette Optimisation. En ce cas,
+il récupère jusqu’à D3 PV perdus.
+
+1PC
+
+AGONIE EXTATIQUE
+
+EXCRUCIATION SENSORIELLE
+
+LÉGION DE L’EXCÈS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+LÉGION DE L’EXCÈS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Ceux qui sont façonnés à partir de l'essence de
+Slaanesh se délectent de chaque sensation, qu'il
+s'agisse d'une euphorie béate ou d'une douleur
+affreuse. Même une blessure dévastatrice est
+accueillie comme un bienfait à savourer par les
+démons du Prince du Chaos.
+
+1PC
+
+QUAND : À votre phase de Commandement.
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, quand une unité ennemie cible une unité
+des LEGIONES DAEMONICA de SLAANESH amie
+(unités de MONSTRE/Véhicule exclues).
+
+CIBLE : 1 unité de Monstre des Legiones
+Daemonica de Slaanesh de votre armée qui
+est sur le champ de bataille.
+EFFET : Chaque unité sur le champ de bataille qui
+est dans l’ombre du Chaos de votre armée doit faire
+un test d’Ébranlement, en soustrayant 1 à ce test
+si elle est En Dessous de son Demi-effectif.
+
+CIBLE : Cette unité des Legiones Daemonica
+de Slaanesh.
+EFFET : Les attaques qui ciblent votre unité avec une
+F supérieure à son E ont -1 aux jets de blessure.
+
+Note de Conception : Ce Stratagème oblige toutes
+les unités amies et ennemies dans l’ombre du Chaos
+de votre armée à faire un test d’Ébranlement. Cela
+peut permettre à un joueur des Démons du Chaos
+de soigner ses unités grâce à la règle d’armée
+Manifestation Démoniaque, au risque de voir
+certaines de ses unités devenir Ébranlées.
+
+EXCÈS IRRÉSISTIBLES
+LÉGION DE L’EXCÈS – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+L’appétit de sensations tenaille sans cesse l’esprit
+de l’ennemi jusqu’à ce que son âme soit au bord de
+l’implosion. Presque incapable de penser ou d’agir,
+il renonce à son besoin désespéré d’endiguer la
+marée inexorable.
+
+DÉSIR FANTASMATIQUE
+LÉGION DE L’EXCÈS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+CIBLE : 1 unité des Legiones Daemonica de
+Slaanesh de votre armée qui a été choisie
+comme cible d’une ou plusieurs attaques de
+l’unité attaquante.
+
+Cette entité fait vaciller le champ de bataille entre
+l’interstice warp débauché de Slaanesh et la réalité
+la plus banale, plus vite que des sens surnaturels
+ne pourraient le percevoir. Il en résulte un barrage
+dévastateur d’excès et de privations.
+
+Contre leur volonté, les combattants ennemis se
+prennent à souhaiter que les démons de Slaanesh se
+rapprochent. C’est un jeu d’enfant pour ces démons
+que d’exploiter ce genre de désirs et de les concrétiser.
+
+1PC
+
+QUAND : À votre phase de Mouvement ou à votre
+phase de Charge.
+CIBLE : 1 unité des Legiones Daemonica de
+votre armée.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une attaque cible votre unité, soustrayez 1
+au jet de Touche.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité fait un mouvement, elle peut
+passer à travers les éléments de terrain.
+
+GRANDS TORTIONNAIRES
+
+2PC
+
+LÉGION DE L’EXCÈS – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+CAVALCADE DE LAMES
+
+Ces démons perçoivent avec une clarté absolue
+l’emplacement du corps de leurs victimes qu’il faut
+atteindre pour leur infliger la douleur la plus extrême.
+
+LÉGION DE L’EXCÈS – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+QUAND : À la phase de Combat.
+CIBLE : 1 unité de Monstre des Legiones Daemonica
+de Slaanesh ou jusqu’à deux unités des Legiones
+Daemonica de Slaanesh (Monstres exclus)
+de votre armée qui n’ont pas été choisies pour
+combattre à cette phase.
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine d'une de ces unités fait une attaque, ajoutez
+1 au jet de Blessure.
+
+130
+
+1PC
+
+L’approche caracolante des démons de Slaanesh
+est hypnotique et fascinante. C’est un carrousel
+tourbillonnant de couleurs et de lames éclatantes
+dont l’ennemi ne peut se retenir d’approcher.
+QUAND : À votre phase de Charge, juste après qu’une
+unité des Legiones Daemonica de Slaanesh de
+votre armée a fini un mouvement de Charge.
+CIBLE : Cette unité des Legiones Daemonica
+de Slaanesh.
+EFFET : Choisissez 1 unité ennemie à Portée
+d’Engagement de votre unité, puis jetez 1 D6 pour
+chaque figurine de votre unité qui est à Portée
+d’Engagement de l’unité ennemie, ou jetez six D6 à la
+place si votre unité est une unité de Monstre : pour
+chaque résultat de 4+, cette unité ennemie subit
+1 blessure mortelle.
+
+DÉMONS DU CHAOS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu de
+tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+FAQ
+
+Q : Une unité d’Horreurs Roses avec un PERSONNAGE attaché peut-elle
+utiliser son aptitude Division si toutes les figurines d’Horreur Rose sont
+détruites en une activation (mais que le PERSONNAGE survit) ?
+R : Oui.
+Q : Quand j'utilise l'aptitude Division des Horreurs Roses et que j'ajoute
+des figurines d'Horreur Bleue à cette unité, cette aptitude peut-elle
+permettre à l'unité de dépasser son effectif initial ?
+R : Oui.
+Q : Si une Horreur Rose ou une Horreur Bleue est détruite à cause de
+l'aptitude [À RISQUE]de ses propres armes, est-ce que l'unité de cette
+figurine utilise son aptitude Division ?
+R : Oui.
+Q : Lorsque je restitue des figurines à une unité d'Horreurs Bleues qui ont
+commencé la bataille en tant qu'unité d'Horreurs Roses, est-ce que je
+peux restituer des figurines d'Horreurs Roses à cette unité ?
+R : Non.
+Q : Lorsque je restitue des figurines à une unité d'Horreurs Bleues qui
+ont commencé la bataille en tant qu'unité d'Horreurs Roses, est-ce que
+je peux lui restituer des figurines de sorte à dépasser l'Effectif Initial de
+l'unité d'Horreurs Roses ?
+R : Non.
+Q : L'aptitude Division des Horreurs Roses et des Horreurs Bleues se
+déclenche-t-elle quand les dégâts sont infligés par autre chose qu'une
+attaque ?
+R : Non.
+Q : L'aptitude Le Maître des Ténèbres de Be’lakor lui permet-elle d'être
+placé à moins de 9" des unités ennemies, en un lieu qui n'est autrement
+pas dans l'Ombre du Chaos de mon armée, en utilisant la règle de
+Détachement Failles Warp ?
+R : Non.
+Q : Est-ce que les aptitudes Démon Majeur de Slaanesh, Démon Majeur
+de Nurgle, Démon Majeur de Khorne ou Démon Majeur de Tzeentch
+permettent à une unité qui a une de ces aptitudes d'être placée à moins
+de 9" des figurines ennemies, à un endroit qui n'est pas dans l'Ombre du
+Chaos de mon armée par ailleurs, en utilisant la règle de Détachement
+Failles Warp ?
+R : Non.
+Q : S'il n'y a aucun pion d'objectif dans le No Man’s Land ou dans la zone
+de déploiement adverse, l'Ombre du Chaos affecte-t-elle ces zones du
+champ de bataille ?
+R : Non.
+
+Q : Si une unité d'Horreurs Rose subit des pertes telles qu'il ne lui reste
+plus de figurines d'Horreur Rose, et qu'elle utilise alors la fiche technique
+des Horreurs Bleues, quel est l'Effectif Initial de cette unité d'Horreurs
+Bleues ?
+R : L'Effectif Initial de cette unité d'Horreurs Bleues est le même que
+celui de l'unité originale d'Horreurs Roses lorsqu'elle a été ajoutée à
+votre liste d'armée.
+Q : Utiliser le Stratagème Courage Insensé sur une unité des LEGIONES
+DAEMONICA signifie-t-il que cette unité est considérée comme ayant fait
+un test d'Ébranlement ?
+R : Oui, elle est considérée comme avoir fait un test et l'avoir réussi.
+Q : Quand on utilise la règle Pacte Démoniaque pour ajouter des unités
+des LEGIONES DAEMONICA à son armée, est-ce que des règles d'Ombre
+du Chaos font effet (y compris Manifestation Démoniaque et Terreur
+Démoniaque) ?
+R : Non.
+

@@ -1,0 +1,1751 @@
+TYRANIDES
+
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Prédateurs Embusqués�����������������������������������������������������������������������������2
+Serres de la Reine Norne���������������������������������������������������������������������������3
+Assaut de Bioformes de Type Guerrier��������������������������������������������������4
+Attaque Souterraine�����������������������������������������������������������������������������������5
+Fiches Techniques�������������������������������������������������������������������������7
+La Terreur Rouge������������������������������������������������������������������������������������������7
+Primat Tyranide avec Bio-knout��������������������������������������������������������������9
+Rôdeurs������������������������������������������������������������������������������������������������������11
+Mises à Jour de Règles����������������������������������������������������������������13
+
+PRÉDATEURS EMBUSQUÉS
+DES ORGANISMES D’AVANT-GARDE CHASSENT LEUR MALHEUREUSE PROIE, EN FRAPPANT DEPUIS LES OMBRES
+
+RÈGLES DE DÉTACHEMENT
+
+FAIM DE CERVEAU
+Un instinct vorace pousse ces organismes d’avant-garde à traquer
+les chefs ennemis, à leur ouvrir crâne et à dévorer la matière
+cérébrale qui s’y trouve.
+▪ Les unités de LA MORT SUBITE/LICTOR/NEUROLICTOR amies ont
+Frappe en Profondeur.
+▪ Les attaques des unités de LICTOR/NEUROLICTOR amies qui
+ciblent une unité de PERSONNAGE peuvent relancer les jets de
+touche de 1.
+
+OPTIMISATIONS
+
+ENCERCLEMENT D’HORREURS AMÉLIORATION
+Sans laisser à ses proies le temps de comprendre qu’elles sont
+traquées, les organismes d’avant-garde de l’Esprit-ruche les ont prises
+dans une étreinte fatale. Il est impossible d’échapper à ce qui suivra.
+
+CONTRE-PRÉDATION
+Il est malavisé de tenter de piéger des chasseurs optimisés pour
+l’embuscade, au risque de devenir leur proie.
+
+QUAND : À la phase de Combat, quand une unité de LA MORT SUBITE/
+LICTOR/NEUROLICTOR/BONDISSEURS DE VON RYAN amie est choisie
+pour combattre.
+CIBLE : Cette unité de LA MORT SUBITE/LICTOR/NEUROLICTOR/
+BONDISSEURS DE VON RYAN.
+EFFET : Les attaques de votre unité qui ciblent une unité cachée ont
++1 en F et en PA.
+
+ADAPTATIONS HYPERSENSORIELLES
+
+1PC
+
+STRATAGÈME PRÉDATEURS EMBUSQUÉS
+Les organismes qui composent l’avant-garde tyranide ont des sens
+exceptionnels et peuvent détecter des proies cachées et relayer
+leurs positions à l’Esprit-ruche.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité de LA MORT SUBITE/LICTOR/NEUROLICTOR/
+BONDISSEURS DE VON RYAN amie.
+
+Unité de LICTOR/NEUROLICTOR/BONDISSEURS DE VON RYAN
+seulement. À la phase de Mouvement adverse, quand une unité
+ennemie finit un mouvement à 8" ou moins de cette unité, cette
+dernière peut faire un mouvement normal de D3+3" maximum.
+
+EFFET : Choisissez une unité ennemie visible et à 12" ou moins de
+votre unité. L’unité ennemie choisie a +6" en portée de détection.
+
+CAMOUFLAGE CRYPTOPHOTAÏQUE AMÉLIORATION
+
+STRATAGÈME PRÉDATEURS EMBUSQUÉS
+
+Le derme de ces biochasseurs a été adapté pour altérer sa couleur
+en fonction de ce que les capteurs oculaires de la proie s’attendent
+à voir, ce qui permet à ces créatures de se cacher en évidence.
+
+Ce qui semble être un contact tyranide certain et identifié se
+volatilise soudain, tel un fantôme.
+
+Unité de BONDISSEURS DE VON RYAN seulement. Cette unité a ‑3"
+en portée de détection.
+
+1PC
+
+STRATAGÈME PRÉDATEURS EMBUSQUÉS
+
+ÉCHO FANTÔME
+
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : Une unité de LA MORT SUBITE/LICTOR/NEUROLICTOR amie
+non engagée.
+EFFET : Placez votre unité en réserve stratégique.
+
+1PC
+
+SERRES DE LA REINE NORNE
+LORSQUE LES BÊTES-AGENTS DES REINES NORNES RÔDENT, LES CONSÉQUENCES SERONT DES PLUS FUNESTES
+
+RÈGLES DE DÉTACHEMENT
+
+IMPÉRATIFS SUPÉRIEURS
+Douées de raisonnement complexe et d’une initiative effrayante,
+les Émissaires et Assimilatrices Nornes font montre d’une grande
+capacité d’action dans l’accomplissement de leurs tâches.
+Les unités d’ÉMISSAIRE NORNE/ASSIMILATRICE NORNE amies ont
+aptitude suivante :
+Objectif Protéiforme : (Une fois par bataille, par unité) À votre
+phase de Commandement, vous pouvez utiliser cette aptitude.
+Dans ce cas, cette unité peut faire un choix pour son aptitude
+But Singulier (ce choix remplace le précédent).
+
+OPTIMISATIONS
+
+PRÉDATION DÉSTABILISANTE AMÉLIORATION
+Telle une manifestation de la volonté de l’Esprit-ruche, les tirs précis
+de cet organisme sont parfaitement calibrés pour abattre les chefs
+parmi les proies.
+Unité d’ÉMISSAIRE NORNE seulement. Les attaques de tir de cette
+unité ont [ANTI‑PERSONNAGE 2+].
+
+SYNAPTOPRESCIENCE AMÉLIORATION
+Comme si elle possédait un aperçu de la vision quasi-omnisciente
+de l’Esprit-ruche, cette bête imposante évite les menaces de
+façon troublante.
+Unité d’ASSIMILATRICE NORNE seulement. Cette unité a une SvIn
+de 4+.
+
+BIOFORTIFICATION CATALYTIQUE
+
+1PC
+
+STRATAGÈME SERRES DE LA REINE NORNE
+Les impacts et les dégâts déclenchent une inflammation
+de l’exosquelette de cet organisme, qui crée des couches
+protectrices capables de résister aux coups les plus puissants.
+
+QUAND : À n’importe quelle phase, quand une unité
+d’ASSIMILATRICE NORNE amie subit une blessure mortelle.
+CIBLE : Cette unité d’ASSIMILATRICE NORNE.
+EFFET : Votre unité a Insensible à la Douleur 4+ contre les
+blessures mortelles.
+
+PROIE INSIGNIFIANTE
+
+1PC
+
+STRATAGÈME SERRES DE LA REINE NORNE
+Concentrée sur l’accomplissement de ses objectifs, cette
+bioforme fait voler en éclats les proies sur son chemin avec
+à un surcroît de force.
+
+QUAND : À la phase de Combat, quand une unité d’ASSIMILATRICE
+NORNE/ÉMISSAIRE NORNE amie est choisie pour combattre.
+CIBLE : Cette unité d’ASSIMILATRICE NORNE/ÉMISSAIRE NORNE.
+EFFET : Les attaques de mêlée de votre unité ont +2 en F.
+
+MUNITIONS ENCHEVÊTREUSES
+STRATAGÈME SERRES DE LA REINE NORNE
+Ces révulsantes munitions vivantes éclatent à l’impact pour
+recouvrir les organismes proies alentour de fils atrocement
+collants dont on met du temps à se libérer.
+
+QUAND : À votre phase de Tir, quand une unité d’ASSIMILATRICE
+NORNE amie a tiré.
+CIBLE : Cette unité d’ASSIMILATRICE NORNE.
+EFFET : Choisissez une unité ennemie touchée par ces attaques.
+Ladite unité ennemie est enchevêtrée jusqu’au début de votre
+prochaine phase de Commandement :
+▪ Tant qu’une unité est enchevêtrée, elle a ‑2" en M.
+
+1PC
+
+ASSAUT DE BIOFORMES
+DE TYPE GUERRIER
+LES GUERRIERS TYRANIDES SONT ADAPTÉS POUR AIGUILLER LES ESSAIMS POPULEUX SUR LE CHAMP DE BATAILLE
+
+RÈGLES DE DÉTACHEMENT
+
+BÊTES MENEUSES
+L’Esprit-ruche a engendré ses essaims entiers de Guerriers Tyranides
+sur ce champ de bataille, les rendant plus résistants et plus
+nombreux, pour mieux s’en servir de vaisseaux de sa volonté.
+▪ Les unités de GUERRIERS TYRANIDES AVEC BIO-ARMES DE TIR/
+GUERRIERS TYRANIDES AVEC BIO-ARMES DE MÊLÉE amies ont les
+mots-clés :
+▫ GUERRIERS TYRANIDES.
+▫ LIGNE.
+▪ Les figurines de GUERRIERS TYRANIDES/PRIMAT TYRANIDE AVEC
+BIOKNOUT/PRIMAT TYRANIDE AILÉ de votre armée ont une SvIn
+de 5+.
+
+PHYSIOLOGIE XÉNO
+La résistance de ces organismes guerriers semble surnaturelle
+pour leur proie horrifiée.
+
+QUAND : À la phase de Tir adverse ou à la phase de Combat, quand
+une unité ennemie cible une unité de GUERRIERS TYRANIDES amie.
+CIBLE : Cette unité de GUERRIERS TYRANIDES.
+EFFET : Les attaques qui ciblent votre unité avec une F supérieure à
+son E ont -1 aux jets de blessure.
+
+MICRONODULES SYNAPTIQUES
+Telles des spores dispersées par des exosquelettes chitineux,
+ces micronodules infestent le champ de bataille de particules
+conscientes de l’Esprit-ruche.
+
+QUAND : À la fin de votre phase de Mouvement.
+
+PUISSANCE ÉLEVÉE
+
+EFFET : Choisissez un objectif que votre unité contrôle. Cet objectif
+est sécurisé.
+
+Figurine de PRIMAT TYRANIDE AILÉ/PRIMAT TYRANIDE AVEC
+BIOKNOUT seulement. Les attaques de mêlée de cette figurine :
+▪ Peuvent relancer les jets de blessure.
+▪ Ont +1 en PA.
+
+ADAPTATION OCULAIRE
+Les bioadaptations de cette bête-nodule lui permettent de percevoir
+les plus infimes impulsions électriques ou signatures thermiques.
+Rares sont les organismes à pouvoir échapper à ses griffes.
+Figurine de PRIMAT TYRANIDE AILÉ/PRIMAT TYRANIDE AVEC
+BIOKNOUT seulement. Les attaques de mêlée de cette unité
+ont +1 aux jets de touche.
+
+1PC
+
+STRATAGÈME ASSAUT DE BIOFORMES DE TYPE GUERRIER
+
+OPTIMISATIONS
+Cette bioforme et ses bêtes-armes symbiotiques ont été adaptées
+pour offrir une efficacité meurtrière maximale.
+
+1PC
+
+STRATAGÈME ASSAUT DE BIOFORMES DE TYPE GUERRIER
+
+CIBLE : Une unité de GUERRIERS TYRANIDES amie.
+
+CHARGE PARASITAIRE
+STRATAGÈME ASSAUT DE BIOFORMES DE TYPE GUERRIER
+Les projectiles tirés par cette arme sont infestés par des
+parasites qui s’enfouissent dans le système nerveux de leurs
+cibles ; celles-ci poussent alors des hurlements de douleur
+et signalent ainsi leurs positions aux essaims en approche.
+
+QUAND : À votre phase de Tir, quand une unité de GUERRIERS
+TYRANIDES amie est choisie pour tirer.
+CIBLE : Cette unité de GUERRIERS TYRANIDES.
+EFFET : Les attaques de tir de votre unité ont [IGNORE LE COUVERT].
+
+1PC
+
+ATTAQUE SOUTERRAINE
+Quand les organismes d’une flotte-ruche s’abattent, aucun lieu n’est à l’abri de leur courroux.
+Tandis que les terres frémissent sous l’avancée des essaims et que le ciel se couvre de
+monstruosités ailées, d’autres créatures hostiles progressent sous terre à l’insu de tous.
+Mawlocs, Rôdeurs et Trygons jaillissent du sol au milieu des poches de défenseurs, fauchant et
+dévorant leurs victimes hurlantes avant même qu’elles pointent leurs armes, et semant la peur et
+la confusion chez tous ceux qui sont témoins de cette violence aussi atroce qu’inattendue.
+
+RÈGLE DE DÉTACHEMENT
+ASSAUT PAR SURPRISE
+
+Les bioformes fouisseuses tyranides
+jaillissent du sol telles des horreurs.
+Chaque fois qu’une figurine Tyranide
+de votre armée fait une attaque, relancez
+tout jet de Touche de 1.
+Chaque fois qu’une unité de Fouisseur
+de votre armée est placée sur le champ
+de bataille depuis les Réserves, placez
+un Marqueur de Tunnel rond de 40mm
+de diamètre n’importe où sur le champ
+de bataille à 1" de l’unité et plus de 3" à
+l’horizontale des unités ennemies.
+À l’étape des Renforts de votre phase
+de Mouvement, quand vous placez une
+unité sur le champ de bataille depuis
+les Réserves, vous pouvez placer l’unité
+entièrement à 9" de 1 de vos Marqueurs
+de Tunnel et à plus de 6" à l’horizontale
+des unités ennemies.
+Si une figurine ennemie (sauf les
+Aérodyne) finit n’importe quelle sorte de
+mouvement à 3" d’un de vos Marqueurs
+de Tunnel, de dernier est retiré du champ
+de bataille.
+MOTS-CLÉS 
+
+Les unités de Mawloc et de Trygon de
+votre armée ont le mot-clé Fouisseur.
+À l’étape Rassembler les Armées, vous
+pouvez choisir jusqu’à 2 figurines de
+Trygon de votre armée. Les unités
+choisies gagnent le mot-clé Personnage.
+
+5
+
+Note de Conception : Cela signifie que
+les figurines choisies peuvent recevoir des
+Optimisations et que vous pouvez choisir
+l’une d’elles comme Seigneur de Guerre.
+
+OPTIMISATIONS
+
+STRATÉGIE SYNAPTIQUE
+
+Grâce à son lien étroit avec l’esprit-ruche, cette
+créature bénéficie d’un influx de données sensorielles
+lui permettant de traverser le champ de bataille pour
+émerger au moment et à l’endroit le plus significatif.
+Figurine Tyranide seulement. Une fois par bataille,
+vous pouvez cibler l’unité du porteur avec le
+Stratagème Arrivée Précipitée pour 0PC, et vous
+pouvez le faire même si vous avez déjà ciblé une unité
+différente avec ce Stratagème à cette phase.
+
+SENSIBILITÉ SISMIQUE
+
+Depuis sa cachette souterraine, ce biomorphe identifie
+les mouvements de la force ennemie et intime aux
+organismes sous sa tutelle de se repositionner en vue
+d’un assaut coordonné.
+Figurine Tyranide seulement. Après que les deux joueurs
+ont déployé leur armée, choisissez jusqu’à trois unités
+Tyranides de votre armée et redéployez-les. Ce faisant,
+vous pouvez placer ces unités en Réserve Stratégique,
+quel que soit le nombre d’unités s’y trouvant déjà.
+
+INTELLECT D’AVANT-GARDE
+
+Cette bioforme compte sur ses sens et son intellect de
+prédateur pour s’enfouir en position et frapper avant
+que l’ennemi ne puisse réagir.
+Figurine Tyranide avec l’aptitude Frappe en Profondeur
+seulement. L’unité du porteur peut être placée en utilisant
+l’aptitude Frappe en Profondeur à l’étape des Renforts
+de votre première, deuxième ou troisième phase de
+Mouvement, quelles que soient les règles de la mission.
+
+PRIMAT TRYGON
+
+Occurrence rare au sein des flottes-ruches, le Primat
+Trygon jouit d’un réseau synaptique amélioré au sein de
+son cortex, ce qui lui permet de coordonner les attaques
+des Tyranides fouisseurs avec une grande précision.
+Figurine de Trygon seulement. Le porteur gagne le
+mot-clé Synapse. Améliorez de 1 les caractéristiques
+de Force et de Capacité de Combat des armes de
+mêlée dont le porteur est équipé.
+
+1PC
+
+ADAPTATION OPTIMISÉE
+
+RÉSEAU DE TUNNELS
+
+ATTAQUE SOUTERRAINE – STRATAGÈME D’ÉQUIPEMENT
+
+ATTAQUE SOUTERRAINE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Lorsque les assauts souterrains s’avèrent utiles,
+l’esprit-ruche altère parfois spontanément ses
+organismes fouisseurs pour qu’ils servent de relais
+à sa volonté.
+
+1PC
+
+Tirant avantage de tunnels creusés récemment, les
+bioformes tyranides se déplacent rapidement à travers
+le paysage et émergent à des endroits inattendus.
+QUAND : À la fin de votre phase de Mouvement.
+
+QUAND : À la phase de Commandement.
+
+CIBLE : 1 unité Tyranide de votre armée qui est
+entièrement à 9" d’un ou plusieurs de vos Marqueurs
+de Tunnel et qui n’est à Portée d’Engagement
+d’aucune unité ennemie.
+
+CIBLE : 1 unité de Mawloc ou de Trygon de
+votre armée.
+EFFET : Jusqu’au début de votre prochaine phase
+de Commandement, votre unité a le mot-clé Synapse.
+
+EFFET : Retirez votre unité du champ de bataille et
+replacez-la à nouveau, entièrement à 9" d’un autre
+Marqueur de Tunnel que vous avez placé, et plus de
+6" à l’horizontale des unités ennemies.
+
+ESSAIMS RENFLOUÉS
+ATTAQUE SOUTERRAINE – STRATAGÈME D’ÉQUIPEMENT
+
+1PC
+
+ATTAQUE EN ESSAIMS
+
+Une multitude censément inépuisable de bêtesguerrières et de bioformes récolteuses emerge des
+profondeurs pour renforcer les essaims en surface.
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité Tyranide de votre armée, entièrement
+à 9" d’un ou plusieurs Marqueurs de Tunnel que vous
+avez placés.
+
+ATTAQUE SOUTERRAINE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+QUAND : À votre phase de Charge.
+
+EFFET : 1 figurine de votre unité récupère jusqu’à
+D3+1 PV perdus, ou vous pouvez restituer à votre
+unité jusqu’à D3+1 figurines détruites avec une
+caractéristique de Points de Vie de 1 à la place.
+
+CIBLE : 1 unité de Monstre Tyranide de votre
+armée qui a été placée comme Renfort à ce tour.
+EFFET : Jusqu’à la fin de la phase, les unités
+Tyranides amies à 6" de votre unité peuvent
+relancer les jets de Charge.
+
+TIR EN ENFILADE ÉMERGENT
+ATTAQUE SOUTERRAINE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Surgissant du sol, les bioformes tyranides pointent
+leurs armes morphiques et crachent des salves de
+munitions vivantes dans le dos exposé des proies
+prises à revers.
+QUAND : À la fin de votre phase de Mouvement.
+CIBLE : 1 unité Tyranide de votre armée qui a été
+placée comme Renfort à ce tour.
+EFFET : Jusqu’à la fin de votre prochaine phase de
+Combat, les armes dont sont équipées les figurines de
+votre unité ont les aptitudes [TOUCHES SOUTENUES 1]
+et [IGNORE LE COUVERT].
+
+6
+
+Les organismes d’avant-garde d’une flotte-ruche
+prisent la mobilité et l’agressivité, en maintenant
+l’ennemi sur la défensive grâce à une succession
+d’attaques coordonnées.
+
+RETRAITE SOUTERRAINE
+ATTAQUE SOUTERRAINE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Le réseau de tunnels sous le champ de bataille
+permet aux organismes tyranides de se replier pour
+préparer de nouvelles embuscades.
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : 1 unité Tyranide ou jusqu’à deux unités de
+Fouisseurs de votre armée qui ne sont à Portée
+d’Engagement d’aucune unité ennemie.
+EFFET : Retirez votre unité du champ de bataille et
+placez-la en Réserve Stratégique.
+
+LA TERREUR ROUGE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+8
+
+3+
+
+9
+
+8+
+
+3
+
+ARMES DE MÊLÉE
+Gueule béante
+[ATTAQUES BONUS, BLESSURES DÉVASTATRICES, PRÉCISION]
+
+Griffes tranchantes
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Mêlée
+
+1
+
+2+
+
+5
+
+-
+
+D3+2
+
+BASE : Frappe en Profondeur
+
+Mêlée
+
+12
+
+2+
+
+7
+
+-2
+
+2
+
+FACTION : Synapse
+Gobage : Chaque fois qu’une attaque avec la gueule béante
+de cette figurine cible une unité d’Infanterie, Montée ou
+de Bêtes, chaque jet de Blessure non modifié réussi est une
+Blessure Critique. Chaque fois qu’une figurine d’Infanterie,
+Montée ou de Bêtes est détruite à cause d’une attaque de
+la gueule béante de cette figurine, cette dernière récupère
+jusqu’à D3+2 PV perdus.
+Chasseur Souterrain : À la fin de la phase de Combat, si cette
+unité n’est à Portée d’Engagement d’aucune unité ennemie,
+vous pouvez la retirer du champ de bataille et la placer en
+Réserve Stratégique.
+
+MOTS-CLÉS : P ersonnage, Mobile, Héros Épique, Grand Dévoreur, Monstre,
+Fouisseur, Envahisseur d’Avant-garde, La Terreur Rouge
+
+MOTS-CLÉS DE FACTION :
+Tyranides
+
+LA TERREUR ROUGE
+Monstre serpentin qui creuse sous le champ de bataille pour
+frapper sa proie par surprise, la Terreur Rouge est une bioforme
+rare engendrée pour semer la confusion derrière les lignes
+ennemies. En écartant les mâchoires, la bête peut avaler une proie
+tout rond et en absorber la biomasse pour soigner ses blessures.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+Aucune.
+
+■ 1 La Terreur Rouge – Héros Épique
+Cette figurine est équipée de : griffes tranchantes,
+gueule béante.
+
+MOTS-CLÉS : P ersonnage, Mobile, Héros Épique, Grand Dévoreur, Monstre,
+Fouisseur, Envahisseur d’Avant-garde, La Terreur Rouge
+
+MOTS-CLÉS DE FACTION :
+Tyranides
+
+PRIMAT TYRANIDE AVEC BIOKNOUT
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+5
+
+3+
+
+6
+
+7+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Serre perforante
+Bioknout [ATTAQUES BONUS]
+Griffes tranchantes
+
+Mêlée
+Mêlée
+Mêlée
+
+4
+8
+6
+
+2+
+2+
+2+
+
+8
+4
+6
+
+-2
+-2
+-2
+
+3
+1
+2
+
+BASE : Meneur
+FACTION : L’Ombre dans le Warp, Synapse
+Guerrier Alpha : Les armes dont sont équipées les figurines de
+l’unité de cette figurine ont l’aptitude [TOUCHES SOUTENUES 1].
+Bête Meneuse Agressive : À la phase de Tir adverse, chaque
+fois qu’une unité ennemie a tiré, si une ou plusieurs figurines
+de cette unité ont été détruites à cause de ces attaques, cette
+unité peut faire un mouvement d’Élan. Dans ce cas, jetez
+1 D6 : les figurines de cette unité se déplacent d’un nombre
+de pouces maximum égal au résultat, mais cette unité
+doit finir ce mouvement aussi près que possible de l’unité
+ennemie la plus proche (sauf les Aérodynes). Ce faisant, ces
+figurines peuvent être déplacées à Portée d’Engagement de
+l’unité ennemie. Cette unité ne peut pas faire un mouvement
+d’Élan tant qu’elle est Ébranlée ou à Portée d’Engagement
+d’une ou plusieurs unités ennemies, et peut faire seulement
+1 mouvement d’Élan par phase.
+
+MOTS-CLÉS : I nfanterie, Personnage, Grand Dévoreur, Synapse,
+Primat Tyranide avec Bioknout
+
+MOTS-CLÉS DE FACTION :
+Tyranides
+
+PRIMAT TYRANIDE AVEC BIOKNOUT
+Véritable fanal de la volonté de l’Esprit-ruche, le Primat Tyranide
+avance parmi les essaims d’organismes guerriers, les aiguillant
+jusqu’aux proies. Si un ennemi récalcitrant ancre la ligne adverse
+face à la horde affamée, le Primat Tyranide l’attaque avec son
+bioknout pour l’étrangler, le tourmenter et le tuer.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+Aucune.
+
+■ 1 Primat Tyranide avec Bioknout
+Cette figurine est équipée de : 1 serre perforante ; 1 bioknout ;
+1 griffes tranchantes.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes :
+Hormagaunts, Termagants, Guerriers Tyranides
+avec Bio-armes de Mêlée, Guerriers Tyranides avec
+Bio-armes de Tir.
+
+MOTS-CLÉS : I nfanterie, Personnage, Grand Dévoreur, Synapse,
+Primat Tyranide avec Bioknout
+
+MOTS-CLÉS DE FACTION :
+Tyranides
+
+RÔDEURS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+5
+
+4+
+
+3
+
+8+
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Griffes et serres de Rôdeur [JUMELÉ]
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-2
+
+2
+
+BASE : Frappe en Profondeur
+FACTION : Synapse
+La Mort Vient du Dessous : À la fin du tour adverse, si cette
+unité n’est à Portée d’Engagement d’aucune unité ennemie,
+vous pouvez la retirer du champ de bataille et la placer en
+Réserve Stratégique.
+
+MOTS-CLÉS : I nfanterie, Grand Dévoreur, Envahisseur d’Avant-garde,
+Fouisseurs, Rôdeurs
+
+MOTS-CLÉS DE FACTION :
+Tyranides
+
+RÔDEURS
+Bioformes serpentines capables de se déplacer à une vitesse
+terrifiante, les Rôdeurs sont doublement dangereux en raison de
+leur aptitude à creuser des tunnels même dans la roche mère.
+Leurs attaques souterraines font d’eux les organismes prédateurs
+de prédilection de l’Esprit-ruche pour agir comme troupes de choc.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+Aucune.
+
+■ 5 Rôdeurs
+Chaque Rôdeur est équipé de : griffes et serres de Rôdeur.
+
+MOTS-CLÉS : I nfanterie, Grand Dévoreur, Envahisseur d’Avant-garde,
+Fouisseurs, Rôdeurs
+
+MOTS-CLÉS DE FACTION :
+Tyranides
+
+RÔDEURS HYPERADAPTÉS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+5
+
+4+
+
+6
+
+7+
+
+1
+
+PRIMAT RÔDEUR
+
+10"
+
+5
+
+4+
+
+3
+
+8+
+
+1
+
+RÔDEURS
+
+ARMES DE TIR
+Trait venimeux [ASSAUT, IGNORE LE COUVERT, TORRENT]
+
+ARMES DE MÊLÉE
+Griffes et serres de Primat
+[ANTI-MONSTRE 5+, ANTI-VÉHICULE 5+, JUMELÉ]
+
+Griffes et serres lourdes de Rôdeur
+[ANTI-MONSTRE 5+, ANTI-VÉHICULE 5+, JUMELÉ]
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D6+3
+
+N/A
+
+6
+
+-1
+
+1
+
+BASE : Frappe en Profondeur, Meneur
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : L’Ombre dans le Warp (Primat Rôdeur seulement),
+Synapse
+
+Mêlée
+
+6
+
+3+
+
+5
+
+-2
+
+2
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-2
+
+2
+
+MOTS-CLÉS – TOUTES LES FIGURINES : Infanterie, Grand Dévoreur, Envahisseur d’Avantgarde, Fouisseurs, Rôdeurs Hyperadaptés | PRIMAT RÔDEUR : Personnage, Synapse
+
+Envahisseur Alpha : Les armes dont sont équipées les figurines
+de cette unité ont l’aptitude [TOUCHES SOUTENUES 1].
+Panoplie Hypersensorielle : Une fois par round de bataille,
+vous pouvez cibler cette unité avec le Stratagème Arrivée
+Précipitée ou Intervention Héroïque pour 0PC, et vous pouvez
+le faire même si vous avez déjà ciblé une unité différente
+avec ce Stratagème à ce tour.
+
+MOTS-CLÉS DE FACTION :
+Tyranides
+
+RÔDEURS HYPERADAPTÉS
+Créés pour lutter au sein ses essaims d’avant-garde, les Rôdeurs Hyperadaptés
+sont dotés de biomorphes et d’armes-symbiotes supplémentaires. Les faux
+toxiques, les serres perforantes et les pinces broyeuses des bioformes les plus
+lourdes, couplées à des bioacides et des sens surdéveloppés, leur permettent
+de neutraliser les véhicules blindés de la proie.
+
+MENEUR
+
+COMPOSITION D’UNITÉ
+
+Cette unité peut être attachée aux unités suivantes : Rôdeurs
+
+■ 1 Primat Rôdeur
+■ 4 Rôdeurs
+Le Primat Rôdeur est équipé de : griffes et serres de Primat.
+3 Rôdeurs sont équipés de : griffes et serres lourdes
+de Rôdeur.
+1 Rôdeur est équipé de : trait venimeux ; griffes et serres
+lourdes de Rôdeur.
+
+MOTS-CLÉS – TOUTES LES FIGURINES : Infanterie, Grand Dévoreur, Envahisseur d’Avantgarde, Fouisseurs, Rôdeurs Hyperadaptés | PRIMAT RÔDEUR : Personnage, Synapse
+
+MOTS-CLÉS DE FACTION :
+Tyranides
+
+TYRANIDES
+
+MISES À JOUR DE RÈGLES
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu de
+tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+l’Ombre dans le Warp
+Remplacez par :
+“Si votre Faction d’Armée est TYRANIDES, une fois par bataille, à la phase de
+Commandement de n’importe quel joueur, si une ou plusieurs unités de
+votre armée avec cette aptitude sont sur le champ de bataille, vous pouvez
+déchaîner l’Ombre dans le Warp. En ce cas, chaque unité ennemie sur le
+champ de bataille doit faire un test d’Ébranlement. Chaque fois qu’une
+unité ennemie fait un tel test d’Ébranlement, si elle est à 6" ou moins
+d’une ou plusieurs unités SYNAPSE de votre armée, soustrayez 1 au test.”
+Synapse
+Remplacez par :
+“Si votre Faction d’Armée est TYRANIDES, tant qu’une unité TYRANIDE
+de votre armée est à 6" ou moins d’une ou plusieurs figurines SYNAPSE
+amies, cette unité TYRANIDE est dite à Portée de Synapse de votre
+armée. Tant qu’une unité TYRANIDE de votre armée est à Portée de
+Synapse de votre armée :
+▪ Chaque fois que l’unité fait un test d’Ébranlement, faites le test sur
+3D6 au lieu de 2D6.
+▪ Chaque fois qu’une figurine de l’unité fait une attaque de mêlée,
+ajoutez 1 à la caractéristique de Force de l’attaque.”
+
+DÉTACHEMENT D'ESSAIM D'ASSIMILATION
+Règle de Détachement Nourrir l’Essaim
+Remplacez par :
+“À votre phase de Commandement, chaque unité de RÉCOLTEURS de
+votre armée peut Régénérer 1 unité TYRANIDE amie à 6" ou moins d’elle.
+Une unité peut être régénérée une seule fois par phase. Chaque fois
+qu’une unité est régénérée, faites 1 des choses suivantes :
+▪ Une figurine de l’unité récupère jusqu’à D3+1 points de vie perdus.
+▪ Une figurine d’INFANTERIE détruite (PERSONNAGES exclus) est
+restituée à l’unité avec tous ses points de vie initiaux. À la place,
+s’il s’agit d’une unité de MULTITUDE INFINIE, 3 figurines détruites
+maximum lui sont restituées.”
+Optimisation Défense Instinctive
+Remplacez par :
+Figurine TYRANIDE seulement. Tant que le porteur est à 6" ou moins
+d’une ou plusieurs unités de RÉCOLTEURS amies, quand vous ciblez cette
+unité avec le stratagème Intervention Héroïque, cette utilisation se fait
+à -1 PC. De plus, tant que le porteur est à 6" ou moins d’une ou plusieurs
+unités de RÉCOLTEURS amies, les figurines de l’unité du porteur ont
+l’aptitude Combat en Premier.
+
+DÉTACHEMENT DE RUÉE BROYEUSE
+Règle de Détachement Béhémoths Enragés
+Remplacez par :
+“À chaque attaque d’une figurine de MONSTRE TYRANIDE de votre armée,
+ajoutez 1 au jet de Touche si l’unité de la figurine est en dessous de son
+Effectif Initial, et ajoutez 1 au jet de Blessure également si l’unité de la
+figurine est En Dessous de son Demi-effectif. De plus, tant qu’une unité
+de MONSTRE TYRANIDE de votre armée (unités Ébranlées exclues) est à
+son Effectif Initial, ajoutez 2 à la caractéristique de Contrôle d’Objectif
+des figurines de l’unité.”
+Détachement de Ruée Broyeuse, Optimisation Réserves Surrénales
+Remplacez par :
+“Figurine de MONSTRE TYRANIDE seulement. Si le porteur est détruit par
+une attaque de mêlée, s’il n’a pas combattu à cette phase, jetez un D6 :
+sur 2+, ne le retirez pas du jeu. Il peut combattre une fois que la figurine
+attaquante a fini ses attaques, puis il est retiré du jeu.”
+Détachement de Ruée Broyeuse, Remplacement d’Optimisation
+Nodules Nullificateurs
+Remplacez par ce qui suit :
+“Sens Améliorés (AMÉLIORATION)
+Des biomorphes oculaires complexes et des organes thermosensoriels
+accroissent l’acuité à distance de ces organismes monstrueux.
+Unité de CARNIFEX seulement. Cette unité a +1 en CT.”
+Détachement de Ruée Broyeuse, Stratagèmes Férocité Débridée
+Remplacez par :
+“QUAND : À votre phase de Mouvement/Charge, quand une unité dé
+MONSTRE TYRANIDE amie est choisie pour être déplacée ou déclare
+une charge.
+CIBLE : Cette unité de MONSTRE TYRANIDE.
+EFFET : Votre unité a le mot-clé MOBILE.”
+Détachement de Ruée Broyeuse, Stratagème Impact Fracassant
+Remplacez par ce qui suit :
+“KYSTES HYPODERMIQUES 2PC
+Déclenchés par l’Esprit-ruche, des kystes logés dans les plus grandes
+bêtes d’invasion peuvent sécréter des tissus fibrorésineux temporaires
+qui absorbent les dégâts et protègent les ganglions les plus vitaux de
+la créature.
+QUAND : À la phase de Tir adverse ou à la phase de Combat, quand une
+unité ennemie cible une unité de MONSTRE TYRANIDE amie.
+CIBLE : Cette unité de MONSTRE TYRANIDE.
+EFFET : Les attaques qui ciblent votre unité ont -1 en D jusqu’à ce que
+cette unité ennemie ait attaqué.”
+
+DÉTACHEMENT DE NEXUS SYNAPTIQUE
+Stratagème Point Nodal Renforcé, section Effet
+Remplacez par :
+“Jusqu’à ce que l’unité attaquante a fini de faire ses attaques, chaque
+fois qu’une attaque cible votre unité, dégradez de 1 la caractéristique
+de Pénétration d’Armure de cette attaque.”
+
+DÉTACHEMENT D'ESSAIM INÉPUISABLE
+Règle de détachement Situation Insurmontable
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie a tiré, si une ou
+plusieurs figurines d'une unité d'ESSAIM INÉPUISABLE de votre armée
+ont été détruites à cause de ces attaques, cette unité peut faire un
+mouvement d'élan de D6" maximum.”
+Stratagème Guidage Synaptique, Sections Quand et Effet
+Remplacez par :
+“QUAND : À n’importe quelle phase, juste avant qu’une unité MULTITUDE
+INFINIE de votre armée à Portée de Synapse de votre armée fasse un
+mouvement d’élane.
+EFFET : En faisant ce mouvement d’élan, vous pouvez relancer le D6 pour
+déterminer la distance à laquelle se déplace votre unité, et cette dernière
+peut finir ce mouvement aussi près que possible du pion d’objectif le
+plus proche (au lieu d’aussi près que possible de l’unité ennemie la plus
+proche). Toutes les autres règles des mouvements d’élan s’appliquent.”
+
+DÉTACHEMENT D'OFFENSIVE D'AVANT-GARDE
+Optimisation Caméléonisme
+Remplacez par :
+“Figurine d’ENVAHISSEUR D’AVANT-GARDE seulement.
+Cette unité a Discrétion.”
+Optimisation Neuronodule
+Remplacez par :
+“Figurine TYRANIDE seulement. Après que les deux joueurs ont déployé
+leurs armées, vous pouvez choisir trois unités d’ENVAHISSEUR D'AVANTGARDE maximum de votre armée et les redéployer. Ce faisant, vous
+pouvez en placer certaines ou toutes en Réserve Stratégique, quel que
+soit le nombre d’unités s’y trouvant déjà.”
+Stratagème Vibrisses Hypersensibles, section Cible
+Remplacez 9" par 8".
+
+FICHES TECHNIQUES
+Tyran des Ruches, Tervigon, Le Maître des Essaims, Tyran des Ruches
+Ailé – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Tyran des Ruches, Tyran des Ruches Ailé, Aptitude Volonté de l’Esprit-ruche
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand vous
+ciblez cette unité avec un stratagème de base, cette utilisation coûte -1 PC.”
+Biovores, Aptitude Semer des Spores Mines
+Remplacez 9" par 8".
+
+Carnifex, Armes de Tir et de Mêlée
+Metez à Jour Canon Venin Lourd, Canon Étrangleur, Pinces Broyeuses
+Monstrueuses, Griffes Tranchantes de Carnifex, et Griffes Tranchantes de
+Carnifex Supplémentaires comme suit :
+Canon Venin Lourd [DÉFLAGRATION]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+2
+
+4+
+
+12
+
+-3
+
+D3+3
+
+Canon Étrangleur [DÉFLAGRATION 2]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+4
+
+4+
+
+8
+
+-2
+
+2
+
+Pinces Broyeuses Monstrueuses
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+3+
+
+12
+
+-3
+
+D6+1
+
+Griffes Tranchantes de Carnifex
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+6
+
+3+
+
+9
+
+-2
+
+3
+
+Griffes Tranchantes de Carnifex Supplémentaires [ATTAQUES BONUS]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+2
+
+3+
+
+9
+
+-2
+
+3
+
+Exocrine, Armes de Tir, Canon Bioplasmique
+Remplacez par :
+Canon Bioplasmique [DÉFLAGRATION, LOURD]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+D6+3
+
+3+
+
+10
+
+-3
+
+3
+
+Genestealers, Armes de Mêlée, Serres et Griffes de Genestealer
+Remplacez par :
+Serres et Griffes de Genestealer
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+2+
+
+6
+
+-2
+
+1
+
+Harpie, Armes de Tir
+Mettez à jour Canon Venin Lourd et Canon Étrangleur comme suit :
+Canon Venin Lourd [DÉFLAGRATION, JUMELÉ]
+
+Génocrate, Armes de Mêlée, Serres et Griffes de Génocrate
+Remplacez par :
+Serres et Griffes de Génocrate
+[BLESSURES DÉVASTATRICES, JUMELÉ]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+2+
+
+6
+
+-2
+
+3
+
+Génocrate, Parasite de Mortrex
+▪ Section Aptitudes : Ajoutez “FACTION : L'Ombre dans le Warp”
+▪ Section Mots-clés : Ajoutez “SYNAPSE”.
+Carnifex, Aptitude Assaut Fulgurant
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie a tiré, si cette
+figurine a perdu un ou plusieurs points de vie à cause de ces attaques,
+cette unité peut faire un mouvement d'élan de D6+2" maximum.”
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+2
+
+4+
+
+12
+
+-3
+
+D3+3
+
+Canon Étrangleur [DÉFLAGRATION 2, JUMELÉ]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+4
+
+4+
+
+8
+
+-2
+
+2
+
+Tyran des Ruches, Aptitude Déferlante
+Remplacez par :
+“Tant qu’une unité TYRANIDE amie est à 6" ou moins de cette figurine,
+les armes de tir dont sont équipées les figurines de l’unité ont les
+aptitudes [ASSAUT] et [TOUCHES FATALES].”
+
+Tyran des Ruches, Armes de Tir
+Mettez à jour Canon Venin Lourd et Canon Étrangleur comme suit :
+Canon Venin Lourd [DÉFLAGRATION]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+2
+
+2+
+
+12
+
+-3
+
+D3+3
+
+Canon Étrangleur [DÉFLAGRATION 2]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+4
+
+2+
+
+8
+
+-2
+
+2
+
+Harpie, Aptitude Kystes à Spores Mines
+Remplacez par : “À la fin de la phase de Combat adverse, vous pouvez
+faire 1 des choix suivants :
+▪ Choisir 1 unité ennemie visible (unités Agent Solitaire exclues) à 24"
+ou moins de cette unité, et jetez six D6 pour cette unité ennemie :
+Pour chaque jet de 3+, cette unité ennemie subit 1 blessure mortelle.
+▪ Ajoutez à votre armée 1 nouvelle unité de SPORE MINES contenant
+D3 figurines et placez-la n’importe où sur le champ de bataille
+entièrement à 6" ou moins de cette figurine et à plus de 8" à
+l’horizontale des unités ennemies. Vous ne pouvez pas choisir cette
+option pour plus d’une figurine par tour.”
+Harpie, Virago des Ruches
+• Aptitudes de Base : Retirez “Stationnaire”.
+• Profil : Remplacez le M et le CO par “-”.
+Tyran des Ruches, Tyran des Ruches Ailé - Aptitude Volonté de
+l’Esprit-ruche
+Remplacez par :
+“Une fois par round de bataille, une figurine de votre armée ayant cette
+aptitude peut l’utiliser quand une unité TYRANIDE amie à 12" ou moins
+d’elle est ciblée par un Stratagème. Dans ce cas, réduisez de 1PC le coût
+de cette utilisation du Stratagème.”
+
+Psychophage
+▪ Profil – Remplacez le M par 12”.
+▪ Aptitude Biostimulus – Remplacez par : “À votre phase de Tir, après
+que cette figurine a tiré, choisissez 1 unité ennemie touchée par une
+ou plusieurs de ces attaques. Jusqu'à la fin du tour, à chaque attaque
+de mêlée d'une unité TYRANIDE amie qui cible ladite unité ennemie,
+améliorez de 1 la caractéristique de Pénétration d'Armure de l'attaque.
+La même unité ennemie peut être affectée par cette aptitude une seule
+fois par tour.”
+▪ Mots-clés – Ajoutez “FUMÉE”.
+▪ Arme Griffes et gueule tentaculaire – Remplacez les A par “6” et la
+PA par “-2”.
+Sporokyste, Aptitude Semer des Spores Mucolides
+Remplacez 9" par 8".
+Le Maître des Essaims, Aptitude Commandant de la Ruche
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Le Maître des Essaims, Aptitude Présence Malveillante
+Remplacez par :
+“Une fois par tour, quand votre adversaire cible une unité de son armée
+à 12" ou moins de cette figurine avec un stratagème, vous pouvez
+utiliser cette aptitude. Dans ce cas, augmentez de 1 PC le coût en PC
+de cette utilisation de ce stratagème.”
+Termagants, Aptitude Horreurs Prédatrices
+Remplacez par :
+“À la phase de Mouvement adverse, si une unité ennemie finit un
+mouvement à 8” ou moins de cette unité, si cette unité n’est à Portée
+d’Engagement d’aucune unité ennemie, elle peut faire un mouvement
+Normal de D6” maximum.”
+
+Assimilatrice Norne, Section Mots-clés
+Ajoutez “RÉCOLTEUR”.
+
+Trygon, Aptitude Galeries Souterraines
+Remplacez par :
+“À votre phase de Mouvement, quand cette figurine est placée sur le
+champ de bataille en utilisant l’aptitude Frappe en Profondeur, elle peut
+utiliser une galerie souterraine. Dans ce cas, cette figurine peut être
+placée n’importe où sur le champ de bataille à plus de 6" à l’horizontale
+des unités ennemies, mais jusqu’à la fin du tour, elle n’est pas éligible
+pour déclarer une charge.”
+
+Assimilatrice Norne, Aptitude d’Arme [HARPONNÉ]
+Remplacez par :
+“Harponné : Quand cette unité déclare une charge, si une unité de
+MONSTRE/VÉHICULE ennemie est à 12" ou moins de cette unité et a été
+touchée par une attaque faite avec cette arme à ce tour, vous pouvez
+utiliser cette aptitude. Dans ce cas :
+▪ Cette unité a +2 aux jets de charge jusqu’à la fin de la phase.
+▪ Cette unité doit finir ce mouvement de charge engagée avec cette
+unité de MONSTRE/VÉHICULE ennemie.”
+
+Guerriers Tyranides avec Bio-armes de Mêlée, Aptitude Instincts
+d’Adaptation
+Remplacez par :
+“Instincts d’Adaptation (Une fois par tour, par unité) : À la phase de
+Combat, quand cette unité est choisie pour combattre ou quand une
+unité ennemie cible cette unité, vous pouvez choisir une des options
+suivantes :
+▪ Les attaques de mêlée de cette unité ont +1 en F.
+▪ Ou : Cette unité a +1 en E.”
+
+Le Vieux Borgne, Armes de Mêlée, Serres et Griffes du Vieux Borgne
+Remplacez par :
+
+Tyrannocyte, Aptitude Dispersion Aérienne
+Remplacez 9" par 8".
+
+Mawloc, Rôdeurs, Trygon - Mots-clés
+Ajoutez “ENVAHISSEURS D'AVANT-GARDE”.
+Neurolictor, Section Mots-clés
+Ajoutez “SYNAPSE”.
+
+Serres et Griffes du Vieux Borgne - frappe
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+6
+
+2+
+
+14
+
+-3
+
+D6+1
+
+Tyrannofex, Armes de Tir, Canon Briseur
+Remplacez par :
+Canon Briseur [LOURD]
+
+Serres et Griffes du Vieux Borgne - balayage
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+Mêlée
+
+12
+
+2+
+
+6
+
+-1
+
+2
+
+48"
+
+2
+
+3+
+
+18
+
+-4
+
+D6+6
+
+Venomthropes, Aptitude Nuage Infect
+Remplacez par :
+“Tant qu’une unité de TYRANIDES amie est à 6" de cette unité, l’unité
+amie est dissimulée :
+▪ Tant qu’une unité est dissimulée, quand une unité ennemie est
+choisie pour tirer, les unités amies dissimulée à plus de 12" d’elle ont
+Discrétion jusqu’à ce qu’elle ait tiré.”
+Bondisseurs de Von Ryan, aptitude Grand Bond
+Remplacez par :
+“Vous pouvez cibler cette unité avec le stratagème Intervention
+Héroïque, quel que soit le nombre d'autres utilisations de ce
+stratagème à cette phase. Dans ce cas :
+▪ Cette utilisation se fait à -1 PC.
+▪ Cette utilisation n'empêche pas d'autres utilisations de ce stratagème
+sur d'autres unités à cette phase.”
+Tyran des Ruches Ailé, Armes de Tir
+Mettez à jour Canon Venin Lourd et Canon Étrangleur comme suit :
+Canon Venin Lourd [DÉFLAGRATION]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+2
+
+2+
+
+12
+
+-3
+
+D3+3
+
+Canon Étrangleur [DÉFLAGRATION 2]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+4
+
+2+
+
+8
+
+-2
+
+2
+
+FAQ
+
+Q : Si mon unité est à 6" ou moins d’un Maleceptor ennemi et que
+certaines des attaques de mon unité le ciblent, tandis que d’autres
+ciblent une autre unité, qu’arrive-t-il si les attaques de mon unité
+détruisent le Maleceptor avant que les autres attaques de mon unité
+soit résolues?
+R : L’unité attaquante ne sera pas affectée par la Diffusion Encéphalique
+du Maleceptor pour ses attaques restantes.
+Q : Quand mon unité de Biovores utilise l’aptitude Lancer des Spores
+Mines, perd-elle le fait d’être cachée ?
+R : Non.
+Q : Est-ce que les unités qui sont repositionnées par des règles qui
+ne précisent pas que l’unité repositionnée est tout d’abord placée en
+Réserve (ex. la règle Assaut Téléporté des Grey Knights) doivent faire
+un test d’Ébranlement sur un jet de 2+ si un PERSONNAGE TYRANIDE avec
+l’Optimisation Terrains de Chasse est sur le champ de bataille ?
+R : Oui. Les règles déclenchées par ou appliquées aux unités de
+Réserve sont également déclenchées par et appliquées à une unité
+repositionnée lorsqu’elle est placée à nouveau.
+Q : Puis-je utiliser le Stratagème Régénération Rapide lorsqu’une
+aptitude comme Éclair de Mort est censée infliger des blessures
+mortelles à une unité TYRANIDE de mon armée ?
+R : Non.
+Q : Quand on résout l’aptitude Terreur des Profondeurs d’un Mawloc,
+quelles sont les unités qui doivent faire un test d’Ébranlement  : toutes
+les unités à 12" ou moins du Mawloc, ou seulement celles pour qui un
+résultat de 5+ a été obtenu en résolvant cette aptitude ?
+R : Seulement les unités qui ont obtenu 5+.
+
+Q : Si mon adversaire utilise une règle pour placer une unité en Réserve
+Stratégique au premier round de bataille, et si cette règle précise que
+l’unité doit arriver sur le champ de bataille au prochain round de
+bataille, qu’arrive-t-il si une figurine de mon armée utilise l’Optimisation
+Perturbation Psychoparasite au deuxième round de bataille lorsque
+cette unité de Réserve Stratégique ennemie est censée arriver ?
+R : La règle “ne peut pas arriver” prévaut sur la règle stipulant que l’unité
+“doit arriver” des Réserves Stratégiques. Jetez un D6  : sur 4+, cette unité
+ennemie ne peut pas arriver sur le champ de bataille à ce tour.
+Q : Si je choisis pour l’aptitude Neuroloïdes d’un Neurotyran une unité de
+Neurogaunts qui n’est pas menée par une unité SYNAPSE, est-ce que cette
+unité de Neurogaunts gagne le mot-clé SYNAPSE ?
+R : Non.
+Q : Lorsqu’on utilise le Stratagème Recyclage de Biomasse, est-ce que
+l’effet du Stratagème peut être utilisé sur l’unité qui vient d’être détruite ?
+R : Non.
+Q : Est-ce qu’une unité Attachée contenant un Tyran des Ruches et des
+Gardes Tyranides reçoit l’aptitude Discrétion grâce à l’aptitude Nuage
+Infect d’un Venomthrope ?
+R : Non. L’unité a le mot-clé MONSTRE et l’aptitude exclut les MONSTRES.
+Q : Est-ce que les unités de SPORE MINES qui sont ajoutées à une armée
+pendant une bataille sont limitées par les aptitudes qui empêchent les
+Réserves d’être placées à une certaine portée (ex. les omnibrouilleurs
+des Infiltrators Space Marine) ?
+R : Non.
+Q : Est-ce qu’une unité affectée par l’Optimisation Perturbation
+Psychoparasite doit arriver des Réserves à la prochaine phase de
+Mouvement ?
+R : Non.
+Q : Est-ce que le Stratagème Guidage Synaptique permet à une unité de
+quitter la Portée d’Engagement et de se déplacer vers le pion d’objectif
+le plus proche ?
+R : Oui.
+Q : Est-ce que des unités ciblées par la règle d’armée l’Ombre dans
+le Warp peuvent utiliser le stratagème Courage Insensé ?
+R : Non. Courage Insensé peut être utilisé uniquement à votre phase
+de Commandement.
+Q : Lorsque j’utilise le Détachement d’Attaque Souterraine, est-ce que
+l’aptitude Terreur des Profondeurs du Mawloc se déclenche lorsqu’il
+arrive via un Marqueur de Tunnel ?
+R : Non.
+

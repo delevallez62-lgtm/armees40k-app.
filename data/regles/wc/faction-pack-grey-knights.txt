@@ -1,0 +1,634 @@
+GREY KNIGHTS
+
+PACK DE FACTION : VERSION 1.3
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Assaut d'Argent��������������������������������������������������������������������������������������������2
+Feux Purificateurs���������������������������������������������������������������������������������������3
+Interdiction Immatérielle��������������������������������������������������������������������������4
+Force Opérationnelle Warpbane��������������������������������������������������������������5
+Mises à Jour de Règles������������������������������������������������������������������7
+
+ASSAUT D’ARGENT
+LES PLUS GRANDS CHAMPIONS DES GREY KNIGHTS TRAQUENT LEURS PIRES ENNEMIS POUR LES ÉLIMINER
+
+RÈGLES DE DÉTACHEMENT
+
+CHAMPIONS INTRÉPIDES
+Être un Paladin des Grey Knights signifie aller au combat contre les
+ennemis les plus terribles et en sortir victorieux, quoi qu’il advienne.
+Quand une unité d’ESCOUADE PALADIN amie est choisie pour
+combattre, si la F de ces attaques est inférieure à l’E de la cible,
+ces attaques ont +1 aux jets de blessure.
+
+OPTIMISATIONS
+
+CÉLÉRITÉ PSYCHIQUE
+
+ÉGIDE DE PURARGENT
+Intégrés à l’armure des Paladins par des saints bénis et des
+scribes clairvoyants, ces puissants charmes d’abjuration
+détournent les attaques tant surnaturelles qu’ordinaires.
+
+QUAND : À n’importe quelle phase, quand une unité d’ESCOUADE
+PALADIN amie subit une blessure mortelle.
+CIBLE : Cette unité d’ESCOUADE PALADIN.
+EFFET : Votre unité a Insensible à la Douleur 4+ contre les
+blessures mortelles.
+
+UNE MENACE ÉTOUFFÉE
+Les Paladins, plus encore que leurs frères Grey Knights, doivent
+lutter pour faucher les champions ennemis dont la corruption
+menace de se répandre et menacer l’Imperium.
+
+Figurine de TERMINATOR seulement. Cette unité a +1 aux jets
+de charge.
+
+QUAND : À la phase de Combat, quand une unité d’ESCOUADE PALADIN
+amie est choisie pour combattre.
+
+VIGILANCE DE TITAN
+
+EFFET : Les attaques de mêlée de votre unité ont [PRÉCISION].
+
+Figurine de TERMINATOR seulement. Au début de votre phase de Tir,
+vous pouvez choisir une unité ennemie visible et à 12" ou moins de
+cette unité. L’unité ennemie choisie a +6" en portée de détection.
+
+1PC
+
+STRATAGÈME ASSAUT D’ARGENT
+
+Ces champions de Titan usent de leur puissance psychique pour
+acquérir une vitesse surnaturelle et prendre l’ennemi de court.
+
+Nul ne peut répandre la souillure du Warp, même involontairement,
+sans attirer le regard impitoyable des Grey Knights.
+
+1PC
+
+STRATAGÈME ASSAUT D’ARGENT
+
+CIBLE : Cette unité d’ESCOUADE PALADIN.
+
+AURA DE VENGEANCE
+STRATAGÈME ASSAUT D’ARGENT
+En scandant des incantations de colère vengeresse, les Paladins
+maudissent ceux qui les assaillent, les condamnant à périr sous
+leurs coups et leur haine vertueuse.
+
+QUAND : À la phase de Combat, quand une unité ennemie cible une
+unité d’ESCOUADE PALADIN amie.
+CIBLE : Cette unité d’ESCOUADE PALADIN.
+EFFET : Les attaques de mêlée de cette unité ennemie ont [À RISQUE].
+
+1PC
+
+FEUX PURIFICATEURS
+LES ESCOUADES PURGATOR MÈNENT LEUR CONFRÉRIE POUR PURIFIER LE CHAMP DE BATAILLE SOUS LEURS TIRS
+
+RÈGLES DE DÉTACHEMENT
+
+ÂMEFEU CUISANT
+Par une concentration psychique accrue et leur colère véhémente,
+les Purgators imprègnent leurs salves d’un feu psi qui calcine
+les âmes.
+Quand vous choisissez une unité pour être fixée par l’aptitude
+Persécution Légitime d’une unité d’ESCOUADE PURGATOR amie,
+l’unité choisie fait un jet d’ébranlement, avec -1 à ce jet.
+
+OPTIMISATIONS
+
+SALVES PRÉCOGNITIVES AMÉLIORATION
+Ces guerriers ont affûté leur prescience jusqu’à entrevoir les
+manœuvres ennemies et guider leurs tirs en fonction.
+Unité d’ESCOUADE PURGATOR seulement. Les attaques de tir au jugé
+de cette unité touchent sur des jets de touche non modifiés de 5+.
+
+DONS DE DEIMOS AMÉLIORATION
+Confectionnées sur la lune-forge de Titan par les technomagi les
+plus brillants, ces armes à feu remarquables sont une bénédiction
+pour quiconque les manie.
+Unité d’ESCOUADE PURGATOR seulement. Les attaques de tir de cette
+unité ont +2 en F.
+
+VERROUILLAGE SPIRITUEL
+
+1PC
+
+STRATAGÈME FEUX PURIFICATEURS
+Une fois que ces guerriers ont verrouillé leur cible
+psychiquement, ils peuvent faire pleuvoir la mort sur elle
+quelles que soient les circonstances.
+
+QUAND : À votre phase de Mouvement, quand une unité d’ESCOUADE
+PURGATOR amie est choisie pour faire un mouvement de retraite.
+CIBLE : Cette unité d’ESCOUADE PURGATOR.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour tirer.
+
+IMMOLATION CONCENTRÉE
+
+1PC
+
+STRATAGÈME FEUX PURIFICATEURS
+En concentrant leur feu sur une unique cible tout en déversant
+toute leur puissance psychique dans chaque tir, les Purgators
+annihilent leurs victimes comme s’ils cautérisaient une plaie
+infectée dans la trame de la réalité.
+
+QUAND : À votre phase de Tir, quand une unité d’ESCOUADE PURGATOR
+amie est choisie pour tirer.
+CIBLE : Cette unité d’ESCOUADE PURGATOR.
+EFFET : Choisissez une unité ennemie. Les attaques de tir de votre
+unité qui ciblent l’unité choisie ont :
+▪ [BLESSURES DÉVASTATRICES].
+▪ [TOUCHES SOUTENUES 1].
+
+BRASIER DE L’ÂME
+STRATAGÈME FEUX PURIFICATEURS
+Alors que l’ennemi voit ses protections physiques et psychiques
+brisées par le tir des Purgators, ce dernier consume son âme.
+
+QUAND : À votre phase de Tir, quand une unité ESCOUADE PURGATOR
+amie a tiré.
+CIBLE : Cette unité d’ESCOUADE PURGATOR.
+EFFET : Choisissez une unité ennemie ébranlée touchée par ces
+attaques. Elle subit D3+1 blessures mortelles.
+
+1PC
+
+INTERDICTION IMMATÉRIELLE
+LES INTERCEPTORS GREY KNIGHTS PEUVENT BONDIR À TRAVERS LE WARP POUR REPOUSSER LES TENTATIVES DE PERCÉE
+
+RÈGLES DE DÉTACHEMENT
+
+RICOCHET WARP
+En poussant leur équipement ésotérique dans ses retranchements,
+les Interceptors peuvent faire de courts sauts en ricochant sur
+la surface de l’Immaterium pour répondre rapidement aux
+menaces ennemies.
+À votre phase de Tir, une fois qu’une unité d’ESCOUADE INTERCEPTOR
+amie a tiré, vous pouvez utiliser cette aptitude. Dans ce cas :
+▪ L’unité ne peut pas utiliser son aptitude Téléporteurs Personnels.
+▪ L’unité peut faire un mouvement d’élan de D6+1" maximum.
+
+OPTIMISATIONS
+
+COORDONNÉES PRÉDESTINÉES AMÉLIORATION
+Ce parchemin de données est ouvert au moment décrété et fournit
+des informations stratégiques vitales ainsi que des coordonnées de
+saut empyréen prédites par les Prognosticars en personne.
+Unité d’ESCOUADE INTERCEPTOR seulement. À votre première phase
+de Mouvement, cette unité peut faire un mouvement d’arrivée.
+
+SUPERPOSITION ASTRALE AMÉLIORATION
+Des ajustements ésotériques effectués au calibrage des téléporteurs
+de ces Interceptors leur permettent d’entrer dans un état éphémère
+d’intangibilité partielle, pendant lequel les projectiles adverses
+peuvent les traverser comme s’ils étaient des spectres.
+Unité d’ESCOUADE INTERCEPTOR seulement. Cette unité a Discrétion.
+
+LAMES PAR-DELÀ LE VOILE
+
+1PC
+
+STRATAGÈME INTERDICTION IMMATÉRIELLE
+Avec un talent exceptionnel, ces Interceptors se téléportent
+dangereusement près de leurs ennemis, en jaillissant de
+l’Immaterium au beau milieu d’eux.
+
+QUAND : À la phase de Combat, quand une unité d’ESCOUADE
+INTERCEPTOR amie qui a fait un mouvement de charge à ce tour est
+choisie pour combattre.
+CIBLE : Cette unité d’ESCOUADE INTERCEPTOR.
+EFFET : Les attaques de mêlée de votre unité ont [LANCE].
+
+PAR LA SEULE PENSÉE
+
+1PC
+
+STRATAGÈME INTERDICTION IMMATÉRIELLE
+Les Interceptors ont recours à une sorcellerie télékinétique
+en plein combat, afin d’accomplir des missions vitales tout en
+affrontant les forces ennemies.
+
+QUAND : À votre phase de Tir, quand une unité d’ESCOUADE
+INTERCEPTOR amie entreprend une action.
+CIBLE : Cette unité d’ESCOUADE INTERCEPTOR.
+EFFET : Cette action n’empêche pas votre unité d’être éligible
+pour tirer.
+
+DÉPLACEMENT RÉACTIF
+STRATAGÈME INTERDICTION IMMATÉRIELLE
+Sensibles aux fluctuations de la bataille, les Interceptors sont
+toujours en mouvement et exploitent la moindre faille dans le
+dispositif ennemi à la vitesse de l’éclair.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie qui était engagée avec une unité d’ESCOUADE INTERCEPTOR
+amie finit un mouvement de retraite, si l’unité d’ESCOUADE
+INTERCEPTOR est non engagée.
+CIBLE : Cette unité d’ESCOUADE INTERCEPTOR.
+EFFET : Votre unité peut faire un mouvement normal de
+D3+3" maximum.
+
+1PC
+
+FORCE OPÉRATIONNELLE
+WARPBANE
+
+Lorsque des entités démoniaques corrompent les mondes de l’Imperium, les Grey Knights
+viennent restaurer la sainteté du domaine de l’Empereur. Ces formations sont mobilisées dans
+les cas où seuls les rites de purification les plus ésotériques feront refluer la souillure du Warp.
+Arpentant sans peur les pandémoniums, les guerriers de l’Ordre des Purificators mènent l’assaut.
+Leur force psychique combinée se manifeste sous forme de flammes bleutées qui calcinent les
+corps et les âmes des impurs, et éliminent la corruption infernale. À la place de cette perversion,
+les Grey Knights créent une zone consacrée, au sein de laquelle leurs pouvoirs sont renforcés.
+
+RÈGLE DE DÉTACHEMENT
+SOL SACRÉ
+
+En éliminant les foyers d’énergie warp
+corrompue, les Grey Knights établissent
+une zone sanctifiée en expansion dans
+laquelle leurs pouvoirs psychiques et leur
+détermination sont grandement accrus.
+Certaines zones du champ de bataille
+sont sur le Sol Sacré de votre armée,
+comme suit :
+■ Votre zone de déploiement est toujours
+sur le Sol Sacré de votre armée.
+■ La zone du champ de bataille à 6"
+d’une ou plusieurs unités d’Escouade
+Purificator de votre armée est sur le
+Sol Sacré de votre armée.
+■ Au début de n’importe quelle phase,
+si vous contrôlez au moins la moitié
+des pions d’objectif dans le No Man’s
+Land, jusqu’à la fin de cette phase, le
+No Man’s Land est sur le Sol Sacré de
+votre armée.
+■ Au début de n’importe quelle phase,
+si vous contrôlez au moins la moitié
+des pions d’objectif dans la zone de
+déploiement adverse, jusqu’à la fin de
+cette phase, la zone de déploiement
+adverse est sur le Sol Sacré de
+votre armée.
+
+5
+
+Chaque fois qu’une figurine d’une unité
+de Grey Knights de votre armée fait une
+attaque de tir qui cible une cible visible
+ou une attaque de mêlée, relancez tout
+jet de Touche de 1. À la place, si l’unité
+est une Escouade Purificator et/ou si
+elle est entièrement sur le Sol Sacré de
+votre armée, vous pouvez relancer le jet
+de Touche.
+
+OPTIMISATIONS
+
+RELIQUAIRE DE MANDULIS
+
+Ce reliquaire contient une phalange extraite de la
+dépouille de Mandulis, un illustre Grand Maître de
+jadis. Il sert de symbole d’unité et d’abnégation.
+Figurine Grey Knight seulement. Tant que l’unité
+du porteur n’est pas Ébranlée, ajoutez 3 à la
+caractéristique de Contrôle d’Objectif du porteur.
+
+CHAMPION RAYONNANT
+
+Ce guerrier est un maître tueur dont la lame a percé le
+cœur noir d’innombrables ennemis. Quand il lutte dans
+la zone purifiée par ses pairs, sa puissance psychique se
+manifeste par une auréole de lumière cuisante, et ses
+coups infligent de terribles dégâts dans la chair et l’âme.
+Figurine d’Infanterie Grey Knight seulement. Les
+armes de mêlée du porteur ont l’aptitude [PRÉCISION], et
+tant que le porteur est entièrement sur le Sol Sacré de
+votre armée, chaque fois qu’une attaque de mêlée du
+porteur cause une blessure, la cible de l’attaque subit
+1 blessure mortelle en plus des dégâts normaux.
+
+FIOLE DES ABYSSES
+
+Confiée par les Prognosticars de l’Augurium, cette
+ampoule contient une énergie cosmique aspirée à
+l’horizon des événements d’une singularité warp.
+À un moment prophétisé, la fiole se brise et son contenu
+enveloppe le porteur d’un champ temporel localisé
+et de distorsion lumineuse.
+Figurine d’Infanterie Grey Knight seulement. Les
+figurines de l’unité du porteur ont l’aptitude Discrétion.
+
+PARANGON DE SAINTETÉ
+
+Ce guerrier mystique étend sa force mentale à des alliés
+qui luttent dans un milieu corrompu, afin de renforcer
+leur détermination spirituelle.
+Figurine Grey Knight seulement. Une fois par bataille,
+au début de n’importe quelle phase, le porteur peut
+choisir 1 unité de Grey Knights amie à 18" et visible
+de lui. En ce cas, jusqu’à la fin de la phase, cette unité
+est sur le Sol Sacré de votre armée.
+
+ZONE DE MORT SANCTIFIÉE
+
+FEUX DE L’ALLIANCE
+
+FORCE OPÉRATIONNELLE WARPBANE –
+STRATAGÈME DE TACTIQUE DE BATAILLE
+
+FORCE OPÉRATIONNELLE WARPBANE –
+STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Tandis qu’un nouveau lieu est conquis et consacré,
+les Grey Knights redoublent de détermination et
+de férocité.
+
+1PC
+
+1PC
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+QUAND : Au début de la phase de Mouvement adverse.
+
+CIBLE : 1 unité de Grey Knights de votre armée qui
+n’a pas été choisie pour tirer ou combattre à cette
+phase et qui est entièrement sur le Sol Sacré de
+votre armée.
+
+CIBLE : 1 unité d’Infanterie de Grey Knights de
+votre armée.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, relancez tout jet de
+Blessure de 1, ou, relancez le jet de Blessure à la
+place si votre unité est une Escouade Purificator.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+unité ennemie est placée ou finit un mouvement
+Normal, d’Avance ou de Retraite à 6" de votre unité,
+jetez 1 D6, en ajoutant 2 au résultat si votre unité est
+entièrement sur le Sol Sacré de votre armée : sur 4+,
+l’unité ennemie subit D3 blessures mortelles.
+
+FLAMMES DE SAINTETÉ
+
+ÉGIDE ÉTERNELLE
+
+FORCE OPÉRATIONNELLE WARPBANE –
+STRATAGÈME DE RUSE STRATÉGIQUE
+
+FORCE OPÉRATIONNELLE WARPBANE –
+STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Alors que les Purificators combattent, leur force
+psychique commune se manifeste sous la forme d’une
+couronne de flammes qui est l’anathème de l’impur.
+
+1PC
+
+QUAND : À la fin de la phase de Combat.
+
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a choisi ses cibles.
+
+EFFET : Jetez 1 D6 pour chaque unité ennemie à
+6" de votre unité, en ajoutant 1 au résultat si votre
+unité contient le Castellan Crowe : sur 4+, l’unité
+ennemie subit D3 blessures mortelles.
+
+CIBLE : 1 unité d’Infanterie de Grey Knights de
+votre armée qui a été choisie comme cible d’une ou
+plusieurs attaques de l’unité attaquante.
+EFFET : Jusqu’à la fin de la phase, les figurines de
+votre unité qui sont entièrement sur le Sol Sacré de
+votre armée ont une sauvegarde invulnérable de 4+.
+
+FORCE OPÉRATIONNELLE WARPBANE –
+STRATAGÈME DE TACTIQUE DE BATAILLE
+
+SPHÈRE DE RÉPULSION
+
+Un sol nouvellement sanctifié sert de balise
+luminescente pour guider des frères de bataille
+protégés à travers un portail empyréen luisant.
+
+FORCE OPÉRATIONNELLE WARPBANE –
+STRATAGÈME DE TACTIQUE DE BATAILLE
+
+QUAND : À l’étape des Renforts de votre phase
+de Mouvement.
+CIBLE : 1 unité d’Infanterie de Grey Knights
+(unités de Terminators exclues) qui arrive en
+utilisant l’aptitude Frappe en Profondeur ou Assaut
+Téléporté à cette phase.
+EFFET : Placez votre unité entièrement sur le Sol
+Sacré de votre armée et à plus de 6" à l’horizontale
+des unités ennemies.
+
+6
+
+En canalisant leur potentiel psychique partagé,
+ces guerriers engendrent une lueur qui court sur les
+symboles de protection ornant leurs armures et les
+fait briller intensément.
+
+CIBLE : 1 unité d’Escouade Purificator de votre
+armée qui était éligible pour combattre à cette phase.
+
+BALISE SACRÉE
+
+1PC
+
+Pendant que l’ennemi se rapproche, ces guerriers font
+appel à leur abnégation et à leurs liens de confrérie
+pour déchaîner une conflagration ésotérique fatale.
+
+1PC
+
+Les Grey Knights entonnent en chœur des sorts de
+protection, et projettent ainsi un champ de force
+empyréen qui repousse leurs ennemis.
+QUAND : Au début de la phase de Charge adverse.
+CIBLE : 1 unité d’Infanterie de Grey Knights de
+votre armée.
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+unité ennemie déclare une charge et que votre unité
+est une des cibles de cette charge, soustrayez 1 au
+jet de Charge, ou soustrayez 2 à la place si votre unité
+est entièrement sur le Sol Sacré de votre armée.
+
+GREY KNIGHTS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Portail d’Infinité, Dernier Paragraphe
+Remplacez par :
+▪ Placez ces unités en réserve stratégique.
+▪ Ces unités peuvent faire un mouvement d’arrivée à votre prochaine
+phase de Mouvement (y compris à votre premier tour).
+
+DÉTACHEMENT DE FORCE OPÉRATIONNELLE AUGURIUM
+Optimisation Un Pied dans le Futur
+Remplacez par :
+“Figurine de GREY KNIGHTS seulement. Quand cette unité finit un
+mouvement d’arrivée, vous pouvez utiliser cette aptitude. Dans ce cas :
+▪ Cette unité peut faire un mouvement normal de D6" maximum.
+▪ Jusqu’à la fin du tour, cette unité n’est pas éligible pour déclarer
+une charge.”
+Stratagème Anticipation Agressive, Section Effet
+Remplacez par :
+“Les attaques de votre unité peuvent relancer les jets de touche.”
+
+DÉTACHEMENT DE BANNISSEURS
+Stratagème Ombre d’Anarch, Section Cible
+Remplacez 9" par 8".
+
+DÉTACHEMENT DE FRAPPE DE CONFRÉRIE
+Stratagème Manifestation en Combat Rapproché, section Effet
+Remplacez 3" par 6".
+
+DÉTACHEMENT DE CONCLAVE SANCTIFIÉ
+Stratagème Stratégies Précognitives, Section Cible
+Remplacez 9" par 8".
+Optimisation Œil de l'Augurium
+Remplacez par :
+“Figurine de GREY KNIGHT seulement. Vous pouvez cibler cette unité
+avec le stratagème Intervention Héroïque, quel que soit le nombre
+d'autres utilisations de ce stratagème à cette phase. En ce cas :
+▪ Cette utilisation coûte -1 PC.
+▪ Cette utilisation n'empêche pas d'autres utilisations de ce stratagème
+sur d'autres unités à cette phase.”
+
+DÉTACHEMENT DE FER DE LANCE SÉRAPHIQUE
+Optimisation Sceau d’Exigence
+Remplacez 9" par 8".
+
+FICHES TECHNIQUES
+Modifiez les caractéristiques d’unités ci-dessous comme suit :
+MODIF.
+
+UNITÉS
+
+E6
+
+Frère-Capitaine, Chapelain de Confrérie, Archiviste de Confrérie,
+Escouade Terminator de Confrérie, Grand Maître, Grand Maître Voldus,
+Escouade Paladin
+
+E5
+
+Champion de Confrérie, Techmarine de Confrérie, Castellan Crowe,
+Escouade Inceptor, Escouade Purgator, Escouade Purificator, Escouade
+d’Incursion
+
+E9
+
+Grand Maître en Cuirasse Némésis, Cuirassier Némésis
+
+Modifiez les caractéristiques d’armes ci-dessous comme suit :
+ARME
+Arme de Corps à Corps
+Arme Combinée
+Bolter Hurricane
+
+Bolter Storm
+
+MODIF.
+F5
+F5
+PA -1
+F5
+PA -1
+
+F5
+PA -1
+
+UNITÉS
+Escouade Inceptor, Escouade Purgator,
+Escouade Purificator, Escouade d’Incursion
+Archiviste de Confrérie
+Escorteur Stormraven
+Frère-Capitaine, Champion de Confrérie,
+Chapelain de Confrérie, Archiviste de Confrérie,
+Escouade Terminator de Confrérie, Castellan
+Crowe, Grand Maître, Grand Maître Voldus,
+Escouade Inceptor, Land Raider, Land Raider
+Crusader, Land Raider Redeemer, Escouade
+Paladin, Escouade Purgator, Escouade
+Purificator, Razorback, Rhino, Escouade
+d’Incursion, Dreadnought Vénérable
+
+Castellan Crowe, Grand Maître, Grand Maître en Cuirasse Némésis,
+Grand Maître Voldus – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Grand Master, Grand Maître, Grand Maître en Cuirasse Némésis –
+Aptitude Stratège Guerrier
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Land Raider, Land Raider Crusader, Land Raider Redeemer, Razorback,
+Rhino – Section Mots-clés
+Ajoutez “CHÂSSIS”.
+Escorteur Stormtalon, Intercepteur Stormhawk
+• Aptitudes de Base : Retirez “Stationnaire”.
+• Profil : Remplacez le M et le CO par “-”.
+
+Chapelain de Confrérie, Aptitudes, Aptitudes de Base
+Ajoutez “Meneur”
+Techmarine de Confrérie, Aptitude Gardien des Machines
+Remplacez par :
+“Chaque fois qu'une unité ennemie finit un mouvement de charge
+engagée avec une ou plusieurs unités de VÉHICULE des GREY KNIGHTS
+amies et à 6" de l'unité de cette figurine, vous pouvez cibler cette unité
+avec le stratagème Intervention Héroïque, quel que soit le nombre
+d'autres utilisations de ce stratagème à cette phase. En ce cas :
+▪ Cette utilisation coûte -1 PC.
+▪ Cette utilisation n'empêche pas d'autres utilisations de ce
+stratagème sur d'autres unités à cette phase.”
+Grand Maître Voldus, Aptitude Sanctuaire
+Remplacez par :
+▪ Cette unité a Discrétion.
+▪ Les attaques de mêlée qui ciblent cette unité ont ‑1 aux jets
+de touche.
+Escorteur Stormraven
+▪ Profil : Remplacez le M par 14".
+▪ Mots-clés : Retirez “AÉRODYNE”.
+
+FAQ
+
+Q : Une unité avec l’optimisation Sceau d’Exigence peut-elle utiliser cette
+aptitude au premier tour adverse ?
+R : Oui.
+

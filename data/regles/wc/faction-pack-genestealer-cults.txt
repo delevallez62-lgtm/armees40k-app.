@@ -1,0 +1,1005 @@
+CULTES GENESTEALERS
+PACK DE FACTION : VERSION 1.2
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Héros du Soulèvement������������������������������������������������������������������������������2
+Couvain de Genestealers Pure-souche�������������������������������������������������3
+Foule du Xénoculte�������������������������������������������������������������������������������������4
+Le Dernier Jour���������������������������������������������������������������������������������������������5
+Mises à Jour de Règles������������������������������������������������������������������7
+
+HÉROS DU SOULÈVEMENT
+LES CHAMPIONS DU CULTE GENESTEALER MÈNENT LE SOULÈVEMENT AVEC UN CHARISME IMPIE ET UNE FÉROCITÉ XÉNO
+
+RÈGLES DE DÉTACHEMENT
+
+RÉPUTATION DE TUEUR
+Ce qui passe pour de l’héroïsme populaire auprès des déviants des
+Cultes Genestealers est dû en partie à la vénération inconsciente
+suscitée par l’esprit-couvain, et par ailleurs aux actes de violence
+commis par ces champions envers quiconque entrave l’ascension
+de la secte.
+▪ Les figurines de KELERMORPHE/LOCUS/SABOTEUR REDUCTUS/
+SANCTUS amie ont le mot-clé TUEUR.
+▪ Les attaques des figurines de TUEUR amies peuvent :
+▫ Relancer les jets de touche de 1.
+▫ Relancer les jets de blessure de 1.
+
+OPTIMISATIONS
+
+TOXINES GÉNOCIBLÉES
+Des années d’expérimentation et de vol de biodonnées ont permis la
+fabrication de ces toxines horribles et singulières, à présent utilisées
+pour enduire les armes des champions favoris du culte.
+Figurine de LOCUS/SANCTUS seulement. Les attaques de cette
+figurine ont +1 en D.
+
+MUNITIONS DE CONTREBANDE
+Glanées avec soin pour le Jour de l’Ascension, ces munitions rares et
+puissantes obtenues sur le marché noir ne sont distribuées qu’aux
+meilleurs tireurs du culte.
+Figurine de KELERMORPHE/SABOTEUR REDUCTUS seulement.
+Les attaques de tir de cette unité ont +2 en F.
+
+À LA HAUTEUR DE LA LÉGENDE
+
+1PC
+
+STRATAGÈME HÉROS DU SOULÈVEMENT
+Rares sont les spectacles plus galvanisants pour la populace
+fanatique d’un Culte Genestealer que de voir ses héros abattre
+les oppresseurs.
+
+QUAND : À votre phase de Tir ou à la phase de Combat, quand une
+unité de TUEUR amie a attaqué, si ces attaques ont détruit une unité
+ennemie ou une figurine de PERSONNAGE ennemie.
+CIBLE : Cette unité de TUEUR.
+EFFET : Chaque unité des CULTES GENESTEALERS amie ébranlée qui
+est visible et à 12" ou moins de votre unité n’est plus ébranlée.
+
+POUSSÉE DE VÉNÉRATION DU COUVAIN
+
+1PC
+
+STRATAGÈME HÉROS DU SOULÈVEMENT
+Grâce au lien surnaturel avec l’esprit-couvain, la croyance des
+masses dans les aptitudes surnaturelles de leurs champions se
+manifeste pour renforcer ces derniers.
+
+QUAND : À votre phase de Tir ou à la phase de Combat, quand une
+unité de TUEUR amie est choisie pour attaquer.
+CIBLE : Cette unité de TUEUR.
+EFFET : Les attaques effectuées par les figurines de TUEUR de votre
+unité ont [BLESSURES DÉVASTATRICES].
+
+LOYAUX JUSQU’À LA MORT
+STRATAGÈME HÉROS DU SOULÈVEMENT
+Même dans les mâchoires de la mort, ce champion du culte reste
+à la hauteur de sa réputation de tueur entièrement dévoué à
+la cause.
+
+QUAND : À la phase de Combat, quand une unité ennemie cible une
+unité de TUEUR amie.
+CIBLE : Cette unité de TUEUR.
+EFFET : Quand une figurine de TUEUR de votre unité est détruite, si
+votre unité n’a pas été choisie pour combattre à cette phase, jetez
+un D6 :
+▪ Sur un jet de 1, cette unité ennemie subit 1 blessure mortelle.
+▪ 2+, ne retirez pas cette figurine du champ de bataille. Une fois que
+votre unité a combattu, ou à la fin de la phase (selon ce qui advient
+en premier), cette figurine est retirée du champ de bataille.
+
+1PC
+
+UNIQUE : PURE-SOUCHE
+
+COUVAIN DE GENESTEALERS
+PURE-SOUCHE
+LES ESSAIMS DE PURE-SOUCHE SONT LÂCHÉS EN MASSE POUR DÉCHIRER LE CŒUR DE L’ARMÉE ENNEMIE
+
+RÈGLES DE DÉTACHEMENT
+
+ENNEMI INTÉRIEUR
+Les Genestealers en chasse combinent une ruse malveillante et une
+agilité inhumaine pour frapper et disparaître jusqu’à ce que leurs
+proies soient éparpillées par la panique.
+À la fin de la phase de Combat adverse, les unités de GENESTEALERS
+PURE-SOUCHE amies non engagées peuvent être placées en
+réserve stratégique.
+Ce détachement a l’étiquette PURE-SOUCHE et ne peut pas être pris
+avec un autre détachement de PURE-SOUCHE.
+
+OPTIMISATIONS
+
+MARQUE DES ENFANTS STELLAIRES AMÉLIORATION
+Des biomorphes spontanés au sein de ce couvain de Pure-souche
+les ont rendus plus grands, plus forts et les identifient à coup sûr
+comme des élus des Enfants Stellaires.
+Unité de GENESTEALERS PURE-SOUCHE seulement. Cette unité a :
+▪ +1 en E.
+▪ Une Sv de 4+.
+▪ Les attaques de mêlée de cette unité ont +1 en F.
+
+SERRES DU SOUVERAIN
+Le lien d’esprit-couvain entre ce Patriarche et ses rejetons Puresouche est si fort qu’il peut les utiliser comme ses propres serres.
+Figurine de PATRIARCHE seulement. Les attaques de cette unité
+peuvent relancer les jets de blessure de 1.
+
+RÔDER ET FRAPPER
+
+1PC
+
+STRATAGÈME COUVAIN DE GENESTEALERS PURE-SOUCHE
+Tout ce qui laisse penser à une fuite de la part de ces xénos
+est un leurre, car ils ne font que se soustraire à leurs
+assaillants pour bondir sur une proie insouciante.
+
+QUAND : À votre phase de Mouvement, quand une unité de
+GENESTEALERS PURE-SOUCHE amie est choisie pour faire un
+mouvement de retraite.
+CIBLE : Cette unité de GENESTEALERS PURE-SOUCHE.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour déclarer une charge.
+
+HORREUR INSIDIEUSE
+
+1PC
+
+STRATAGÈME COUVAIN DE GENESTEALERS PURE-SOUCHE
+Les Genestealers peuvent se glisser dans les interstices les
+plus minces, escalader des surfaces verticales et s’accrocher
+aux plafonds sans le moindre bruit. Leur proie les voit rarement
+avant qu’il ne soit trop tard.
+
+QUAND : Au début de la phase de Mouvement adverse.
+CIBLE : Une unité de GENESTEALERS PURE-SOUCHE amie.
+EFFET : Votre unité a ‑6" en portée de détection jusqu’à la fin
+du tour.
+
+RÉACTIONS INHUMAINES
+STRATAGÈME COUVAIN DE GENESTEALERS PURE-SOUCHE
+Les Genestealers Pure-souche pensent et se meuvent à une vitesse
+horrifiante, en se ruant à travers la fumée et les ombres du
+champ de bataille, tout en restant à quelques pas de leur proie.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie finit un mouvement à 8" ou moins d’une unité de
+GENESTEALERS PURE-SOUCHE amie non engagée.
+CIBLE : Cette unité de GENESTEALERS PURE-SOUCHE.
+EFFET : Votre unité peut faire un mouvement normal de
+D3+3" maximum.
+
+1PC
+
+UNIQUE : OSTS
+
+FOULE DU XÉNOCULTE
+DES COUVAINS D’HYBRIDES NÉOPHYTES LIVRENT UNE VASTE GUÉRILLA POUR SAPER LES FORCES ENNEMIES
+
+RÈGLES DE DÉTACHEMENT
+
+HORDE DES FIDÈLES
+Il jaillit toujours plus de Néophytes des tunnels, entrées de mines
+et fortifications délabrées, ce qui noie l’ennemi sous une marée de
+tueurs fanatiques.
+À votre phase de Commandement, si une unité d’HYBRIDES
+NÉOPHYTES amie est dans une zone de terrain, elle soigne 3 points
+de vie.
+Ce détachement a l’étiquette OSTS et ne peut pas être pris avec un
+autre détachement d’OSTS.
+
+LES YEUX DU CULTE
+
+1PC
+
+STRATAGÈME FOULE DU XÉNOCULTE
+Nantis de connaissance étendue des environs, ces Néophytes
+n’ont aucun mal à débusquer les mécréants et à rapporter leurs
+positions au culte.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité d’HYBRIDES NÉOPHYTES amie dans une zone
+de terrain.
+EFFET : Les unités ennemies dans cette zone de terrain ont +6" en
+portée de détection.
+
+GRÊLE FANATIQUE
+
+1PC
+
+STRATAGÈME FOULE DU XÉNOCULTE
+
+OPTIMISATIONS
+
+IMPULSION VERTUEUSE
+Luttant sous le regard des hauts chefs de leur culte, les fidèles sont
+déterminés à exceller au combat.
+Figurine de MAGUS/PRIMUS seulement. Les attaques de cette unité
+peuvent relancer les jets de dégâts.
+
+ACCOUTREMENTS TROMPEURS AMÉLIORATION
+Qu’ils usent d’uniformes volés, de camouflage ou de quelque
+mutation de caméléon, ces Néophytes peuvent se fondre dans
+leur environnement.
+Unité d’HYBRIDES NÉOPHYTES seulement. Cette unité a -3" en portée
+de détection.
+
+Poussés par la haine et la ferveur, les hybrides déchaînent une
+grêle de tirs croisés sur leurs ennemis jurés.
+
+QUAND : À votre phase de Tir, quand une unité HYBRIDES NÉOPHYTES
+amie est choisie pour tirer.
+CIBLE : Cette unité d’HYBRIDES NÉOPHYTES.
+EFFET : Choisissez une unité ennemie. Les attaques de tir de votre
+unité qui ciblent l’unité ennemie peuvent relancer les jets de touche.
+
+SURGIS DU DESSOUS
+STRATAGÈME FOULE DU XÉNOCULTE
+Habitués à l’oppression, à ramper dans l’ombre et à se
+dissimuler des autorités, ces Hybrides Néophytes ont un talent
+naturel pour exploiter le couvert sur le champ de bataille.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité d’HYBRIDES NÉOPHYTES amie dont toutes les figurines sont
+dans une zone de terrain.
+CIBLE : Cette unité d’HYBRIDES NÉOPHYTES.
+EFFET : Les attaques de tir qui ciblent votre unité ont -1 en PA jusqu’à
+ce que l’unité ait attaqué.
+
+1PC
+
+LE DERNIER JOUR
+Tous les Cultistes Genestealers rêvent d’assister à l’arrivée des Enfants Stellaires et de se joindre
+à eux dans une unité bénie. Ils envisagent cela comme une sorte de transcendance, une sublime
+récompense pour leur dévotion. La réalité est bien plus hideuse. Alors que les Tyranides approchent
+dans le vide sidéral, l’Eprit-ruche résolument xénos assimile l’Esprit-couvain du culte, plus nuancé.
+Beaucoup de fidèles meurent sous ce choc psionique. D’autres sont libérés du contrôle mental
+tyranide et rendus fous par l’horreur de la vérité. Le reste se mue en marionnettes éphémères pour
+les premières vagues d’organismes d’avant-garde à atteindre leur planète. Exerçant sa volonté pour
+décupler la vitesse et la férocité des derniers fidèles, l’Esprit-ruche a tôt fait de les épuiser, et il
+n’hésite pas à drainer leurs ultimes forces pour revigorer ses précieux organismes tyranides.
+
+RÈGLE DE DÉTACHEMENT
+PARASITISME PSIONIQUE
+
+À chaque coup sur la laisse synaptique,
+l’Esprit-ruche épuise des adorateurs.
+À la fin de votre phase de Mouvement,
+pour chaque unité de Synapse Tyranide
+de votre armée, vous pouvez choisir
+1 unité des Cultes Genestealers amie
+(unités de Genestealers Pure-souche et
+de Patriarche exclues) et 1 unité Tyranide
+amie, chacune à 9" et visible de cette unité
+de Synapse. Dans ce cas, cette unité des
+Cultes Genestealers subit D3+1 blessures
+mortelles et 1 figurine de l’unité Tyranide
+choisie récupère jusqu’à autant de PV
+perdus que de blessures mortelles subies
+par l’autre unité. De plus, jusqu’au début
+de votre prochaine phase de Mouvement,
+à chaque attaque d’une figurine de l’unité
+Tyranide choisie, ajoutez 1 au jet de Touche.
+Les unités Tyranides de votre armée ont
+l’aptitude suivante :
+Catalyseur (Aura) : Tant qu’une unité
+ennemie est à 6" de cette unité, chaque fois
+qu’une unité des Cultes Genestealers
+amie fait une attaque qui cible l’unité
+ennemie, ajoutez 1 au jet de Touche.
+GRÂCES DES ENFANTS STELLAIRES
+
+Vous pouvez inclure des unités Tyranides
+d’Envahisseurs d’Avant-garde dans votre
+armée (unités d’Aérodyne, de Génocrate
+et de Genestealers exclues). Le coût en
+points combiné de ces unités dépend du
+format de la bataille :
+■ Incursion : Jusqu’à 500 pts
+■ Force de Frappe : Jusqu’à 1 000 pts
+■ Offensive : Jusqu’à 1 500 pts
+
+5
+
+Aucune figurine Tyranide de votre armée
+ne peut être votre Seigneur de Guerre.
+
+OPTIMISATIONS
+
+TARIÈRE SYNAPTIQUE
+
+Des vrilles psioniques invisibles flottent autour du
+crâne de cette bioforme, et se plantent dans l’esprit
+des hybrides pour siphonner leur force vitale sans
+la moindre considération.
+Figurine Tyranide seulement. Chaque fois que le
+porteur est censé récupérer un ou plusieurs PV
+perdus grâce à la règle de Détachement Parasitisme
+Psionique, il récupère jusqu’à deux fois ce nombre
+de PV perdus à la place.
+
+DAMNATION BÉATE
+
+Bien qu’il les ronge comme de l’acide, l’insidieux
+pouvoir de l’Esprit-ruche irradie de ces fanatiques
+délirants et pousse l’ennemi à reculer.
+Figurine des Cultes Genestealers seulement. Les
+unités ennemies ne peuvent pas utiliser le Stratagème
+Tir en État d’Alerte pour tirer sur l’unité du porteur.
+
+TYRAN D’AVANT-GARDE
+
+Adapté par l’Esprit-ruche pour diriger les premiers
+essaims d’invasion, cet organisme meneur emploie
+des bio-armes qui accentuent la violence de l’assaut
+et maximisent le bain de sang.
+Figurine de Tyran des Ruches Ailé seulement.
+Améliorez de 1 les caractéristiques de Force et de
+Pénétration d’Armure des armes de mêlée dont le
+porteur est équipé.
+
+INTÉGRATION INHUMAINE
+
+Ce meneur du culte possède une psyché puissante
+qui lui a permis de résister mieux que d’autres à
+l’intégration de l’Esprit-ruche, au moins pour l’instant.
+Il arrive même à relayer un semblant de signaux
+synaptiques à ses sous-fifres. Naturellement cela
+ne fait que les rendre encore plus dociles.
+Figurine des Cultes Genestealers seulement. Les
+armes dont sont équipées les figurines de l’unité du
+porteur ont l’aptitude [TOUCHES SOUTENUES 1] lorsqu’elles
+ciblent une unité ennemie à 6" d’une ou plusieurs
+unités Tyranides amies.
+
+1PC
+
+HYPERFÉROCITÉ
+
+IMPÉRATIF DIVIN
+
+LE DERNIER JOUR – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+LE DERNIER JOUR – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Aiguillés par le nouvel Esprit-ruche ascendant, les
+cultistes voient leurs muscles se déchirer et leurs
+organes céder sous l’effort.
+
+1PC
+
+QUAND : À la phase de Combat.
+
+Les cultistes se ruent dans les affrontements sans
+se soucier de leur survie, poussés à soutenir les
+organismes d’avant-garde par une volonté à laquelle
+il leur est impossible de résister.
+
+CIBLE : 1 unité des Cultes Genestealers de votre
+armée qui n’a pas été choisie pour combattre à
+cette phase.
+
+QUAND : À votre phase de Charge, quand une unité
+des Cultes Genestealers amies à 12" d’une unité
+de Tyranides engagée déclare une charge.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité qui cible une unité
+ennemie, relancez tout jet de Blessure de 1. Si une
+ou plusieurs unités Tyranides amies sont à 6" de
+l’unité ennemie concernée, vous pouvez relancer
+le jet de Blessure à la place.
+
+CIBLE : Cette unité des Cultes Genestealers.
+EFFET :
+• Votre unité a +1 aux jets de charge.
+• Vous pouvez utiliser cette partie de ce stratagème.
+Dans ce cas :
+• Votre unité peut relancer les jets de charge.
+• Votre unité doit finir ce mouvement de charge
+engagée avec une unité ennemie engagée
+avec cette unité de Tyranides amie.
+
+ONDE PSIONIQUE
+LE DERNIER JOUR – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Alors que l’invasion tyranide monte en puissance,
+l’influence de l’Esprit-ruche se compare à des vagues
+qui montent toujours plus haut sur la côte désolée.
+
+ATTAQUES FURTIVES
+
+QUAND : Au début de n’importe quelle phase.
+
+Tels les prédateurs marins se dissimulant dans les
+bancs de poissons, les organismes d’avant-garde
+frappent et disparaissent parmi la horde de cultistes,
+en taillant en pièces leur proie submergée.
+
+LE DERNIER JOUR – STRATAGÈME DE RUSE STRATÉGIQUE
+
+CIBLE : 1 unité Tyranide de votre armée.
+EFFET : Jusqu’au début de votre prochaine phase
+de Commandement, augmentez de 3" la portée de
+l’aptitude Catalyseur de votre unité.
+RESTRICTIONS : Chaque fois que vous utilisez
+ce Stratagème, vous ne pouvez plus l’utiliser de
+nouveau jusqu’à la fin de votre prochaine phase
+de Commandement.
+
+1PC
+
+CIBLE : 1 unité Tyranide de votre armée.
+EFFET : Jusqu’à la fin de la phase, votre unité est
+éligible pour tirer et déclarer une charge à un tour
+où elle a Battu en Retraite.
+
+VENGER LES ENFANTS STELLAIRES
+
+TUNNELS DE LA RÉSISTANCE
+
+LE DERNIER JOUR – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Certains membres du culte conservent assez de
+conscience et de zèle pour éprouver de la rage et
+le besoin de vengeance s’ils voient des Enfants
+Stellaires se faire tuer.
+
+1PC
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a tiré
+ou combattu.
+CIBLE : 1 unité de Personnage Tyranide de votre
+armée qui a été détruite par cette unité ennemie à
+cette phase. Vous pouvez utiliser ce Stratagème sur
+votre unité même si elle vient d’être détruite.
+EFFET : Jusqu’à la fin de la bataille, à chaque attaque
+d’une figurine des Cultes Genestealers de votre
+armée qui cible cette unité ennemie, ajoutez 1 au jet
+de Touche et ajoutez 1 au jet de Blessure.
+
+6
+
+QUAND : À votre phase de Tir ou à votre phase
+de Charge.
+
+LE DERNIER JOUR – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Jamais plus le réseau de tunnels du culte ne fournira
+de routes secrètes pour des combattants de la
+liberté idéalistes et plein d’espoir. Cependant, il peut
+toujours servir une ultime fois aux Tyranides et à
+leurs derniers adorateurs pour disparaître d’un lieu
+avant d’attaquer plus loin.
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : 1 unité des Cultes Genestealers ou
+de Tyranides de votre armée qui n’est à Portée
+d’Engagement d’aucune unité ennemie.
+EFFET : Retirez votre unité du champ de bataille
+et placez-la en Réserve Stratégique.
+
+CULTES GENESTEALERS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Embuscade du Culte
+Remplacez par  :
+“Si votre Faction d’Armée est CULTES GENESTEALERS, vous commencez
+la bataille avec un nombre de points de Résurgence, en fonction du
+format de la bataille, comme indiqué ci-dessous.
+▪ Incursion : 6 points de Résurgence
+▪ Force de Frappe : 10 points de Résurgence
+▪ Offensive : 14 points de Résurgence
+Chaque fois qu’une unité de votre armée est détruite, si toutes les
+figurines de l’unité (figurines de PERSONNAGE exclues) ont cette
+aptitude, vous pouvez dépenser le nombre de points de Résurgence
+correspondant indiqué ci-dessous, en fonction de l’Effectif Initial de
+l’unité (sans inclure les figurines de PERSONNAGE attachées).
+Aberrants
+5 figurines��������������������������������������������������������������������������������������3 points de Résurgence
+10 figurines����������������������������������������������������������������������������������� 6 points de Résurgence
+Hybrides Acolytes avec Pistolets-mitrailleurs, Hybrides Acolytes avec
+Lance-flammes Légers, Hybrides Métamorphes
+5 figurines��������������������������������������������������������������������������������������2 points de Résurgence
+10 figurines������������������������������������������������������������������������������������3 points de Résurgence
+Chacals Atalans
+5 figurines��������������������������������������������������������������������������������������2 points de Résurgence
+9 figurines��������������������������������������������������������������������������������������5 points de Résurgence
+10 figurines������������������������������������������������������������������������������������5 points de Résurgence
+Hybrides Néophytes
+10 figurines������������������������������������������������������������������������������������2 points de Résurgence
+20 figurines�����������������������������������������������������������������������������������5 points de Résurgence
+Genestealers Pure-souche
+5 figurines��������������������������������������������������������������������������������������2 points de Résurgence
+10 figurines������������������������������������������������������������������������������������5 points de Résurgence
+
+Dans ce cas :
+▪ Ajoutez une nouvelle unité à votre armée, identique à votre unité
+détruite (figurines de PERSONNAGE exclues), en Embuscade du Culte,
+à son Effectif Initial, avec ses PV initiaux et les armes à [TIR UNIQUE]
+dont ces figurines sont équipées comme n’ayant pas été utilisées.
+▪ Placez un pion d’Embuscade du Culte (voir ci-contre) n’importe
+où sur le champ de bataille à plus de 8" à l’horizontale des unités
+ennemies (si ce n’est pas possible, aucun pion n’est placé).
+UNITÉS EN EMBUSCADE DU CULTE
+Embuscade du Culte est un type de Réserves Stratégiques. Les unités
+en Embuscade du Culte ne peuvent pas être ciblées par le Stratagème
+Arrivée Précipitée, mais peuvent être placées sur le champ de bataille
+en utilisant un pion d’Embuscade du Culte comme décrit ci-dessous,
+ou en suivant les règles des Réserves Stratégiques à un tour ultérieur
+(y compris à votre premier tour). Les unités en Embuscade du Culte
+ne sont pas automatiquement détruites à la fin du troisième round
+de bataille.
+PIONS D'EMBUSCADE DU CULTE
+Utilisez des pions ronds de 32 mm de diamètre en guise de pions
+d’Embuscade du Culte. Si une figurine ennemie (AÉRODYNES
+exclus) termine n’importe quel type de mouvement à 8" d’un pion
+d’Embuscade du Culte que vous avez placé, ce pion est retiré du champ
+de bataille. À la fin de la prochaine phase de Mouvement adverse, pour
+chacun de vos pions d’Embuscade du Culte sur le champ de bataille,
+vous pouvez choisir une unité de votre armée qui est en Embuscade
+du Culte pour faire un mouvement d'arrivée. Pour ce mouvement
+d'arrivée, placez l'unité avec au moins une figurine en contact socle à
+socle avec ce pion d'Embuscade du Culte, et toutes les autres figurines
+placées entièrement à 3" ou moins de ce pion d'Embuscade du Culte
+(ce pion d'Embuscade du Culte est ensuite retiré du champ de bataille).
+Les unités en Embuscade du Culte peuvent faire un mouvement
+d'arrivée au premier round de bataille en utilisant cette règle.”
+
+DÉTACHEMENT DE COUVAIN BIOSANCTIFIÉ
+Règle de Détachement Fureur Hypermorphique
+Remplacez par :
+“Ajoutez 1 aux jets de Charge pour les unités d’ABERRANTS, BIOPHAGUS et
+GENESTEALERS PURE-SOUCHE de votre armée. De plus, chaque fois qu’une
+de ces unités est choisie pour combattre, si elle a fait un mouvement
+de Charge à ce tour, jusqu’à la fin de la phase, ses attaques de mêlée ont
+[TOUCHES SOUTENUES 1].”
+Stratagème Avant-garde Insaisissable, Section Quand et Effet
+Remplacez 9" par 8".
+Stratagème Biostimulants, section Effet
+Remplacez par :
+“Votre unité a +2 aux jets de charge.”
+
+Optimisation Instincts de Prédateur
+Remplacez par :
+“Figurine d’ABOMINANT, BIOPHAGUS ou PATRIARCHE seulement.
+▪ Les figurines de l’unité du porteur ont l’aptitude Infiltrateurs.
+▪ Vous pouvez cibler cette unité avec le stratagème Intervention
+Héroïque, quel que soit le nombre d’autres utilisations de ce
+stratagème à cette phase. Dans ce cas :
+▫ Cette utilisation se fait à -1 PC.
+▫ Cette utilisation n’empêche pas d’autres utilisations de ce
+stratagème sur d’autres unités à cette phase.”
+
+DÉTACHEMENT DE FRÈRES DU COUVAIN
+Optimisation Représailles Adaptées
+Remplacez par :
+“Figurine d’INFANTERIE CULTES GENESTEALERS seulement. Quand vous
+ciblez cette unité avec le stratagème Intervention Héroïque, cette
+utilisation se fait à -1 PC.”
+Stratagème Dans l’Ombre de l’Acier, sections Quand et Effet
+Remplacez 9" par 8".
+Stratagème Renforts Régimentaires, section Effet
+Remplacez par :
+“EFFET : Jetez 1 D6 : sur 3+, placez 1 pion d’Embuscade du Culte n’importe
+où sur le champ de bataille à plus de 8” à l’horizontale des unités
+ennemies (si ce n’est pas possible, aucun pion n’est placé) et ajoutez
+une nouvelle unité à votre armée, identique à votre unité détruite, en
+Embuscade du Culte, à son Effectif Initial, avec tous des PV initiaux et
+toutes les armes à [TIR UNIQUE] dont ses figurines sont équipées sont
+considérées comme n’ayant pas tiré.”
+Règle de Détachement Tactiques Intégrées, Section Frères de Couvain
+Remplacez le deuxième paragraphe par :
+“Une figurine CULTE GENESTEALER doit être votre SEIGNEUR DE GUERRE,
+et les figurines ASTRA MILITARUM de votre armée perdent l’aptitude
+Commandement Verbal si elles l’ont. Vous ne pouvez inclure dans
+votre armée grâce à cette règle aucune unité ayant au moins un des
+mots-clés suivants : AÉRODYNE ; COMMISSAIRE ; HÉROS ÉPIQUE ; MILITARUM
+TEMPESTUS ; OGRYN ; RATLING ; TECHNAUGURE ; PRÊTRE DU MINISTORUM.”
+
+DÉTACHEMENT DE GRIFFE PIONNIÈRE
+Stratagème Criblage à Courte Portée
+Remplacez par :
+“QUAND : À votre phase de Tir, quand une unité de VÉHICULE/MONTÉE
+des CULTES GENESTEALERS amie est choisie pour tirer.
+CIBLE : Cette unité de VÉHICULE/MONTÉE des CULTES GENESTEALERS.
+EFFET : Les attaques de tir de votre unité qui ciblent une unité ennemie
+à 18" ou moins ont :
+▪ [TOUCHES FATALES].
+▪ [TOUCHES SOUTENUES 1].”
+Stratagème Sur des Pistes Obscures
+Remplacez par :
+“QUAND : À n’importe quelle phase, juste après qu’une unité ennemie
+a fini un mouvement à 8" ou moins d’un ou plusieurs de vos pions
+d’Enbuscade du Culte.
+CIBLE : Choisissez 1 de ces pions d’Embuscade du Culte.
+EFFET : Vous pouvez placer ce pion d’Embuscade du Culte n’importe
+où sur le champ de bataille à plus de 8” à l’horizontale des unités
+ennemies.”
+Stratagème Feinte Rapide, Section Cible
+Remplacez 9" par 8".
+Règle de Détachement Prise de Contrôle Rapide
+Remplacez par  :
+“Tant qu’une figurine MONTÉE des CULTES GENESTEALERS ou de VÉHICULE
+des CULTES GENESTEALERS de votre armée n’est pas Ébranlée, ajoutez 1 à
+sa caractéristique de Contrôle d’Objectif. De plus, à la fin de votre phase
+de Commandement, si une ou plusieurs unités de CHACALS ATALANS de
+votre armée sont à portée d’un objectif que vous contrôlez, cet objectif
+reste sous votre contrôle jusqu’à ce que le niveau de contrôle adverse
+sur ce pion soit supérieur au vôtre à la fin d’une phase.”
+
+DÉTACHEMENT DE COUVAIN DE GENESTEALERS PURE-SOUCHE
+Optimisation Serres du Souverain
+Remplacez par :
+“Figurine de PATRIARCHE seulement. Les attaques de cette unité peuvent :
+▪ Relancer les jets de touche de 1.
+▪ Relancer les jets de blessure de 1.”’
+
+DÉTACHEMENT D'OST DE L'ASCENSION
+
+DÉTACHEMENT DE CONGRÉGATION DU XÉNOCREDO
+
+Stratagème Prêts et Préparés
+Remplacez par :
+“1CP
+QUAND : À votre phase de Tir ou à la phase de Combat, quand une unité
+des CULTES GENESTEALERS amie est choisie pour attaquer.
+CIBLE : Cette unité des CULTES GENESTEALERS unit.
+EFFET : Les attaques de votre unité ont +1 en F.”
+
+Stratagème Les Opprimés se Soulèvent, Sections Quand et Effet
+Remplacez par :
+“QUAND : À la fin de la phase de Mouvement adverse.
+EFFET : Jusqu’à la fin de la phase, vous pouvez placer votre unité sur
+le champ de bataille sans utiliser un pion d’Embuscade du Culte. Ce
+faisant, placez votre unité n’importe où sur le champ de bataille à plus
+de 6" à l’horizontale des unités ennemies.”
+
+Stratagème Retourner dans l’Ombre, sections Quand et Cible
+Remplacez par :
+“QUAND : À la fin de la phase de Combat adverse.
+CIBLE : Une unité d’INFANTERIE des CULTES GENESTEALERS de votre
+armée qui n’est à Portée d’Engagement d’aucune unité ennemie.”
+
+Stratagème Ferveur Inextinguible, Section Effet
+Remplacez par :
+▪ “Si votre unité a fait un mouvement d'avance/de retraite à ce tour,
+ce dernier ne l'empêche d'être éligible pour déclarer une charge.
+▪ Quand votre unité déclare une charge, vous pouvez utiliser cette
+partie de ce stratagème. Dans ce cas :
+▫ Votre unité peut relancer les jets de charge.
+▫ Votre unité doit finir ce mouvement de charge engagée avec une
+unité ennemie engagée avec une unité de PERSONNAGE amie.'
+
+Stratagème Rats des Tunnels, Effet
+Remplacez par  :
+“Votre unité peut être placée n’importe où sur le champ de bataille à
+plus de 6” à l’horizontale des unités ennemies.”
+Optimisation Agitateur Discret
+Remplacez par : “Figurine des CULTES GENESTEALERS seulement.
+À la phase de Mouvement adverse, si une unité ennemie finit un
+mouvement à 8" de cette unité, si l’unité du porteur n’est à Portée
+d’Engagement d’aucune unité ennemie, elle peut faire un mouvement
+Normal de D6" maximum.”
+
+Optimisation Des Faits qui Parlent à la Masse
+Remplacez par :
+“Figurine de MAGUS, PRIMUS ou ACOLYTE GARDE-ICÔNE seulement. Vous
+commencez la bataille avec 2 points de Résurgence supplémentaires.”
+
+FICHES TECHNIQUES
+Biophagus, Clamavus, Locus, Nexos – Section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”.
+Patriarche, Primus – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Aberrants, Armes de Mêlée
+Mettez à jour l’arme suivante :
+Armes d’Aberrant [LANCE]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+3+
+
+7
+
+-2
+
+-2
+
+Abominant, Armes de Mêlée
+Mettez à jour l’arme suivante :
+Maillet Énergétique [LANCE]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+3+
+
+12
+
+-2
+
+D3+3
+
+Tout-terrain Achilles, Aptitude Tirs Croisés
+Remplacez par :
+“À votre phase de Tir, une fois que cette unité a tiré, choisissez une
+unité ennemie ciblée par une ou plusieurs des armes de tir de cette
+figurine. Jusqu’à la fin du tour, chaque fois qu’une unité des CULTES
+GENESTEALERS amie fait une attaque qui cible l’unité ennemie choisie,
+améliorez de 1 la caractéristique de Pénétration d’Armure de l’attaque. La
+même unité peut être affectée par cette aptitude une seule fois par tour.”
+Tout-terrain Achilles, Aptitude Observateur
+Remplacez par :
+“Les armes de tir du porteur ont une caractéristique de CT de 3+. À
+votre phase de Tir, quand cette unité est choisie pour tirer, vous pouvez
+choisir une unité ennemie à 24" ou moins d’elle. L’unité ennemie choisie
+a +6" en portée de détection jusqu’à ce que cette unité ait tiré.”
+Tout-terrain Achilles, Aptitude Aptitude Scrutateur
+Remplacez par :
+“À votre phase de Tir, une fois que cette unité a tiré, choisissez une unité
+ennemie ciblée par une ou plusieurs des armes de tir de cette figurine.
+Jusqu’à la fin de la phase, chaque fois qu’une figurine des CULTES
+GENESTEALERS amie fait une attaque contre ladite unité ennemie,
+l’attaque a l’aptitude [IGNORE LE COUVERT].”
+
+Benefictus, Section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”.
+Biophagus, Composition d’Unité, Liste d’Équipement
+Remplacez par :
+“Cette figurine est équipée de : pistolet-mitrailleur  ; fioles chimiques  ;
+aiguillon injecteur  ; familier alchemicus.”
+Concasseur Goliath, Aptitude Grinding Line-breaker
+Remplacez par :
+“Briseur de Lignes Concasseur (Une fois par phase, par unité) : Vous
+pouvez cibler cette unité avec le stratagème Impact Écrasant, quelles
+que soient les autres utilisation de ce stratagème à cette phase. Dans
+ce cas :
+▪ Cette utilisation coûte ‑1 PC.
+▪ Cette utilisation n’empêche pas d’autres utilisation de ce stratagème
+sur d’autres unités à cette phase.”
+Concasseur Goliath, Armes de Tir
+Remplacez la caractéristique de Portée de la cache de charges de
+démolition par “8"”.
+Camion Goliath, Armes de Tir
+Remplacez la caractéristique de Portée de la cache de charges de
+démolition par “8"”.
+Hybrides Métamorphes, Aptitude Élan de Couvain
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie a tiré, si une
+figurine de cette unité a été détruite à cause de ces attaques, cette unité
+peut faire un mouvement d'élan de D6" maximum.”
+Kelermorphe, Aptitude Capacités Hypersensorielles
+Remplacez par :
+“Une fois par tour, à la phase de Mouvement adverse, quand une unité
+ennemie finit un mouvement Normal, d’Avance ou de Retraite à 8" ou
+moins de cette figurine, si cette figurine n’est à Portée d’Engagement
+d’aucune unité ennemie, elle peut tirer sur l’unité ennemie comme si c’était
+votre phase de Tir puis faire un mouvement Normal de D6" maximum
+(elle ne peut pas embarquer dans un Transport pendant ce mouvement).”
+Nexos, Aptitudes, Analyse du Champ de Bataille
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+
+Hybrides Acolytes avec Pistolets-mitrailleurs, Armes de Mêlée
+Mettez à jour les armes suivantes :
+
+Patriarche, Armes de Mêlée
+Mettez à jour l’arme suivante :
+
+Outil Minier Lourd [ANTI-MONSTRE/VÉHICULE 4+]
+
+Serres de Patriarche [BLESSURES DÉVASTATRICES, JUMELÉ]
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+3
+
+3+
+
+5
+
+-2
+
+3
+
+Mêlée
+
+5
+
+2+
+
+6
+
+-2
+
+3
+
+Bio-armes de Leader [ANTI-MONSTRE/VÉHICULE 4+]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+5
+
+-2
+
+1
+
+Hybrides Acolytes avec Lance-flammes Légers, Armes de Tir
+Remplacez la caractéristique de Portée des charges de démolition par “8"”.
+Acolyte Garde-icône, Aptitude Mobiliser le Culte
+Remplacez 9" par 8".
+
+Primus, Aptitude Démagogue du Culte
+Remplacez par :
+“Tant que cette figurine mène une unité, à chaque attaque d’une
+figurine de l’unité, vous pouvez ajouter 1 au jet de Touche.”
+
+FAQ
+
+Genestealers Pure-souche, Armes de Mêlée
+Mettez à jour l’arme suivante :
+Griffes et Serres de Cultiste
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+2+
+
+6
+
+-2
+
+1
+
+Reductus Saboteur
+• Charges de Démolition : Remplacez la caractéristique de Portée
+par “8"”.
+• Aptitude Explosifs Posés : Remplacez 9" par 8".
+Sanctus
+• Aptitude Ombre Rampante
+Remplacez par :
+“Si cette figurine est équipée d’un fusil de sniper de cultistee, à la phase
+de mouvement Adverse, si une unité ennemie finit un mouvement à 8"
+ou moins de cette unité, et si cette figurine n'est à Portée d'Engagement
+d'aucune unité ennemie, elle peut faire un mouvement Normal de 6"
+maximum.”
+• Aptitude Assassin Camouflé, Deuxième Phrase
+Remplacez par :
+“Les unités ennemies ne peuvent pas cibler cette unité avec des
+attaques de tir au jugé.”
+Concasseur Goliath, Camion Goliath – Section Mots-clés
+Ajoutez “CHÂSSIS”.
+
+Q : Si j'inclus des unités de Kasrkins dans mon armée grâce aux
+règles de Frères de Couvain, est-ce que je peux utiliser leur aptitude
+Guerriers d’Élite afin de choisir un Ordre pour elles à ma phase de
+Commandement ?
+R : Oui.
+Q : Lorsque je place une unité en utilisant la règle d'armée Embuscade
+du Culte sans utiliser de pion d'Embuscade du Culte, est-ce que je peux
+cibler cette unité avec le Stratagème Rats des Tunnels ?
+R : Oui.
+Q : Si une de mes figurines de PERSONNAGE est détruite, ai-je besoin
+d’avoir une autre figurine de PERSONNAGE des CULTES GENESTEALERS
+sur le champ de bataille ou en Réserve pour utiliser le Stratagème
+Vengeance pour le Martyr ! ?
+R : Oui.
+Q : Dois-je retirer du champ de bataille les pions d’Embuscade du Culte
+“inutilisés” à la fin de la prochaine phase de Mouvement adverse ?
+R : Non.
+Q : Si je n’ai aucune unité en Embuscade du Culte, dois-je retirer du
+champ de bataille les éventuels pions d’Embuscade du Culte restants ?
+R : Non.
+Q : Quand je place une unité en utilisant la règle d'armée Embuscade
+du Culte, si mon adversaire a une aptitude qui restreint l'endroit où je
+peux placer mes unités de Réserve (ex  : l'aptitude Omnibrouilleurs d'une
+Escouade Infiltrator Space Marines), dois-je me plier à ces restrictions
+en plaçant mon unité (soit pour Omnibrouilleurs, à plus de 12" de cette
+escouade Infiltrator) ?
+R : Oui.
+

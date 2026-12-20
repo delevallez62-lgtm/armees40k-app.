@@ -1,0 +1,853 @@
+AGENTS IMPÉRIAUX
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Force d'Élimination de Lame Voilée�������������������������������������������������������2
+Fiches Techniques�������������������������������������������������������������������������4
+Inquisiteur Kroyle���������������������������������������������������������������������������������������4
+Sanctificateurs���������������������������������������������������������������������������������������������6
+Mises à Jour de Règles������������������������������������������������������������������8
+
+FORCE D’ÉLIMINATION
+DE LAME VOILÉE
+Les agents meurtriers de l’Officio Assassinorum opèrent d’ordinaire en solo lorsqu’ils traquent
+leur proie. Toutefois, lorsqu’on leur assigne une cible particulièrement bien protégée ou
+redoutable, les assassins de divers temples peuvent être réunis aux côtés d’éléments issus
+des branches militaires, ecclésiarchiques ou judiciaires de l’Imperium. Ces formations ad hoc
+possèdent une puissance de feu suffisante pour briser les défenses de la cible et veiller à ce
+qu’un coup fatal lui soit porté.
+
+RÈGLE DE DÉTACHEMENT
+SANCTION EXTREMIS
+
+Lorsqu’ils pourchassent une cible de
+niveau Extremis, les agents de l’Officio
+Assassinorum doivent pousser leurs esprits
+et leurs corps modifiés au-delà des limites
+de leur endurance. Il arrive ainsi qu’il leur
+soit fourni de l’équipement supplémentaire
+pour accomplir leur tâche.
+Les unités de l’Officio Assassinorum de
+votre armée peuvent utiliser les aptitudes
+Surextermination, Horreur Sans Âme
+et Perce-écran deux fois par bataille au
+lieu d’une seule (mais ils ne peuvent pas
+utiliser une telle aptitude plus d’une fois
+au même round de bataille).
+Quand vous rassemblez votre armée,
+chaque unité de l’Officio Assassinorum
+de votre armée a l’aptitude Extremis
+correspondante ci-contre, et vous devez
+augmenter le coût en points de chacune
+de ces unités du montant indiqué.
+Si ce faisant, vous dépassez la limite en
+points de votre armée pour la bataille,
+vous ne pouvez pas inclure l’unité dans
+votre armée.
+
+APTITUDES EXTREMIS
+
+CIBLES-LEURRES����������������������� +40 PTS
+Les agents du Temple Callidus sont réputés pour leur
+utilisation de doubles élevés en incubateur afin de
+confondre leurs ennemis.
+
+Figurines d’Assassin Callidus seulement. Deux fois
+par bataille, à votre phase de Mouvement, vous pouvez
+choisir 1 autre figurine d’Infanterie amie qui est sur le
+champ de bataille et qui n’est à Portée d’Engagement
+d’aucune unité ennemie. La figurine choisie est détruite
+(en ignorant les règles déclenchées quand une figurine
+est détruite) et cette figurine d’Assassin Callidus est
+retirée du champ de bataille et placée à nouveau aussi
+près que possible de l’endroit où se trouvait la figurine
+détruite et à Portée d’Engagement d’aucune unité
+ennemie. Cette aptitude ne peut pas être utilisée
+plus d’une fois au même round de bataille.
+
+EXPLOSIFS ÉSOTÉRIQUES���������� +40 PTS
+Cet agent Culexus a reçu diverses grenades conçues
+spécifiquement pour détruire sa cible assignée.
+
+Figurines d’Assassin Culexus seulement. Chaque fois
+que cette figurine est ciblée par le Stratagème Grenades,
+1 blessure mortelle est infligée pour chaque résultat de
+3+ sur un D6 et non pour chaque résultat de 4+.
+
+BIOTECHNOLOGIE INTRANEURALE+35 PTS
+Les neurones de cet agent Eversor ont été chirurgicalement
+épissés pour accroître sa perception et sa vitesse de pensée.
+Figurines d’Assassin Eversor seulement. Une fois par
+round de bataille, vous pouvez cibler cette figurine
+avec le Stratagème Intervention Héroïque ou Contreoffensive pour 0PC, et vous pouvez le faire même
+si vous avez déjà utilisé ce Stratagème sur une unité
+différente à cette phase.
+
+MUNITIONS À MICROFUSION������� +45 PTS
+Ces projectiles sont dotés d’une tête contenant une
+charge à fusion miniaturisée qui détone à l’impact.
+
+2
+
+Figurines d’Assassin Vindicare seulement. Le fusil
+Exitus de cette figurine a les aptitudes [ANTI-MONSTRE 4+]
+et [ANTI-VÉHICULE 4+].
+
+CIBLE PRINCIPALE
+
+SUPERVISION ORBITALE
+
+FORCE D’ÉLIMINATION DE LAME VOILÉE –
+STRATAGÈME DE TACTIQUE DE BATAILLE
+
+FORCE D’ÉLIMINATION DE LAME VOILÉE –
+STRATAGÈME DE RUSE STRATÉGIQUE
+
+Une cible prioritaire a été identifiée. Tout doit être
+entrepris pour assurer son élimination.
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+CIBLE : 1 unité d’Agents de l’Imperium de votre
+armée qui n’a pas été choisie pour tirer ou combattre
+à cette phase.
+
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité d’Infanterie d’Agents de l’Imperium
+de votre armée qui a été choisie comme cible d’une
+ou plusieurs attaques de l’unité attaquante.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité qui cible une unité de
+Personnage, relancez tout jet de Blessure de 1. À la
+place, si l’attaque est faite par une figurine de l’Officio
+Assassinorum et si elle cible le Seigneur de Guerre
+adverse, vous pouvez relancer le jet de Blessure.
+
+EFFET : Jusqu’à la fin de la phase, votre unité peut
+être choisie comme cible d’une attaque de tir
+seulement si la figurine attaquante est à 18", ou, si
+votre unité a l’aptitude Agent Solitaire, seulement si
+la figurine attaquante est à 6".
+
+HYPERSTIMULANTS
+
+2PC
+
+FORCE D’ÉLIMINATION DE LAME VOILÉE –
+STRATAGÈME DE TACTIQUE DE BATAILLE
+
+GRENADES AVEUGLANTES
+
+Les corps des mortels augmentés bénéficient
+généralement, à l’insu de l’individu, d’un mélange de
+stimulants expérimentaux qui sert à renforcer leur
+résistance, fût-ce à court terme.
+
+FORCE D’ÉLIMINATION DE LAME VOILÉE –
+STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+
+CIBLE : 1 unité d’Agents de l’Imperium qui a le
+mot-clé Grenades ou d’Assassin Vindicare de
+votre armée qui a été choisie comme une des cibles
+de cette charge et n’est à Portée d’Engagement
+d’aucune unité ennemie.
+
+EFFET : Jusqu’à la fin de la phase, ajoutez 1 à la
+caractéristique d’Endurance des figurines de votre
+unité. De plus, si c’est une unité d’Assassin Eversor,
+jusqu’à la fin de la phase, elle a l’aptitude Insensible
+à la Douleur 4+.
+
+EFFET : Jusqu’à la fin de la phase, soustrayez 1 aux
+jets de Charge pour l’unité ennemie, ou, si votre unité
+est un Assassin Vindicare, soustrayez 2 aux jets de
+Charge pour l’unité ennemie à la place.
+
+SALVE DE SAPE
+
+PRENDRE AU PIÈGE
+
+FORCE D’ÉLIMINATION DE LAME VOILÉE –
+STRATAGÈME DE RUSE STRATÉGIQUE
+
+En concentrant leurs tirs sur un ennemi à la résistance
+exceptionnelle, ces agents érodent la volonté de leur
+cible, accroissant sa vulnérabilité aux offensives
+psychiques de l’animus speculum de l’Assassin Culexus.
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité d’Infanterie d’Agents de l’Imperium
+de votre armée qui n’a pas été choisie pour tirer à
+cette phase.
+EFFET : Jusqu’à la fin de la phase, les armes de tir
+dont sont équipées les figurines de votre unité ont
+l’aptitude [TOUCHES SOUTENUES 1]. De plus, si c’est
+une unité d’Assassin Culexus, jusqu’à la fin de la
+phase, remplacez par 3 la caractéristique de Dégâts
+des armes de tir dont sont équipées les figurines
+de votre unité.
+
+3
+
+Ces grenades libèrent une épaisse fumée noire et
+des parasites électromagnétiques à large spectre
+qui perturbent la vision et les équipements d’augure.
+QUAND : À la phase de Charge adverse, juste après
+qu’une unité ennemie a déclaré une charge.
+
+CIBLE : 1 unité de Personnage d’Agents de
+l’Imperium de votre armée qui a été choisie comme
+cible d’une ou plusieurs attaques de l’unité attaquante.
+
+1PC
+
+Lorsque l’assaut est donné, des vaisseaux en orbite
+saturent les transmissions de parasites, déclenchent
+un bombardement de couverture ou dissimulent d’une
+façon quelconque l’approche des agents.
+
+FORCE D’ÉLIMINATION DE LAME VOILÉE –
+STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+L’Officio Assassinorum a des yeux partout. Alors que
+l’ennemi tourne les talons, le nœud se resserre et
+des agents prévenus des manœuvres adverses se
+pressent pour couper toute voie de fuite.
+QUAND : À la fin de la phase de Charge adverse.
+CIBLE : 1 unité d’Infanterie d’Agents de l’Imperium
+de votre armée qui est à 6" d’une ou plusieurs unités
+ennemies et qui serait éligible pour déclarer une charge
+contre une ou plusieurs de ces unités ennemies.
+EFFET : Votre unité peut déclarer une charge. Ce faisant,
+vous devez choisir une ou plusieurs de ces unités
+ennemies comme cibles de cette charge, et votre unité
+ne reçoit pas de bonus de Charge à ce tour. De plus, si
+c’est une unité d’Assassin Callidus et si elle fait un
+mouvement de Charge grâce à ce Stratagème, jusqu’à
+la fin du tour, à chaque attaque de mêlée d’une figurine
+de votre unité, ajoutez 1 au jet de Blessure.
+
+INQUISITEUR KROYLE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+4
+
+3+
+
+6
+
+6+
+
+2
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+36"
+
+1
+
+2+
+
+6
+
+-2
+
+2
+
+BASE : Agent Solitaire, Éclaireurs 6"
+
+Mitraillette [PISTOLET]
+
+12"
+
+2
+
+2+
+
+5
+
+-2
+
+2
+
+FACTION : Agents Assignés
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Toxocycleur jindarien
+[ANTI-MONSTRE 2+, LOURD, PRÉCISION]
+
+Lame de boucher
+
+Mêlée
+
+5
+
+3+
+
+4
+
+-2
+
+1
+
+Griffes et dents de garralisk [ATTAQUES BONUS]
+
+Mêlée
+
+4
+
+4+
+
+5
+
+-1
+
+1
+
+À Mon Signal, Feu ! : Après que cette unité a tiré, vous pouvez
+choisir 1 unité ennemie touchée par ces attaques. Jusqu’à
+la fin de la phase, chaque fois qu’une figurine d’Agents de
+l’Imperium ou d’Infanterie de Ligne de l’Imperium de votre
+armée fait une attaque qui cible l’unité ennemie, vous pouvez
+relancer le jet de Touche.
+Toxocycleur : À votre phase de Tir, après que cette
+unité a tiré, si cette figurine causé une touche avec son
+toxocycleur jindarien, jusqu’à la fin de la bataille, ajoutez
+2 aux caractéristiques de Force et de Dégâts de cette arme
+(jusqu’à une caractéristique de Dégât maximum de 6).
+
+MOTS-CLÉS : Monté, Personnage, Héros Épique, Imperium, Grenades,
+Ordo Xenos, Inquisiteur, Kroyle
+
+MOTS-CLÉS DE FACTION :
+Agents de l’Imperium
+
+INQUISITEUR KROYLE
+Inquisiteur radical de l’Ordo Xenos, Ynighoh Kroyle est un chasseur chevronné de
+monstruosités extraterrestres. Du haut de sa monture garralisk dressée, Kroyle
+traque et attaque les proies xénos, en abattant les cibles les plus redoutables
+sous les projectiles empoissonnés de son toxocycleur jindarien.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 Inquisiteur Kroyle – Héros Épique
+Cette figurine est équipée de : Toxocycleur jindarien ;
+mitraillette ; lame de boucher ; griffes et dents de garralisk.
+
+MOTS-CLÉS : Monté, Personnage, Héros Épique, Imperium, Grenades,
+Ordo Xenos, Inquisiteur, Kroyle
+
+MOTS-CLÉS DE FACTION :
+Agents de l’Imperium
+
+SANCTIFICATEURS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+6+
+
+1
+
+7+
+
+1
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+Feu sacré [IGNORE LE COUVERT, TIR UNIQUE, TORRENT]
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D6
+
+N/A
+
+6
+
+-1
+
+2
+
+BASE : Éclaireurs 6"
+
+Tir Unique : Le porteur peut tirer une seule fois par bataille avec cette arme.
+Fuseur [FUSION 2]
+
+12"
+
+1
+
+4+
+
+9
+
+-4
+
+D6
+
+Lance-flammes Ministorum [IGNORE LE COUVERT, TORRENT]
+Lance-flammes léger Ministorum
+
+12"
+
+D6
+
+N/A
+
+5
+
+0
+
+1
+
+12"
+
+D6
+
+N/A
+
+4
+
+0
+
+1
+
+Fusil à plasma – standard [TIR RAPIDE 1]
+
+24"
+
+1
+
+4+
+
+7
+
+-2
+
+1
+
+Fusil à plasma – surcharge [À RISQUE, TIR RAPIDE 1]
+
+24"
+
+1
+
+4+
+
+8
+
+-3
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mains brûlantes [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+1
+
+2+
+
+6
+
+-2
+
+3
+
+[IGNORE LE COUVERT, PISTOLET, TORRENT]
+
+Arme de corps à corps
+
+Mêlée
+
+2
+
+3+
+
+3
+
+0
+
+1
+
+Lames du Culte de la Mort [PRÉCISION]
+
+Mêlée
+
+4
+
+2+
+
+4
+
+-2
+
+1
+
+Arme de mêlée de Sanctificateur
+
+Mêlée
+
+3
+
+3+
+
+3
+
+0
+
+1
+
+FACTION : Agents Assignés
+Sermon du Ministorum : Tant que cette unité inclut un Prêtre
+du Ministorum, à chaque attaque de mêlée d'une figurine de
+cette unité, ajoutez 1 au jet de Blessure.
+Chérubin : Une fois par bataille, vous pouvez cibler cette unité
+avec le Stratagème Relance de Commandement pour 0PC, et
+vous pouvez le faire même si vous avez déjà ciblé une unité
+différente avec ce Stratagème à cette phase.
+Note de Conception : Placez un pion de Chérubin à côté de
+l'unité, et retirez-le une fois cette aptitude utilisée.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Grenades, Imperium, Suite, Sanctificateurs
+
+MOTS-CLÉS DE FACTION :
+Agents de l'Imperium
+
+SANCTIFICATEURS
+
+UNITÉ ATTACHÉE
+
+COMPOSITION D'UNITÉ
+
+Si une figurine de Prêtre du Ministorum ou d'Inquisiteur de votre armée avec l'aptitude Meneur peut
+être attachée à une Escouade de Sœurs de Bataille, elle peut être attachée à cette unité à la place.
+Si une figurine de Prêtre du Ministorum ou d'Inquisiteur de votre armée est attachée à cette unité
+à l'étape Déclarer les Formations de Bataille, la figurine gagne l'aptitude Éclaireurs 6".
+
+■ 1 Miraculiste
+■ 1 Salvationniste
+■ 1 Assassin du Culte de la Mort
+■ 2 Missionnaires
+■ 4 Sanctificateurs
+
+APTITUDES D'ÉQUIPEMENT
+Médikit de Salvationniste : À votre phase de Commandement, si le porteur est sur le champ de bataille,
+vous pouvez restituer jusqu'à D3 figurines détruites (figurines de Personnage exclues) à cette unité.
+Simulacrum Imperialis : Améliorez de 1 la caractéristique de Commandement des figurines de l'unité
+du porteur.
+
+OPTIONS D'ÉQUIPEMENT
+■ 1 figurine de Missionnaire peut remplacer son fusil à plasma par 1 fuseur.
+■ 1 figurine de Missionnaire équipée d'un fusil à plasma peut être équipée de 1 feu sacré
+(le fusil à plasma cette figurine ne peut pas être remplacé).
+■ 1 figurine de Sanctificateur peut remplacer son arme de mêlée de Sanctificateur par 1 lance-flammes
+léger Ministorum et 1 arme de corps à corps.
+■ 1 figurine de Sanctificateur peut remplacer son arme de mêlée de Sanctificateur par 1 arme de corps
+à corps et 1 simulacrum imperialis.
+
+MOTS-CLÉS : Infanterie, Grenades, Imperium, Suite, Sanctificateurs
+
+Le Miraculiste est équipé de : feu sacré ; mains brûlantes.
+Le Salvationniste est équipé de : arme de corps à corps ;
+médikit de Salvationniste.
+L'Assassin du Culte de la Mort est équipé de : lames du Culte
+de la Mort.
+1 Missionnaire est équipé de : fusil à plasma ; arme de mêlée
+de Sanctificateur.
+1 Missionnaire est équipé de : lance-flammes Ministorum ;
+arme de mêlée de Sanctificateur.
+Chaque Sanctificateur est équipé de : lance-flammes léger
+Ministorum ; arme de mêlée de Sanctificateur.
+
+MOTS-CLÉS DE FACTION :
+Agents de l'Imperium
+
+AGENTS IMPÉRIAUX
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Règle d’Armée Assigned Agents, 1er Paragraphe
+Remplacez par :
+“Si votre Faction d’Armée est AGENTS DE L’IMPERIUM, alors, à l’étape
+Choisir des Règles de Détachement, vous pouvez choisir un ou plusieurs
+des Détachements disponibles de ce livre, comme d’ordinaire.”
+
+DÉTACHEMENT DE CHASSEURS DE XÉNOS
+Stratagème Relocalisation Tactique Rapide, section Effet
+Remplacez 9" par 8"
+Stratagème Armure du Mépris, Section Effet
+Remplacez par :
+“Jusqu’à ce que l’unité attaquante a fini de faire ses attaques, chaque
+fois qu’une attaque cible votre unité, dégradez de 1 la caractéristique de
+Pénétration d’Armure de cette attaque.”
+
+DÉTACHEMENT DE CHASSEURS DE DÉMONS
+Optimisation Don des Prescients
+Remplacez 3" par 6"
+Stratagème Armure d'Argent Véritable, section Effet
+Remplacez par :
+“Jusqu'à ce que l'unité attaquante a fini de faire ses attaques, chaque
+fois qu'une attaque cible votre unité, dégradez de 1 la caractéristique de
+Pénétration d'Armure de cette attaque.”
+
+FICHES TECHNIQUES
+Modifiez les caractéristiques d’unités ci-dessous comme suit  :
+MODIF.
+E6
+
+UNITÉS
+Escouade Terminator des Grey Knights
+
+Modifiez les caractéristiques d’armes ci-dessous comme suit :
+ARME
+Bolter Storm
+
+MODIF.
+F5
+PA -1
+
+UNITÉS
+Escouade Terminator des Grey Knights,
+Rhino Impérial
+
+Rhino Impérial, Chimera Inquisitorial et Immolator des Sœurs
+de Bataille – Section Mots-clés
+Ajoutez “CHÂSSIS”.
+
+Inquisiteur, Inquisiteur Coteaz, Inquisitrice Draxus, Inquisitrice
+Greyfax, Inquisiteur Kroyle, Capitaine du Guet Artemis, Maître du Guet
+– Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Inquisiteur, Aptitude Pouvoir de la Rosette
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand vous
+ciblez cette unité avec un stratagème de base, cette utilisation coûte -1 PC.”
+Inquisiteur Coteaz, Aptitude Réseau d’Espions
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand vous
+ciblez cette unité avec un stratagème de base, cette utilisation coûte -1 PC.”
+Corvus Blackstar
+▪ Profil : Remplacez le M par 14".
+▪ Mots-clés : Retirez “AÉRODYNE”.
+Callidus Assassin
+▪ Arme Neuro-lacérateur : Retirez “[PRÉCISION]”,
+ajoutez “[DÉFLAGRATION 2]” :
+Neuro-lacarateur [ANTI-INFANTERIE 2+,
+DÉGLAGRATION 2, TORRENT]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+12"
+
+D6
+
+N/A
+
+5
+
+-2
+
+1
+
+▪ Aptitude Fuite Acrobatique : Remplacez par :
+▫ À la fin de la phase de Combat, si cette unité est non engagée,
+elle peut faire un mouvement de retraite de D6" maximum.
+▫ À la fin du tour adverse, si cette unité est à plus de 3" des unités
+ennemies, vous pouvez utiliser cette aptitude, dans ce cas :
+▫ Placez cette unité en réserve stratégique.
+▫ Cette unité doit faire un mouvement d’arrivée à votre prochaine
+phase de Mouvement (y compris à votre premier tour).
+▪ Aptitude La Confusion Règne : Remplacez par :
+“Une fois par tour, quand votre adversaire cible une unité de son
+armée à 12" ou moins de cette figurine avec un stratagème, vous
+pouvez utiliser cette aptitude. En ce cas, augmentez de 1 PC le coût en
+PC de cette utilisation de ce stratagème.”
+Assassin Culexus, Aptitude Émergence Éthérique
+Remplacez par :
+“À votre phase de Mouvement, quand cette figurine est placée sur le
+champ de bataille en utilisant l’aptitude Frappe en Profondeur, elle peut
+effectuer une émergence éthérique. Dans ce cas, cette figurine peut être
+placée n’importe où sur le champ de bataille à plus de 6" à l’horizontale
+des unités ennemies, mais jusqu’à la fin du tour, elle n’est pas éligible
+pour déclarer une charge.”
+
+Rhino Impérial, Section Transport
+Remplacez par :
+“Cette figurine a une capacité de transport de 12 figurines d’AGENTS DE
+L'IMPERIUM d’INFANTERIE. Elle ne peut pas transporter de figurines de
+TERMINATOR ni de l’OFFICIO ASSASSINORUM.”
+Inquisiteur, Section Meneur
+Supprimez “KILL TEAM DE LA DEATHWATCH”
+Agents Inquisitoriaux, section Hommes de main Inquisitoriaux
+Remplacez par :
+“Si votre Faction d’Armée n’est pas AGENTS DE L'IMPERIUM, alors pour
+chaque unité d’INQUISITEUR que vous incluez dans votre armée, vous
+pouvez inclure dans votre armée une unité d’AGENTS INQUISITORIAUX
+qui ne compte pas dans le nombre d’unités de SUITE que votre armée
+peut inclure (voir Agents Assignés, page 75).”
+Inquisitrice Draxus, Section Meneur
+Supprimez “KILL TEAM DE LA DEATHWATCH”
+Prêtre du Ministorum, section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”.
+Immolator des Sœurs de Bataille, Sauvegarde invulnérable
+Supprimez l’astérisque.
+Assassin Vindicare, Entre les Deux Yeux
+Remplacez par : “Quand cette unité est choisie pour tirer, jusqu'à ce que
+cette unité ait tiré :
+▪ Les unités ennemies n'ont pas Agent Solitaire.
+▪ Les unités ennemies cachées ont +15" à leur portée de détection.”
+Cosmomarins en Armes, Section Gardes du Corps de la Marine
+Remplacez par :
+“Si votre Faction d’Armée n’est pas AGENTS DE L'IMPERIUM, alors pour
+chaque unité de PERSONNAGE VOYAGEUR STELLAIRE que vous incluez
+dans votre armée, vous pouvez inclure dans votre armée une unité de
+COSMOMARINS EN ARMES qui ne compte pas dans le nombre d’unités de
+SUITE que votre armée peut inclure (voir Agents Assignés, page 75).”
+Maître du Guet, section Mots-clés
+Ajoutez “CAPITAINE”.
+
+FAQ
+
+Q : Quand j’utilise la règle Assignation Secrète d’un Assassin, si j’utilise
+le Détachement de Force d’Élimination de Lame Voilée, et si je remplace
+cette figurine d’Assassin par une autre, est ce que l’Assassin de
+remplacement a l’aptitude Extremis correspondante ?
+R : Oui.
+Q : Quand j’utilise le Détachement de Classis Imperialis, si j’attache un
+PERSONNAGE à une unité choisie en utilisant l’Optimisation Opération
+Clandestine ou Troupes Spatioportées, est-ce que ce PERSONNAGE gagne
+également l’aptitude conférée par cette Optimisation (c’est-à- dire
+Infiltrateurs ou Frappe en Profondeur, respectivement) ?
+R : Oui.
+

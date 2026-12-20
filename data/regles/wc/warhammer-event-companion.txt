@@ -1,0 +1,5340 @@
+COMPAGNON DE RENCONTRE
+WARHAMMER
+VERSION 1.4
+QUOI DE NEUF ?
+
+GÉNÉRER DES POINTS
+DE COMMANDEMENT
+
+▪ Agencements mis à jour (page 7)
+▪ Cartes de missions et FAQ mises à jour (page 4).
+
+À l'exclusion des PC de Base, chaque joueur gagne un
+maximum de 1PC par round de bataille (y compris le PC
+gagné quand un joueur défausse une carte de Mission
+Secondaire active).
+
+INTRODUCTION
+
+Bienvenue dans le Compagnon de Rencontre
+Warhammer ! Ce document vise à vous aider à organiser
+et disputer une rencontre, qu’il s’agisse d’une ligue
+locale ou d’un championnat mondial. Il utilise la pile
+de Missions de Sceau Capitulaire la plus récente pour
+offrir la meilleure expérience à tous les hobbyistes.
+
+SÉQUENCE DE MISSION DE
+RENCONTRE WARHAMMER
+Avant de se rendre à une Rencontre Warhammer,
+chaque joueur achève l'étape suivante :
+
+Ce document offre un cadre prêt à l’emploi pour
+équilibrer les chances et lancer des parties rapidement.
+Ses recommandations seront en vigueur dans la plupart
+des Événements Warhammer Games Worshop, car elles
+sont considérées comme la manière officielle de jouer à
+Warhammer 40,000 dans le cadre d’une rencontre, mais
+elles sont adaptables à votre situation.
+
+1
+
+Les recommandations se présentent comme suit :
+
+RASSEMBLER LES ARMÉES
+ assemblez les armées comme décrit dans l’appli
+R
+Warhammer 40,000, avec l’exception suivante :
+une fois qu’un joueur a rassemblé son armée, il
+choisit une carte de Disposition des Forces qui lui
+est accessible, puis il le note sur sa feuille d’armée.
+
+Une bataille de Rencontre Warhammer est alors jouée
+en achevant les étapes suivantes :
+
+▪ Séquence de Mission de Rencontre Warhammer :
+Des ajustements aux étapes que les joueurs suivent
+normalement pour générer une mission et préparer
+le champ de bataille.
+▪ Errata & FAQ de Pile de Missions de Sceau
+Capitulaire : Des mises à jour de certaines cartes et
+des réponses aux questions fréquemment posées
+▪ Appariements et Classement : Des conseils pour
+apparier les joueurs et déterminer leur classement de
+façon équitable.
+▪ Agencements de Terrain : Un ensemble de dispositions
+de terrain savamment conçues pour être utilisées en
+conjonction de la Pile de Missions de Sceau Capitulaire.
+▪ Guide des Tailles des Socles : Le dernier guide des
+tailles des socles en date pour toutes les figurines de
+Warhammer 40,000 pouvant être utilisées lors de
+Rencontres Warhammer.
+Note de Conception : Ce compagnon n'inclut pas le contenu intégral
+de la Pile de Missions de Sceau Capitulaire ; il a été rédigé pour
+fournir la meilleure expérience possible en Rencontre Warhammer.
+Pour cette raison, nous n'avons pas inclus les cartes de Déploiement
+ni de Péripéties, qui sont réservées aux parties sur le pouce.
+
+2
+
+DÉTERMINER UNE MISSION
+
+3
+
+DÉTERMINER UN AGENCEMENT
+
+C haque joueur cherche le symbole de
+Disposition des Forces adverse sur sa carte de
+Disposition des Forces. La Mission Principale
+qui est détaillée sous ce symbole est celle de ce
+joueur, et décrit comment marquer des PdV.
+
+C haque combinaison de Missions Principales a
+trois agencements recommandés, notés A, B et C.
+Ils se trouvent dans l’Appli Warhammer 40,000
+et à la fin de ce Compagnon de Rencontre.
+Selon les directives de l'organisateur de la
+Rencontre Warhammer, les joueurs utilisent
+un agencement spécifié ou tiré au sort.
+
+Nous vous conseillons d’utiliser les agencements tours à
+tours dans l’ordre A, B et C, en recommençant autant que
+nécessaire selon le nombre de parties jouées.
+Exemples : Pour un événement à 5 rondes, nous vous recommandons
+l’ordre d’agencement A, B, C, A, B. Pour un événement à 6 rondes, nous
+recommandons A, B, C, A, B, C. Pour un événement à 8 rondes, nous
+recommandons A, B, C, A, B, C, A, B.
+
+Ce compagnon n'inclut pas les règles ni les
+recommandations pour les Rencontres Dominatus,
+en Doubles ou par Équipe. Ces documents se trouvent
+sur warhammer-community.com.
+
+1
+
+4
+
+CRÉER LE CHAMP DE BATAILLE
+
+Les joueurs révèlent ensuite leurs choix.
+
+ missions sont jouées sur des champs de bataille
+Les
+rectangulaires de 44" par 60". Les joueurs placent des
+zones de terrain comme indiqué sur l’agencement choisi,
+puis ils placent des éléments de terrain sur ces zones de
+terrain comme indiqué sur l’agencement choisi.
+
+5
+
+8
+
+DÉPLOYER LES ARMÉES
+
+9
+
+REDÉPLOYER DES UNITÉS
+
+10
+
+DÉTERMINER LE PREMIER TOUR
+
+11
+
+RÉSOUDRE LES APTITUDES DE PRÉBATAILLE
+
+12
+
+COMMENCER LA BATAILLE
+
+13
+
+TERMINER LA BATAILLE
+
+14
+
+DÉTERMINER LE VAINQUEUR
+
+DÉTERMINER L’ATTAQUANT ET LE DÉFENSEUR
+Les joueurs consultent l’agencement choisi
+et s’accordent pour déterminer quels bords
+du champ de bataille qu'ils ont agencé
+correspondent aux bords du champ de bataille
+d’Attaquant et de Défenseur notés sur la carte.
+Tirez au dé : le gagnant décide qui sera
+l’Attaquant et qui sera le Défenseur.
+
+6
+
+CHOISIR LES MISSIONS SECONDAIRES
+L es cartes de Mission Secondaire détaillent des
+façons supplémentaires de marquer des PdV.
+Chaque joueur note à présent en secret s’il utilisera
+les Missions Secondaires Tactiques ou Fixes. S’il
+choisit les Missions Fixes, il doit également noter
+les deux Missions Fixes qu’il utilisera (voir cidessous). Les joueurs révèlent ensuite ces choix.
+
+MISSIONS FIXES
+Les Missions Fixes sont marquées du symbole
+ci-contre. Si vous les utilisez, placez les cartes de
+Missions Fixes que vous avez choisies faces visibles.
+Les Missions Fixes ne peuvent pas être défaussées
+et sont actives tout au long de la bataille.
+
+MISSIONS TACTIQUES
+Si vous utilisez les Missions Tactiques, mélangez votre
+pile de Missions Secondaires et posez-la face cachée.
+▪ Au début de votre phase de Commandement, piochez
+deux cartes de votre pile de Missions secondaire
+et posez-les faces visibles ; ces deux Missions
+Secondaires sont actives pour vous.
+▪ (Une fois par Bataille) À la fin de votre phase de
+Commandement, vous pouvez dépenser 1PC pour
+défausser une de vos cartes de Mission Secondaire
+actives et en piocher une nouvelle.
+
+ACCOMPLIR DES MISSIONS SECONDAIRES
+À la fin du tour de chaque joueur, chaque joueur fait ce
+qui suit, en commençant par le joueur dont c’est le tour :
+▪ Tout d’abord, si vous remplissez les conditions d’une
+ou plusieurs de vos Missions Secondaires, vous
+pouvez gagner les PdV spécifiés sur la carte concernée.
+Dans ce cas, si vous utilisez les Missions Secondaires
+Tactiques, défaussez cette carte de Mission
+Secondaire : elle est accomplie.
+▪ Puis, si c’est votre tour et si vous utilisez les Missions
+Secondaires Tactiques, vous pouvez défausser une
+ou plusieurs de vos Missions Secondaires actives.
+Dans ce cas, vous gagnez 1PC.
+
+7
+
+DÉCLARER LES FORMATIONS DE COMBAT
+
+L es joueurs notent en secret et dans cet ordre :
+▪ Lesquelles de leurs unités commenceront la bataille
+embarquées dans quels TRANSPORTS.
+▪ Lesquelles de leurs unités commenceront la bataille
+en réserve stratégique.
+
+L es joueurs placent à tour de rôle leurs unités
+(sauf celles qui sont en réserve stratégique),
+une à la fois, entièrement dans leur zone de
+déploiement, en commençant par le Défenseur.
+Si un joueur place une unité TITANESQUE quand
+c’est son tour de placer une unité, il passe son
+tour suivant pour placer une unité. Si un joueur
+a terminé de déployer ses unités, son adversaire
+déploie alors le reste de ses unités.
+
+
+Certaines
+règles autorisent de redéployer
+certaines unités après le déploiement des armées.
+Sauf mention contraire, résolvez ces règles à cette
+étape. Les joueurs résolvent ces règles tour à
+tour, en commençant par l’Attaquant. Les unités
+placées en réserve stratégique à cette étape ne
+comptent pas dans la valeur en points combinée
+de vos unités de réserve stratégique.
+
+Tirez au dé : le gagnant prend le premier tour.
+
+L es joueurs résolvent à tour de rôle les règles de
+prébataille que peuvent avoir les unités de leur
+armée, en commençant par le joueur qui prend
+le premier tour.
+
+Le premier round de bataille commence.
+
+L a bataille prend fin après que cinq rounds de
+bataille ont été résolus. Si un joueur n’a pas de
+figurines restantes dans son armée au début de
+son tour, l’autre joueur peut continuer de jouer
+ses tours jusqu’à ce que la bataille se termine.
+
+C haque joueur marque 10PdV si son armée est
+peinte au standard Paré au Combat. À la fin de la
+bataille, le joueur qui a marqué le plus de PdV est
+déclaré vainqueur. Si les joueurs en ont marqué
+le même nombre, la bataille est une égalité.
+Le maximum de PdV qu’on peut marquer depuis
+chaque source est détaillé ci-dessous. Tout PdV
+marqué au-delà de ces maximums est ignoré.
+SOURCE DE PdV
+
+PdV MAXIMUM
+
+MISSION PRINCIPALE
+
+45PdV
+Jusqu’à 15PdV par
+round de bataille
+
+MISSIONS SECONDAIRES
+
+45PdV
+Jusqu’à 15PdV par
+round de bataille*
+
+ARMÉE PARÉE AU COMBAT
+
+10PdV
+
+* De plus, vous pouvez gagner un maximum de
+20PdV par carte de Mission Secondaire Fixe.
+
+2
+
+NOTES DE CONCEPTION
+
+CONDITIONS “CUMULATIF” ET “OU”
+
+Certaines cartes incluent une condition notée “cumulatif” qui suit une condition
+normale. Si un joueur remplit la condition cumulative, il gagne les PdV pour celle-ci
+et pour la condition normale.
+Certaines cartes incluent une ou plusieurs conditions notées “ou” qui suivent une
+condition normale. Un joueur peut gagner des PdV d’une seule de ces conditions
+ou de la condition normale.
+
+QUITTER LE CHAMP DE BATAILLE
+
+Certaines cartes se réfèrent à une unité ou des unités quittant le champ de bataille.
+Une unité quitte le champ de bataille si elle est détruite, si elle embarque dans un
+TRANSPORT, ou si une règle retire cette unité du champ de bataille (ex. pour la placer
+en réserve stratégique).
+
+UN(E)
+
+Quand une carte stipule “un(e)”, souligné, cela signifie un(e) seul(e), pas un(e)
+ou plusieurs.
+
+PDV JUSQU’À UNE CERTAINE LIMITE
+
+Certaines cartes accordent des PdV jusqu’à une certaine limite, ex. (jusqu’à 5VP).
+En pareil cas, les PdV marqués au-delà de cette limite sont ignorés.
+
+LORSQUE PIOCHÉE
+
+Certaines cartes de Mission Secondaire commencent par une section “Lorsque
+Piochée”. Notez que cette section s’applique seulement si vous utilisez les Missions
+Secondaires Tactiques.
+
+3
+
+ACQUISITION DÉTERMINÉE
+
+MISSION PRINCIPALE
+
+PILE DE MISSIONS DE SCEAU CAPITULAIRE
+
+ERRATA ET FAQ
+
+Quand on joue une Mission de Rencontre Warhammer,
+on utilise les amendements suivants aux cartes de la
+Pile de Missions de Sceau Capitulaire.
+La résistance déployée contre vous est
+certes redoutable, mais vos ordres sont
+clairs : prendre et tenir le terrain devant
+vous, quel qu’en soit le coût.
+À N’IMPORTE QUEL ROUND DE BATAILLE
+QUAND : À la fin de votre tour.
+Vous contrôlez un ou plusieurs objectifs
+que vous ne contôliez pas au début du
+tour (sauf votre objectif domiciliaire).
+
+2PdV
+
+À PARTIR DU DEUXIÈME ROUND DE BATAILLE
+QUAND : À la fin de votre phase de Commandement
+(ou à la fin de votre tour au 5e round de bataille).
+Pour chaque objectif que vous contrôlez
+(sauf votre objectif domiciliaire).
+
+3PdV
+
+Pour chacun de ces objectifs qui se
+trouve dans le territoire adverse.
+
++3PdV
+CUMULATIF
+
+Q : Au regard des limites de PdV pouvant être marqués,
+est-ce que la fin de la bataille et la fin du cinquième
+round adviennent en même temps ?
+R : Non, les PdV marqués à la fin de la bataille ne sont
+pas sujets à la limite de 15PdV qu'il est possible de
+marquer par round de bataille au maximum.
+Q : Quand une action de mission place un marqueur
+d'opération et applique un statut (ex. “doté d'un leurre”),
+est-ce que le retrait de ce marqueur d'opération retire
+également ce statut ?
+R : Oui.
+Q : Certaines cartes de Missions Principales permettent
+à un joueur de placer des marqueurs d'opération sur le
+champ de bataille. Puis-je les retirer ?
+R : Votre carte de Mission Principale précisera comment
+et quand vous pouvez retirer des marqueurs d'opération
+du champ de bataille. Si elle ne le précise pas, vous ne
+pouvez retirer aucun marqueur d'opération.
+Q : Pour la Mission Principale Piège Mortel, un objectif
+précise “Une ou plusieurs unités ennemies qui ont
+commencé le tour dans une zone de terrain ont été
+détruites, si cette zone de terrain est piégée.” Cela
+signifie-t-il que cette zone de terrain doit avoir été piégée
+au moment où cette unité ennemie a été détruite ?
+R : Non.
+
+ADVERSAIRE
+
+Les questions sur la Pile de Missions de Sceau
+Capitulaire seront révisées périodiquement et vous
+trouverez leurs réponse ci-dessous. Les nouvelles
+entrées seront en rouge.
+Q : Quand j'utilise la Mission Principale Châtiment, puis-je
+condamner une unité d'AÉRODYNE ennemie ?
+R : Oui.
+Q : Sur les agencements qui ont une zone de terrain à
+6" ou moins d'un bord du champ de bataille, une unité
+peut-elle arriver à 6" ou moins du bord du champ de
+bataille depuis les réserves stratégiques et entreprendre
+l’action Pillage pour cette zone de terrain, ou contester
+cet objectif ?
+R : Oui.
+Q : La Mission Secondaire Pillage mentionne “Une unité
+dans une zone de terrain qui n’est pas dans votre territoire”.
+La condition de ne pas être “dans votre territoire” se
+rapporte-t-elle à l’unité ou à la zone de terrain ?
+R : À la zone de terrain.
+Q : Si l’unité que je choisis pour être mon unité de Fanal
+quand je pioche la Mission Secondaire Fanal est détruite
+avant de remplir la mission, puis-je choisir une nouvelle
+unité de Fanal ?
+R : Non, ce qui veut dire que vous ne pourrez pas remplir
+cette mission. Nous vous conseillons de la défausser à
+votre tour pour gagner 1PC !
+
+4
+
+Q : Pour la Mission Principale Surveiller l'Ennemi, un des
+objectifs précise “Une ou plusieurs unités ennemies ont
+été surveillées à ce tour, à moins que chacune de ces
+unités soit à portée d’un ou plusieurs objectifs ayant
+un ou plusieurs marqueurs d’opération à portée d’eux.”
+Pour une unité ennemie à portée d'un objectif ayant un
+marqueur d'opération, puis-je accomplir cet objectif si je
+retire le marqueur d'objectif après avoir surveillé cette
+unité, tant que c'est au même tour ?
+R : Oui.
+Q : Pour la Mission Principale Liaison Vitale, s'il y a
+plus d'un seul objectif central, puis-je marquer les PdV
+cumulatifs pour mes marqueurs d'opération sans tenir
+compte de l'objectif central dont ils sont à portée ?
+R : Oui, tant que vous contrôlez le ou les objectifs dont
+ces marqueurs d'opération sont à portée.
+
+APPARIEMENTS ET CLASSEMENT
+
+Il y a mille et une façons de gérer une Rencontre
+Warhammer. Les grands concepts comme l’appariement
+des joueurs de score égal sont simples, mais les
+nuances d’un tournoi de Warhammer réussi sont
+l’objet de maints débats et sujettes à évolution. Les
+recommandations suivantes sous-tendent la plupart des
+rencontres officielles Games Workshop, et servent à les
+rendre les plus équitables et agréables possibles pour
+tous participants.
+
+APPARIER LES JOUEURS
+
+Si dans la plupart des tournois l’appariement de la
+première ronde est aléatoire, le reclassement peut se
+faire de plusieurs manières. Le premier critère doit
+presque toujours être le palmarès actuel du joueur, c.à-d. qu’un joueur à 3-1 rencontrera un autre joueur à 3-1
+et ainsi de suite. Or, à la plupart des rondes les joueurs
+seront nombreux à avoir le même palmarès, donc les
+critères d’appariement secondaires qu’on peut retenir
+pour un événement peuvent avoir un impact sensible
+sur le ressenti des joueurs. Nous recommandons
+d’apparier les joueurs selon les critères suivants :
+▪ En premier – au palmarès (c.-à-d. le nombre de
+victoires, défaites et égalités).
+▪ En deuxième – au parcours (c.-à-d. selon les rondes
+auxquelles un joueur a gagné ou perdu ses parties).
+▪ En troisième – en tirant au sort entre les joueurs de
+même classement
+
+PARCOURS
+Le "parcours" d’un joueur ne recense pas ses
+victoires et défaites, mais le moment auquel elles
+sont survenues. L’appariement au parcours tend
+à faire se rencontrer des joueurs en fonction de
+leur expérience commune, ce qui contribue au bon
+moment que passent tous les participants.
+Prenons par exemple deux joueurs à 3-1. L’un a
+perdu sa première partie, suite à quoi il n’espère
+sans doute plus guère finir en tête du classement
+final, mais il est probablement de bonne humeur
+s’il vient de remporter trois victoires coup sur coup.
+L’autre a gagné ses trois premières parties, puis il
+a perdu la quatrième, une déception après avoir
+été à 3-0. Si ces deux joueurs s’affrontent, le plaisir
+qu’ils en retirent peut être très différent de par leur
+état émotionnel du moment. Grâce au parcours,
+les joueurs abordent leur partie en ayant vécu
+une expérience récente analogue, ce qui rend leur
+nouvelle partie de Warhammer bien plus amicale.
+
+CLASSER LES JOUEURS
+
+Dans de nombreux tournois, le Meilleur Général est
+le joueur demeuré invaincu à la fin de l'événement.
+Mais il peut arriver qu'on ne joue pas assez de rondes
+pour que se dégage un unique joueur invaincu, et les
+joueurs souhaitent souvent connaître leur classement
+même s'ils n'ont pas remporté la rencontre. Afin de
+départager les joueurs qui ont un même palmarès
+final, nous recommandons de classer les joueurs selon
+les critères suivants :
+▪ En premier – au palmarès (victoires, défaites et égalités)
+▪ En deuxième – selon le palmarès des victoires des
+adversaires (c.-à-d. que les joueurs se classent mieux
+s'ils ont gagné contre des adversaires au palmarès
+comptant davantage de victoires)
+▪ En troisième – au total de points de Victoire (PdV)
+Note de Conception : Par tradition, de nombreux
+organisateurs établissent leur classement au total de PdV
+ou au différentiel de PdV. Or, le nombre de PdV marqués
+lors d'une partie de Warhammer 40,000 ne dit que
+rarement si elle a été âprement disputée. On peine à
+marquer des points contre un rude adversaire (d'où
+un faible score, pourtant d'autant plus mérité), et la
+nature respective des deux armées en présence peut
+avoir imposé une stratégie risquée qui a échoué de peu,
+d'où un écart au score qui ne traduit pas le fait qu'elle
+a presque été payante.
+Nous ne recommandons donc pas de départager ni
+de classer les joueurs aux PdV, à moins d'avoir épuisé
+les autres critères possibles (ex. dans une rencontre
+d'envergure où beaucoup de joueurs peuvent avoir
+le même classement). Par contre, le palmarès adverse
+est un critère idéal, car quand deux joueurs se classent
+pareillement, les succès de leurs adversaires respectifs
+indiquent quel joueur a dû batailler le plus âprement
+au fil du tournoi.
+
+L'APPENDICE DE RÈGLES, ERRATA ET FAQ
+On peut profiter du hobby Warhammer d'une
+myriade de façons, et toutes se manifestent en
+tournoi : des hobbyistes doués aux belles armées,
+des compétiteurs habiles aspirant au titre de
+Meilleur Général, des joueurs occasionnels désireux
+de rencontrer de nouveaux adversaires et de se faire
+des amis (l'écrasante majorité des participants),
+et même des pratiquants d'un loisir de niche, les
+Juristes des Règles ! Ces hobbyistes découvrent
+souvent des interactions de règles inhabituelles dans
+les recoins de Warhammer 40,000 qui sont autant
+de défis à relever pour les organisateurs de tournoi
+désireux de fournir à leurs participants des réponses
+claires et une expérience ludique sans tracas.
+Heureusement, l'appli Warhammer 40,000 intègre
+un Appendice de Règles complet, ainsi que des
+errata et FAQ dédiés à chaque faction. Si d'aventure
+quelque interaction de règles étrange survient
+lors de votre événement et que les Règles de
+Base ne fournissent pas de réponse claire, nous
+recommandons de consulter ces ressources.
+
+5
+
+POSTFACE
+Quelle est la Vocation d'une
+Rencontre Warhammer ?
+
+Warhammer est plus populaire que jamais, et cette
+popularité s'étend au monde des tournois. Ces dernières
+années, plus d'un million de parties de Warhammer 40,000
+ont été jouées à l'occasion des tournois du monde entier,
+et cette croissance va se poursuivre. Maintenant qu'il y a
+autant de hobbyistes Warhammer qui pratiquent le jeu
+dans des communautés grandissantes, il est important de
+considérer la vocation d'un tournoi. Avant tout, il ne s'agit pas
+de célébrer le vainqueur ultime, car il est inutile d'acclamer
+davantage quelqu'un qui, invaincu, a déjà été déclaré Meilleur
+Général. Ce qui compte vraiment, c'est l'expérience qu'en
+retire chaque participant, et de reconnaître que la plupart
+des tournoyeurs privilégient la communauté et l'amitié.
+Avant de jeter le moindre dé contre un adversaire pour
+entamer votre tournoi, souvenez-vous de deux choses :
+1) La personne qui vous fait face aime Warhammer,
+tout comme vous.
+2) À la clôture de l'événement, presque tout le monde
+aura perdu au moins une partie (en général, un ou deux
+joueurs seulement arrivent au bout de la rencontre sans
+subir aucune défaite).
+Il y a des gagnants et des perdants dans tous les jeux sur
+table, mais la magie de Warhammer dans le cadre d'un
+événement ludique est l'occasion pour tous les participants
+de devenir des membres plus éminents de la communauté
+Warhammer, et de nouer des amitiés entre hobbyistes qui
+peuvent être à vie. En tant qu'organisateur ou joueur, en
+vous focalisant sur cette vérité inaliénable, quitte à perdre
+une ou deux parties vous partagerez la victoire d'avoir vécu
+un événement Warhammer.
+
+- L'Équipe Événementielle Warhammer
+et le Studio de Design Warhammer
+
+6
+
+AGENCEMENTS DE TERRAIN
+
+Les agencements suivants sont proposés aux organisateurs
+de Rencontres Warhammer ainsi qu'aux joueurs afin de
+les utiliser en conjonction de la Pile de Missions de Sceau
+Capitulaire la plus récente pour toutes leurs parties de
+Warhammer 40,000. Ces agencements seront utilisés dans
+les événements organisés par Games Workshop et ont
+été conçus par l'équipe du Studio Warhammer pour offrir
+des parties stimulantes, grâce à des champs de bataille
+favorisant les prises de risque à haut gain potentiel, tout
+en gardant à l'esprit les objectifs de chaque joueur.
+Chaque combinaison de Missions Principales dispose de
+trois agencements recommandés, notés A, B et C. Selon ce
+que préconise l'organisateur de la Rencontre Warhammer,
+les joueurs utilisent un agencement spécifié ou ils en
+déterminent un au hasard parmi les trois proposés.
+
+GABARITS RECOMMANDÉS DE ZONES DE TERRAIN
+Nous avons dressé la liste des gabarits de zone de terrain
+utilisés dans ces agencements recommandés. Ils sont
+réunis sur un document PDF prêt à imprimer et disponible
+sur warhammer-community.com.
+
+GABARIT DE
+ZONE DE TERRAIN
+
+QUANTITÉ
+
+6" x 4"
+
+4
+
+10" x 2,5"
+
+2
+
+6" x 2"
+
+4
+
+7" x 11,5"
+
+4
+
+8" x 11,5" Polygonal
+
+2
+
+ÉLÉMENTS DE TERRAIN
+Chaque agencement est figuré avec les éléments de
+terrain de la boîte Battlefields : Armageddon en utilisant
+la configuration d’assemblage recommandé du guide de
+montage. Dans chacun de ces agencements, nous avons
+classé chaque élément de terrain de ce set en élément de
+terrain dense ou léger. Les configurations des éléments
+de terrain et des zones de terrain sont conçues pour
+créer les meilleures interactions possibles avec la règle
+Caché et les règles de mouvement pour diverses unités,
+mais également pour générer une foule de possibilités
+pendant une bataille. Nous avons délibérément laissé un
+espace entre un élément de terrain et le bord d’une zone
+de terrain pour permettre à une ligne de figurines d’être
+sur la zone de terrain “depuis l’extérieur”.
+Si vous ne disposez pas du terrain Battlefields : Armageddon,
+il est possible de recréer ces agencements avec votre
+collection de terrain dont les éléments sont de tailles
+similaires aux divers éléments de terrain de la boîte,
+en précisant pour tous les joueurs s’il s’agit d’éléments
+de terrain denses ou légers.
+
+7
+
+AGENCEMENTS MIS À JOUR
+
+▪ Prendre et Tenir vs Prendre et Tenir : Agencement B
+▪ Prendre et Tenir vs Prendre et Tenir : Agencement C
+▪ Prendre et Tenir vs Éliminez l'Adversaire : Agencement A
+▪ Prendre et Tenir vs Éliminez l'Adversaire : Agencement C
+▪ Prendre et Tenir vs Reconnaissance : Agencement B
+▪ Prendre et Tenir vs Reconnaissance : Agencement C
+▪ Prendre et Tenir vs Atouts Prioritaires : Agencement C
+▪ Éliminez l'Adversaire vs Éliminez l'Adversaire : Agencement C
+▪ Reconnaissance vs Reconnaissance : Agencement A
+▪ Reconnaissance vs Reconnaissance : Agencement C
+▪ Atouts Prioritaires vs Atouts Prioritaires : Agencement A
+▪ Atouts Prioritaires vs Atouts Prioritaires : Agencement C
+▪ Éliminez l'Adversaire vs Reconnaissance : Agencement B
+▪ Éliminez l'Adversaire vs Reconnaissance : Agencement C
+▪ Éliminez l'Adversaire vs Atouts Prioritaires : Agencement A
+▪ Éliminez l'Adversaire vs Atouts Prioritaires : Agencement C
+▪ Éliminez l'Adversaire vs Perturbation : Agencement A
+▪ Perturbation vs Reconnaissance : Agencement A
+▪ Perturbation vs Reconnaissance : Agencement B
+▪ Perturbation vs Reconnaissance : Agencement C
+▪ Perturbation vs Prendre et Tenir : Agencement A
+▪ Perturbation vs Prendre et Tenir : Agencement B
+▪ Perturbation vs Prendre et Tenir : Agencement C
+▪ Perturbation vs Atouts Prioritaires : Agencement A
+▪ Perturbation vs Atouts Prioritaires : Agencement B
+▪ Perturbation vs Atouts Prioritaires : Agencement C
+
+LÉGENDE D’AGENCEMENT
+GH
+Terrain Dense
+(colorisé en vert)
+
+Terrain Léger
+(colorisé en jaune)
+
+Zones de Terrain
+Séparées
+
+Zone de Terrain
+Individuelle
+
+Les lettres indiquées sur
+chaque élément de terrain
+correspondent à celles des
+composants du set de terrain
+Battlefields: Armageddon.
+
+ZONE DE DÉPLOIEMENT
+DE L’ATTAQUANT
+
+L’Attaquant place ses unités entièrement
+dans cette zone.
+
+ZONE DE DÉPLOIEMENT
+DU DÉFENSEUR
+
+Le Défenseur place ses unités entièrement
+dans cette zone.
+
+NO MAN’S LAND
+
+La région du champ de bataille qui n’est dans
+la zone de déploiement d’aucun joueur.
+
+TERRITOIRE DE L’ATTAQUANT
+
+La moitié du champ de bataille qui inclut la zone
+de déploiement de l’Attaquant.
+
+TERRITOIRE DU DÉFENSEUR
+
+La moitié du champ de bataille qui inclut la zone
+de déploiement du Défenseur.
+
+BORD DE CHAMP DE BATAILLE DE L’ATTAQUANT
+
+BORD DE CHAMP DE BATAILLE DU DÉFENSEUR
+
+POINTS D’OBJECTIF
+
+L e type, la quantité et les emplacements des objectifs sont
+indiqués par ces icônes :
+
+Objectif Domiciliaire
+
+Objectif Central
+
+8
+
+Objectif d’Expansion
+
+FORCE DISPOSITION
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+PRENDRE ET TENIR
+
+MISSION
+
+MISSION
+
+DOMINATION DU TERRAIN
+
+DOMINATION DU TERRAIN
+
+AGENCEMENT A
+
+12"
+20"
+26"
+
+GH
+CD
+
+EF
+
+16.25"
+AB
+
+30"
+AB
+
+4"
+
+25"
+
+EF
+
+22"
+
+17"
+
+26"
+
+4"
+
+4"
+
+16.25"
+
+2"
+
+CD
+
+GH
+
+14"
+
+13"
+
+14"
+20"
+
+9"
+12"
+
+6"
+
+9
+
+6"
+
+14"
+
+FORCE DISPOSITION
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+PRENDRE ET TENIR
+
+MISSION
+
+MISSION
+
+DOMINATION DU TERRAIN
+
+DOMINATION DU TERRAIN
+
+AGENCEMENT B
+
+10
+
+FORCE DISPOSITION
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+PRENDRE ET TENIR
+
+MISSION
+
+MISSION
+
+DOMINATION DU TERRAIN
+
+DOMINATION DU TERRAIN
+
+AGENCEMENT C
+
+11
+
+DISPOSITION DES FORCES
+
+PRENDRE ET TENIR
+
+VS
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+MISSION
+
+MISSION
+
+OBJET INAMOVIBLE
+
+FORCE INARRÊTABLE
+
+AGENCEMENT A
+
+12
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+ÉLIMINEZ L'ADVERSAIRE
+
+MISSION
+
+MISSION
+
+OBJET INAMOVIBLE
+
+FORCE INARRÊTABLE
+
+AGENCEMENT B
+
+7"
+4"
+
+GH
+EF
+
+4"
+
+CD
+
+21"
+AB
+
+18"
+
+9"
+15"
+
+11"
+
+26"
+
+4"
+
+AB
+
+10"
+5"
+
+20"
+
+18"
+15"
+
+16"
+
+5"
+
+CD
+
+EF
+GH
+
+22"
+9"
+5"
+5"
+
+13
+
+DISPOSITION DES FORCES
+
+PRENDRE ET TENIR
+
+VS
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+MISSION
+
+MISSION
+
+OBJET INAMOVIBLE
+
+FORCE INARRÊTABLE
+
+AGENCEMENT C
+
+14
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+DISPOSITION DES FORCES
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+ACQUISITION DÉTERMINÉE
+
+PIÈGE MORTEL
+
+AGENCEMENT A
+
+15
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+DISPOSITION DES FORCES
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+ACQUISITION DÉTERMINÉE
+
+PIÈGE MORTEL
+
+AGENCEMENT B
+
+16
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+DISPOSITION DES FORCES
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+ACQUISITION DÉTERMINÉE
+
+PIÈGE MORTEL
+
+AGENCEMENT C
+
+17
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+ÉLIMINER ET SÉCURISER
+
+BALAYAGE DE RECONNAISSANCE
+
+AGENCEMENT A
+
+12"
+20"
+
+CD
+
+26"
+
+GH
+EF
+
+17"
+
+10"
+
+5"
+
+AB
+
+AB
+
+26"
+24.25"
+
+17"
+
+4"
+19"
+
+EF
+
+26"
+
+4"
+
+GH
+
+15"
+13"
+
+14"
+
+CD
+
+20"
+
+9"
+12"
+
+5"
+
+18
+
+4"
+
+5"
+
+7"
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+ÉLIMINER ET SÉCURISER
+
+BALAYAGE DE RECONNAISSANCE
+
+AGENCEMENT B
+
+19
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+ÉLIMINER ET SÉCURISER
+
+BALAYAGE DE RECONNAISSANCE
+
+AGENCEMENT C
+
+20
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+DOMINATION INÉLUCTABLE
+
+SÉCURISATION
+
+AGENCEMENT A
+
+15"
+EF
+GH
+
+CD
+
+AB
+
+8"
+4"
+
+AB
+
+25"
+
+24"
+CD
+
+18"
+
+4"
+22"
+
+16"
+
+19"
+
+3"
+7"
+15"
+
+19"
+
+GH
+
+9"
+
+EF
+
+17"
+7"
+
+5"
+5"
+
+21
+
+5"
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+DOMINATION INÉLUCTABLE
+
+SÉCURISATION
+
+AGENCEMENT B
+
+18"
+EF
+
+GH
+AB
+
+3"
+
+CD
+CD
+
+12"
+
+27"
+
+26"
+
+12"
+
+AB
+
+3"
+
+GH
+
+12"
+12"
+
+6"
+
+15"
+
+4"
+
+8"
+
+20"
+
+19"
+
+23"
+
+15"
+
+6"
+EF
+
+7"
+
+22
+
+6"
+
+18"
+
+DISPOSITION DES FORCES
+
+VS
+
+PRENDRE ET TENIR
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+DOMINATION INÉLUCTABLE
+
+SÉCURISATION
+
+AGENCEMENT C
+
+23
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+ÉLIMINEZ L'ADVERSAIRE
+
+ÉLIMINEZ L'ADVERSAIRE
+
+MISSION
+
+MISSION
+
+HACHOIR À VIANDE
+
+HACHOIR À VIANDE
+
+AGENCEMENT A
+
+AB
+
+15"
+
+EF
+
+4"
+
+GH
+
+9"
+
+14"
+
+8"
+
+CD
+
+31"
+CD
+
+27"
+
+GH
+
+19"
+
+14"
+
+26"
+
+16"
+5"
+
+15"
+
+EF
+
+AB
+
+7"
+5"
+
+5"
+
+21"
+
+4"
+
+24
+
+4"
+
+4"
+
+3"
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+DISPOSITION DES FORCES
+
+VS
+
+ÉLIMINEZ L'ADVERSAIRE
+
+MISSION
+
+MISSION
+
+HACHOIR À VIANDE
+
+HACHOIR À VIANDE
+
+AGENCEMENT B
+
+12"
+20"
+26"
+
+AB
+
+EF
+
+26"
+
+26"
+GH
+
+CD
+CD
+
+GH
+
+6"
+
+2"
+EF
+
+2"
+26"
+
+4"
+
+15"
+22"
+
+20" 20"
+18"
+
+19"
+
+4"
+
+AB
+
+14"
+7"
+
+10"
+
+10"
+8"
+
+12"
+
+25
+
+18"
+
+11" 20"
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+VS
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+MISSION
+
+MISSION
+
+HACHOIR À VIANDE
+
+HACHOIR À VIANDE
+
+AGENCEMENT C
+
+26
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+VS
+
+DISPOSITION DES FORCES
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+CHÂTIMENT
+
+ACTION RETARDÉE
+
+AGENCEMENT A
+
+27
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+ÉLIMINEZ L'ADVERSAIRE
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+CHÂTIMENT
+
+ACTION RETARDÉE
+
+AGENCEMENT B
+
+12"
+20"
+26"
+GH
+
+EF
+CD
+AB
+
+28"
+15"
+
+CD
+
+26"
+
+27"
+9"
+
+AB
+
+4"
+
+4"
+
+5"
+
+24"
+
+3"
+EF
+
+GH
+
+14"
+
+14"
+
+9"
+12"
+
+8"
+
+9"
+
+8"
+6"
+
+28
+
+6"
+
+14" 8"
+
+20"
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+DISPOSITION DES FORCES
+
+VS
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+CHÂTIMENT
+
+ACTION RETARDÉE
+
+AGENCEMENT C
+19"
+14"
+
+8"
+6"
+GH
+
+EF
+
+CD
+
+17"
+4"
+6"
+AB
+
+25"
+
+16"
+
+27"
+
+6"
+
+4"
+15" AB
+22"
+
+12"
+22"
+5"
+20"
+
+EF
+
+GH
+
+4"
+
+8"
+19"
+
+29
+
+CD
+
+10"
+5"
+
+22"
+
+5"
+14"
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+DISPOSITION DES FORCES
+
+VS
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+CONSÉCRATION
+
+TRIANGULATION
+
+AGENCEMENT A
+
+18"
+EF
+
+GH
+AB
+
+4"
+CD
+
+29"
+AB
+
+4"
+
+CD
+
+18"
+
+GH
+
+23"
+
+23"
+
+4"
+
+21"
+
+19"
+13"
+
+3"
+
+EF
+
+5"
+
+12"
+10"
+
+10"
+8"
+
+8"
+
+30
+
+7"
+
+7"
+
+18"
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+VS
+
+DISPOSITION DES FORCES
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+CONSÉCRATION
+
+TRIANGULATION
+
+AGENCEMENT B
+
+31
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+VS
+
+DISPOSITION DES FORCES
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+CONSÉCRATION
+
+TRIANGULATION
+
+AGENCEMENT C
+
+32
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+VS
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+COURROUX DU DESTRUCTEUR
+
+LIAISON VITALE
+
+AGENCEMENT A
+
+33
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+DISPOSITION DES FORCES
+
+VS
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+COURROUX DU DESTRUCTEUR
+
+LIAISON VITALE
+
+AGENCEMENT B
+
+CD
+GH
+EF
+
+22"
+
+29"
+
+9"
+
+13"
+
+AB
+AB
+
+28"
+4"
+
+22"
+EF
+
+4"
+
+10"
+
+15"
+
+5"
+
+17"
+
+GH
+
+4"
+
+CD
+
+14"
+
+10"
+
+6"
+
+6"
+
+7"
+
+21"
+
+9"
+4"
+
+34
+
+5"
+
+DISPOSITION DES FORCES
+
+ÉLIMINEZ L'ADVERSAIRE
+
+VS
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+COURROUX DU DESTRUCTEUR
+
+LIAISON VITALE
+
+AGENCEMENT C
+
+35
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+PERTURBATION
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+SURCLASSÉ
+
+SURCLASSÉ
+
+AGENCEMENT A
+
+15"
+GH
+EF
+CD
+
+21"
+
+23"
+5"
+
+AB
+
+9"
+AB
+
+15"
+
+28"
+4"
+20"
+CD
+
+14"
+
+4"
+15"
+
+EF
+
+GH
+
+8" 7"
+
+10"
+
+36
+
+16"
+
+10"
+
+5"
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+PERTURBATION
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+SURCLASSÉ
+
+SURCLASSÉ
+
+AGENCEMENT B
+
+12"
+20"
+
+EF
+
+26"
+GH
+CD
+
+27"
+
+AB
+
+5"
+9"
+AB
+
+16.25"
+25"
+16"
+
+4"
+20"
+
+CD
+
+26"
+
+17"
+
+4" GH
+14"
+
+22"
+14"
+
+12"
+
+7"
+
+20"
+
+EF
+
+8"
+
+8"
+5"
+
+37
+
+5"
+
+6"
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+PERTURBATION
+
+PERTURBATION
+
+MISSION
+
+MISSION
+
+SURCLASSÉ
+
+SURCLASSÉ
+
+AGENCEMENT C
+14"
+
+5"
+22"
+
+8"
+
+5"
+
+EF
+
+4"
+
+8"
+GH
+
+12"
+CD
+
+4"
+6"
+23"
+
+17"
+AB
+
+17"
+
+28"
+
+5"
+
+8"
+
+AB
+
+24.25"
+5"
+CD
+GH
+EF
+
+5"
+14"
+
+8"
+
+38
+
+5"
+
+DISPOSITION DES FORCES
+
+VS
+
+PERTURBATION
+
+DISPOSITION DES FORCES
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+DE LA POUDRE AUX YEUX
+
+SURVEILLER L'ENNEMI
+
+AGENCEMENT A
+
+39
+
+DISPOSITION DES FORCES
+
+VS
+
+PERTURBATION
+
+DISPOSITION DES FORCES
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+DE LA POUDRE AUX YEUX
+
+SURVEILLER L'ENNEMI
+
+AGENCEMENT B
+
+40
+
+DISPOSITION DES FORCES
+
+VS
+
+PERTURBATION
+
+DISPOSITION DES FORCES
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+DE LA POUDRE AUX YEUX
+
+SURVEILLER L'ENNEMI
+
+AGENCEMENT C
+
+41
+
+DISPOSITION DES FORCES
+
+PERTURBATION
+
+VS
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+LOCALISER ET PRIVER
+
+EXTRAIRE LA RELIQUE
+
+AGENCEMENT A
+
+42
+
+DISPOSITION DES FORCES
+
+PERTURBATION
+
+VS
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+LOCALISER ET PRIVER
+
+EXTRAIRE LA RELIQUE
+
+AGENCEMENT B
+
+43
+
+DISPOSITION DES FORCES
+
+PERTURBATION
+
+VS
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+LOCALISER ET PRIVER
+
+EXTRAIRE LA RELIQUE
+
+AGENCEMENT C
+
+44
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+RECONNAISSANCE
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+RÉUNIR DES INFORMATIONS
+
+RÉUNIR DES INFORMATIONS
+
+AGENCEMENT A
+
+45
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+RECONNAISSANCE
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+RÉUNIR DES INFORMATIONS
+
+RÉUNIR DES INFORMATIONS
+
+AGENCEMENT B
+
+15"
+
+GH
+EF
+CD
+
+23"
+
+AB
+
+5"
+9"
+15"
+AB
+
+24"
+4"
+20"
+
+20"
+CD
+
+14"
+
+4"
+15"
+
+EF
+
+GH
+
+8" 7"
+
+10"
+
+46
+
+16"
+
+10"
+
+5"
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+RECONNAISSANCE
+
+RECONNAISSANCE
+
+MISSION
+
+MISSION
+
+RÉUNIR DES INFORMATIONS
+
+RÉUNIR DES INFORMATIONS
+
+AGENCEMENT C
+
+47
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+RECONNAISSANCE
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+RATISSAGE
+
+OPÉRATION D'AVANT-GARDE
+
+AGENCEMENT A
+
+15"
+
+GH
+
+CD
+EF
+
+17"
+AB
+
+10"
+AB
+
+6"
+
+17"
+24"
+
+24.25"
+
+23"
+
+12"
+
+EF
+
+CD
+
+4"
+12"
+15"
+
+GH
+
+20"
+
+8"
+4"
+
+48
+
+4"
+
+7"
+
+2"
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+RECONNAISSANCE
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+RATISSAGE
+
+OPÉRATION D'AVANT-GARDE
+
+AGENCEMENT B
+
+12"
+20"
+CD
+
+26"
+GH
+EF
+
+16.25"
+27"
+
+AB
+
+5"
+16.25"
+
+AB
+
+5"
+
+20"
+
+EF
+
+5"
+
+26"
+
+9"
+
+25"
+
+GH
+
+14"
+
+13"
+
+20"
+
+4"
+
+6"
+CD
+
+20"
+12"
+
+13"
+
+7"
+
+7"
+
+7"
+
+49
+
+7"
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+RECONNAISSANCE
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+RATISSAGE
+
+OPÉRATION D'AVANT-GARDE
+
+AGENCEMENT C
+19"
+14"
+
+4"
+
+4"
+EF
+
+8"
+9"
+
+GH
+CD
+
+5"
+
+17"
+26"
+
+AB
+
+4"
+13"
+
+AB
+
+17"
+
+24.25"
+
+7"
+5"
+CD
+
+16"
+
+GH
+
+20"
+12"
+
+9"
+
+EF
+
+6"
+
+8"
+
+14"
+19"
+
+50
+
+5"
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+VS
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+SABOTAGE
+
+SABOTAGE
+
+AGENCEMENT A
+
+51
+
+DISPOSITION DES FORCES
+
+DISPOSITION DES FORCES
+
+VS
+
+ATOUTS PRIORITAIRES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+SABOTAGE
+
+SABOTAGE
+
+AGENCEMENT B
+
+15"
+GH
+
+CD
+
+EF
+
+AB
+
+25"
+18"
+
+5"
+
+18"
+
+9"
+27"
+
+2"
+AB
+
+EF
+
+19"
+
+24"
+
+16"
+
+4"
+14"
+
+21"
+
+GH
+
+15"
+
+9"
+
+7"
+
+8"
+
+CD
+
+11"
+15"
+
+6"
+
+5"
+
+52
+
+6"
+
+5"
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+VS
+
+DISPOSITION DES FORCES
+
+ATOUTS PRIORITAIRES
+
+MISSION
+
+MISSION
+
+SABOTAGE
+
+SABOTAGE
+
+AGENCEMENT C
+
+53
+
+GUIDE DES
+TAILLES DES SOCLES
+DERNIÈRE MISE À JOUR : OCTOBRE 2026
+
+Bienvenue dans le Guide des Tailles des Socles de Warhammer 40,000. Ce document mis à jour périodiquement répertorie
+les tailles des socles appropriées de toutes les figurines de Warhammer 40,000 à utiliser en jeu égal.
+Note de Conception : Quelques-unes des figurines les plus
+grandes listées dans ce document sont identifiées comme
+Uniques. Ces figurines ne tiennent sur aucun socle Citadel de
+taille standard. Ainsi, si vous souhaitez en utiliser lors d’une
+rencontre ou assimilé, nous vous recommandons de vous
+rapprocher des organisateurs pour convenir de la taille de
+socle appropriée à chacune de ces figurines d’exception.
+
+Les rencontres Warhammer réunissent des personnes de la
+Terre entière qui partagent un même hobby, afin de jouer au
+jeu que nous chérissons tous en utilisant des armées que nous
+avons passé des heures à assembler et à peindre. Beaucoup de
+joueurs aiment convertir et personnaliser leurs figurines pour
+les rendre uniques, et nous encourageons pleinement cela.
+Un des buts premiers d’une rencontre Warhammer est de
+proposer une expérience de jeu équitable pour tous les
+participants tout en laissant la part belle au hobby. Pour aider
+les organisateurs en cela, ce document répertorie les tailles des
+socles appropriées afin que les joueurs en aient connaissance.
+Il ne s’agit pas ici de fixer une norme pour toutes les parties de
+Warhammer 40,000, mais d’éviter les incertitudes dans le cadre
+du jeu égal.
+
+SOMMAIRE
+Adepta Sororitas���������������������������������������������������������������������������� 55
+Adeptus Custodes��������������������������������������������������������������������������� 56
+Adeptus Mechanicus���������������������������������������������������������������������� 57
+Adeptus Titanicus�������������������������������������������������������������������������� 58
+Aeldari��������������������������������������������������������������������������������������������� 59
+Astra Militarum������������������������������������������������������������������������������ 61
+Black Templars������������������������������������������������������������������������������� 63
+Blood Angels����������������������������������������������������������������������������������� 64
+Démons du Chaos��������������������������������������������������������������������������� 65
+Chevaliers du Chaos����������������������������������������������������������������������� 67
+Space Marines du Chaos���������������������������������������������������������������� 68
+Dark Angels������������������������������������������������������������������������������������ 70
+Death Guard������������������������������������������������������������������������������������ 71
+Deathwatch������������������������������������������������������������������������������������� 72
+Drukhari������������������������������������������������������������������������������������������ 73
+
+Emperor’s Children������������������������������������������������������������������������� 74
+Cultes Genestealers������������������������������������������������������������������������ 75
+Grey Knights����������������������������������������������������������������������������������� 76
+Agents Impériaux��������������������������������������������������������������������������� 77
+Chevaliers Impériaux��������������������������������������������������������������������� 78
+Ligues de Votann���������������������������������������������������������������������������� 79
+Nécrons������������������������������������������������������������������������������������������� 80
+Orks������������������������������������������������������������������������������������������������� 82
+Space Marines��������������������������������������������������������������������������������� 84
+Space Wolves���������������������������������������������������������������������������������� 87
+Empire T’au������������������������������������������������������������������������������������� 88
+Thousand Sons������������������������������������������������������������������������������� 90
+Tyranides����������������������������������������������������������������������������������������� 91
+World Eaters����������������������������������������������������������������������������������� 93
+
+PRODUIT PAR LE WARHAMMER DESIGN STUDIO
+Guide des Tailles des Socles © Copyright Games Workshop Limited 2026.
+
+54
+
+ADEPTA SORORITAS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Aestred Thurga et Agathae Dolan: Aestred Thurga
+Aestred Thurga et Agathae Dolan: Agathae Dolan
+Arco-flagellants
+Castigator
+Célestes Insidiatrices
+Célestes Sacro-saintes
+Chanoinesse
+Chanoinesse à Réacteur Dorsal
+Démonifuge
+Dialogus
+Dogmata
+Escouade de Sœurs de Bataille
+Escouade de Sœurs Novices: Novice Supérieure
+Escouade de Sœurs Novices: Sœur Novice
+Escouade Dominion
+Escouade Repentia: Repentia Supérieure
+Escouade Repentia: Sœur Repentia
+Escouade Retributor
+Escouade Séraphine
+Escouade Zéphyrine
+Exo-harnais Parangon
+Exorcist
+Hospitalière
+Imagifère
+Immolator
+Intranzia Fraye
+Junith Eruita
+Machines de Pénitence
+Mortificatrices
+Morvenn Vahl
+Palatine
+Prêtre du Ministorum
+Rhino Sororitas
+Sainte Célestine
+Sainte Célestine: Geminae Superia
+Sanctificateurs
+Triomphe de Sainte Katherine
+
+32mm
+25mm
+25mm
+Coque
+32mm
+32mm
+32mm
+32mm
+32mm
+40mm
+32mm
+32mm
+32mm
+28,5mm
+32mm
+32mm
+28,5mm
+32mm
+32mm
+32mm
+50mm
+Coque
+50mm
+32mm
+Coque
+60mm
+50mm
+50mm
+50mm
+60mm
+32mm
+32mm
+Coque
+40mm
+32mm
+25mm
+120x92mm (ovale)
+
+55
+
+ADEPTUS CUSTODES
+UNITÉ
+
+TAILLE DE SOCLE
+
+Aleya
+Capitaine-rempart
+Capitaine-rempart en Armure Terminator Allarus
+Capitaine-rempart sur Motojet Dawneagle
+Champion des Lames
+Chevalière-centura
+Custodiens Allarus
+Dreadnought Contemptor Vénérable
+Gardes Custodiens
+Land Raider Vénérable
+Praetors Vertus
+Prosecutors
+Répurgatrices
+Rhino Anathema Psykana
+Trajann Valoris
+Valerian
+Veilleurs Custodiens
+Vigilators
+
+32mm
+40mm
+40mm
+75x42mm (ovale)
+40mm
+32mm
+40mm
+60mm
+40mm
+Coque
+75x42mm (ovale)
+32mm
+32mm
+Coque
+40mm
+40mm
+40mm
+32mm
+
+IMPERIAL ARMOUR
+Agamatus Custodians
+Aquilon Custodians
+Ares Gunship
+Caladius Grav-tank
+Contemptor-Achillus Dreadnought
+Contemptor-Galatus Dreadnought
+Coronus Grav-carrier
+Custodian Guard with Adrasite and Pyrithite Spears
+Orion Assault Dropship
+Pallas Grav-attack
+Sagittarum Custodians
+Telemon Heavy Dreadnought
+Venatari Custodians
+
+75x42mm (ovale)
+50mm
+160mm
+170x109mm (ovale)
+60mm
+60mm
+170x109mm (ovale)
+40mm
+160mm
+105x70mm (ovale)
+40mm
+100mm
+40mm
+
+56
+
+ADEPTUS MECHANICUS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Archéoptère Fusilave
+Archéoptère Stratoraptor
+Archéoptère Transvector
+Belisarius Cawl
+Brécheurs Kataphron
+Clade de Combat de Servitors: Contremaître de Servitors / Servitors Armés
+Clade de Combat de Servitors: Servitors de Combat
+Compilateur Cybernétique
+Corrôdeurs Sicariens
+Désintégrateur Skorpius
+Destructeurs Kataphron
+Dragons Sydoniens avec Jezzail à Radium
+Dragons Sydoniens avec Lances Taser
+Électroprêtres Corpuscarii
+Électroprêtres Fulgurites
+Exterminateurs Hastarii
+Ferro-échassiers Ballistarii
+Fusiliers Hastarii
+Glisseur Skorpius
+Hussards Serberys
+Infiltrateurs Sicariens
+Maréchal Skitarii
+Onagre des Dunes
+Patrouilleurs Skitarii
+Ranger Skitarii/Patrouilleur Skitarii: Arquebuse Transuranique
+Rangers Skitarii
+Robots Kastelan
+Skatros Sydonien
+Soufredogues Serberys
+Stérilisateurs Pteraxii
+Technaugure
+Technoarchéologue
+Technoprêtre Dominus
+Technoprêtre Manipulus
+Thulia Ghuld
+Vautours Pteraxii
+
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+105x70mm (ovale)
+60mm
+32mm
+25mm
+32mm
+40mm
+Coque
+60mm
+105x70mm (ovale)
+105x70mm (ovale)
+32mm
+32mm
+32mm
+105x70mm (ovale)
+32mm
+Coque
+60x35,5mm (ovale)
+40mm
+32mm
+130mm
+25mm
+60x35,5mm (ovale)
+25mm
+60mm
+40mm
+60x35,5mm (ovale)
+40mm
+32mm
+32mm
+50mm
+50mm
+80mm
+40mm
+
+57
+
+ADEPTUS TITANICUS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Reaver Titan
+Warbringer Nemesis Titan
+Warhound Titan
+Warlord Titan
+
+Coque
+Coque
+Coque
+Coque
+
+58
+
+AELDARI
+UNITÉ
+
+TAILLE DE SOCLE
+
+Araignées Spectrales
+Archonte Ynnari
+Asurmen
+Autarque
+Autarque Sautevoie
+Avatar de Khaine
+Baharroth
+Banshees Huantes
+Bouffon Tragique
+Cérastes Ynnari
+Chasseur Écarlate
+Chasseur Fantôme Conium
+Chevalier Fantôme
+Chevalier Fantôme avec Sabre Spectral
+Conclave de Psycharques
+Corsaires Neantari
+Corsaires Neanti
+Coryphée
+Coureurs Mirages
+Croc Stellaire
+Dragons Flamboyants
+Écumeurs Célestes Corsaires
+Écumeurs Ynnari
+Eldrad Ulthran
+Éperviers Voltigeurs
+Faucheurs Noirs
+Faucon
+Fuegan
+Gardes Fantômes
+Gardiens de Choc
+Gardiens de Choc: Plateforme Écailles de Serpent
+Gardiens Défenseurs
+Gardiens Défenseurs: Plateforme d’Arme Lourde
+Gardiens du Vent
+Grand Prophète
+Grand Prophète Coureur Céleste
+Guerriers Fantômes
+Guerriers Kabalites Ynnari
+Incubes Ynnari
+Jain Zar
+Kharseth
+
+28,5mm
+32mm
+40mm
+32mm
+32mm
+80mm
+40mm
+28,5mm
+25mm
+25mm
+120x92mm (ovale)
+120x92mm (ovale)
+120x92mm (ovale)
+120x92mm (ovale)
+32mm
+28,5mm
+28,5mm
+25mm
+Grand Socle Volant
+105x70mm (ovale)
+28,5mm
+28,5mm
+Petit Socle Volant
+32mm
+32mm
+28,5mm
+Grand Socle Volant
+40mm
+40mm
+28,5mm
+40mm
+28,5mm
+40mm
+Petit Socle Volant
+25mm
+Petit Socle Volant
+40mm
+25mm
+28,5mm
+40mm
+32mm
+
+59
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+L’Yncarne
+Lances Étincelantes
+Le Visarque
+Lhykhis
+Marcheur de Guerre
+Maugan Ra
+Plateforme à Canon à Distorsion
+Plateforme à Canon à Vibrations
+Plateforme à Tisseur de Ténèbres
+Prince Yriel
+Prisme de Feu
+Prophète de l’Ombre
+Psycharque
+Psycharques Coureurs Célestes
+Rangers
+Saccageur Ynnari
+Scorpions Foudroyants
+Seigneur Fantôme
+Serpent Ondoyant
+Solitaire
+Spirite
+Succube Ynnari
+Tisseur de Nuit
+Tisseur du Néant
+Tisseur Stellaire
+Tisseurs Célestes
+Troupe
+Vengeurs Lugubres
+Venom Ynnari
+Vyper
+Yvraine
+
+80mm
+Grand Socle Volant
+32mm
+40mm
+60mm
+40mm
+40mm
+40mm
+40mm
+40mm
+Grand Socle Volant
+25mm
+32mm
+Petit Socle Volant
+28,5mm
+Grand Socle Volant
+28,5mm
+60mm
+Grand Socle Volant
+25mm
+25mm
+25mm
+Grand Socle Volant
+Grand Socle Volant
+Grand Socle Volant
+Grand Socle Volant
+25mm
+28,5mm
+Grand Socle Volant
+105x70mm (ovale)
+75x42mm (ovale)
+
+IMPERIAL ARMOUR
+Phantom Titan
+Revenant Titan
+
+Coque
+Coque
+
+60
+
+ASTRA MILITARUM
+UNITÉ
+
+TAILLE DE SOCLE
+
+Aquilons du Tempestus
+Baneblade
+Banehammer
+Banesword
+Basilisk
+Batterie d’Artillerie
+Castellan Cadien
+Cavaliers d’Attila
+Cavaliers de Krieg
+Char de Combat Leman Russ
+Char de Combat Rogal Dorn
+Chimera
+Combattants des Jungles de Catachan
+Commandant de Leman Russ
+Commandant de Rogal Dorn
+Commissaire
+Commissaire Graves
+Commissaire Graves à Pied
+Commissaire Yarrick
+Death Korps de Krieg
+Deathstrike
+Doomhammer
+Équipe d’Artillerie
+Escouade d’Armes Lourdes Cadienne
+Escouade d’Armes Lourdes de Catachan
+Escouade d’Armes Lourdes de Krieg
+Escouade d’Armes Lourdes de Krieg: Coordinateur de Tir
+Escouade d’État-Major Cadienne
+Escouade d’État-Major de Catachan
+Escouade d’État-Major de Krieg
+Escouade d’État-major de Krieg: Seigneur Commissaire
+Escouade d’État-Major du Militarum Tempestus
+Escouade d’Ogryns
+Escouade de Reconnaissance Cadienne
+Escouade de Taurogryns
+Fantômes de Gaunt
+Garde du Corps Ogryn
+Hellhammer
+Hellhound
+Hydra
+Kasrkins
+
+28,5mm
+Coque
+Coque
+Coque
+Coque
+100mm
+28,5mm
+60x35,5mm (ovale)
+60x35,5mm (ovale)
+Coque
+Coque
+Coque
+25mm
+Coque
+Coque
+28,5mm
+Coque
+32mm
+32mm
+25mm
+Coque
+Coque
+130mm
+50mm
+60mm
+50mm
+25mm
+28,5mm
+25mm
+25mm
+32mm
+25mm
+40mm
+28,5mm
+40mm
+28,5mm
+40mm
+Coque
+Coque
+Coque
+28,5mm
+
+61
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+Leman Russ Demolisher
+Leman Russ Eradicator
+Leman Russ Executioner
+Leman Russ Exterminator
+Leman Russ Punisher
+Leman Russ Vanquisher
+Ligne de Défense Aegis
+Manticore
+Nork Deddog
+Prêtre du Ministorum
+Psyker Primaris
+Pupilles du Tempestus
+Ratlings
+Ratlings: Fusil Antichar
+Sapeurs de Krieg
+Seigneur Solaire Leontus
+Seigneur-Maréchal Dreir
+Sentinel Blindés
+Sentinel de Reconnaissance
+Shadowsword
+Sly Marbo
+Stormlord
+Stormsword
+Taurox
+Taurox Primus
+Technaugure
+Troupes de Choc Cadiennes
+Ursula Creed
+Valkyrie
+VBC Hippogriff
+VFR Centaur
+Wyvern
+
+Coque
+Coque
+Coque
+Coque
+Coque
+Coque
+Coque
+Coque
+40mm
+32mm
+32mm
+25mm
+25mm
+28,5mm
+25mm
+80mm
+75x42mm (ovale)
+80mm
+80mm
+Coque
+32mm
+Coque
+Coque
+Coque
+Coque
+32mm
+25mm
+32mm
+120x92mm (ovale)
+Coque
+Coque
+Coque
+
+IMPERIAL ARMOUR
+Avenger Strike Fighter
+Cyclops Demolition Vehicle
+
+120x92mm (ovale)
+Coque
+
+62
+
+BLACK TEMPLARS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Capitaine Grimaldus: Servitors Cénobites
+Castellan
+Chapelain Grimaldus
+Doyen de Croisase
+Escouade Crusader: Frère d’Épée
+Escouade Crusader: Initiés
+Escouade Crusader: Novices
+Escouade de Frères d’Épée
+Escouade de Vétérans Sternguards
+Escouade Terminator
+Execrator
+Gladiator Lancer
+Gladiator Reaper
+Gladiator Valiant
+Grand Sénéchal Helbrecht
+Impulsor
+Land Raider Crusader
+Le Champion de l’Empereur
+Repulsor
+Repulsor Executioner
+Sénéchal
+
+28,5mm
+40mm
+40mm
+40mm
+40mm
+32mm
+28,5mm
+40mm
+32mm
+40mm
+40mm
+100mm
+100mm
+100mm
+60mm
+100mm
+Coque
+40mm
+100mm
+100mm
+40mm
+
+63
+
+BLOOD ANGELS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Astorath
+Capitaine de la Compagnie de la Mort
+Capitaine de la Compagnie de la Mort à Réacteur Dorsal
+Capitaine des Blood Angels
+Commandeur Dante
+Dreadnought de la Compagnie de la Mort
+Garde Sanguinienne
+Le Sanguinor
+Lemartes
+Maître Archiviste Méphiston
+Marines de la Compagnie de la Mort
+Marines de la Compagnie de la Mort à Réacteurs Dorsaux
+Marines de la Compagnie de la Mort avec Fusils Bolters
+Predator Baal
+Prêtre Sanguinien
+
+40mm
+40mm
+40mm
+40mm
+50mm
+90mm
+40mm
+40mm
+40mm
+40mm
+32mm
+32mm
+32mm
+Coque
+40mm
+
+64
+
+DÉMONS DU CHAOS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Autel des Crânes
+Be’lakor
+Bêtes de Nurgle
+Bourdons de la Peste
+Broyeur d’Âmes
+Buveur de Sang
+Canon à Crânes
+Char Ardent
+Charnelles
+Chars Écorcheurs
+Comique Tripier
+Démonettes
+Duc du Changement
+Epidemius
+Épitome Tortueux
+Équarrisseurs
+Falsificateur
+Fluctuarque
+Fortunarque
+Gardien des Secrets
+Grand Immonde
+Gueule Noueuse Immonde
+Horreurs Bleues
+Horreurs Roses
+Horticulous Slimux
+Hurleurs
+Incendiaire Exalté
+Incendiaires
+Kairos Fateweaver
+Karanak
+Le Masque de Slaanesh
+Le Mystificateur
+Les Scribes Bleus
+Maître des Crânes
+Maître du Sang
+Molosses de Khorne
+Mutileur sur Trône de Sang
+Nurglings
+Porte-vérole
+Portepestes
+Preneur de Crânes
+
+Coque
+100mm
+60mm
+Grand Socle Volant
+160mm
+120x92mm (ovale)
+120x92mm (ovale)
+120x92mm (ovale)
+75x42mm (ovale)
+120x92mm (ovale)
+32mm
+25mm
+100mm
+60mm
+75x42mm (ovale)
+90x52,5mm (ovale)
+32mm
+Grand Socle Volant
+120x92mm (ovale)
+100mm
+130mm
+Coque
+25mm
+32mm
+105x70mm (ovale)
+Petit Socle Volant
+75x42mm (ovale)
+32mm
+100mm
+75x42mm (ovale)
+32mm
+40mm
+Grand Socle Volant
+90x52,5mm (ovale)
+40mm
+60x35,5mm (ovale)
+120x92mm (ovale)
+40mm
+32mm
+32mm
+40mm
+
+65
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+Prince Démon du Chaos
+Prince Démon du Chaos Ailé
+Rotigus
+Sanguinaires
+Scribe Avarieur
+Séductrice Infernale
+Shalaxi Helbane
+Skarbrand
+Syll’esske
+Tissetranse
+Tourmenteuse
+Veneuses
+
+60mm
+60mm
+130mm
+32mm
+40mm
+60x35,5mm (ovale)
+100mm
+100mm
+50mm
+32mm
+120x92mm (ovale)
+60x35,5mm (ovale)
+
+66
+
+CHEVALIERS DU CHAOS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Chevalier Abominable
+Chevalier Pillard
+Chevalier Profanateur
+Chevalier Ruineur
+Chevalier Saccageur
+Chevalier Tyran
+Dogue Brigand
+Dogue Chasseur
+Dogue Exécuteur
+Dogue Karnivore
+Dogue Rabatteur
+
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+100mm
+100mm
+100mm
+100mm
+100mm
+
+IMPERIAL ARMOUR
+Chaos Acastus Knight Asterius
+Chaos Acastus Knight Porphyrion
+Chaos Cerastus Knight Acheron
+Chaos Cerastus Knight Atrapos
+Chaos Cerastus Knight Castigator
+Chaos Cerastus Knight Lancer
+Chaos Questoris Knight Magaera
+Chaos Questoris Knight Styrix
+War Dog Moirax
+
+Coque
+Coque
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+100mm
+
+67
+
+SPACE MARINES DU CHAOS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Abaddon le Fléau
+Accusateur Renégat
+Accusateur Renégat: Ogryn Renégat
+Apôtre Noir
+Apôtre Noir: Disciple Noir
+Bande de Cultistes
+Capitaine-écumeur Red Corsair
+Couronne de Noctilithe
+Cultiste Boutefeu
+Cultistes Maudits: Mutant
+Cultistes Maudits: Tourmenté
+Cypher
+Élus
+Escouade de Gardes Renégats
+Escouade Terminator du Chaos
+Fabius Bile
+Fabius Bile: Acolyte Chirurgien
+Ferrocentaurus
+Ferrocerberus
+Griffe Némésis
+Haarken Worldclaimer
+Havocs
+Hommes-bêtes Affregors
+Huron Blackheart
+Kravek Morne
+Land Raider du Chaos
+Légionnaires
+Maître de la Possession
+Maître des Exécutions
+Maîtres du Maelström: Garlon Souleater, Garreon le Maître des Cadavres,
+Katar Garrix, Capitaine Sargotta
+Maîtres du Maelström: L’Exécutrice
+Métabrutus
+Métadrak
+Métaragne
+Motards du Chaos
+Mutilators
+Obliterators
+Pillards Red Corsairs
+Possédés
+Predator Annihilator du Chaos
+
+60mm
+32mm
+40mm
+40mm
+25mm
+25mm
+32mm
+Coque
+32mm
+25mm
+40mm
+32mm
+32mm
+25mm
+40mm
+40mm
+32mm
+120x92mm (ovale)
+120x92mm (ovale)
+32mm
+40mm
+40mm
+32mm
+50mm
+50mm
+Coque
+32mm
+40mm
+40mm
+40mm
+
+68
+
+32mm
+60mm
+120x92mm (ovale)
+100mm
+75x42mm (ovale)
+50mm
+50mm
+40mm
+40mm
+Coque
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+Predator Destructor du Chaos
+Prince Démon de l’Hereticus Astartes
+Prince Démon de l’Hereticus Astartes Ailé
+Profanateur
+Rapaces
+Rejetons du Chaos
+Rhino du Chaos
+Seigneur de la Discorde sur Métarôdeur
+Seigneur des Crânes de Khorne
+Seigneur du Chaos
+Seigneur du Chaos à Réacteur Dorsal
+Seigneur du Chaos en Armure Terminator
+Serres du Warp
+Sombre Communion: Démagogue de Culte, Mentasorcier, Mentasorcier
+Sombre Communion: Lame Bénie
+Sorcier
+Sorcier en Armure Terminator
+Techmancien
+Vashtorr l’Arkifane
+Vindicator du Chaos
+
+Coque
+60mm
+60mm
+160mm
+32mm
+50mm
+Coque
+120x92mm (ovale)
+Coque
+40mm
+40mm
+40mm
+32mm
+32mm
+28,5mm
+40mm
+40mm
+60x35,5mm (ovale)
+80mm
+Coque
+
+69
+
+DARK ANGELS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Asmodaï
+Azraël
+Bélial
+Chasseur Néphilim
+Chevaliers de la Deathwing
+Chevaliers Noirs de la Ravenwing
+Compagnons du Cercle Intérieur
+Dark Talon de la Ravenwing
+Darkshroud de la Ravenwing
+Escouade d’État-major de la Ravenwing
+Escouade Terminator de la Deathwing
+Ézékiel
+Land Speeder Vengeance
+Lazarus
+Lion El’Jonson
+Sammaël
+
+50mm
+50mm
+50mm
+120x92mm (ovale)
+40mm
+75x42mm (ovale)
+40mm
+120x92mm (ovale)
+Grand Socle Volant
+75x42mm (ovale)
+40mm
+25mm
+Grand Socle Volant
+40mm
+60mm
+Grand Socle Volant
+
+70
+
+DEATH GUARD
+UNITÉ
+
+TAILLE DE SOCLE
+
+Biologus Putréfacteur
+Chenillé Crachepeste
+Chirurgien de la Peste
+Corrupteur Nidoreux
+Délabreur Délétère
+Drone Fétide
+Drone Fétide avec Lance-peste Lourd
+Essaimeur Répugnant
+Exhausteur Pandémique
+Intendant
+Land Raider du Chaos
+Marines de la Peste
+Métabrutus
+Mortarion
+Porte-icône
+Predator Annihilator du Chaos
+Predator Destructor du Chaos
+Prince Démon de Nurgle
+Prince Démon de Nurgle ailé
+Profanateur
+Rejetons du Chaos
+Rhino du Chaos
+Seigneur de la Contagion
+Seigneur de la Virulence
+Seigneur des Véroles
+Semi-chenillés Méphitiques
+Terminators du Linceul
+Terminators Rouillarques
+Typhus
+Véroleux
+
+40mm
+Coque
+40mm
+40mm
+40mm
+60mm
+60mm
+32mm
+Coque
+40mm
+Coque
+32mm
+60mm
+100mm
+32mm
+Coque
+Coque
+60mm
+60mm
+160mm
+50mm
+Coque
+40mm
+50mm
+40mm
+80mm
+40mm
+40mm
+50mm
+25mm
+
+DÉMONS
+Bêtes de Nurgle
+Bourdons de la Peste
+Grand Immonde
+Nurglings
+Portepestes
+Rotigus
+
+60mm
+Grand Socle Volant
+130mm
+40mm
+32mm
+130mm
+
+71
+
+DEATHWATCH
+UNITÉ
+
+TAILLE DE SOCLE
+
+Capitaine du Guet Artemis
+Corvus Blackstar
+Escouade Terminator de la Deathwatch
+Kill Team Decimus: Sergent de Kill Team et Vétérans de la Deathwatch
+Kill Team Decimus: Vétéran Gravis
+Kill Team Fortis
+Kill Team Indomitor
+Kill Team Spectrus
+Kill Team Spectrus: Infiltrators de Kill Team avec fusils bolters de sniper
+Kill Team Talonstrike
+Kill Team Talonstrike: Intercessors Lourds de Kill Team à Réacteurs Dorsaux
+Maître du Guet
+Vétérans de la Deathwatch
+
+32mm
+120x92mm (ovale)
+40mm
+32mm
+40mm
+32mm
+40mm
+32mm
+40mm
+32mm
+40mm
+32mm
+32mm
+
+72
+
+DRUKHARI
+UNITÉ
+
+TAILLE DE SOCLE
+
+Archonte
+Bombardier Korvide
+Cérastes
+Chasseur Stymphale
+Cronos
+Dame Malys
+Drazhar
+Écumeurs
+Fléaux avec Armes Lourdes
+Fléaux avec Carabines Éclateuses
+Gorgones
+Guerriers Kabalites
+Hellions
+Hémoncule
+Incubes
+Lelith Hesperax
+Main de l’Archonte
+Mandragores
+Ravageur
+Saccageur
+Succube
+Talos
+Venom
+
+32mm
+120x92mm (ovale)
+25mm
+120x92mm (ovale)
+Grand Socle Volant
+32mm
+40mm
+Petit Socle Volant
+32mm
+32mm
+25mm
+25mm
+Petit Socle Volant
+25mm
+28,5mm
+32mm
+25mm
+28,5mm
+Grand Socle Volant
+Grand Socle Volant
+25mm
+Grand Socle Volant
+Grand Socle Volant
+
+73
+
+EMPEROR’S CHILDREN
+UNITÉ
+
+TAILLE DE SOCLE
+
+Ferrocerberus
+Fulgrim
+Infracteurs
+Lames Infaillibles
+Land Raider du Chaos
+Lucius l’Éternel
+Marines du Vacarme
+Métadrak
+Prince Démon de Slaanesh
+Prince Démon de Slaanesh ailé
+Profanateur
+Rejetons du Chaos
+Rhino du Chaos
+Seigneur Exultant
+Seigneur Kakophoniste
+Sorcier
+Terminators du Chaos
+Tourmenteurs
+
+120x92mm (ovale)
+130mm
+32mm
+40mm
+Coque
+50mm
+40mm
+120x92mm (ovale)
+60mm
+60mm
+160mm
+50mm
+Coque
+40mm
+40mm
+40mm
+40mm
+32mm
+
+DÉMONS
+Charnelles
+Démonettes
+Gardien des Secrets
+Shalaxi Helbane
+Veneuses
+
+75x42mm (ovale)
+25mm
+100mm
+100mm
+60x35,5mm (ovale)
+
+74
+
+CULTES GENESTEALERS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Aberrants
+Abominant
+Acolyte Garde-icône
+Alphus Chacal
+Benefictus
+Biophagus
+Camion Goliath
+Chacals Atalans
+Chacals Atalans: Wolfquad
+Clamavus
+Concasseur Goliath
+Genestealers Pure-souche
+Hybrides Acolytes avec Lance-flammes Légers
+Hybrides Acolytes avec Pistolets-mitrailleurs
+Hybrides Métamorphes
+Hybrides Néophytes
+Hybrides Néophytes: mitrailleuse, laser minier, canon sismique
+Kelermorphe
+Locus
+Magus
+Nexos
+Patriarche
+Primus
+Saboteur Reductus
+Sanctus
+Tout-terrain Achilles
+
+32mm
+40mm
+32mm
+60x35,5mm (ovale)
+32mm
+25mm
+Coque
+60x35,5mm (ovale)
+60mm
+32mm
+Coque
+32mm
+32mm
+32mm
+32mm
+25mm
+32mm
+32mm
+32mm
+32mm
+40mm
+50mm
+32mm
+32mm
+32mm
+120x92mm (ovale)
+
+75
+
+GREY KNIGHTS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Archiviste de Confrérie
+Castellan Crowe
+Champion de Confrérie
+Chapelain de Confrérie
+Cuirassier Némésis
+Dreadnought Vénérable
+Escorteur Stormraven
+Escorteur Stormtalon
+Escouade d’Incursion
+Escouade Interceptor
+Escouade Paladin
+Escouade Purgator
+Escouade Purificator
+Escouade Terminator de Confrérie
+Frère-capitaine
+Grand Maître
+Grand Maître en Cuirasse Némésis
+Grand Maître Voldus
+Intercepteur Stormhawk
+Land Raider
+Land Raider Crusader
+Land Raider Redeemer
+Razorback
+Rhino
+Techmarine de Confrérie
+
+40mm
+40mm
+32mm
+40mm
+120x92mm (ovale)
+60mm
+120x92mm (ovale)
+120x92mm (ovale)
+32mm
+32mm
+40mm
+32mm
+32mm
+40mm
+40mm
+40mm
+120x92mm (ovale)
+40mm
+120x92mm (ovale)
+Coque
+Coque
+Coque
+Coque
+Coque
+32mm
+
+IMPERIAL ARMOUR
+Grey Knights Thunderhawk Gunship
+
+Unique
+
+76
+
+AGENTS IMPÉRIAUX
+UNITÉ
+
+TAILLE DE SOCLE
+
+Agents Inquisitoriaux
+Agents Inquisitoriaux: Servitor Armé
+Assassin Callidus
+Assassin Culexus
+Assassin Eversor
+Assassin Vindicare
+Capitaine du Guet Artemis
+Chimera Inquisitorial
+Corvus Blackstar
+Cosmomarins en Armes
+Entourage de Libre Marchand
+Escouade d’Exaction
+Escouade d’Exaction: Cyber-mastiff
+Escouade de Sœurs de Bataille
+Escouade Subductor
+Escouade Subductor: Cyber-mastiff
+Escouade Terminator des Grey Knights
+Escouade Vigilant
+Escouade Vigilant: Cyber-mastiff
+Immolator des Sœurs de Bataille
+Inquisiteur
+Inquisiteur Coteaz
+Inquisiteur Kroyle
+Inquisitrice Draxus
+Inquisitrice Greyfax
+Kill Team Aquila: Sergent de Kill Team et Vétérans de la Deathwatch
+Kill Team Aquila: Vétérans Gravis
+Kill Team de la Deathwatch
+Maître du Guet
+Navigateur
+Prêtre du Ministorum
+Rhino Impérial
+Sanctificateurs
+Sapeurs de la Marine Impériale
+Sapeurs de la Marine Impériale: caronade laser Navis, bouclier d’hoplite
+
+25mm
+32mm
+32mm
+32mm
+32mm
+32mm
+32mm
+Coque
+120x92mm (ovale)
+25mm
+25mm
+28,5mm
+25mm
+32mm
+28,5mm
+25mm
+40mm
+28,5mm
+25mm
+Coque
+32mm
+40mm
+60mm
+32mm
+32mm
+32mm
+40mm
+32mm
+32mm
+32mm
+32mm
+Coque
+25mm
+25mm
+28,5mm
+
+77
+
+CHEVALIERS IMPÉRIAUX
+UNITÉ
+
+TAILLE DE SOCLE
+
+Armigères Hastaires
+Armigères Helvériens
+Canis Rex
+Chevalier Castellan
+Chevalier Croisé
+Chevalier Défenseur
+Chevalier Destrier
+Chevalier Errant
+Chevalier Galant
+Chevalier Paladin
+Chevalier Précepteur
+Chevalier Vaillant
+Chevalier Vigilant
+Sire Hekhtur
+
+100mm
+100mm
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+150x95mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+25mm
+
+IMPERIAL ARMOUR
+Acastus Knight Asterius
+Acastus Knight Porphyrion
+Armiger Moirax
+Cerastus Knight Acheron
+Cerastus Knight Atrapos
+Cerastus Knight Castigator
+Cerastus Knight Lancer
+Questoris Knight Magaera
+Questoris Knight Styrix
+
+Coque
+Coque
+100mm
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+170x109mm (ovale)
+
+78
+
+LIGUES DE VOTANN
+UNITÉ
+
+TAILLE DE SOCLE
+
+Âtregardes Einhyrs
+Berehk Stornbröw
+Beserks Cthoniens
+Beserks Cthoniens: lance-grenades taupe
+Buri Aegnirssen
+Champion Einhyr
+Chaudronniers Cognats de Fer avec Armes de Mêlée
+Chaudronniers Cognats de Fer avec Désintégrateurs Volkanites Lourds
+Défenseurs Kapricus
+Évaluateur Arkanyste
+Forteresse Mobile Hekaton
+Grimnyr
+Grimnyr: CORV
+Guerriers Âtrekogs
+Kâhl
+Maître-fer Brôkhyr
+Maître-fer Brôkhyr: Assistant Cognat de Fer
+Maître-fer Brôkhyr: E-COG
+Pionniers Hernkogs
+Porteur Kapricus
+Sagitaur
+Stratège Memnyr
+Tonnekogs Brôkhyrs
+Trembleterres Cthoniens
+Ûthar le Destiné
+Yaegirs Hernkogs
+
+32mm
+40mm
+28,5mm
+50mm
+40mm
+40mm
+40mm
+40mm
+105x70mm (ovale)
+32mm
+Coque
+40mm
+25mm
+28,5mm
+40mm
+32mm
+28,5mm
+25mm
+90x52,5mm (ovale)
+105x70mm (ovale)
+Coque
+32mm
+40mm
+80mm
+40mm
+28,5mm
+
+79
+
+NÉCRONS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Arachnydes Canopteks
+Arche du Jugement Dernier
+Arche Fantôme
+Arpenteurs Sépulcraux Canopteks
+C’tan Transcendant
+Chronomancien
+Console d’Annihilation
+Console de Commandement
+Convergence de Domination
+Crypte Tesseract
+Cryptoserfs
+Dépeceurs
+Destroyer Hexmark
+Destroyers Lokhusts
+Destroyers Lourds Lokhusts
+Destroyers Ophydiens
+Destroyers Skorpekhs
+Écharde C’tan du Dragon du Néant
+Écharde C’tan du Mystificateur
+Écharde C’tan du Nyctophore
+Factionnaires
+Faucheur
+Garde Royal
+Géomancien
+Guerriers Nécrons
+Illuminor Szeras
+Immortels
+Imotekh le Seigneur des Tempêtes
+Le Roi Silencieux: Menhir du Triarcat
+Le Roi Silencieux: Szarekh
+Macrocytes Canopteks
+Maraudeur Canoptek
+Mécanoptères
+Moissonneur
+Monolithe
+Nékrosor Ammentar
+Nuées de Scarabées Canopteks
+Obélisque
+Orikan le Devin
+Plasmancien
+Prétoriens du Triarcat
+
+60mm
+Grand Socle Volant
+Grand Socle Volant
+50mm
+60mm
+40mm
+Grand Socle Volant
+Grand Socle Volant
+Coque
+120x92mm (ovale)
+32mm
+28,5mm
+50mm
+Grand Socle Volant
+60mm
+50mm
+50mm
+80mm
+40mm
+90mm
+32mm
+120x92mm (ovale)
+32mm
+50mm
+32mm
+80mm
+32mm
+40mm
+50mm
+100mm
+28,5mm
+90mm
+Petit Socle Volant
+120x92mm (ovale)
+160mm
+80mm
+40mm
+120x92mm (ovale)
+40mm
+32mm
+32mm
+
+80
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+Psychomancien
+Réanimateur Canoptek
+Rôdeur du Triarcat
+Seigneur Lokhust
+Seigneur Skorpekh
+Spectres Canopteks
+Technomancien
+Tétrarque
+Tétrarque avec Linceul de Translocalisation
+Traqueurs
+Trazyn l’Infini
+
+40mm
+60mm
+Coque
+Grand Socle Volant
+60mm
+50mm
+50mm
+40mm
+40mm
+32mm
+25mm
+
+IMPERIAL ARMOUR
+Seraptek Heavy Construct
+
+Coque
+
+81
+
+ORKS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Bizarboy
+Bizarboy (Armageddon)
+Blitza-bomba
+Boît’kitu
+Boosta-klata Kustom
+Boss de Guerre
+Boss de Guerre (Armageddon)
+Boss de Guerre en Méga-armure
+Boss Dresseur
+Boss Dresseur sur Squigosaure
+Boss Snikrot
+Boyz
+Boyz Alpagueurs
+Boyz sur Squigliers
+Boyz sur Squigliers: Nob sur Squig Krazeur
+Boyz: Boss Nob (Armageddon)
+Brikojet Mégach’nillé
+Buggy Fourre-squigs
+Chariot Boumdakka de lux’
+Chariot d’Guerre
+Chokboyz
+Dakkajet
+Dragsta Shokk
+Dred eud’ la Mort
+Frimeurs
+Ghazghkull Thraka
+Ghazghkull Thraka: Makari
+Gorkanaute
+Gretchins
+Gretchins: Fouettard
+Gro’Bunker d’Boss
+Groboss
+Gros Mek
+Gros Mek avec Kanon Shokk
+Gros Mek en Méga-armure
+Kamion
+Kanons d’Mek
+Kariol’ Kichass’
+Kariol’ Kitu
+Kass’tanks
+Kass’tanks: Boss Nob
+
+40mm
+50mm
+120x92mm (ovale)
+60mm
+150x95mm (ovale)
+40mm
+50mm
+50mm
+50mm
+80mm
+40mm
+32mm
+32mm
+75x42mm (ovale)
+90x52,5mm (ovale)
+40mm
+150x95mm (ovale)
+150x95mm (ovale)
+150x95mm (ovale)
+Coque
+32mm
+120x92mm (ovale)
+150x95mm (ovale)
+60mm
+40mm
+80mm
+25mm
+170x109mm (ovale)
+25mm
+32mm
+Coque
+40mm
+50mm
+40mm
+40mm
+Coque
+Coque
+170x109mm (ovale)
+170x109mm (ovale)
+32mm
+40mm
+
+82
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+Kasseurs
+Kasseurs: Boss Nob
+Klat’jet Wazboum
+Kommandos
+Kopters d’La Mort
+Krabouilleur
+Kram’boyz
+Krama-bomba
+Médiboss
+Médiko
+Méganobz
+Mek
+Mékadakka de Gros Mek
+Morkanaute
+Motards de Guerre
+Motoch’nill’
+Mozrog Skragbad
+Nob Portétendar
+Nobz
+Pillards
+Trike Morkitu
+Wazdakka Gutsmek
+Zarboy
+Zodgrod Wortsnagga
+
+32mm
+40mm
+120x92mm (ovale)
+32mm
+75x42mm (ovale)
+Coque
+32mm
+120x92mm (ovale)
+40mm
+32mm
+40mm
+32mm
+90mm
+170x109mm (ovale)
+75x42mm (ovale)
+105x70mm (ovale)
+80mm
+40mm
+32mm
+32mm
+150x95mm (ovale)
+120mm
+32mm
+50mm
+
+IMPERIAL ARMOUR
+Gargantuan Squiggoth
+
+Coque
+
+83
+
+SPACE MARINES
+UNITÉ
+
+TAILLE DE SOCLE
+
+Adrax Agatone
+Aethon Shaan
+Apothicaire
+Apothicaire Biologis
+Archiviste
+Archiviste en Armure Phobos
+Archiviste en Armure Terminator
+Bunker Hammerfall
+Caanok Var
+Capitaine
+Capitaine à Réacteur Dorsal
+Capitaine en Armure Gravis
+Capitaine en Armure Phobos
+Capitaine en Armure Terminator
+Capitaine Titus
+Cato Sicarius
+Chapelain
+Chapelain à Moto
+Chapelain à Réacteur Dorsal
+Chapelain à Réacteur Dorsal (Armageddon)
+Chapelain en Armure Terminator
+Darnath Lysander
+Doyen
+Doyen Bladeguard
+Doyen en Armure Terminator
+Dreadnought
+Dreadnought Ballistus
+Dreadnought Brutalis
+Dreadnought Redemptor
+Escorteur Stormraven
+Escorteur Stormtalon
+Escouade Aggressor
+Escouade Centurion Devastator
+Escouade d’Assaut Centurion
+Escouade d’Assaut Intercessor
+Escouade d’Assaut Terminator
+Escouade de Vétérans Bladeguards
+Escouade de Vétérans Sternguards
+Escouade de Vétérans Vanguards à Réacteurs Dorsaux
+Escouade Desolator
+Escouade Devastator
+
+40mm
+50mm
+40mm
+40mm
+40mm
+40mm
+40mm
+Coque
+50mm
+40mm
+40mm
+40mm
+40mm
+50mm
+40mm
+40mm
+40mm
+90x52,5mm (ovale)
+32mm
+40mm
+40mm
+50mm
+40mm
+40mm
+40mm
+60mm
+90mm
+90mm
+90mm
+120x92mm (ovale)
+120x92mm (ovale)
+40mm
+50mm
+50mm
+32mm
+40mm
+40mm
+32mm
+32mm
+32mm
+32mm
+
+84
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+Escouade Eliminator
+Escouade Eradicator
+Escouade Eradicator avec Bolters Lourds
+Escouade Hellblaster
+Escouade Inceptor
+Escouade Incursor
+Escouade Infernus
+Escouade Infiltrator
+Escouade Intercessor
+Escouade Lourde Intercessor
+Escouade Outrider
+Escouade Reiver
+Escouade Scout
+Escouade Suppressor
+Escouade Tactique
+Escouade Terminator
+Exo-harnais Tactique Invictor
+Garde d’Honneur Victrix
+Gardiens d’Ultramar : Doyen Gadriel, Sergent Vétéran Metaurus
+Gardiens d’Ultramar : Gaius Silva, Aemelia Minervas, Dainal Kornelius,
+Lucia Vestha
+Gladiator Lancer
+Gladiator Reaper
+Gladiator Valiant
+Héros de Compagnie
+Impulsor
+Intercepteur Stormhawk
+Intercessors d’Assaut à Réacteurs Dorsaux
+Judicateur
+Kayvaan Shrike
+Kor’sarro Khan
+Land Raider
+Land Raider Crusader
+Land Raider Redeemer
+Land Speeder
+Lieutenant
+Lieutenant avec Arme Combinée
+Lieutenant en Armure Phobos
+Lieutenant en Armure Reiver
+Maître Archiviste Tigurius
+Marneus Calgar en Armure d’Antilochus
+Module de Largage
+Pedro Kantor
+Predator Annihilator
+
+40mm
+40mm
+40mm
+32mm
+40mm
+32mm
+32mm
+32mm
+32mm
+40mm
+90x52,5mm (ovale)
+32mm
+28,5mm
+40mm
+32mm
+40mm
+90mm
+40mm
+40mm
+28,5mm
+
+85
+
+100mm
+100mm
+100mm
+40mm
+100mm
+120x92mm (ovale)
+32mm
+40mm
+40mm
+40mm
+Coque
+Coque
+Coque
+105x70mm (ovale)
+40mm
+40mm
+40mm
+40mm
+40mm
+50mm
+Coque
+32mm
+Coque
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+Predator Destructor
+Quad Invader
+Razorback
+Repulsor
+Repulsor Executioner
+Révérend de Fer Feirros
+Rhino
+Roboute Guilliman
+Servo-tourelles Firestrike
+Storm Speeder Hailstrike
+Storm Speeder Hammerstrike
+Storm Speeder Thunderstrike
+Suboden Khan
+Techmarine
+Tor Garadon
+Uriel Ventris
+Vindicator
+Vulkan He’stan
+Whirlwind
+
+Coque
+Coque
+Coque
+100mm
+100mm
+40mm
+Coque
+60mm
+80mm
+90mm
+90mm
+90mm
+90x52,5mm (ovale)
+40mm
+40mm
+40mm
+Coque
+40mm
+Coque
+
+IMPERIAL ARMOUR
+Astraeus
+Thunderhawk Gunship
+
+Coque
+Unique
+
+86
+
+SPACE WOLVES
+UNITÉ
+
+TAILLE DE SOCLE
+
+Arjac Rockfist
+Björn Main Funeste
+Cavalerie sur Loups Tonnerre
+Chasseurs Gris
+Chef de Bataille Garde Loup
+Dreadnought Vénérable
+Dreadnought Wulfen
+Griffes Sanglantes
+Logan Grimnar
+Loups Fenrissiens
+Murderfang
+Njál Stormcaller
+Preneurs de Têtes Gardes Loups
+Preneurs de Têtes Gardes Loups: Loups de Chasse
+Prêtre de Fer
+Prêtre Loup
+Ragnar Blackmane
+Scouts Space Wolves
+Scouts Space Wolves: Loups de Chasse
+Terminators Gardes Loups
+Ulrik le Tueur
+Wulfens
+Wulfens avec Bouclier Storm
+
+50mm
+60mm
+60mm
+32mm
+40mm
+60mm
+60mm
+32mm
+80mm
+40mm
+60mm
+40mm
+40mm
+60x35,5mm (ovale)
+32mm
+40mm
+40mm
+32mm
+60x35,5mm (ovale)
+40mm
+32mm
+40mm
+40mm
+
+87
+
+EMPIRE T’AU
+UNITÉ
+
+TAILLE DE SOCLE
+
+Bombardier Sun Shark
+Carnivores Kroots
+Cavaliers Krootox
+Char Hammerhead
+Char Sky Ray
+Chasseur Razorshark
+Chiens Kroots
+Commandant en Exo-armure Coldstar
+Commandant en Exo-armure Enforcer
+Commandant Farsight
+Commandante Shadowsun
+Darkstrider
+Devilfish
+Droneport Tidewall
+Équipe d’Attaque
+Équipe de Brécheurs
+Équipe de Cibleurs
+Équipe de Tir Furtive
+Éthéré
+Exo-armure Ghostkeel
+Exo-armure Riptide
+Exo-armures Broadside
+Exo-armures Crisis Fireknife
+Exo-armures Crisis Starscythe
+Exo-armures Crisis Sunforge
+Exo-armures Stealth
+Exorôdeurs Kroots
+Exorôdeurs Kroots: Courtier de Chasse Kroot
+Frelons Vespides
+Les Lances Jumelles: Drone Armé MV15
+Les Lances Jumelles: Ri’Lantar / Ri’Locai
+Ligne-bouclier Tidewall
+Mentor de Guerre Kroot
+Mentor Dépeceur Kroot
+Mentor Pisteur Kroot
+Piranha
+Sabre de Feu
+Saccageurs Krootox
+Solilance Kroot
+Stormsurge
+Tourelle Tidewall
+
+120x92mm (ovale)
+28,5mm
+50mm
+Grand Socle Volant
+Grand Socle Volant
+120x92mm (ovale)
+28,5mm
+60mm
+60mm
+60mm
+50mm
+32mm
+Grand Socle Volant
+Coque
+25mm
+25mm
+25mm
+40mm
+40mm
+105x70mm (ovale)
+120x92mm (ovale)
+60mm
+50mm
+50mm
+50mm
+32mm
+28,5mm
+32mm
+28,5mm
+32mm
+60mm
+Coque
+32mm
+32mm
+32mm
+Grand Socle Volant
+25mm
+50mm
+90x52,5mm (ovale)
+170x109mm (ovale)
+Coque
+
+88
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+IMPERIAL ARMOUR
+AX-1-0 Tiger Shark
+Manta
+Ta’unar Supremacy Armour
+Tiger Shark
+
+160mm
+Unique
+160mm
+160mm
+
+89
+
+THOUSAND SONS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Ahriman
+Chaman Tzaangor
+Ferrocentaurus
+Ferrocerberus
+Land Raider du Chaos
+Magnus le Rouge
+Maître Infernal
+Marines Rubricae
+Métabrutus
+Métadrak
+Mutalithe à Vortex
+Predator Annihilator du Chaos
+Predator Destructor du Chaos
+Prince Démon de Tzeentch
+Prince Démon de Tzeentch Ailé
+Profanateur
+Rejetons du Chaos
+Rhino du Chaos
+Robots Sekhetar
+Sorcier
+Sorcier en Armure Terminator
+Sorcier Exalté
+Sorcier Exalté sur Disque de Tzeentch
+Terminators du Scarabée Occulte
+Tzaangors
+Tzaangors Éclairés
+Tzaangors Éclairés avec Grands Arcs Scelle-destin
+Vindicator du Chaos
+
+40mm
+40mm
+120x92mm (ovale)
+120x92mm (ovale)
+Coque
+100mm
+40mm
+32mm
+60mm
+120x92mm (ovale)
+120x92mm (ovale)
+Coque
+Coque
+60mm
+60mm
+160mm
+50mm
+Coque
+40mm
+32mm
+40mm
+32mm
+40mm
+40mm
+32mm
+40mm
+40mm
+Coque
+
+DÉMONS
+Duc du Changement
+Horreurs Bleues
+Horreurs Roses
+Hurleurs
+Incendiaires
+Kairos Fateweaver
+
+100mm
+25mm
+32mm
+Petit Socle Volant
+32mm
+100mm
+
+90
+
+TYRANIDES
+UNITÉ
+
+TAILLE DE SOCLE
+
+Assimilatrice Norne
+Barbgaunts
+Biovores
+Bondisseurs de Von Ryan
+Carnifex
+Émissaire Norne
+Exocrine
+Gardes des Ruches
+Gardes Tyranides
+Gargouilles
+Genestealers
+Génocrate
+Guerriers Tyranides avec Bio-armes de Mêlée
+Guerriers Tyranides avec Bio-armes de Tir
+Harpie
+Haruspex
+Hormagaunts
+La Mort Subite
+La Terreur Rouge
+Le Maître des Essaims
+Le Vieux Borgne
+Lictor
+Maleceptor
+Mawloc
+Neurogaunts
+Neurogaunts: Bêtes Nodulaires
+Neurolictor
+Neurotyran
+Nuées de Voraces
+Parasite de Mortrex
+Primat Tyranide Ailé
+Primat Tyranide avec Bioknout
+Psychophage
+Pyrovores
+Rôdeurs
+Rôdeurs Hyperadaptés
+Spores Mines
+Spores Mucolides
+Sporokyste
+Termagants
+Tervigon
+
+100mm
+40mm
+80mm
+40mm
+105x70mm (ovale)
+100mm
+120x92mm (ovale)
+50mm
+50mm
+Petit Socle Volant
+32mm
+75x42mm (ovale)
+50mm
+50mm
+120x92mm (ovale)
+120x92mm (ovale)
+28,5mm
+60mm
+100mm
+60mm
+105x70mm (ovale)
+50mm
+120x92mm (ovale)
+120x92mm (ovale)
+25mm
+28,5mm
+50mm
+50mm
+40mm
+40mm
+50mm
+50mm
+120x92mm (ovale)
+80mm
+40mm
+40mm
+25mm
+40mm
+Coque
+28,5mm
+120x92mm (ovale)
+
+91
+
+UNITÉ
+
+TAILLE DE SOCLE
+
+Toxicrène
+Trygon
+Tueur-hurleur
+Tyran des Ruches
+Tyran des Ruches Ailé
+Tyrannocyte
+Tyrannofex
+Venomthropes
+Virago des Ruches
+Zoanthropes
+
+120x92mm (ovale)
+120x92mm (ovale)
+90mm
+60mm
+60mm
+100mm
+120x92mm (ovale)
+40mm
+120x92mm (ovale)
+40mm
+
+IMPERIAL ARMOUR
+Harridan
+Hierophant
+
+Unique
+Coque
+
+92
+
+WORLD EATERS
+UNITÉ
+
+TAILLE DE SOCLE
+
+Angron
+Berzerks de Khorne
+Chakhals
+Chakhals: Déshonoré
+Escouade Terminator
+Ferrocentaurus
+Ferrocerberus
+Khârn le Félon
+Land Raider du Chaos
+Maître des Exécutions
+Métabrutus
+Métadrak
+Munifisangs
+Occilié
+Octoliés
+Octoliés Exaltés
+Predator Annihilator du Chaos
+Predator Destructor du Chaos
+Prince Démon de Khorne
+Prince Démon de Khorne Ailé
+Profanateur
+Rejetons du Chaos
+Rhino du Chaos
+Seigneur des Crânes de Khorne
+Seigneur Invocatus
+Seigneur sur Juggernaut
+
+100mm
+32mm
+28,5mm
+40mm
+40mm
+120x92mm (ovale)
+120x92mm (ovale)
+40mm
+Coque
+40mm
+60mm
+120x92mm (ovale)
+32mm
+50mm
+40mm
+40mm
+Coque
+Coque
+60mm
+60mm
+160mm
+50mm
+Coque
+Coque
+90x52,5mm (ovale)
+90x52,5mm (ovale)
+
+DÉMONS
+Buveur de Sang
+Équarrisseurs
+Molosses de Khorne
+Sanguinaires
+Skarbrand
+
+120x92mm (ovale)
+90x52,5mm (ovale)
+60x35,5mm (ovale)
+32mm
+100mm
+
+93
+

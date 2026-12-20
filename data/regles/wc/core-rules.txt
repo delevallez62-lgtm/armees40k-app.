@@ -1,0 +1,5498 @@
+Il n’y a pas de paix.
+Pas de répit.
+Pas de pardon.
+Il n’y a que la guerre.
+
+RÈGLES DE BASE
+
+Dans les ténèbres d’un lointain
+futur, l’Humanité est au bord
+de l’extinction. L’Imperium
+à l’envergure galactique,
+assailli de toute part par des
+xénos voraces, des traîtres
+infâmes et des démons du
+Warp, compte une fois encore
+sur ses plus grands héros
+pour repousser l’obscurité
+qui menace de l’engloutir.
+
+SOMMAIRE
+
+Chaque section et sous-section possède ici un numéro de référence interne.
+Le tableau ci-dessous détaille quant à lui la pagination de chaque section.
+
+INTRODUCTION����������������������������������������������������������������� p. 4-5
+
+RÈGLES ÉLÉMENTAIRES
+
+p. 6-25
+
+Ce sont les concepts basiques des règles de Warhammer 40,000, qui incluent l’emploi
+des fiches techniques et la façon de déplacer vos figurines et d’attaquer avec elles.
+
+01. CONCEPTS DE BASE��������������������������� p. 8
+02. FICHES TECHNIQUES������������������������ p. 10
+03. MOUVEMENT������������������������������������ p. 12
+
+04. EFFECTUER DES ATTAQUES�������������� p. 16
+05. SÉQUENCE D’ATTAQUE��������������������� p. 18
+06. AUTRES CONCEPTS��������������������������p. 24
+
+LE ROUND DE BATAILLE
+
+p. 26-43
+
+Warhammer 40,000 se joue en une série de rounds de bataille au cours desquels
+chaque joueur prend un tour qui se compose de cinq phases.
+
+07. LE ROUND DE BATAILLE������������������� p. 28
+08. PHASE DE COMMANDEMENT���������� p. 30
+09. PHASE DE MOUVEMENT������������������ p. 32
+
+10. PHASE DE TIR����������������������������������� p. 34
+11. PHASE DE CHARGE��������������������������� p. 36
+12. PHASE DE COMBAT�������������������������� p. 38
+
+CHAMPS DE BATAILLE ET TACTIQUES p. 44-59
+Cette section explique comment créer un champ de bataille attrayant à l’aide du terrain
+et d’objectifs, et utiliser des outils tactiques sous forme de stratagèmes et d’actions.
+
+13. TERRAIN������������������������������������������� p. 46
+14. OBJECTIFS���������������������������������������� p. 52
+
+15. STRATAGÈMES��������������������������������� p. 54
+16. ACTIONS������������������������������������������� p. 58
+
+RÈGLES AVANCÉES
+
+p. 60-75
+
+Cette section explique l’utilisation de types d’unités plus spécifiques, ainsi que la façon
+de renforcer votre armée avec des unités qui ne sont pas encore sur le champ de bataille.
+
+17. MONSTRES ET VÉHICULES��������������� p. 62
+18. TRANSPORTS����������������������������������� p. 64
+19. UNITÉS ATTACHÉES������������������������� p. 66
+20. RÉSERVES STRATÉGIQUES�������������� p. 68
+
+RÉFÉRENCES
+
+21. VOL ET ÉLAN��������������������������������������p. 70
+22. AUTRES RÈGLES ET APTITUDES�������� p. 72
+23. AÉRODYNES������������������������������������� p. 74
+
+p. 76-89
+
+Les aptitudes universelles pour de nombreuses unités et armes de Warhammer 40,000
+sont présentées ici, avec une introduction aux éléments de référence que l’on trouve
+dans l’appli Warhammer 40,000.
+
+24. APTITUDES DE BASE�������������������������p. 78
+
+APPENDICES DES RÈGLES��������������������� p. 86
+
+INDEX DES RÈGLES DE BASE���������������������������������������������� p. 89
+2
+
+INTRODUCTION
+4
+
+Bienvenue dans les Règles de Base de Warhammer 40,000. Les pages qui
+suivent contiennent tout ce que vous avez besoin de savoir pour livrer des
+batailles palpitantes dans la galaxie ravagée par la guerre du 41e millénaire.
+Warhammer 40,000 est un jeu de
+bataille sur table dans lequel chaque
+joueur dirige une armée de figurines
+Citadel qui représente les forces de
+l’Imperium ou de l’un de ses nombreux
+ennemis. Le jeu se déroule selon une
+série de rounds de bataille, lors desquels
+chaque joueur prend un tour décomposé
+en cinq phases. Au fil de ces phases, les
+joueurs déplaceront leurs forces sur le
+
+champ de bataille, et effectueront des
+attaques pour détruire leurs ennemis
+à l’aide de tirs mortels et de corps à
+corps impitoyables.
+Une bataille dure en général cinq rounds
+à l’issue desquels, en conjuguant talent,
+tactique et un peu de chance, un des
+joueurs sera déclaré vainqueur.
+
+Chaque partie de Warhammer 40,000 s’inscrit dans le cadre
+d’une mission, que vous devrez générer en premier lieu. Pour
+ce faire, vous utiliserez une pile de missions de Warhammer
+40,000. Chaque mission vous indiquera comment préparer
+la bataille et déployer vos forces, ainsi que les règles
+supplémentaires à respecter. Plus important encore, elle
+stipulera les conditions de victoire !
+Les missions demanderont aux joueurs de rassembler une
+armée à partir de leur collection de figurines Citadel, en
+précisant la taille de ces armées. L’appli Warhammer 40,000
+contient un guide à ce sujet. Rassembler une armée est un
+hobby à part entière, avec plus de vingt factions au choix et des
+thèmes à l’infini.
+Quelle que soit la faction que vous souhaitez collectionner et
+avec laquelle livrer des batailles, un Codex constitue un guide
+inestimable. Chaque Codex est le livre de référence pour sa
+faction, avec une profusion d’historique, d’illustrations et de
+photographies pour vous inspirer, ainsi que les règles qui
+cristallisent les styles de combat des figurines de cette faction
+et la façon d’en tirer le meilleur sur la table de jeu.
+Enfin, avant de disputer une partie de Warhammer 40,000,
+il faudra créer un champ de bataille avec du terrain. Vous pouvez
+utiliser n’importe quelle surface pour poser vos figurines et le
+terrain ; une table étant l’idéal. Votre mission précisera la taille
+du champ de bataille préconisé, et vous guidera pour placer le
+terrain en quantité souhaitable. Ce faisant, les joueurs peuvent
+recréer les zones de guerre cauchemardesques du 41e millénaire,
+qu’il s’agisse d’un monde hostile carnivore ou d’une cité ravagée.
+
+WARHAMMER
+40,000 : L’APPLI
+
+L’appli Warhammer 40,000 est le
+compagnon idéal de vos parties de
+Warhammer 40,000 ! Elle contient
+non seulement les Règles de Base
+agrémentées d’éléments de
+référence, mais vous permet
+aussi de créer facilement une
+liste d’armée et d’accéder aisément
+à vos règles de faction.
+L’appli Warhammer 40,000 est
+par ailleurs le meilleur endroit où
+trouver les dernières mises à jour
+pour votre faction, qu’il s’agisse
+d’historique supplémentaire ou
+de règles inédites.
+Sur les pages suivantes, les renvois
+au contenu additionnel de l’appli
+sont surlignés en vert, comme suit :
+► Exemple de Référence d’Appli
+
+Scannez le code ci-dessous pour
+installer dès maintenant l’appli
+Warhammer 40,000.
+
+Les pages suivantes contiennent les Règles de Base que tout
+joueur de Warhammer 40,000 doit connaître. Ce livre est votre
+guide indispensable pour disputer des batailles exaltantes qui
+donneront vie aux conflits désespérés du 41e millénaire. Il est
+temps de saisir vos dés et votre mètre-ruban, de raffermir votre
+détermination, et puissent vos victoires entrer dans la légende !
+
+5
+
+6
+
+RÈGLES ÉLÉMENTAIRES
+
+7
+
+CONCEPTS DE BASE
+
+Avant d’apprendre à déplacer vos guerriers sur le champ de bataille et attaquer
+l’ennemi lors de fusillades mortelles et de corps à corps sanglants, cette section
+présente des concepts de base propres à chaque bataille de Warhammer 40,000.
+
+ARMÉES 01.01
+
+Chaque joueur d’une partie de Warhammer 40,000 commande une
+armée faite d’unités de figurines. Vous contrôlez toutes les figurines
+de votre armée. Si une règle se réfère au “joueur en contrôle”, elle se
+réfère au joueur qui contrôle les figurines affectées par cette règle.
+
+UNITÉS ET FIGURINES 01.02
+
+Une unité peut compter une ou plusieurs figurines. Ces figurines
+se déplacent et combattent comme un groupe unique. Souvent,
+une figurine a un socle, qui fait partie d’elle au regard des règles.
+Les règles affectent parfois les unités ou les figurines “amies”
+ou “ennemies”, qui sont définies comme suit :
+▪ Les unités et les figurines amies sont celles de votre armée.
+▪ Les unités et les figurines ennemies sont celles de l’armée adverse.
+Si une règle affecte des unités ou des figurines sans spécifier
+s’il s’agit d’amis ou d’ennemis, cette règle affecte toute unité
+ou figurine, quelle que soit l’armée à laquelle elle appartient.
+Quand un effet ou une aptitude s’applique à une unité, il ou
+elle s’applique à toutes les figurines de ladite unité.
+
+JOUEUR ACTIF ET 
+JOUEUR ADVERSE 01.03
+
+À chaque instant, un joueur est le “joueur actif” et son adversaire
+est le “joueur adverse”. Le rôle de chaque joueur change au cours
+de la bataille, mais chaque joueur est toujours soit l’un, soit l’autre ;
+quand un joueur devient le joueur actif, son adversaire devient
+le joueur adverse, et vice-versa.
+Quand ce n’est le tour d’aucun joueur (ex. au début ou à la fin
+du round de bataille), le joueur qui prend le premier tour à
+chaque round de bataille est le joueur actif.
+Lorsque c’est le tour d’un joueur, celui-ci est le joueur actif,
+avec les exceptions suivantes :
+
+01
+8
+
+▪ Chaque fois qu’une unité est choisie pour être déplacée,
+le joueur en contrôle de cette unité est le joueur actif
+jusqu’à ce que ce mouvement se termine.
+▪ Chaque fois qu’une unité est choisie pour tirer ou choisie
+pour combattre, le joueur en contrôle de cette unité est
+le joueur actif jusqu’à ce que ces attaques soient résolues.
+++ LES INSTRUMENTS DE NOTRE SALUT SONT LA FOI ET LES BALLES ++
+
+MESURER LES DISTANCES 01.04
+
+À Warhammer 40,000, on mesure les distances en pouces ("). Vous
+pouvez mesurer les distances chaque fois que vous le souhaitez.
+Quand une règle se réfère à la position d’une figurine par rapport à
+autre chose sur le champ de bataille, sauf mention contraire, mesurez
+depuis ou jusqu’à la partie la plus proche du socle de cette figurine.
+
+DÉS 01.05
+
+Vous aurez besoin de plusieurs dés à six faces (qu’on abrège souvent
+en D6). Ces règles font référence à plusieurs jets de dés, comme :
+▪ 2+, 3+, etc. : 2+ signifie un résultat de 2 ou plus, 3+ signifie
+un résultat de 3 ou plus, etc.
+▪ 1-3, 4-6, etc. : Tout résultat inclus dans l’ensemble spécifié
+interagira avec la règle indiquée.
+▪ 2D6, 3D6, etc. : Jetez le nombre de D6 indiqué et additionnez
+les valeurs de chaque dé (ex. pour jeter 2D6, jetez deux D6
+et additionnez leurs valeurs respectives).
+▪ D3 : Jetez 1 D6 et divisez par deux le résultat (en arrondissant
+au supérieur).
+▪ D6+1, 2D6+3, etc. : Jetez le nombre de dés indiqué et ajoutez
+la valeur indiquée au résultat.
+
+JETS DE COMMANDEMENT 01.06
+
+Pour faire un jet de commandement pour une unité, son joueur
+en contrôle jette 2D6 : si le résultat est supérieur ou égal à une ou
+plusieurs des caractéristiques de Cd de cette unité, le jet réussit.
+Sinon, le jet échoue. La règle qui vous a demandé de faire ce jet de
+commandement décrira l’effet de la réussite ou de l’échec de ce jet.
+
+JETS D’ÉBRANLEMENT 01.07
+
+Pour faire un jet d’ébranlement pour une unité, son joueur en
+contrôle fait un jet de commandement pour elle (voir ci-dessus).
+▪ Si le jet réussit, cette unité ne devient pas ébranlée.
+▪ Si le jet échoue, cette unité, et chaque figurine qui
+s’y trouve, est ébranlée.
+Tant qu’une unité est ébranlée :
+▪ La caractéristique de Contrôle d’Objectif (CO) de toutes
+ses figurines est remplacée par “-” (02.02).
+▪ Son joueur en contrôle ne peut pas cibler cette unité
+avec des stratagèmes (15).
+▪ E lle n’est pas éligible pour entreprendre une action (16), et si elle
+avait entrepris une action, celle-ci ne peut pas être accomplie.
+
+VOIR AUSSI
+UNITÉS ET FIGURINES
+▪ Châssis 17.02
+
+JOUEUR ACTIF ET 
+JOUEUR ADVERSE
+
+► Règles de Joueur
+► Séquençage de Règles
+
+MESURER LES DISTANCES
+
+► Figurine/Unité la plus Proche
+► Quart de Table
+► Dans/À x" ou Moins et
+Entièrement Dans/À x" ou Moins
+
+DÈS
+
+► Réussite Automatique
+► Modifier les Jets de Dés
+► Relances
+► Tirs au Dé
+
+JETS D’ÉBRANLEMENT
+
+▪ Phase de Commandement 08.00
+► Jets d’Ébranlement Multiples
+
+MORAL SUR LE
+CHAMP DE BATAILLE
+
+Au fil de la bataille, le
+moral et l’organisation
+des troupes peuvent
+faillir. On vérifie cet
+état de fait à l’aide de
+jets d’ébranlement, le
+plus souvent à la phase
+de Commandement.
+Rater un tel jet illustre
+le courage amoindri
+d’une unité à cause
+des pertes ou d’autres
+circonstances, ce qui
+réduit son efficacité sur
+le terrain. De même,
+certaines règles vous
+demanderont de tester
+la réactivité d’une
+unité en faisant un
+jet de commandement.
+
+9
+
+FICHES TECHNIQUES
+
+Chaque unité a une fiche technique qui explique son fonctionnement au combat.
+Vous allez apprendre ici à utiliser les fiches techniques quand vous préparez
+votre armée et lorsque vous jouez.
+
+1. NOM DE LA FICHE TECHNIQUE 02.01
+
+3. APTITUDES 02.03
+
+Vous trouverez ici le nom de l’unité.
+
+Nombre d’unités ont des aptitudes
+qui s’appliquent pendant la partie.
+Elles seront décrites ici.
+
+2. PROFILS 02.02
+Regroupe les caractéristiques ci-dessous,
+qui vous indiquent la puissance des
+figurines de l’unité :
+Mouvement (M) : La vitesse à laquelle
+les figurines se déplacent sur le champ
+de bataille. Si une figurine a une
+caractéristique de M de “-”, on peut
+la placer sur le champ de bataille, mais
+elle ne peut pas se déplacer par ailleurs.
+Endurance (E) : La résistance de la
+figurine face aux dégâts physiques.
+Sauvegarde (Sv) : Présentée comme un résultat de dé (ex. 4+), elle indique la protection offerte à une figurine par son armure.
+Sauvegarde Invulnérable (SvIn) :
+Présentée comme un résultat de dé (ex. 4+).
+Certaines figurines sont protégées de façon
+moins conventionnelle en plus de leur
+armure physique (champs de force, réflexes
+surnaturels, etc.). Toutes les figurines n’ont
+pas une caractéristique de SvIn, mais
+quand c’est le cas, elle sera indiquée ici.
+Points de Vie (PV) : Les points de vie
+représentent la quantité de dégâts qu’une
+figurine peut subir avant d’être détruite.
+Si la caractéristique de Points de Vie d’une
+figurine est réduite à 0, elle est détruite.
+Commandement (Cd) : Présenté comme
+un résultat de dé (ex. 7+), il dénote le
+courage, la détermination et le contrôle
+de soi d’une figurine.
+
+02
+10
+
+Contrôle d’Objectif (CO) : L’efficacité avec
+laquelle une figurine contrôle un objectif
+sur le champ de bataille. Si une figurine
+a une caractéristique de CO de “-”, elle
+ne peut pas du tout contrôler d’objectif.
+
+4. ARMES 02.04
+Une arme a les caractéristiques suivantes :
+Portée (P) : La distance à laquelle
+l’arme peut tirer. Les armes qui ont une
+caractéristique de P de “Mêlée” sont des
+armes de mêlée.
+Attaques (A) : Le nombre de dés d’attaque
+jetés chaque fois que l’arme est utilisée.
+Capacité de Tir (CT) : Présentée comme
+un résultat de dé (ex. 4+), elle indique
+la précision du porteur avec l’arme de
+tir concernée.
+Capacité de Combat (CC) : Présentée
+comme un résultat de dé (ex. 4+), elle
+reflète le talent du porteur à manier
+l’arme de mêlée concernée.
+Force (F) : Plus la caractéristique de F d’une
+arme est élevée, plus elle a des chances de
+blesser un adversaire.
+Pénétration d’Armure (PA) : Présentée
+comme un modificateur à un jet de dé
+(ex. -1). Plus le modificateur est élevé,
+plus l’arme a une chance de passer les
+défenses de la cible.
+Dégâts (D) : La quantité de dégâts infligés
+par une attaque.
+
+5. MOTS-CLÉS 02.05
+Chaque fiche technique a une liste de
+mots-clés, divisée en mots-clés de Faction
+et autres mots-clés. Les premiers servent
+à choisir les figurines à inclure dans une
+armée, mais hormis cela, tous fonctionnent
+de la même manière. Les mots-clés apparaissent en majuscules au FORMAT MOT-CLÉ.
+
+Certaines règles sont liées à un ou plusieurs
+mots-clés. Par exemple, une règle peut
+stipuler qu’elle s’applique aux unités
+d’INFANTERIE. Ceci signifie qu’elle s’applique seulement aux unités qui ont le mot-clé
+INFANTERIE. Un mot-clé fonctionne de la
+même façon, qu’il soit accordé au singulier
+ou au pluriel, au masculin ou au féminin.
+
+VOIR AUSSI
+
+6. COMPOSITION D’UNITÉ
+ET AUTRES RÈGLES 02.06
+
+▪ Aptitudes d’Aura 22.01
+▪ Aptitudes de Faction 22.02
+▪ Aptitudes Psychiques 22.03
+▪ Aptitudes d’Équipement 22.04
+
+PROFILS ET ARMES
+
+► Modificateurs de Caractéristique
+► Détruit
+► Caractéristiques Aléatoires
+
+APTITUDES
+
+Cette section détaille le nombre et le
+type de figurines dans l’unité. Chacune
+de ces figurines aura un ensemble
+d’équipement par défaut, qui sera indiqué
+ici. La section peut aussi indiquer d’autres
+règles, comme les unités qu’une unité
+de meneur peut rejoindre, ou celles qui
+peuvent embarquer dans un TRANSPORT.
+
+MOTS-CLÉS
+
+► Unités à Mots-clés Disparates
+
+7. OPTIONS D’ÉQUIPEMENT 02.07
+Certaines fiches techniques ont une
+liste d’options d’équipement. Quand
+vous incluez une telle unité dans votre
+armée, vous pouvez utiliser ces options
+pour remplacer les armes et autres
+équipements des figurines de l’unité.
+
+1
+
+BOY Z
+
+2
+
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+5
+
+5+
+
+1
+
+7+
+
+2
+
+BOYZ
+
+6"
+
+5
+
+5+
+
+2
+
+7+
+
+2
+
+BOSS NOB
+
+ARMES DE TIR
+
+4
+
+Fling’ kustom [TIR RAPIDE 2]
+Kombi-rokette
+Kombi-fling’
+Fling’ [TIR RAPIDE 1]
+Kalibr’ [COMBAT RAPPROCHÉ]
+
+ARMES DE MÊLÉE
+Gros kikoup’
+Kikoup’
+
+7
+
+Les Boyz chargent en immenses bandes
+désordonnées sous
+la houlette de musculeux Boss Nobz.
+Tout en faisant s’abattre
+des grêles de dakka aussi imprécises
+que généreuses, ils
+foncent vers l’ennemi avant de se jeter
+dans le corps à corps
+où leur masse musculaire, leur férocité
+et leurs cruels kikoup’
+ne font qu’une bouchée de leurs adversa
+ires.
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+18"
+
+D
+
+4
+
+5+
+
+APTITUDES
+
+4
+
+0
+
+1
+
+FACTION : Waaagh!
+
+24"
+
+1
+
+5+
+
+10
+
+-2
+
+24"
+
+3
+
+2
+
+5+
+
+4
+
+0
+
+1
+
+18"
+
+2
+
+5+
+
+4
+
+0
+
+12"
+
+1
+
+1
+
+5+
+
+4
+
+0
+
+1
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+3
+
+3+
+
+7
+
+-1
+
+Mêlée
+
+2
+
+3
+
+3+
+
+4
+
+-1
+
+1
+
+OPTIONS D’ÉQUIPEMENT
+fling’ kustom par 1 kombi-fling’ et 1
+
+; EXPLOSIFS; BOYZ
+
+3
+
+COMPOSITION D’UNITÉ
+
+6
+
+▪ 1 Boss Nob
+▪ 9 Boyz
+Le Boss Nob est équipé de : 1 kalibr’
+; 1 fling’ kustom ;
+1 gros kikoup’
+Chaque Boy est équipé de : 1 kalibr’
+
+▪ Le Boss Nob peut remplacer son
+
+MOTS-CLÉ S : INFANTERIE; LIGNE; BANDE
+
+Prenez les Morceaux d’Choix : À la fin
+de votre phase de
+Commandement, si cette unité contrôle
+un objectif, cet
+objectif est sécurisé par votre armée.
+
+; 1 fling’ ; 1 kikoup’
+
+kombi-rokette.
+
+5
+
+MOTS-CLÉ S DE FACTION :
+
+ORKS
+
+11
+
+MOUVEMENT
+
+Pendant une bataille, vous déplacerez vos figurines en les choisissant et en
+changeant leur position sur le champ de bataille. Les principes du mouvement
+sont expliqués ici.
+
+DÉPLACER DES UNITÉS 03.01
+
+Une unité peut faire plusieurs types de mouvement. Chacun définit
+quelles unités sont éligibles pour le faire, quelle est sa distance
+maximale ou sa distance de placement, et les conditions requises.
+Chaque fois que vous déplacez une unité, vous pouvez déplacer
+une ou plusieurs de ses figurines, une à la fois, en ligne droite
+et/ou en pivotant, autant de fois que vous le souhaitez.
+Chaque fois que vous déplacez une figurine, sauf mention contraire :
+▪ Elle peut se déplacer à travers les figurines amies.
+▪ Elle peut se déplacer à travers n’importe quel espace par
+lequel son socle peut passer.
+▪ On ne peut déplacer son socle à travers des figurines ennemies.
+▪ Son socle ne peut pas franchir le bord du champ de bataille.
+▪ Toutes les conditions “en se déplaçant” doivent être remplies.
+
+DÉPLACER UNE FIGURINE EN LIGNE DROITE
+Chaque fois que vous déplacez une figurine en ligne droite,
+déplacez-la à l’horizontale sur le champ de bataille. Mesurez
+à partir du même point de son socle du début à la fin de ce
+mouvement, et ajoutez cette distance à n’importe quelle distance
+dont elle s’est déplacée depuis que son unité a commencé ce
+mouvement. La distance parcourue ne peut pas dépasser la
+distance maximale de ce type de mouvement.
+
+FAIRE PIVOTER UNE FIGURINE
+Chaque fois que vous faites pivoter une figurine, faites-la
+pivoter comme vous le souhaitez sur le centre de son socle
+en la maintenant debout. Notez que faire pivoter une figurine
+ne compte pas dans la distance qu’elle a parcourue.
+
+FINIR UN MOUVEMENT
+Après avoir fini de placer toutes les figurines d’une unité et/ou de
+déplacer toutes les figurines que vous vouliez déplacer dans une
+unité, vérifiez que toutes les conditions suivantes sont remplies :
+▪ Si l’unité est sur le champ de bataille, elle est en cohésion (03.03).
+▪ Aucune figurine de l’unité n’est sur une autre ni à travers une
+surface d’un élément de terrain (ex. un mur ou un plafond).
+▪ Toutes les conditions “après s’être déplacé” sont remplies.
+
+03
+12
+
+Si une condition n’est pas remplie, l’unité ne peut pas faire ce mouvement et on remet ses figurines là où elles étaient avant son commencement. Sinon, après avoir résolu les règles de la section “après
+s’être déplacé” de ce type de mouvement, le mouvement est fini.
+
+++ NOUS NE NOUS FERONS PAS QUE RÉSISTER – NOUS VAINCRONS ++
+
+MOUVEMENT EN LIGNE DROITE
+
+VOIR AUSSI
+
+3"
+
+3"
+
+Les deux figurines montrées ici peuvent se
+déplacer d’une distance maximale de 6".
+Elles se déplacent toutes les deux de 3" en
+ligne droite, puis de 3" selon une autre ligne
+droite, pour un mouvement total de 6".
+
+▪ Châssis 17.02
+▪ Monstres et Véhicules 17.00
+▪ Se Déplacer à la Verticale 13.06
+► Mouvement Aléatoire
+▪ Réserves Stratégiques 20.00
+▪ Terrain 13.00
+▪ Transports 18.00
+
+TYPES DE MOUVEMENT
+
+3"
+
+3"
+
+▪ Mouvement d’Avance 09.06
+▪ Mouvement de Charge 11.04
+▪ Mouvement de Consolidation 12.08
+▪ Mouvement de Débarquement 18.04
+▪ Mouvement de Débarquement
+d’Urgence 18.05
+▪ Mouvement de Retraite 09.07
+▪ Mouvement d’Arrivée 20.04
+▪ Mouvement Normal 09.05
+▪ Mouvement d’Insertion 12.03
+▪ Mouvement d’Éclaireur 24.32
+▪ Mouvement d’Élan 21.02
+
+PIVOT
+Cette figurine peut se déplacer d’une
+distance maximale de 12". Elle se
+déplace selon une série de lignes
+droites et de pivots, comme suit :
+
+C
+
+A) Mouvement de 6" en ligne droite
+B) Pivot
+
+D
+
+C) Mouvement de 6" en ligne droite
+D) Pivot
+Elle s’est déplacée de 12" au total.
+
+B
+A
+
+Les figurines sans socle pivotent sur
+leur axe central (voir Châssis, 17.02).
+
+13
+
+MOUVEMENT
+
+SI VOUS NE POUVEZ 
+PAS PLACER UNE UNITÉ
+
+Cette section explique
+comment placer vos
+unités sur le champ
+de bataille. Si vous
+le faites suite à un
+type de mouvement,
+et s’il faut ramener les
+figurines d’une unité à
+leur position précédente
+car il n’est pas possible
+de toutes les placer, on
+considère que l’unité
+n’a pas été choisie pour
+faire ce mouvement.
+Ainsi, elle pourra être
+choisie pour faire un
+mouvement plus tard,
+et alors soit tenter un
+autre placement, soit
+rester immobile (09.04).
+
+QU’EST-CE QUE
+LA COHÉSION ?
+
+La cohésion empêche
+les figurines de la
+même unité d’être
+trop éloignées les
+unes des autres sur le
+champ de bataille, et
+assure qu’elles sont
+placées et terminent
+n’importe quel type
+de mouvement
+sous la forme d’un
+unique groupe.
+
+PLACEMENT 03.02
+
+Avant que vos unités puissent se déplacer et attaquer, il faudra
+d’abord les placer sur le champ de bataille. Ceci se produit en
+général quand vous déployez votre armée pour la bataille,
+mais aussi dans d’autres circonstances.
+Chaque fois qu’une règle vous demande de placer une unité,
+placez ses figurines sur le champ de bataille de sorte que :
+▪ L’unité est en cohésion (voir ci-dessous).
+▪ L’unité est non engagée (voir ci-dessous).
+▪ Les autres conditions et restrictions sont respectées.
+Si vous ne pouvez pas placer toutes les figurines d’une unité, retirez
+l’unité du champ de bataille et remettez-la à sa position d’origine
+(ex. en réserve stratégique ou embarquée dans un TRANSPORT).
+
+COHÉSION 03.03
+
+Une unité qui contient plus d’une figurine doit être placée
+et terminer n’importe quel type de mouvement en cohésion.
+Une unité est en cohésion si les deux conditions suivantes
+s’appliquent à toutes ses figurines :
+▪ C haque figurine de l’unité est à 2" ou moins à l’horizontale et à 5"
+ou moins à la verticale d’au moins une autre figurine de l’unité.
+▪ C haque figurine de l’unité est à 9" ou moins à l’horizontale et à 5"
+ou moins à la verticale de toutes les autres figurines de l’unité.
+
+RECOUVRER SA COHÉSION
+À l’étape de Fin de Tour du tour de chaque joueur, si une
+ou plusieurs unités sur le champ de bataille ne sont pas en
+cohésion, les joueurs en contrôle de ces unités doivent en
+retirer des figurines, une à la fois, jusqu’à ce que ces unités
+soient à nouveau en cohésion. Les figurines ainsi retirées sont
+détruites, mais ne déclenchent aucune règle qui s’applique
+quand une figurine est détruite.
+QU’EST-CE QUE
+L’ENGAGEMENT ?
+
+03
+14
+
+Quand des figurines de
+camps adverses sont à
+portée d’engagement
+l’une de l’autre, elles
+sont capables de
+combattre lors de corps
+à corps cruels, si bien
+qu’à part lorsqu’elles
+ont l’intention de faire
+des attaques de mêlée,
+les figurines feraient
+mieux de rester hors
+d’atteinte de l’ennemi
+
+ENGAGEMENT 03.04
+
+La portée d’engagement d’une figurine est la zone du champ
+de bataille à 2" ou moins à l’horizontale et à 5" ou moins à la
+verticale d’elle.
+▪ Tant qu’une figurine amie est à portée d’engagement d’une
+ou plusieurs figurines ennemies, ces figurines – et les unités
+auxquelles elles appartiennent – sont engagées les unes
+avec les autres.
+▪ Tant qu’une unité ne contient aucune figurine engagée,
+cette unité est non engagée.
+
+COHÉSION
+
+Chaque figurine de cette
+unité est à 2" ou moins d’au
+moins une autre figurine de
+son unité, et chaque figurine
+est à 9" ou moins de toutes
+les autres figurines de son
+unité. Cette unité est donc
+en cohésion.
+
+2"
+1"
+2"
+1"
+
+½"
+
+1"
+1 ½"
+
+½"
+
+9"
+1"
+1"
+
+ENGAGEMENT
+
+2"
+
+Ces deux unités ont au moins
+une figurine à 2" ou moins de
+l’unité adverse, elles sont donc
+engagées l’une avec l’autre.
+
+2"
+
+++ L’ARME NE SAURAIT SE SUBSTITUER AU ZÈLE ++
+
+15
+
+EFFECTUER DES ATTAQUES
+04
+16
+
+Pendant la bataille, vos unités tireront sur l’ennemi et le combattront, en faisant
+des attaques avec leurs armes. Cette section vous explique comment effectuer
+des attaques avec vos figurines.
+Chaque fois qu’une unité tire ou combat, le joueur actif suit
+ces étapes :
+
+1.	 CHOISIR LES ARMES
+2.	 CHOISIR LES CIBLES
+3.	 RÉSOUDRE LES ATTAQUES
+FIGURINE SANS 
+ARME DE TIR/MÊLÉE
+
+Une figurine qui n’a
+aucune arme de tir
+ne peut pas effectuer
+d’attaque de tir, et une
+figurine qui n’a aucune
+arme de mêlée ne peut
+pas effectuer d’attaque
+de mêlée.
+
+CHOISIR LES CIBLES
+
+Quand vous tirez
+ou combattez, vous
+pouvez choisir
+différentes cibles
+pour chaque arme.
+Si vous ne pouvez
+pas choisir de cible
+pour une arme, ou si
+vous décidez de ne
+pas choisir de cible
+pour une arme de tir,
+la figurine dotée de
+l’arme n’effectuera pas
+d’attaque avec celle-ci.
+
+ARMES DE POING
+
+Certaines figurines
+sont dotées d’armes de
+[COMBAT  RAPPROCHÉ]
+en plus d’autres
+armes à feu. Ces
+figurines peuvent faire
+exception aux règles
+de cette section, car
+vous ne pourrez peutêtre pas choisir toutes
+leurs armes pour
+effectuer des attaques.
+
+1. CHOISIR LES ARMES 04.01
+
+Pour chaque figurine de l’unité attaquante, choisissez les
+armes avec lesquelles la figurine effectuera des attaques.
+Les figurines effectuent des attaques de tir avec des armes
+de tir, et des attaques de mêlée avec des armes de mêlée.
+
+EN TIRANT
+Vous pouvez choisir une ou plusieurs armes de tir dont
+dispose la figurine.
+
+EN COMBATTANT
+Vous devez choisir une seule arme de mêlée dont
+dispose la figurine.
+
+2. CHOISIR LES CIBLES 04.02
+Pour chaque arme choisie :
+
+EN TIRANT
+Choisissez comme cible de cette arme une seule unité ennemie.
+Sauf mention contraire, chaque cible doit être :
+▪ Visible de la figurine qui dispose de cette arme (06.01).
+▪ À portée de cette arme.
+▪ Non engagée.
+
+EN COMBATTANT
+Choisissez comme cibles de cette arme une ou plusieurs unités
+ennemies :
+▪ Chaque cible doit être engagée avec la figurine qui dispose
+de cette arme.
+▪ Vous ne pouvez pas choisir plus de cibles que la caractéristique
+d’A de cette arme.
+
+++ UN ESPRIT ÉTRANGER NE PEUT PAS RECEVOIR LA BÉNÉDICTION DE L’EMPEREUR ++
+
+3. RÉSOUDRE LES ATTAQUES 04.03
+Résolvez les attaques selon la séquence suivante :
+
+1. Choisissez l’Unité Ennemie : Choisissez une des
+unités ennemies ciblées par une ou plusieurs armes.
+2. Rassemblez les Dés d’Attaque : Choisissez une arme ciblant
+l’unité et n’ayant pas déjà été utilisée pour effectuer des attaques
+contre elle, et rassemblez autant de D6 que la caractéristique d’A
+de cette arme. Ce sont des dés d’attaque : chacun représente
+une attaque faite par une figurine attaquante avec cette arme.
+Si une ou plusieurs autres armes ciblant l’unité effectuent des
+attaques identiques à l’arme choisie (voir ci-dessous) et si ces
+armes n’ont pas déjà été utilisées pour effectuer des attaques
+contre cette cible, elles peuvent le faire maintenant, et vous
+rassemblez également les dés d’attaque de ces armes (ex. pour
+trois armes effectuant des attaques identiques, chacune avec
+une caractéristique d’A de 2, rassemblez un total de six D6).
+3. Résolvez les Dés d’Attaque : Résolvez la séquence d’attaque
+(05) pour tous les dés d’attaque que vous venez de rassembler.
+4. Autres Attaques : Suivez la première des instructions ci-dessous
+qui s’applique :
+
+VOIR AUSSI
+CHOISIR LES ARMES
+
+▪ [COMBAT RAPPROCHÉ] 24.07
+▪ [ATTAQUES BONUS] 24.11
+► Profils d’Arme Multiples
+
+CHOISIR LES CIBLES
+
+▪ Châssis 17.02
+▪ Tirer sur les Monstres et les
+Véhicules Engagés 17.03
+
+RÉSOUDRE LES ATTAQUES
+► Caractéristiques Aléatoires
+► Cible n’Étant plus
+Éligible ni Viable
+
+S’il y a une ou plusieurs armes ciblant la même unité et n’ayant
+
+� pas déjà été utilisées pour effectuer des attaques, retournez à
+l’étape Rassemblez les Dés d’Attaque.
+
+Sinon, s’il y a une ou plusieurs autres armes ayant des attaques
+
+� non résolues ciblant une unité différente, retournez à l’étape
+Choisissez l’Unité Ennemie.
+
+Sinon, si toutes les armes ont été utilisées pour faire toutes leurs
+
+� attaques, cette séquence se termine et les attaques de l’unité ont
+été résolues.
+
+ATTAQUES IDENTIQUES
+Les attaques identiques sont celles ayant les mêmes
+caractéristiques de CT/CC, F, PA et D, et qui sont affectées
+par les mêmes règles et aptitudes applicables.
+
+RÉPARTIR LES ATTAQUES DE MÊLÉE
+En choisissant des cibles, si vous choisissez plus d’une unité
+comme cible d’une arme de mêlée, vous devez répartir les
+attaques de cette arme entre ces unités ciblées. Pour ce
+faire, annoncez combien d’attaques de cette arme seront
+effectuées contre chaque unité (vous devez déclarer au
+moins une attaque par unité ciblée).
+À l’étape Rassemblez les Dés d’Attaque, pour chaque arme
+qui répartit ses attaques, rassemblez autant de dés d’attaque
+pour cette arme que le nombre d’attaques que vous avez
+annoncé contre la cible concernée avec cette arme.
+
+17
+
+SÉQUENCE D’ATTAQUE
+
+Chaque fois qu’une figurine effectue des attaques, vous suivrez la séquence
+de cette section pour voir si elle inflige des dégâts.
+QUAND CETTE
+SÉQUENCE SE 
+TERMINE-T-ELLE ?
+
+Si une attaque échoue
+ou inflige des dégâts,
+cette séquence se
+termine pour cette
+attaque. Quand toutes
+les attaques ont soit
+échoué soit infligé
+des dégâts, cette
+séquence se termine
+et ces attaques ont
+été résolues.
+
+TOUCHES CRITIQUES ET
+BLESSURES CRITIQUES
+Les touches critiques
+demeurent des
+touches, et les
+blessures critiques
+demeurent des
+blessures. En plus de
+ceci, d’autres règles et
+aptitudes sont parfois
+déclenchées par
+une touche critique
+ou une blessure
+critique, comme
+[TOUCHES   FATALES]
+et [BLESSURES
+DÉVASTATRICES] (24).
+
+Chaque fois qu’on demande au joueur actif de résoudre
+la séquence d’attaque, il suit les étapes ci-dessous.
+À chaque étape, s’il y a plus d’un dé à jeter, faites
+tous ces jets simultanément.
+
+1.	 JETS DE TOUCHE
+2.	 JETS DE BLESSURE
+3.	 JETS DE SAUVEGARDE
+4.	 INFLIGER DES DÉGÂTS
+
+1. JETS DE TOUCHE 05.01
+
+Faites 1 jet de touche pour chaque dé d’attaque en jetant 1 D6.
+Pour chaque résultat, vérifiez s’il échoue ou si c’est une touche
+selon la première condition ci-dessous qui s’applique :
+
+�
+
+non modifié
+
+ÉCHOUE
+
+�
+
+non modifié
+
+TOUCHE CRITIQUE
+
+Supérieur ou égal à la caractéristique
+de CT/CC de l’attaque
+
+�
+
+� Tout autre résultat
+
+18
+
+ÉCHOUE
+
+2. JETS DE BLESSURE 05.02
+
+Faites 1 jet de blessure pour chaque touche en jetant 1 D6.
+Pour chaque résultat, vérifiez s’il échoue ou si c’est une blessure
+selon la première condition ci-dessous qui s’applique :
+
+�
+
+non modifié
+
+ÉCHOUE
+
+�
+
+non modifié
+
+BLESSURE CRITIQUE
+
+�
+
+05
+
+TOUCHE
+
+Supérieur ou égal au résultat requis
+ci-dessous :
+
+BLESSURE
+
+FORCE DE L’ATTAQUE CONTRE 
+ENDURANCE DE LA CIBLE
+
+RÉSULTAT 
+REQUIS
+
+La Force est DEUX FOIS (ou plus de deux fois)
+l’Endurance
+
++
+
+La Force est SUPÉRIEURE à l’Endurance
+
++
+
+La Force est ÉGALE à l’Endurance
+
++
+
+La Force est INFÉRIEURE à l’Endurance
+
++
+
+La Force est LA MOITIÉ (ou moins de la moitié)
+de l’Endurance
+
++
+
+� Tout autre résultat
+
+++ LE SAGE APPREND DE LA MORT DES AUTRES ++
+
+ÉCHOUE
+
+3. JETS DE SAUVEGARDE 05.03
+Le joueur adverse résout la séquence suivante :
+
+1. Création des Groupes : Répartissez toutes les figurines de l’unité
+cible dans les groupes suivants, autant de fois que nécessaire :
+▫ 1 groupe pour chaque figurine de PERSONNAGE.
+▫ 1 groupe pour chaque autre figurine ayant les mêmes
+caractéristiques de PV, Sv et SvIn.
+2. Ordre d’Allocation : Annoncez l’ordre dans lequel on allouera les
+attaques à ces groupes, en appliquant tous les points suivants :
+▫ Si un groupe (hormis les groupes de PERSONNAGES) inclut
+une figurine ayant perdu un ou plusieurs points de vie,
+ce groupe doit être le premier dans l’ordre d’allocation.
+▫A
+ ucun groupe de PERSONNAGES ne peut précéder un groupe
+n’étant pas de PERSONNAGES dans l’ordre d’allocation.
+▫ Dans l’ordre d’allocation, les groupes de PERSONNAGES qui
+incluent une figurine ayant perdu un ou plusieurs points de
+vie passent avant ceux qui n’incluent aucune figurine blessée.
+3. Faites les Jets de Sauvegarde : Le joueur adverse fait 1 jet de sauvegarde pour chaque attaque qui a blessé la cible en jetant 1 D6.
+
+4. INFLIGER DES DÉGÂTS 05.04
+
+Le joueur adverse résout la séquence suivante pour chaque jet
+de sauvegarde, du résultat le plus bas au plus élevé, jusqu’à avoir
+résolu toutes les attaques ou avoir détruit toutes les figurines de
+l’unité ; dans ce dernier cas, les attaques en excès sont perdues.
+1. Choisissez la Figurine : Choisissez 1 figurine dans le groupe
+d’allocation actuel (voir à droite) ; il doit s’agir d’une figurine
+qui a perdu un ou plusieurs points de vie si possible.
+2. Vérifiez le Jet de Sauvegarde : Pour chaque résultat, vérifiez
+si l’attaque inflige des dégâts ou échoue selon la première
+condition ci-dessous qui s’applique :
+
+�
+
+non modifié
+
+�
+
+Sauvegarde Invulnérable : Les figurines
+du groupe d’allocation actuel ont une
+caractéristique de SvIn et le résultat est
+supérieur ou égal à cette caractéristique.
+
+�
+
+Sauvegarde et PA : Après avoir modifié le
+résultat avec la caractéristique de PA de
+l’arme qui attaque, il est supérieur ou égal
+à la caractéristique de Sv des figurines du
+groupe d’allocation actuel.
+
+� Tout autre résultat
+
+VOIR AUSSI
+
+► Détruit
+► Caractéristiques Modifiées
+► Modifier les Dégâts
+► Modifier les Jets de Dés
+► Caractéristiques Aléatoires
+
+GROUPE 
+D’ALLOCATION ACTUEL
+
+Le premier groupe dans
+l’ordre d’allocation
+commence en tant
+que groupe actuel.
+Une fois que toutes les
+figurines d’un groupe
+d’allocation sont
+détruites, le groupe
+suivant dans l’ordre
+d’allocation devient
+le groupe actuel.
+
+INFLIGE DES DÉGÂTS
+ÉCHOUE
+
+ÉCHOUE
+
+Exemple : Une caractéristique de PA
+de -1 modifiera un jet de sauvegarde
+de 3 en 2. Pour les figurines ayant une
+caractéristique de Sv de 2+ ou meilleure,
+cette attaque échouera.
+
+INFLIGE DES DÉGÂTS
+
+3. Résolvez les Dégâts : Si l’attaque inflige des dégâts, la figurine
+choisie perd autant de points de vie que la caractéristique de D
+de l’attaque. Si ceci réduit les points de vie restants de cette
+figurine à 0 ou moins, elle est détruite.
+
+19
+
+EXEMPLES DE SÉQUENCE D’ATTAQUE
+
+EFFECTUER DES ATTAQUES
+
+PB
+X3
+
+PB
+
+X5
+
+B
+
+BL
+
+B
+
+1. CHOISIR LES ARMES
+L’unité ROUGE attaque. On choisit les armes suivantes
+avec lesquelles effectuer des attaques :
+▪ 2 bolters (B)
+
+▪ 2 pistolets bolters (PB)
+▪ 1 bolter lourd (BL)
+
+2. CHOISIR LES CIBLES
+L’unité BLEUE est choisie comme cible. L’unité est visible de
+toutes les figurines de l’unité attaquante. Toutes les armes
+choisies sont à portée, à l’exception d’un pistolet bolter.
+Par conséquent, cette arme n’effectuera aucune attaque.
+3. RÉSOUDRE LES ATTAQUES
+Il n’y a qu’une seule unité ennemie ciblée, donc le joueur
+en contrôle rassemble à présent les dés d’attaque :
+
+05
+20
+
+▪ Cinq dés d’attaque sont rassemblés pour les bolters
+et le pistolet bolter, qui ont une caractéristique
+d’A de 2 et 1 respectivement, et effectuent tous
+des attaques identiques.
+▪ Trois dés d’attaque sont rassemblés pour le bolter lourd,
+qui a une caractéristique d’A de 3 mais n’effectue pas des
+attaques identiques.
+
+RÉSOUDRE LES DÉS D’ATTAQUE
+
+RÉSOUDRE D’AUTRES ATTAQUES
+
+X3
+
+PB
+
+X5
+
+B
+
+BL
+
+B
+1.
+1.
+2.
+
+3.
+
+2.
+
+3.
+
+-1 au Jet de
+Sauvegarde
+
+1. JETS DE TOUCHE
+Le joueur en contrôle choisit d’effectuer d’abord cinq jets de
+touche pour les bolters et pistolet bolter. La caractéristique de
+CT des armes est de 3+. Quatre des attaques touchent la cible.
+
+1. JETS DE TOUCHE
+Le joueur en contrôle effectue ensuite trois jets de touche
+pour le bolter lourd. La caractéristique de CT de l’arme
+est de 4+. Deux des attaques touchent la cible.
+
+2. JETS DE BLESSURE
+Le joueur en contrôle effectue quatre jets de blessure.
+Les armes ont une caractéristique de F de 4 et l’unité cible
+a une caractéristique d’E de 3, il faut donc des jets de 3+
+pour blesser. Trois des attaques blessent la cible.
+
+2. JETS DE BLESSURE
+Le joueur en contrôle effectue deux jets de blessure.
+L’arme a une a caractéristique de F de 5, il faut donc des
+jets de 3+ pour blesser. Les deux attaques blessent la cible.
+
+3. JETS DE SAUVEGARDE
+Le joueur en contrôle de l’unité cible effectue trois
+jets de sauvegarde.
+4. INFLIGER DES DÉGÂTS
+▪ Le résultat le plus bas est inférieur aux caractéristiques
+de SvIn et de Sv de la cible, donc cette attaque inflige
+des dégâts. Ceci réduit la figurine à laquelle l’attaque
+a été allouée à 0 point de vie, ce qui la détruit.
+▪ Le second résultat le plus bas est inférieur à la
+caractéristique de SvIn de la cible, mais supérieur à
+sa caractéristique de Sv de 3+ ; cette attaque échoue.
+
+3. JETS DE SAUVEGARDE
+Le joueur en contrôle de l’unité cible effectue deux jets
+de sauvegarde.
+4. INFLIGER DES DÉGÂTS
+▪ Le résultat le plus bas, une fois modifié par la
+caractéristique de PA de -1 de l’arme qui attaque,
+est inférieur à la caractéristique de Sv de 3+ de la cible,
+donc cette attaque inflige des dégâts. Ceci réduit la
+figurine à laquelle l’attaque a été allouée à 0 point
+de vie, ce qui la détruit.
+▪ L’autre résultat est supérieur à la caractéristique
+de SvIn de 5+ de la cible ; cette attaque échoue.
+
+▪ L’autre résultat est supérieur à la caractéristique de SvIn
+de 5+ de la cible ; cette attaque échoue elle aussi.
+
+++ ATTISÉE PAR LE CONFLIT, LA FOI PEUT DÉPLACER DES MONTAGNES ++
+
+21
+
+EXEMPLES DE SÉQUENCE D’ATTAQUE
+
+ATTAQUER DES UNITÉS ATTACHÉES
+
+X1
+
+B
+B
+
+B
+
+B
+
+PP
+
+B
+B
+
+X14
+
+1. CHOISIR LES ARMES
+L’unité ROUGE attaque. On choisit les armes
+suivantes avec lesquelles effectuer des
+attaques :
+▪ 1 pistolet à plasma (PP)
+▪ 2 bolters lourds (BL)
+
+22
+
+BL
+
+B
+
+▪ 7 bolters (B)
+
+05
+
+BL
+
+2. CHOISIR LES CIBLES
+L’unité BLEUE est choisie comme cible. Il s’agit
+d’une unité attachée (19) constituée d’une unité
+de Séraphines et de Sainte Celestine (avec ses
+deux Geminae Superia). L’unité est visible de
+toutes les figurines de l’unité attaquante et
+toutes les armes choisies sont à portée.
+
+X6
+
+3. RÉSOUDRE LES ATTAQUES
+Il n’y a qu’une seule unité ennemie ciblée, donc
+le joueur en contrôle rassemble à présent les
+dés d’attaque. Il décide de résoudre d’abord les
+attaques des bolters lourds, qui ont chacun une
+caractéristique d’A de 3, et rassemble dont six
+dés d’attaque.
+Les dés d’attaque pour les armes restantes seront
+rassemblés une fois les attaques des bolters
+lourds résolues (voir ci-contre), comme suit :
+▪ Quatorze dés d’attaque pour les bolters, qui
+ont chacun une caractéristique d’A de 2.
+▪ Un dé d’attaque pour le pistolet à plasma,
+qui a une caractéristique d’A de 1.
+
+GROUPES D’ALLOCATION
+
+BL
+BL
+
+Jets de
+Sauvegarde
+
+2
+
+2
+2
+1
+1. CRÉER DES GROUPES ET ANNONCER L’ORDRE
+Le joueur en contrôle de l’unité cible la répartie
+en groupes : un incluant Sainte Célestine, un
+incluant les Geminae Superia, et un incluant
+les Séraphines. Il annonce ensuite l’ordre
+d’allocation, en choisissant d’abord les Geminae
+Superia (1), en espérant que leurs meilleures
+caractéristiques de Sv et de SvIn encaisseront
+les attaques. Les Séraphines doivent être
+choisies en deuxième (2), car Sainte Célestine
+est une figurine de PERSONNAGE et doit donc être
+la dernière dans l’ordre annoncé (3).
+2. RÉSOUDRE LES DÉS D’ATTAQUE
+Les attaques des bolters lourds blessent la cible
+cinq fois, donc le joueur en contrôle de l’unité
+cible effectue cinq jets de sauvegarde.
+
+2
+
+2
+3
+
+1
+
+Les attaques sont résolues une à la fois, du
+jet de sauvegarde le plus bas au plus élevé :
+▪ Les deux résultats de 1 sont alloués en
+premier, au groupe d’allocation actuel
+(les Geminae Superia). Ils infligent tous
+deux des dégâts, et les deux Geminae Superia
+sont détruites.
+▪ Le résultat de 3 est à présent alloué aux
+Séraphines, qui deviennent le groupe
+d’allocation actuel. Modifié par la
+caractéristique de PA de -1 de l’arme qui
+attaque, ceci inflige aussi des dégâts, et,
+détruit une figurine de Séraphine.
+▪ Les attaques restantes échouent, et aucun
+autre dégât n’est infligé.
+3. CHOISISSEZ LE GROUPE DE DÉS
+D’ATTAQUE SUIVANT ET RECOMMENCEZ
+
+23
+
+AUTRES CONCEPTS
+
+Cette section décrit certains concepts de règle supplémentaires fréquemment
+utilisés quand on effectue des attaques.
+
+VISIBILITÉ 06.01
+
+On utilise la ligne de vue pour déterminer la visibilité entre les figurines. Pour qu’une
+figurine qui observe ait une ligne de vue, il doit être possible de tirer une ligne droite
+imaginaire, de 1 mm d’épaisseur, depuis n’importe quelle partie de cette figurine
+jusqu’à n’importe quelle partie de la figurine observée. Cette ligne est la ligne de vue.
+Ce faisant, on ignore les autres figurines de l’unité de la figurine qui observe et celles
+de l’unité de la figurine observée.
+Les autres figurines et unités peuvent être soit visibles, soit entièrement visibles de la
+figurine qui observe, comme indiqué ci-contre. Notez que le terrain applique des règles
+supplémentaires à la visibilité (13.07).
+
+BLESSURES MORTELLES 06.02
+
+Certaines attaques ou règles infligent des blessures mortelles aux unités. Chaque fois
+qu’une unité subit une ou plusieurs blessures mortelles, son joueur en contrôle doit
+résoudre la séquence suivante pour chacune de ces blessures mortelles, jusqu’à ce
+qu’elles aient été toutes infligées, ou que l’unité ait été détruite :
+1. Choisissez la Figurine : Choisissez une figurine de l’unité selon la première des
+instructions ci-dessous qui s’applique :
+
+�
+
+Si une figurine de cette unité qui n’est pas un PERSONNAGE a perdu un ou plusieurs points
+de vie, vous devez choisir cette figurine.
+
+�
+
+Sinon, si cette unité inclut une ou plusieurs figurines n’étant pas des PERSONNAGES,
+vous devez choisir une de ces figurines.
+
+�
+
+Sinon, si une ou plusieurs figurines de PERSONNAGE de cette unité ont perdu un ou plusieurs
+points de vie, vous devez choisir une de ces figurines.
+
+� Sinon, vous devez choisir une figurine de PERSONNAGE de cette unité.
+2. Résolvez les Dégâts : La figurine choisie perd 1 point de vie. Si ceci réduit les points
+de vie restants de la figurine à 0, elle est détruite.
+
+BLESSURES MORTELLES ET DÉGÂTS NORMAUX
+Quand vous résolvez les dés d’attaque, si ces attaques infligent un mélange de
+blessures mortelles et de dégâts normaux, résolvez d’abord tous les dégâts normaux,
+puis résolvez toutes les blessures mortelles.
+
+JETS DE RISQUE 06.03
+
+06
+24
+
+Pour faire un jet de risque pour une unité, jetez 1 D6 : sur 1-2, ce jet échoue et l’unité
+subit 1 blessure mortelle (voir ci-dessus), ou 3 blessures mortelles à la place si chaque
+figurine de cette unité est une figurine de MONSTRE/VÉHICULE. Si on demande plus d’un
+seul jet de risque pour une unité, faites tous ces jets simultanément.
+
+++ ET ILS NE CONNAÎTRONT PAS LA PEUR ++
+
+FIGURINE VISIBLE
+
+FIGURINE ENTIÈREMENT VISIBLE
+
+Si n’importe quelle partie d’une autre
+figurine est visible de la figurine qui
+observe, cette autre figurine est visible.
+
+Si toutes les parties d’une autre figurine
+qui fait face à la figurine qui observe sont
+visibles de la figurine qui observe (de sorte
+que la seule chose qui bloque la visibilité
+vers n’importe quelle partie de l’autre
+figurine est cette figurine elle-même),
+cette autre figurine est entièrement visible.
+
+UNITÉ VISIBLE
+Si une ou plusieurs figurines d’une unité sont visibles de la figurine qui observe,
+cette unité est visible.
+
+UNITÉ ENTIÈREMENT VISIBLE
+
+Si toutes les figurines d’une unité sont entièrement visibles de la figurine qui observe, cette unité
+est entièrement visible. Quand on détermine ceci, la figurine qui observe peut voir à travers les
+autres figurines de cette unité.
+
+25
+
+26
+
+LE ROUND DE BATAILLE
+
+27
+
+LE ROUND DE BATAILLE
+
+Les parties de Warhammer 40,000 se jouent en une succession de rounds de
+bataille. Cette section décrit la structure du round de bataille, et définit l’ordre
+dans lequel les joueurs déplacent leurs unités et effectuent des attaques avec.
+Chaque round de bataille est résolu en suivant ces étapes :
+
+1.	 DÉBUT DU ROUND DE BATAILLE
+2.	 TOURS DE JOUEUR
+3.	 FIN DU ROUND DE BATAILLE
+
+1. DÉBUT DU ROUND DE BATAILLE 07.01
+Au début du round de bataille, les joueurs résolvent les règles
+qui sont déclenchées au début du round de bataille, avant de
+passer aux tours de joueur.
+
+2. TOURS DE JOUEUR 07.02
+
+Les deux joueurs jouent à présent un tour chacun.
+Le même joueur prend toujours le premier tour à chaque
+round de bataille : la mission jouée vous indiquera de
+quel joueur il s’agit. Une fois que le tour de ce joueur s’est
+terminé, son adversaire commence son propre tour.
+Chaque tour se décompose en sept parties : d’abord l’étape
+de Début de Tour, puis une série de cinq phases résolues
+dans l’ordre indiqué ci-contre, puis l’étape de Fin de Tour.
+
+3. FIN DU ROUND DE BATAILLE 07.03
+Les règles déclenchées à la fin du round de bataille sont résolues
+maintenant, dans l’ordre suivant :
+
+1. Résolvez d’abord les règles déclenchées à ce stade autres que
+les règles de mission.
+2. Ensuite, chaque joueur consulte sa mission ; si l’un ou les deux
+joueurs ont rempli un ou plusieurs aspects de leur mission
+qui sont déclenchés à ce stade, résolvez-les maintenant.
+
+07
+28
+
+Puis le round de bataille prend fin et, sauf si la bataille se
+termine, le round de bataille suivant commence. La mission
+jouée vous indiquera combien de rounds de bataille résoudre
+avant que la bataille ne s’achève.
+
+++ L’ANALYSE EST LE POISON DE LA CONVICTION ++
+
+ÉTAPE DE DÉBUT DE TOUR
+
+Les règles déclenchées au début d’un tour sont résolues maintenant.
+
+PHASE DE COMMANDEMENT
+
+Vous mobilisez vos ressources stratégiques et vérifiez le moral
+de vos unités.
+
+PHASE DE MOUVEMENT
+
+Vos unités se déplacent sur le champ de bataille et les réserves
+stratégiques arrivent.
+
+PHASE DE TIR
+
+Vos unités effectuent des attaques avec leurs armes de tir.
+
+PHASE DE CHARGE
+
+Vos unités effectuent des mouvements de charge pour
+engager l’ennemi.
+
+PHASE DE COMBAT
+
+Les unités des deux joueurs effectuent des attaques
+avec leurs armes de mêlée.
+
+ÉTAPE DE FIN DE TOUR
+
+Les règles déclenchées à la fin d’un tour sont résolues
+maintenant dans l’ordre suivant :
+1. Résolvez d’abord les règles déclenchées à ce stade autres que les
+règles de mission.
+2. Ensuite, chaque joueur consulte sa mission ; si l’un ou les deux joueurs
+ont rempli un ou plusieurs aspects de leur mission qui sont déclenchés
+à ce stade, résolvez-les maintenant.
+
+29
+
+PHASE DE COMMANDEMENT
+08
+30
+
+À la phase de Commandement, les deux joueurs gagnent des PC de Base, puis vous
+vérifiez la réactivité martiale de vos forces et utilisez vos aptitudes stratégiques.
+La phase de Commandement est résolue en suivant ces étapes :
+
+1.	 DÉBUT DE LA PHASE DE COMMANDEMENT
+2.	 GAGNER DES PC DE BASE
+3.	 ÉBRANLEMENT
+4.	 APTITUDES DE COMMANDEMENT
+5.	 FIN DE LA PHASE DE COMMANDEMENT
+
+1. DÉBUT DE LA PHASE
+DE COMMANDEMENT 08.01
+
+Les règles déclenchées au début de la phase de Commandement
+sont résolues maintenant.
+POINTS DE
+COMMANDEMENT
+
+Les Points de
+Commandement sont
+une ressource précieuse
+que vous pouvez
+dépenser pour utiliser
+des stratagèmes (15).
+L’étape Gagner des PC
+de Base garantit que les
+deux joueurs gagnent
+1PC à chaque tour. Si
+l’on parle ici de PC de
+Base, ce sont des Points
+de Commandement
+comme n’importe
+quel autre. Des règles
+mentionnent parfois “PC
+de Base” quand elles
+se réfèrent à ces Points
+de Commandement.
+
+2. GAGNER DES PC DE BASE 08.02
+Chaque joueur gagne 1 Point de Commandement (PC).
+
+3. ÉBRANLEMENT 08.03
+
+Le joueur actif doit maintenant effectuer 1 jet d’ébranlement (01.07)
+pour chaque unité de son armée qui remplit l’une ou les deux
+conditions suivantes :
+▪ L’unité est actuellement ébranlée.
+▪ L’unité est à demi-effectif, ou en dessous.
+Si une unité était ébranlée au début de cette étape et si son jet
+d’ébranlement pendant cette étape réussit, elle n’est plus ébranlée.
+
+4. APTITUDES DE
+COMMANDEMENT 08.04
+
+Les règles déclenchées à la phase de Commandement (hormis celles
+déclenchées au début ou à la fin de cette phase, quand on gagne des
+PC de Base, ou par les jets d’ébranlement) sont résolues maintenant.
+
+5. FIN DE LA PHASE
+DE COMMANDEMENT 08.05
+
+Les règles déclenchées à la fin de la phase de Commandement
+sont résolues maintenant, dans l’ordre suivant :
+1. Résolvez d’abord les règles déclenchées à ce stade autres que
+les règles de mission.
+2. Ensuite, chaque joueur consulte sa mission ; si l’un ou les deux
+joueurs ont rempli un ou plusieurs aspects de leur mission
+qui sont déclenchés à ce stade, résolvez-les maintenant.
+
+EXEMPLES D’ÉBRANLEMENT
+
+VOIR AUSSI
+ÉBRANLEMENT
+
+Cette unité a un effectif initial de 3 elle n’est donc ni à demi-effectif ni
+en dessous de son demi-effectif, mais elle est actuellement ébranlée,
+on doit donc faire un jet d’ébranlement pour elle. Si ce jet réussit, elle
+n’est plus ébranlée.
+
+▪ Jets d’Ébranlement 01.07
+► Caractéristiques Modifiées
+► Jets d’Ébranlement Multiples
+► Non sur le Champ de Bataille
+► Effectif Initial et Demi-effectif
+
+Cette unité a un effectif
+initial de 10. Il lui reste cinq
+figurines, elle est donc à
+demi-effectif et on doit
+faire un jet d’ébranlement
+pour elle.
+
+Cette unité a un effectif
+initial de 5. Il lui reste deux
+figurines, elle est donc en
+dessous de son demieffectif et on doit faire un jet
+d’ébranlement pour elle.
+
+Ce VÉHICULE a un effectif
+initial de 1 et une caractéristique de PV de 11. Il lui
+reste 3 points de vie, il est
+donc en dessous de son
+demi-effectif et on doit
+faire un jet d’ébranlement
+pour lui.
+
+++ LE DOUTE EST LE DÉFAUT DE TOUTE CUIRASSE ++
+
+31
+
+PHASE DE MOUVEMENT
+
+À la phase de Mouvement, vous déplacerez chacune de vos unités sur le champ
+de bataille. Des renforts peuvent aussi arriver à cette phase.
+La phase de Mouvement est résolue en suivant ces étapes :
+
+1.	 DÉBUT DE LA PHASE DE MOUVEMENT
+2.	 DÉPLACER DES UNITÉS
+3.	 FIN DE LA PHASE DE MOUVEMENT
+CHOISIR DES UNITÉS
+À DÉPLACER
+
+Quand l’étape
+Déplacer des Unités
+se termine, le joueur
+actif doit avoir choisi
+chacune de ses unités
+pour effectuer un
+mouvement avec,
+y compris celles en
+réserve stratégique.
+Ceci signifie qu’avant
+que la phase se
+termine, chaque unité
+de son armée aura été
+choisie pour effectuer
+un mouvement, quand
+bien même c’eût été
+pour rester immobile.
+
+Les types de
+mouvement
+sont indiqués
+par cette icône.
+
+1. DÉBUT DE LA PHASE
+DE MOUVEMENT 09.01
+
+Les règles déclenchées au début de la phase de Mouvement
+sont résolues maintenant.
+
+2. DÉPLACER DES UNITÉS 09.02
+
+Le joueur actif déplace ses unités, une à la fois, en utilisant la
+séquence ci-dessous, jusqu’à ce que toutes ses unités aient été
+choisies pour se déplacer et que ces mouvements soient terminés.
+1. Choisissez une Unité : Choisissez une unité amie qui n’a pas
+été choisie pour se déplacer à cette phase. Vous pouvez
+choisir une unité sur le champ de bataille, en réserve
+stratégique, ou embarquée dans un TRANSPORT. Cette unité
+est alors choisie pour se déplacer.
+2. Choisissez le Type de Mouvement : Choisissez un type de
+mouvement auquel cette unité est éligible, et résolvez-le
+avec elle. Il peut s’agir d’un de ceux listés ci-dessous, ou d’un
+autre présenté ailleurs :
+▫ Rester immobile (voir ci-contre)
+▫ Mouvement normal (voir ci-contre)
+▫ Mouvement d’avance (voir ci-contre)
+▫ Mouvement de retraite (voir ci-contre)
+▫ Mouvement de débarquement (18.04)
+▫ Mouvement d’arrivée (20.04)
+
+3. FIN DE LA PHASE 
+DE MOUVEMENT 09.03
+
+Les règles déclenchées à la fin de la phase de Mouvement
+sont résolues maintenant.
+
+09
+32
+
+++ EN AVANT MES FRÈRES, AVEC LOYAUTÉ, JUSQU’À LA VICTOIRE ET LA GLOIRE ! ++
+
+RESTER IMMOBILE 09.04
+DISTANCE MAXIMALE : “–”
+ÉLIGIBLE SI : N’importe quelle unité.
+EFFET : Aucune figurine n’est déplacée (ni en ligne droite ni en
+pivotant). Les unités qui restent immobiles ne déclenchent
+aucune règle déclenchée quand une unité commence ou finit
+un mouvement.
+
+MOUVEMENT NORMAL 09.05
+DISTANCE MAXIMALE : La caractéristique de M de votre unité.
+ÉLIGIBLE SI : Votre unité est sur le champ de bataille et non engagée.
+
+VOIR AUSSI
+DÉPLACER DES UNITÉS
+
+▪ Actions 16.00
+▪ Aérodynes 23.00
+► Caractéristiques de
+Mouvement Différentes
+▪ Figurines Volantes 21.03
+► Modifier des Jets de Dés
+▪ Monstres et Véhicules 17.00
+▪ Réserves Stratégiques 20.00
+▪ Transports 18.00
+
+EFFET : Votre unité se déplace comme décrit dans Mouvement (03).
+APRÈS S’ÊTRE DÉPLACÉE : Votre unité doit être non engagée.
+
+MOUVEMENT D’AVANCE 09.06
+DISTANCE MAXIMALE : Jet d’avance + la caractéristique de M
+de votre unité.
+ÉLIGIBLE SI : Votre unité est sur le champ de bataille et non engagée.
+
+CHOISIR DES MODES
+
+EFFET : Votre unité se déplace comme décrit dans Mouvement (03).
+
+Certaines règles vous demandent
+de choisir un mode, comme
+les mouvements de retraite
+(voir à gauche). Les modes sont
+mutuellement exclusifs, et vous
+devez évaluer chacun d’eux dans
+l’ordre présenté. Lorsqu’elle effectue
+un mouvement, si votre unité ne
+remplit les conditions d’aucun de
+ces modes, elle ne peut pas effectuer
+ce mouvement.
+
+AVANT DE SE DÉPLACER : Faites un jet d’avance en jetant 1 D6.
+APRÈS S’ÊTRE DÉPLACÉE :
+▪ Votre unité doit être non engagée.
+▪ Jusqu’à la fin du tour, sauf mention contraire, votre
+unité n’est pas éligible pour déclarer une charge ni
+entreprendre une action.
+
+MOUVEMENT DE RETRAITE 09.07
+DISTANCE MAXIMALE : La caractéristique de M de votre unité.
+ÉLIGIBLE SI : Votre unité est Engagée.
+EFFET : Votre unité se déplace comme décrit dans Mouvement (03).
+AVANT DE SE DÉPLACER : Choisissez le mode de retraite :
+� Retraite en Bon Ordre : Si votre unité n’est pas ébranlée,
+vous pouvez choisir ce mode.
+� Fuite Désespérée : Sinon, vous devez choisir ce mode. Faites
+un jet de risque pour chaque figurine de votre unité (06.03).
+EN SE DÉPLAÇANT :
+▪ Fuite Désespérée : Chaque figurine déplacée peut se
+déplacer à travers les figurines ennemies.
+APRÈS S’ÊTRE DÉPLACÉE :
+▪ Votre unité doit être non engagée.
+▪ Jusqu’à la fin du tour, sauf mention contraire, votre unité
+n’est pas éligible pour tirer, déclarer une charge, ni
+entreprendre une action.
+▪ Fuite Désespérée : Si votre unité n’est pas ébranlée, vous
+devez faire un jet d’ébranlement pour elle (01.07).
+
+Parfois, un mode sera obligatoire
+s’il est applicable (ex. modes de
+consolidation, 12.08), mais dans le
+cas des mouvements de retraite,
+la retraite en bon ordre n’est pas
+obligatoire, vous pouvez donc choisir
+la fuite désespérée à la place.
+Nombre de types de mouvement
+stipulent des conditions à remplir
+en se déplaçant/après s’être déplacé.
+Celles qui précisent le nom d’un
+mode ne s’appliquent que si vous
+avez choisi celui-ci ; celles qui ne
+précisent aucun nom de mode
+s’appliquent toujours.
+
+33
+
+PHASE DE TIR
+
+À la phase de Tir, vos unités utiliseront leurs armes de tir pour faire feu sur les
+cibles qu’elles auront choisies.
+La phase de Tir est résolue en suivant ces étapes :
+
+1.	 DÉBUT DE LA PHASE DE TIR
+2.	 TIRER
+3.	 FIN DE LA PHASE DE TIR
+
+1. DÉBUT DE LA PHASE DE TIR 10.01
+Les règles déclenchées au début de la phase de Tir sont
+résolues maintenant.
+
+2. TIRER 10.02
+
+Le joueur actif tire avec ses unités éligibles, une à la fois, en
+utilisant la séquence ci-dessous, jusqu’à ce que toutes les unités
+avec lesquelles il a choisi de tirer aient été choisies pour tirer et
+que leurs attaques aient été résolues.
+Une unité est éligible pour tirer si elle est sur le champ de
+bataille et n’a pas déjà été choisie pour tirer à cette phase.
+
+Les types de tir
+sont indiqués par
+cette icône.
+
+1. Choisissez une Unité : Choisissez une unité amie qui est
+éligible pour tirer ; cette unité est alors choisie pour tirer.
+2. Choisissez un Type de Tir : Choisissez un type de tir auquel
+l’unité est éligible, et résolvez-le avec elle. Il peut s’agir d’un
+de ceux listés ci-dessous, ou d’un autre présenté ailleurs :
+▫ Tir normal (voir ci-dessous)
+▫ Tir d’assaut (voir ci-contre)
+▫ Tir en combat rapproché (voir ci-contre)
+▫ Tir indirect (voir ci-contre)
+
+3. FIN DE LA PHASE DE TIR 10.03
+Les règles déclenchées à la fin de la phase de Tir sont
+résolues maintenant.
+
+TIR NORMAL 10.04
+ÉLIGIBLE SI : Votre unité est non engagée et n’a pas fait de
+mouvement d’avance à ce tour.
+EFFET : Votre unité tire comme décrit dans Effectuer des Attaques (04).
+
+10
+34
+
+APRÈS AVOIR TIRÉ : Jusqu’à la fin de la phase, votre unité n’est
+pas éligible pour entreprendre une action.
+
+++ LA FOI BOURGEONNE DU FÛT D’UN CANON ++
+
+TIR D’ASSAUT 10.05
+ÉLIGIBLE SI : Tous les points suivants s’appliquent à votre unité :
+▪ Non engagée et a fait un mouvement d’avance à ce tour.
+▪ A une ou plusieurs armes d’[ASSAUT].
+EFFET : Votre unité tire comme décrit dans Effectuer des Attaques (04).
+EN TIRANT : Vous pouvez choisir seulement des armes
+d’[ASSAUT] avec lesquelles effectuer des attaques.
+
+VOIR AUSSI
+TIRER
+
+▪ Actions 16.00
+▪ Tirer sur des Monstres et
+Véhicules Engagés 17.03
+▪ Terrain et Visibilité 13.07
+
+APRÈS AVOIR TIRÉ : Jusqu’à la fin de la phase, votre unité n’est
+pas éligible pour entreprendre une action.
+
+TIR EN COMBAT RAPPROCHÉ 10.06
+ÉLIGIBLE SI : Tous les points suivants s’appliquent à votre unité :
+▪ Engagée et n’a pas fait de mouvement d’avance à ce tour.
+▪ A une ou plusieurs armes de [COMBAT RAPPROCHÉ] ou est
+une unité de MONSTRE/VÉHICULE.
+EFFET : Votre unité tire comme décrit dans Effectuer des Attaques (04).
+EN TIRANT : Les figurines de votre unité peuvent cibler des
+unités ennemies avec lesquelles votre unité est engagée.
+▪
+Figurines de MONSTRE/VÉHICULE : À chaque attaque d’une
+figurine de MONSTRE/VÉHICULE de votre unité :
+▫ Sauf si cette attaque est effectuée avec une arme de
+[COMBAT RAPPROCHÉ] et cible une unité avec laquelle
+votre unité est engagée, soustrayez 1 au jet de touche.
+▫ Si cette attaque est faite avec une arme à
+[DÉFLAGRATION], elle ne peut malgré tout pas cibler
+une unité avec laquelle votre unité est engagée.
+▪ Figurine autre que MONSTRE/VÉHICULE : Vous pouvez
+seulement utiliser des armes de [COMBAT RAPPROCHÉ] pour
+faire des attaques, et vous pouvez seulement choisir comme
+cibles les unités ennemies engagées avec votre unité.
+APRÈS AVOIR TIRÉ : Jusqu’à la fin de la phase, votre unité n’est
+pas éligible pour entreprendre une action.
+
+TIR INDIRECT 10.07
+ÉLIGIBLE SI : Tous les points suivants s’appliquent à votre unité :
+▪ Non engagée et n’a pas fait de mouvement d’avance à ce tour.
+▪ A une ou plusieurs armes à [TIR INDIRECT].
+EFFET : Votre unité tire comme décrit dans Effectuer des Attaques (04).
+EN TIRANT :
+▪ Les armes à [TIR INDIRECT] de votre unité peuvent cibler
+des unités qui ne sont pas visibles de la figurine attaquante.
+▪ À chaque attaque de tir d’une arme à [TIR INDIRECT] :
+▫ La cible a le bénéfice du couvert contre l’attaque (13.08).
+▫ Vous ne pouvez pas relancer les jets de touche.
+▫ Un jet de touche non modifié de 1‑5 échoue, sauf si
+votre unité est restée immobile à ce tour et si la cible
+est visible d’une ou plusieurs unités amies, auquel cas,
+un jet de touche non modifié de 1‑3 échoue.
+
+TIR INDIRECT
+
+Quand vous choisissez
+le tir indirect pour
+une unité, ses armes
+à [TIR INDIRECT]
+peuvent lâcher des
+barrages écrasants
+sur des cibles qui
+ne sont pas visibles,
+mais n’oubliez pas
+que ses autres armes
+peuvent cibler d’autres
+cibles visibles.
+
+APRÈS AVOIR TIRÉ : Jusqu’à la fin de la phase, votre unité n’est
+pas éligible pour entreprendre une action.
+
+35
+
+PHASE DE CHARGE
+
+À la phase de Charge, vous pourrez effectuer des mouvements de charge avec
+vos unités. Ceci représente vos forces qui se ruent sur leurs adversaires pour
+les engager dans de sanglants corps à corps.
+La phase de Charge est résolue en suivant ces étapes :
+
+1.	 DÉBUT DE LA PHASE DE CHARGE
+2.	 CHARGER
+3.	 FIN DE LA PHASE DE CHARGE
+
+CHARGES RATÉES
+
+Notez qu’en l’absence
+de modificateur à
+un jet de charge,
+un résultat de 2
+(un double 1) ne
+permet jamais à une
+unité d’accomplir
+un mouvement de
+charge, puisqu’une
+unité ne peut pas être à
+portée d’engagement
+(2") quand elle tente
+une charge. Le résultat
+d’un tel jet est donc
+une charge ratée, et
+l’unité ne peut pas
+se déplacer.
+
+1. DÉBUT DE LA PHASE DE CHARGE 11.01
+Les règles déclenchées au début de la phase de charge sont
+résolues maintenant.
+
+2. CHARGER 11.02
+
+Le joueur actif résout des charges avec ses unités éligibles, une
+à la fois, en utilisant la séquence ci-dessous, jusqu’à ce que toutes
+les unités avec lesquelles il a choisi de charger aient déclaré une
+charge et que ces charges aient été résolues.
+1. Déclarez une Charge : Choisissez une unité amie qui n’a pas
+déclaré de charge à cette phase et qui est éligible pour déclarer
+une charge (voir ci-dessous). Cette unité déclare une charge.
+Une unité est éligible pour déclarer une charge si elle est sur
+le champ de bataille, sauf mention contraire. Voici quelques
+exemples de règles qui empêchent une unité d’être éligible
+pour déclarer une charge :
+▫ Elle n’est pas à 12" ou moins d’une ou plusieurs
+unités ennemies.
+▫ Elle est engagée.
+▫ Elle a fait un mouvement d’avance ou de retraite à ce tour.
+2. Effectuez le Jet de Charge : Effectuez un jet de charge en
+jetant 2D6 : le résultat est la distance maximale pour le
+mouvement de charge.
+3. Tentez la Charge : S’il est possible d’effectuer un mouvement
+de charge, et si vous souhaitez toujours le faire, faites un
+mouvement de charge avec l’unité (voir ci-contre). Sinon,
+votre unité ne fait pas de mouvement de charge. Dans tous
+les cas, la charge est alors résolue.
+
+11
+36
+
+3. FIN DE LA PHASE DE CHARGE 11.03
+Les règles déclenchées à la fin de la phase de Charge sont
+résolues maintenant.
+
+++ UNE MORT DIGNE VOUS VAUDRA LA BÉNÉDICTION DE L’EMPEREUR ++
+
+MOUVEMENT DE CHARGE 11.04
+
+VOIR AUSSI
+
+DISTANCE MAXIMALE : Jet de charge.
+
+DÉCLARER UNE CHARGE
+
+ÉLIGIBLE SI : Votre unité a déclaré une charge à cette phase.
+
+► Cible n’Étant Plus
+Éligible ou Viable
+
+EFFET : Votre unité se déplace comme décrit dans Mouvement (03).
+AVANT DE SE DÉPLACER : Choisissez une ou plusieurs unités
+ennemies à 12" ou moins de votre unité et à la distance maximale
+ou moins de votre unité ; jusqu’à la fin de ce mouvement, chacune
+de ces unités ennemies est une cible de charge.
+EN SE DÉPLAÇANT :
+▪ Chaque figurine doit finir son mouvement plus proche
+d’une ou plusieurs cibles de charge.
+▪ Chaque figurine qui peut finir son mouvement à 1" ou
+moins d’une ou plusieurs cibles de charge doit le faire.
+▪ Chaque figurine qui peut finir son mouvement engagée
+avec une ou plusieurs cibles de charge doit le faire.
+APRÈS S’ÊTRE DÉPLACÉE :
+▪ Votre unité doit être engagée avec toutes les cibles de charge.
+▪ Votre unité ne peut pas être engagée avec une ou plusieurs
+unités ennemies qui ne sont pas des cibles de charge.
+▪ Jusqu’à la fin du tour, chaque figurine de votre unité
+a l’aptitude Combat en Premier (24.13).
+
+EFFECTUER UN MOUVEMENT DE CHARGE
+L’unité BLEUE déclare
+une charge et le jet
+de charge génère
+une distance maximale de 7".
+L’unité A est à cette distance, et
+peut donc être choisie comme
+cible de charge, mais l’unité
+BLEUE ne pourra pas finir
+son mouvement de charge
+engagée avec elle après avoir
+contourné les éléments de
+terrain interposés.
+
+A
+
+A
+
+Jet de Charge
+
+Cette unité est à plus
+de 7" de l’unité BLEUE
+BLEUE,
+elle ne peut donc
+pas être choisie comme cible
+de charge, quand bien même
+l’unité BLEUE pourrait finir son
+mouvement de charge à 2" ou
+moins d’elle.
+
+B
+
+7"
+C
+Ces unités sont toutes
+les deux à 7" ou moins,
+et peuvent donc
+être choisie comme cibles de
+charge. L’unité BLEUE peut finir
+son mouvement de charge
+engagée avec toutes ses cibles
+de charge, elle peut donc faire
+ce mouvement.
+
+C
+
+B
+
+37
+
+PHASE DE COMBAT
+
+À la phase de Combat, les deux joueurs ont l’occasion d’agir. D’abord, des unités
+s’inséreront pour maximiser le nombre de leurs figurines engagées, puis elles
+effectueront des attaques, avant de consolider leurs positions.
+La phase de Combat est résolue en suivant ces étapes :
+
+1.	 DÉBUT DE LA PHASE DE COMBAT
+2.	 S’INSÉRER
+3.	 COMBATTRE
+4.	 CONSOLIDER
+5.	 FIN DE LA PHASE DE COMBAT
+LES UNITÉS SONTELLES OBLIGÉES
+DE COMBATTRE ?
+
+Oui, vous devez
+combattre avec
+toutes les unités qui
+le peuvent, mais vos
+unités ne sont pas
+obligés de s’insérer ou
+de consolider si vous
+ne le souhaitez pas.
+
+MOUVEMENTS
+D’ENGAGEMENT
+ET MOUVEMENTS
+D’INSERTION
+
+Des suppléments
+antérieurs mais
+compatibles avec
+cette édition de
+Warhammer 40,000
+évoquent parfois
+des “mouvements
+d’engagement”. À tous
+les égards, et à partir
+de la présente édition
+des règles, traitez
+ces “mouvements
+d’engagement” comme
+des mouvements
+d’insertion.
+
+12
+38
+
+1. DÉBUT DE LA PHASE DE COMBAT12.01
+Les règles déclenchées au début de la phase de Combat sont
+résolues maintenant.
+
+2. S’INSÉRER 12.02
+
+Les deux joueurs effectuent des mouvements d’insertion (voir
+ci-dessous) avec toutes leurs unités éligibles qu’ils souhaitent
+déplacer. La section “Éligible Si” décrit les unités éligibles pour
+de tels mouvements. Le joueur dont c’est le tour résout tous ses
+mouvements en premier, suivi de son adversaire. Chaque unité
+ne peut pas faire plus d’un mouvement d’insertion à cette étape.
+
+MOUVEMENT D’INSERTION 12.03
+DISTANCE MAXIMALE : 3"
+ÉLIGIBLE SI : C’est la phase de Combat et un ou plusieurs des
+points suivants s’appliquent à votre unité :
+▪ Elle est engagée.
+▪ Elle a effectué un mouvement de charge à ce tour.
+▪ Elle a été choisie pour effectuer un combat de
+débordement à cette phase (12.06).
+EFFET : Votre unité se déplace comme décrit dans Mouvement (03).
+AVANT DE SE DÉPLACER : Choisissez les cibles d’insertion :
+� Si votre unité est engagée, choisissez chaque unité ennemie
+avec laquelle elle est engagée.
+� Sinon, choisissez une ou plusieurs unités ennemies à 5" ou
+moins de votre unité.
+EN SE DÉPLAÇANT :
+▪ Les figurines en contact socle à socle avec une ou plusieurs
+figurines ennemies ne peuvent pas être déplacées.
+▪ Chaque figurine déplacée doit finir son mouvement plus
+proche de la cible d’insertion la plus proche, et engagée
+avec elle si possible.
+APRÈS S’ÊTRE DÉPLACÉE :
+▪ Votre unité doit être engagée.
+▪ Chaque figurine qui a commencé ce mouvement engagée avec
+une unité ennemie doit toujours être engagée avec celle-ci.
+
+++ LES SOLDATS VAILLANTS NE DOUTENT PAS, ILS AGISSENT ++
+
+DÉBUT DE PHASE DE COMBAT
+
+Unité qui Combat
+en Premier
+
+Comme les deux unités ROUGES
+ont effectué des mouvements de
+charge à ce tour, ce sont des unités
+qui Combattent en Premier à cette
+phase et sont toutes deux éligibles
+pour effectuer des mouvements
+d’insertion, même si le MONSTRE est
+non engagé car il a détruit sa cible
+de charge à la phase de charge
+en utilisant le stratagème Impact
+Écrasant (15.06).
+
+2½"
+
+Unité qui Combat
+en Premier
+Objectif de Terrain
+
+MOUVEMENTS D’INSERTION
+
+1. Le joueur ROUGE fait ses mouvements d’insertion en premier.
+2. Le joueur BLEU fait ses mouvements d’insertion ensuite,
+mais comme sa figurine est en contact socle à socle avec des
+figurines ennemies, elle n’est pas déplacée.
+
+Chaque figurine se déplace
+de 3" maximum.
+
+Objectif de Terrain
+
+39
+
+PHASE DE COMBAT
+
+3. COMBATTRE 12.04
+
+Une unité est éligible pour combattre si elle n’a pas déjà été
+choisie pour combattre à cette phase et si un ou plusieurs des
+points suivants s’y appliquent :
+▪ Elle est engagée, ou était engagée au début de cette étape.
+▪ Elle a effectué un mouvement de charge à ce tour.
+Les joueurs résolvent la séquence suivante jusqu’à avoir choisi
+pour combattre toutes les unités éligibles et résolu leurs attaques :
+1. Résolvez les Combats avec les Unités qui Combattent en
+Premier : En commençant par le joueur dont c’est le tour, les
+joueurs choisissent à tour de rôle une unité amie qui Combat
+en Premier et qui est éligible pour combattre ; l’unité est choisie
+pour combattre (voir ci-dessous). Si ce n’est pas possible :
+� S’il n’y a pas d’unité qui Combat en Premier éligible pour
+combattre, passez à l’étape Résolvez les Combats Restants
+où ce joueur choisira sa prochaine unité.
+� Sinon, l’autre joueur choisit sa prochaine unité.
+
+Les types de combat
+sont indiqués par
+cette icône.
+
+COMBATS DE
+DÉBORDEMENT
+
+Quand une unité
+effectue un combat
+de débordement, ses
+figurines peuvent se
+déplacer de sorte que
+des unités ennemies qui
+étaient non engagées
+deviennent engagées.
+Ces unités ennemies
+deviennent éligibles
+pour combattre à cette
+phase (et sont même
+capables de combattre
+ensuite si ce sont des
+unités qui Combattent
+en Premier).
+
+12
+40
+
+2. Résolvez les Combats Restants : En commençant par le joueur
+qui vient de passer à cette séquence à cette étape, les joueurs
+choisissent à tour de rôle une unité amie éligible pour combattre ;
+l’unité est choisie pour combattre. Si ce n’est pas possible :
+� S’il n’y a pas d’unité éligible pour combattre, l’étape
+Combattre se termine.
+�
+ Sinon, l’autre joueur choisit sa prochaine unité.
+Après avoir résolu un combat à l’étape Résolvez les Combats
+Restants, si une ou plusieurs unités qui Combattent en Premier
+sont à présent éligibles pour combattre, repassez à l’étape
+Résolvez les Combats avec les Unités qui Combattent en Premier.
+
+QUAND UNE UNITÉ EST CHOISIE POUR COMBATTRE
+Chaque fois qu’une unité est choisie pour combattre, choisissez un
+type de combat auquel elle est éligible, et résolvez-le avec elle. Il peut
+s’agir d’un de ceux listés ci-dessous, ou d’un autre présenté ailleurs :
+
+COMBAT NORMAL 12.05
+ÉLIGIBLE SI : Votre unité est engagée.
+EFFET : Votre unité combat comme décrit dans Effectuer
+des Attaques (04).
+
+COMBAT DE DÉBORDEMENT 12.06
+ÉLIGIBLE SI : Votre unité est non engagée, ou l’était au début de l’étape
+Combattre mais est devenue engagée pendant la phase de Combat.
+EFFET : Votre unité peut faire 1 mouvement d’insertion supplémentaire, puis elle combat comme décrit dans Effectuer des Attaques (04).
+
+++ SEULE LA MORT MET FIN AU DEVOIR ++
+
+COMBAT NORMAL
+Les joueurs choisissent à tour de rôle des
+unités pour combattre. Les unités qui
+Combattent en Premier doivent être choisies
+avant toute autre unité éligible.
+
+1. L e joueur ROUGE choisit son MONSTRE pour
+combattre. Il effectue un combat normal,
+et détruit le TRANSPORT.
+
+Unité qui Combat
+en Premier
+
+Unité qui Combat
+en Premier
+
+Objectif de Terrain
+2. L’unité embarquée effectue un
+mouvement de débarquement
+d’urgence. Après cela, elle est
+non engagée.
+
+COMBAT DE DÉBORDEMENT
+3. Le joueur BLEU n’a pas d’unité qui
+Combat en Premier, donc le joueur
+ROUGE choisit son unité suivante.
+
+4. Le joueur ROUGE choisit une autre unité
+qui Combat en Premier. Cette unité est
+non engagée, mais était engagée avec le
+TRANSPORT au début de l’étape Combattre, et
+peut donc faire un combat de débordement.
+Elle effectue d’abord un mouvement d’insertion
+pour engager l’unité qui a débarqué, puis
+combat, et détruit deux figurines ennemies.
+
+3"
+
+Objectif de Terrain
+
+5. L’unité du joueur BLEU
+combat en représailles,
+mais n’inflige aucun dégât.
+
+41
+
+PHASE DE COMBAT
+12
+42
+
+4. CONSOLIDER 12.07
+
+Les deux joueurs effectuent des mouvements de consolidation
+(voir ci-dessous) avec toutes les unités éligibles qu’ils souhaitent
+déplacer. La section “Éligible Si” décrit les unités éligibles pour
+de tels mouvements. Le joueur dont c’est le tour résout tous ses
+mouvements en premier, suivi par son adversaire. Chaque unité ne
+peut pas faire plus d’un mouvement de consolidation à cette étape.
+
+MOUVEMENT DE CONSOLIDATION 12.08
+DISTANCE MAXIMALE : 3"
+ÉLIGIBLE SI : C’est la phase de Combat et votre unité était
+éligible pour combattre à cette phase.
+EFFET : Votre unité se déplace comme décrit dans Mouvement (03).
+
+DE NOUVEAUX
+ADVERSAIRES
+À AFFRONTER
+
+En utilisant le mode
+consolidation
+d’engagement,
+votre unité peut finir
+son mouvement
+de consolidation
+engagée avec des
+unités ennemies
+qu’elle n’avait pas
+encore combattues
+à cette phase. Dans
+ce cas, chacune de
+ces unités ennemies
+aura une opportunité
+de combattre votre
+unité, alors réfléchissez
+soigneusement au
+niveau d’agressivité
+que vous voulez donner
+au déplacement
+de votre unité avec
+ce mode.
+
+AVANT DE SE DÉPLACER : Choisissez un mode de consolidation :
+� Consolidation Continue : Si votre unité est engagée, vous
+devez choisir ce mode et choisir chaque unité ennemie
+avec laquelle elle est engagée.
+� Consolidation d’Engagement : Sinon, si votre unité est à 3" ou
+moins d’une ou plusieurs unités ennemies, vous devez choisir
+ce mode et choisir une ou plusieurs de ces unités ennemies.
+� Consolidation sur Objectif : Sinon, si votre unité est à 3" ou
+moins d’un ou plusieurs objectifs, vous devez choisir ce
+mode et choisir un de ces objectifs.
+EN SE DÉPLAÇANT :
+▪ Consolidation Continue : Les figurines en contact socle à
+socle avec une ou plusieurs figurines ennemies ne peuvent
+pas être déplacées. Chaque figurine déplacée doit finir son
+mouvement aussi proche que possible de l’unité ennemie
+choisie la plus proche, et engagée avec elle si possible.
+▪ Consolidation d’Engagement : Chaque figurine déplacée
+doit finir son mouvement plus proche de l’unité ennemie
+choisie la plus proche, et engagée avec elle si possible.
+▪ Consolidation sur Objectif : Chaque figurine déplacée
+doit finir son mouvement à portée de l’objectif choisi
+si possible, ou plus proche sinon.
+APRÈS S’ÊTRE DÉPLACÉE :
+▪ Consolidation Continue : Chaque figurine qui a commencé
+ce mouvement engagée avec une unité ennemie doit
+toujours être engagée avec celle-ci.
+▪ Consolidation d’Engagement : Votre unité doit être
+engagée avec toutes les unités ennemies choisies. Si une
+ou plusieurs unités ennemies engagées avec votre unité
+n’ont pas été choisies pour combattre à cette phase, votre
+adversaire doit choisir chacune d’elles, une à la fois ; quand
+chacune est choisie, elle devient éligible pour combattre
+et est choisie pour combattre (12.04).
+▪ Consolidation sur Objectif : Votre unité doit être à portée
+de l’objectif choisi.
+
+5. FIN DE LA PHASE DE COMBAT 12.09
+Les règles déclenchées à la fin de la phase de Combat sont
+résolues maintenant.
+
+CONSOLIDATION CONTINUE
+
+Le joueur ROUGE fait ses mouvements de
+consolidation en premier. Toutes les unités
+engagées et toutes celles qui étaient éligibles
+pour combattre à cette phase peuvent faire un
+mouvement de consolidation.
+
+Chaque figurine se déplace de
+3" maximum. Les figurines en
+contact socle à socle avec des
+figurines ennemies ne peuvent
+pas être déplacées.
+
+Objectif de Terrain
+
+CONSOLIDATION SUR OBJECTIF
+
+Aucune unité ennemie n’est à
+3" ou moins de cette unité de
+MONSTRE, mais il y a un objectif à
+3" ou mois, donc elle se déplace
+à portée de cet objectif.
+
+3"
+
+Objectif de Terrain
+
+43
+
+44
+
+CHAMPS DE BATAILLE
+ET TACTIQUES
+
+45
+
+TERRAIN
+
+Cette section fournit des règles pour utiliser les éléments de terrain et faire de votre
+table de jeu un champ de bataille thématique et interactif. Ces règles donneront vie
+à votre champ de bataille et conféreront une dimension tactique vitale à vos parties.
+
+PLACER LE TERRAIN 13.01
+
+Avant la bataille, placez une sélection d’éléments de terrain sur
+le champ de bataille en utilisant une ou plusieurs des méthodes
+suivantes :
+▪ Placez une limite définie (ex. un socle ou un tapis) à chaque
+endroit que vous voulez pourvoir en terrain, puis placez un ou
+plusieurs éléments de terrain entièrement dans cette limite.
+▪ Placez 1 élément de terrain directement sur le champ de bataille.
+▪P
+ lacez 2 éléments de terrain ou plus directement sur le champ
+de bataille de sorte que leur ensemble délimite une zone.
+
+CRÉER VOTRE PROPRE
+CHAMP DE BATAILLE
+
+13
+46
+
+Ne vous inquiétez
+pas si votre champ
+de bataille ne répond
+pas aux conditions de
+catégorie de terrain
+d’une mission ; faites
+au mieux avec les
+éléments de terrain en
+votre possession. Si une
+mission ne donne
+aucune information,
+ce sera aux joueurs
+de décider comment
+créer leur champ de
+bataille. Ce faisant,
+gardez à l’esprit que
+les éléments de
+terrain dense ont
+un impact supérieur
+sur la visibilité et
+le mouvement.
+Les champs de
+bataille avec trop
+peu d’éléments de
+terrain dense peuvent
+avantager des armées
+reposant sur le tir,
+ou désavantager
+des armées misant
+sur le corps à corps.
+Souvenez-vous aussi
+de laisser assez
+d’espace autour des
+éléments de terrain
+dense pour que les
+figurines imposantes
+comme les MONSTRES/
+VÉHICULES puissent
+manœuvrer, notamment près des bords
+du champ de bataille.
+
+Dans chaque cas, la zone du champ de bataille occupée par cette
+limite ou cet élément de terrain est appelée une zone de terrain.
+La carte de déploiement de mission peut définir l’emplacement
+et les dimensions de chaque zone de terrain. Sinon, les joueurs
+doivent s’accorder sur la question avant la bataille.
+
+CATÉGORIES DE TERRAIN 13.02
+
+Chaque élément de terrain appartient à une catégorie de
+terrain, qui peut affecter le mouvement et la visibilité des
+figurines. Voici ci-dessous quelques exemples des types
+d’éléments de terrain qui entrent dans chaque catégorie.
+
+EXPOSÉ 13.03
+Le terrain exposé offre une maigre protection aux troupes
+les plus désespérées, et peut être franchi sans encombre.
+Exemples : Cratères, barbelés, débris épars.
+
+LÉGER 13.04
+Le terrain léger peut fournir du couvert face aux attaques, mais
+il ne ralentira pas l’ennemi ni n’offrira de défense durable.
+Exemples : Barricades, murs bas, statues.
+
+DENSE 13.05
+Le terrain dense est un obstacle pour les machines de guerre
+les plus imposantes, et peut abriter des escouades entières.
+Exemples : Bâtiments, ruines, conteneurs blindés, bois.
+La carte de déploiement de mission peut définir les catégories
+de terrain qui doivent être présentes dans chaque zone de
+terrain. Respecter ces conditions vous offrira la meilleure
+expérience de jeu. Notez que des éléments de terrain qui
+partagent une même zone de terrain peuvent appartenir
+à des catégories de terrain différentes.
+
+TERRAIN PLACÉ SUR UN TAPIS
+
+Terrain Dense
+
+Terrain Dense
+
+Zone de Terrain
+
+On a placé deux éléments de terrain sur un
+tapis. Les bords de ce tapis définissent les limites
+de cette zone de terrain. Les deux éléments de
+terrain sont des ruines, donc utilisez les règles
+d’éléments de terrain dense.
+
+TERRAIN PLACÉ SUR LE CHAMP DE BATAILLE
+
+Terrain Dense
+
+Terrain Dense
+
+Zone de Terrain
+
+On a placé trois éléments de terrain directement
+sur le champ de bataille. Les joueurs se sont mis
+d’accord sur les limites de la zone de terrain définie
+par ces éléments (le rectangle ombré). Les éléments
+BLEUS sont des éléments de terrain dense et
+l’élément ROUGE est un élément de terrain léger.
+
+Terrain Léger
+
+47
+
+TERRAIN
+
+TERRAIN ET MOUVEMENT 13.06
+
+Les figurines peuvent se déplacer à travers les différentes
+catégories d’élément de terrain comme suit :
+▪ Exposé/Léger : Toutes les figurines peuvent se déplacer à
+l’horizontale et à la verticale à travers les éléments de terrain
+exposé et terrain léger.
+▪ Dense :
+▫
+Les figurines d’INFANTERIE/BÊTES/NUÉE/MOBILE peuvent
+se déplacer à l’horizontale à travers les éléments de
+terrain dense.
+▫
+Les figurines d’INFANTERIE/BÊTES/NUÉE peuvent
+se déplacer à la verticale à travers les éléments de
+terrain dense.
+▫ Les autres figurines peuvent se déplacer à l’horizontale
+à travers les éléments de terrain dense à condition que
+toutes les sections de l’élément de terrain à travers
+lequel se déplace le socle de la figurine fassent 2" ou
+moins de haut. Sinon, la figurine qui se déplace doit se
+déplacer verticalement pour monter sur ou descendre de
+telles sections. Elle ne peut pas se déplacer à travers les
+plafonds et les planchers ce faisant, et elle ne peut pas finir
+ce mouvement sur la moindre surface de cet élément de
+terrain qui ne soit pas au niveau du sol (voir ci-dessous).
+
+TIR PLONGEANT
+
+En plus de disposer
+de meilleures lignes
+de vue, les figurines
+qui montent sur des
+éléments de terrain
+élevés bénéficient
+de la règle Tir
+Plongeant (22.05).
+
+TERRAIN PLEIN
+
+13
+48
+
+Si un élément de
+terrain a la règle Plein
+(13.11), comme l’ont les
+éléments de terrain
+dense, une figurine
+ne peut pas finir un
+mouvement de sorte
+que la moindre de
+ses parties traverse
+la moindre partie
+close de cet élément
+de terrain qui est à 3"
+ou moins du niveau
+du sol – pas même
+les petites ouvertures
+comme les portes et
+les fenêtres. Ceci évite
+que les protrusions
+des figurines ne
+soient utilisées
+pour contourner les
+restrictions de visibilité
+de la règle Plein.
+
+SE DÉPLACER À LA VERTICALE
+Les figurines peuvent se déplacer verticalement pour monter
+sur ou descendre des éléments de terrain. Ce faisant :
+▪ Cette figurine doit rester à ½" ou moins à l’horizontale de
+l’élément de terrain.
+▪ Ajoutez la distance parcourue verticalement vers le haut,
+et celle parcourue verticalement vers le bas, à toute autre
+distance que la figurine a parcourue depuis que son unité
+a commencé ce mouvement.
+
+ÊTRE PLACÉ OU FINIR UN MOUVEMENT
+Les figurines peuvent être placées ou finir un mouvement sur
+le niveau du sol des éléments de terrain. Les figurines peuvent
+aussi être placées ou finir un mouvement sur n’importe quelle
+surface d’un élément de terrain qui n’est pas au niveau du sol,
+si toutes les conditions suivantes sont remplies :
+▪ Cette figurine a un ou plusieurs des mots-clés
+suivants : INFANTERIE/BÊTES/NUÉE/VOL/MONSTRE.
+▪ Après avoir fini ce mouvement, cette figurine est stable et
+aucune partie de son socle ne dépasse du bord extérieur
+de cette surface.
+
+++ QUE LA VENGEANCE DE L’EMPEREUR BRÛLE EN VOUS ++
+
+TERRAIN ET MOUVEMENT
+
+Terrain Dense
+
+Terrain Dense
+
+Toutes les sections de cet élément de terrain dense font
+plus de 2" de haut, donc cette figurine de MONSTRE ne peut
+pas se déplacer à travers et doit le contourner à la place.
+
+Ces figurines d’INFANTERIE peuvent se
+déplacer à travers les éléments de terrain
+dense, comme les murs de cette ruine.
+
+Terrain Dense
+
+Terrain Dense
+Terrain Dense
+
+Cette figurine
+d’INFANTERIE peut se
+déplacer à la verticale et
+finir son mouvement sur
+la surface supérieure de cet
+élément de terrain, car elle
+est stable et aucune partie
+de son socle ne dépasse
+de cette surface.
+
+Cette figurine de VÉHICULE ne
+peut pas se déplacer à travers
+cet élément de terrain dense,
+mais elle peut se déplacer à
+la verticale pour monter et
+descendre des sections de
+plus de 2" de haut (à condition
+de ne pas finir ce mouvement
+au sommet de ces sections).
+
+Cette figurine d’INFANTERIE
+ne se déplace pas pardessus ni à travers des
+éléments de terrain. Son
+mouvement à travers la
+zone de terrain indiquée se
+fait donc sans encombre.
+
+49
+
+TERRAIN
+
+TERRAIN ET VISIBILITÉ 13.07
+
+Le terrain peut affecter la visibilité en fonction de l’application ou
+non des règles Bénéfice du Couvert, Caché, Occultant ou Plein.
+
+BÉNÉFICE DU COUVERT 13.08
+À chaque attaque de tir ciblant une unité, si chaque figurine de
+cette unité remplit une ou plusieurs des conditions suivantes,
+l’unité a le bénéfice du couvert contre l’attaque :
+▪ La figurine a le mot-clé INFANTERIE/BÊTES/NUÉE et est dans
+une zone de terrain.
+▪ La figurine n’est pas entièrement visible de la figurine attaquante
+en raison d’un ou plusieurs éléments de terrain interposés et/
+ou d’une ou plusieurs zones de terrain occultantes interposées
+(voir ci-dessous).
+À chaque attaque de tir ciblant une unité qui a le bénéfice du couvert
+contre elle, dégradez de 1 la caractéristique de CT de cette attaque.
+
+CACHÉ 13.09
+Une figurine est cachée tant que tout ce qui suit se vérifie :
+▪ Cette figurine a le mot-clé INFANTERIE/BÊTES/NUÉE et est dans
+une zone de terrain qui contient un ou plusieurs éléments de
+terrain dense.
+▪ L’unité de cette figurine n’a fait aucune attaque de tir pendant
+ce tour ni pendant le tour précédent.
+Tant qu’une figurine est cachée, elle est seulement visible des
+figurines ennemies qui sont dans sa portée de détection. Sauf
+mention contraire, la portée de détection d’une figurine est de 15".
+
+OCCULTANT 13.10
+Les zones de terrain qui contiennent un ou plusieurs éléments
+de terrain léger ou dense sont des zones de terrain occultantes.
+Si toutes les lignes de vue tirées entre deux figurines traversent
+une ou plusieurs zones de terrain occultantes (hormis les zones
+de terrain occultantes dans lesquelles une ou ces deux figurines
+se trouvent), ces deux figurines ne sont pas visibles l’une de l’autre.
+
+PLEIN 13.11
+Les éléments de terrain dense ont la règle Plein. On ne peut pas tirer
+de ligne de vue à travers les ouvertures circonscrites à la surface de
+ces éléments de terrain se trouvant à 3" ou moins du niveau du sol.
+
+13
+50
+
+Note de Conception : Cette règle s’assure que les figurines ne sont
+pas visibles tant qu’elles s’abritent derrière un terrain au niveau
+du sol, en dépit d’ouvertures comme les portes, fenêtres ou trous,
+ou de petits espaces entre éléments de terrain adjacents. 3" est
+la hauteur du rez-de-chaussée de nombre d’éléments de terrain,
+mais certaines missions ajustent la hauteur d’effet de cette règle.
+++ POUR L’EMPEREUR ! ++
+
+BÉNÉFICE DU COUVERT
+
+CACHÉ ET OCCULTANT
+
+A
+
+D
+
+C
+
+C
+
+B
+
+B
+-1 CT
+
+-1 CT
+
+15"
+A
+D
+
+E
+Quand l’unité E effectue des attaques de tir :
+▪ L’unité A est entièrement visible de chaque figurine
+de l’unité E, elle n’a donc pas le bénéfice du couvert.
+▪ Toutes les figurines de l’unité B ne sont pas dans une zone
+de terrain, donc l’unité B n’a pas le bénéfice du couvert.
+▪ Toutes les figurines de l’unité C sont dans une zone de
+terrain, donc l’unité C a le bénéfice du couvert.
+▪ L’unité D n’est pas entièrement visible de l’unité E en
+raison d’une zone de terrain occultante interposée,
+donc l’unité D a le bénéfice du couvert.
+
+▪ Il y a une zone de terrain occultante entre toutes les figurines des unités A et D, donc l’une n’est pas visible de l’autre.
+▪ Toutes les figurines des unités B et C sont dans la zone de
+terrain et sont d’INFANTERIE, elles sont donc cachées.
+Toutefois, les figurines de l’unité D sont à 15" ou moins,
+soit la portée de détection des figurines de l’unité B
+(mais pas de celles de l’unité C), donc les figurines de
+l’unité B sont visibles de celles de l’unité D. Les figurines
+de l’unité D sont aussi visibles de celles des unités B et C,
+puisqu’elles ne sont pas dans une zone de terrain.
+
+PLEIN
+
+C
+
+Les unités A et B ne sont pas
+visibles l’une de l’autre, car
+même s’il y a une fenêtre sur
+cet élément de terrain dense,
+il a la règle Plein, donc on ne
+peut pas tirer de ligne de vue
+par de telles ouvertures
+circonscrites qui sont à 3" ou
+moins du niveau du sol.
+Les unités A et C sont visibles
+l’une de l’autre, car même
+si cet élément de terrain
+dense a la règle Plein, on
+peut tirer une ligne de vue
+normalement depuis les
+ouvertures closes à plus
+de 3" du niveau du sol.
+
+A
+B
+
+51
+
+OBJECTIFS
+
+Les objectifs représentent des endroits critiques que les belligérants tentent
+de sécuriser, et nombre de missions exigent d’en prendre le contrôle pour
+triompher. Cette section décrit comment y parvenir avec vos figurines.
+
+OBJECTIFS DE TERRAIN 14.01
+
+Si une mission utilise des objectifs, elle stipulera où ils se
+trouvent sur le champ de bataille. Typiquement, votre mission
+aura une carte de déploiement montrant plusieurs points
+où placer des objectifs. L’emplacement de chaque point doit
+coïncider avec une zone de terrain (13.01) ; cette zone de terrain
+est l’objectif, et elle est appelée un objectif de terrain.
+Quand vous mesurez les distances jusqu’à et depuis un objectif,
+mesurez jusqu’à et depuis la partie la plus proche de celui-ci.
+
+NIVEAU DE CONTRÔLE 14.02
+
+TENIR À TOUT PRIX
+
+Certaines unités ont
+des aptitudes qui sont
+déclenchées quand
+elles contrôlent un
+objectif, ou quand
+elles sécurisent
+un objectif pour
+votre armée.
+
+Au début de la bataille, aucun joueur ne contrôle d’objectif du
+champ de bataille. Pour prendre le contrôle d’un objectif, un joueur
+aura besoin d’une ou plusieurs figurines ayant une caractéristique
+de CO de 1 ou plus à portée de lui. Une figurine est à portée d’un
+objectif de terrain tant qu’elle est dans cette zone de terrain.
+À la fin de chaque phase et de chaque tour, pour déterminer
+le niveau de contrôle d’un joueur sur un objectif, additionnez
+les caractéristiques de CO de toutes les figurines de l’armée
+de ce joueur qui sont à portée de cet objectif :
+▪ Le joueur qui a le niveau de contrôle le plus élevé
+sur cet objectif contrôle l’objectif.
+▪ Si les deux joueurs ont le même niveau de contrôle
+sur cet objectif, à moins que ledit objectif soit sécurisé
+(voir ci-dessous), aucun joueur ne contrôle cet objectif.
+Quand une ou plusieurs unités de l’armée d’un joueur sont
+à portée d’un objectif que ce joueur contrôle, pour chacune
+de ces unités qui contient une ou plusieurs figurines ayant
+une caractéristique de CO de 1 ou plus, on dit que cette unité
+contrôle cet objectif.
+
+OBJECTIFS SÉCURISÉS 14.03
+
+14
+52
+
+Certaines règles permettent à un objectif d’être sécurisé par
+l’armée d’un joueur. Quand un objectif est sécurisé par l’armée
+d’un joueur, cet objectif reste sous son contrôle – même une
+fois qu’il n’a plus d’unités à portée de lui – jusqu’à ce que le
+niveau de contrôle adverse sur cet objectif soit supérieur au
+sien à la fin d’une phase.
+
+CONTRÔLER UN OBJECTIF DE TERRAIN
+Ce VÉHICULE a une caractéristique
+de CO de 3, et est dans la zone
+de terrain.
+Les figurines de cette unité ont chacune
+une caractéristique de CO de 1. Six de ses
+figurines sont dans la zone de terrain.
+
+Ce VÉHICULE a une caractéristique
+de CO de 2, et il est entièrement
+dans la zone de terrain.
+
+Les deux joueurs additionnent les caractéristiques
+de CO de toutes leurs figurines qui sont dans
+la zone de terrain. Le niveau de contrôle du
+joueur BLEU est de 5, et le niveau de contrôle du
+joueur ROUGE est de 6. Le joueur ROUGE contrôle
+donc l’objectif.
+
+Cette unité est actuellement
+ébranlée, donc la caractéristique
+de CO de toutes ses figurines
+est “-”.
+
+VOIR AUSSI
+
+► Objectif n’Étant pas dans
+une Zone de Terrain
+
+++ POUR UN GUERRIER, LE SEUL CRIME POSSIBLE EST LA LÂCHETÉ ++
+
+53
+
+STRATAGÈMES
+
+Les Stratagèmes s’utilisent en dépensant des Points de Commandement, pour
+provoquer des moments d’épiphanie tactique et de prouesse guerrière. Ils servent
+quand un joueur estime qu’une habileté martiale supérieure ou des effets
+temporaires mais puissants sont nécessaires pour renverser le cours du conflit.
+
+UTILISER DES STRATAGÈMES 15.01
+Pendant la bataille, les deux joueurs peuvent utiliser des
+stratagèmes. Chaque stratagème stipule :
+
+▪ Combien de PC coûte son utilisation.
+▪ QUAND : Quand on peut l’utiliser.
+▪ CIBLE : Quelles unités il peut cibler.
+▪ EFFET : Quels effets l’utilisation de ce stratagème entraîne.
+▪ RESTRICTIONS : Les éventuelles restrictions supplémentaires
+qui s’appliquent.
+Chaque joueur peut utiliser le même stratagème plusieurs fois
+pendant la bataille, mais les restrictions suivantes s’appliquent :
+▪ Chaque joueur ne peut pas utiliser le même stratagème plus
+d’une fois à la même phase.
+▪ Sauf mention contraire, chaque joueur ne peut pas cibler
+la même unité avec plus d’un stratagème à la même phase.
+Chaque fois que vous utilisez un stratagème, résolvez la
+séquence suivante :
+1. Choisissez des cibles comme décrit par le stratagème.
+2. Réduisez votre total de PC par le coût en PC listé par le
+stratagème. Si le stratagème contient une section qui
+implique un coût en PC supplémentaire (ex. +1PC), vous
+pouvez utiliser cette section supplémentaire seulement
+si vous augmentez du montant indiqué le coût en PC de
+ce stratagème. S’il ne vous reste pas assez de PC, vous ne
+pouvez pas utiliser le stratagème.
+3. Résolvez les effets du stratagème.
+
+STRATAGÈMES DE BASE
+Tous les joueurs peuvent utiliser les stratagèmes de base
+(voir au verso de la page suivante). Vous trouverez d’autres
+stratagèmes dans les Codex et d’autres publications.
+
+15
+54
+
+++ LA HAINE AIGUISE NOTRE DÉTERMINATION ++
+
+te à cause d’une ou
+plusieurs
+figurines de votre
+unité à FUMÉE, la cib
+le a le
+bénéfice du couver
+t contre l’attaque
+(13.08).
+
+ce
+ataille.
+
+INTERVENTION HÉ
+ROÏQUE 15.11
+
+1PC
+
+1PC
+
+STRATAGÈME DE BAS
+E
+
+Des cris de gue
+rre
+ruent tête baissé montent et vos guerriers se
+e face à l’offe
+nsive adverse.
+
+la phase de Charge
+adverse.
+CIBLE : 1 unité non
+engagée amie à 12"
+ou
+moins
+d’une ou plusieurs
+unités ennemies. Vo
+us pouvez
+choisir une unité de
+VÉHICULE seulemen
+t si c’est
+une unité de PERSON
+NAGE/MARCHEUR.
+EFFET : Résolvez un
+e charge avec votre
+unité
+(11.02). Ce faisant,
+avant de faire le jet
+de charge,
+vous devez choisir
+1 des modes suivan
+ts :
+▪ Bondir pour Dé
+fendre : Quand vou
+s
+choisissez
+des cibles de charge
+, vous pouvez seulem
+ent
+choisir des unités
+ennemies qui ont
+effectué
+un mouvement de
+charge à cette phase
+et qui
+sont dans la distan
+ce maximale.
+▪ Dans la Mêlée :
+▫ Quand vous fait
+es le jet de charge
+,
+si le résultat est sup
+érieur à 6 (après
+modificateurs), cha
+ngez-le par 6.
+▫ Quand vous cho
+isissez des cibles de
+charge,
+vous pouvez choisir
+une ou plusieurs un
+ités
+ennemies qui son
+t à 6" ou moins de
+votre
+unité et dans la dis
+tance maximale.
+
+CONTRE-OFFENSI
+VE 15.
+
+UTILISER DES STRATAGÈMES
+► Modifier le Coût en PC
+► Séquençage de Règles
+
+QUAND : À la fin de
+
+u
+
+VOIR AUSSI
+
++1PC
+
+2PC
+
+12 ci-dessus. Certains indiquent
+Les stratagèmes sont présentés comme
+
+STRATAGÈME DE BAS
+E
+des conditions optionnelles
+qui impliquent un coût en PC supplémentaire.
+
+Cecicom
+peut
+l’effet choisi (comme dans l’exemple ci-dessus)
+En
+bat dépendre
+rapprochéde
+, la moindre hés
+peu
+itatiode
+outd’autres
+comme les mots-clés
+laisservariables
+n l’unité ciblée.
+entrevoir
+une faille à exp
+loiter.
+
+QUAND : À l’étape Com
+battre de la phase de
+Combat
+adverse, juste après
+qu’une unité ennem
+ie a résolu
+ses attaques.
+CIBLE : 1 unité amie
+qui est éligible pour
+combattre.
+EFFET : Jusqu’à la fin
+de la phase, votre un
+ité
+a l’aptitude Combat en Pre
+mier et elle doit êtr
+e la prochaine unité que vous cho
+isissez pour combatt
+re (12.04).
+
+E. LA HAINE ES
+
+T L’ARME LA PL
+
+US
+
+FIABLE ++
+LÉGENDE DES STRATAGÈMES
+
+Utilisation : Au tour de
+n’importe quel joueur
+
+57
+
+Utilisation :
+À votre tour
+
+Utilisation :
+Au tour adverse
+
+55
+
+RELANCE DE COMMANDEMENT 15.02
+STRATAGÈME DE BASE
+
+1PC
+
+EXPLOSIFS 15.05
+STRATAGÈME DE BASE
+
+Un grand commandant peut même plier les
+caprices du destin à sa volonté, afin
+d’assurer la victoire.
+
+Armant leurs grenades et autres explosifs,
+ces guerriers reculent et envoient la mort
+au beau milieu de l’ennemi.
+
+QUAND : À n’importe quelle phase, juste après
+que vous avez fait un des jets suivants pour une
+unité ou une figurine amie :
+
+QUAND : À votre phase de Tir.
+
+1PC
+
+CIBLE : 1 unité à EXPLOSIFS/GRENADES non
+engagée amie qui est éligible pour tirer et n’a
+pas fait de mouvement d’avance à ce tour.
+
+▪ Jet d’avance
+▪ Jet de charge
+▪ Jet de dégâts
+▪ Jet de risque
+▪ Jet de touche
+▪ Jet de sauvegarde
+▪ Jet de blessure
+▪ Un jet pour déterminer le nombre d’attaques
+générées par une arme.
+
+EFFET : Résolvez la séquence suivante :
+1. Choisissez 1 figurine à EXPLOSIFS/GRENADES de
+votre unité.
+2. Choisissez 1 unité ennemie non engagée à 8"
+ou moins et visible de cette figurine.
+3. Jetez six D6 : pour chaque 4+, cette unité
+ennemie subit 1 blessure mortelle (06.02).
+
+CIBLE : Cette unité ou figurine.
+EFFET : Vous relancez ce jet. Si vous jetez plus
+d’un dé en même temps, choisissez l’un de ces
+dés pour le relancer (sauf pour les jets de charge,
+que vous devez relancer entièrement).
+
+DÉFI ÉPIQUE 15.03
+STRATAGÈME DE BASE
+
+IMPACT ÉCRASANT 15.06
+STRATAGÈME DE BASE
+
+1PC
+
+QUAND : À votre phase de Charge, juste après
+qu’une unité de MONSTRE/VÉHICULE amie a fini
+un mouvement de charge.
+
+Les légendes du 41e Millénaire abondent de
+duels mortels entre d’illustres champions.
+
+QUAND : À la phase de Combat, juste après
+qu’une unité de PERSONNAGE amie a été choisie
+pour combattre.
+
+CIBLE : Cette unité de MONSTRE/VÉHICULE.
+EFFET : Résolvez la séquence suivante :
+1. Choisissez 1 unité ennemie engagée avec
+votre unité.
+
+CIBLE : Cette unité de PERSONNAGE.
+EFFET : Choisissez 1 figurine de PERSONNAGE de
+votre unité. Jusqu’à la fin de la phase, les armes de
+mêlée de cette figurine ont l’aptitude [PRÉCISION].
+
+COURAGE INSENSÉ 15.04
+STRATAGÈME DE BASE
+Indifférents à leur propre survie, ces guerriers
+tiennent leurs positions envers et contre tout.
+
+QUAND : À l’étape d’Ébranlement de votre phase
+de Commandement, juste avant que vous fassiez
+un jet d’ébranlement pour une unité amie.
+CIBLE : Cette unité.
+EFFET : Ce jet d’ébranlement est
+automatiquement réussi.
+RESTRICTIONS : Vous ne pouvez pas utiliser ce
+stratagème plus d’une fois par bataille.
+
+56
+
+En cas extrême, les blindés et les monstres
+peuvent utiliser leur carrure comme arme,
+éperonnant et broyant les ennemis sous leur
+masse colossale, mais ce n’est pas sans risque
+pour eux.
+
+2. Choisissez 1 figurine de votre unité engagée
+avec cette unité ennemie.
+
+1PC
+
+3. Jetez autant de D6 que la caractéristique d’E de
+cette figurine : pour chaque 1, votre unité subit
+1 blessure mortelle ; pour chaque 5+, l’unité
+ennemie subit 1 blessure mortelle (jusqu’à un
+maximum de 6 blessures mortelles par unité).
+
+1PC
+
+ARRIVÉE PRÉCIPITÉE 15.07
+STRATAGÈME DE BASE
+
+1PC
+
+Qu’il s’agisse de stratégie, de technologie
+ou de rituel surnaturel, nombreux sont les
+moyens par lesquels un commandant peut hâter
+l’arrivée de ses troupes.
+
+QUAND : Au début de la phase de Tir adverse.
+CIBLE : 1 unité à FUMÉE amie.
+EFFET : Jusqu’à la fin de la phase, à chaque
+attaque qui cible soit votre unité à FUMÉE, soit
+une unité qui n’est pas entièrement visible de
+la figurine attaquante à cause d’une ou plusieurs
+figurines de votre unité à FUMÉE, la cible a le
+bénéfice du couvert contre l’attaque (13.08).
+
+CIBLE : 1 unité amie qui est en réserve
+stratégique (sauf les AÉRODYNES).
+EFFET : Votre unité effectue un mouvement
+d’arrivée (20.04).
+RESTRICTIONS : Vous ne pouvez pas utiliser ce
+stratagème pendant le premier round de bataille.
+
+STRATAGÈME DE BASE
+Une grêle de tirs peut repousser l’ennemi
+qui approche.
+
+QUAND : À la fin de la phase de
+Mouvement adverse.
+CIBLE : 1 unité non engagée amie (sauf les
+unités TITANESQUES).
+EFFET : Votre unité tire en utilisant le type tir au
+jugé (voir ci-dessous).
+
+TIR AU JUGÉ 15.09
+ÉLIGIBLE SI : Comme spécifié par la règle
+permettant ce type de tir.
+EFFET : Votre unité tire comme décrit dans
+Effectuer des Attaques (04).
+EN TIRANT :
+▪ Vous pouvez cibler une seule unité ennemie
+visible à 24" ou moins de votre unité (et
+seulement si c’est une cible éligible).
+▪ Chaque attaque touche seulement sur
+un jet de touche non modifié de 6 (quels
+que soient la caractéristique de CT et les
+modificateurs éventuels).
+▪ Vous ne pouvez pas relancer les jets de touche.
+APRÈS AVOIR TIRÉ : Jusqu’à la fin de la phase,
+votre unité n’est pas éligible pour entreprendre
+une action.
+
+STRATAGÈME DE BASE
+
+1PC
+
+Le plus habile aura du mal à toucher une cible
+voilée par un nuage de fumée.
+
+QUAND : À la fin de la phase de
+Mouvement adverse.
+
+TIR EN ÉTAT D’ALERTE 15.08
+
+ÉCRAN DE FUMÉE 15.10
+
+1PC
+
+INTERVENTION HÉROÏQUE 15.11
+STRATAGÈME DE BASE
+
+1PC
+
+Des cris de guerre montent et vos guerriers se
+ruent tête baissée face à l’offensive adverse.
+
+QUAND : À la fin de la phase de Charge adverse.
+CIBLE : 1 unité non engagée amie à 12" ou moins
+d’une ou plusieurs unités ennemies. Vous pouvez
+choisir une unité de VÉHICULE seulement si c’est
+une unité de PERSONNAGE/MARCHEUR.
+EFFET : Résolvez une charge avec votre unité
+(11.02). Ce faisant, avant de faire le jet de charge,
+vous devez choisir 1 des modes suivants :
+▪ Bondir pour Défendre : Quand vous choisissez
+des cibles de charge, vous pouvez seulement
+choisir des unités ennemies qui ont effectué
+un mouvement de charge à cette phase et qui
+sont dans la distance maximale.
+▪ Dans la Mêlée :
+▫ Quand vous faites le jet de charge,
+si le résultat est supérieur à 6 (après
+modificateurs), changez-le par 6.
+▫ Quand vous choisissez des cibles de charge,
+vous pouvez choisir une ou plusieurs unités
+ennemies qui sont à 6" ou moins de votre
+unité et dans la distance maximale.
+
+CONTRE-OFFENSIVE 15.12
+STRATAGÈME DE BASE
+
++1PC
+
+2PC
+
+En combat rapproché, la moindre hésitation
+peut laisser entrevoir une faille à exploiter.
+
+QUAND : À l’étape Combattre de la phase de Combat
+adverse, juste après qu’une unité ennemie a résolu
+ses attaques.
+CIBLE : 1 unité amie qui est éligible pour combattre.
+EFFET : Jusqu’à la fin de la phase, votre unité a l’aptitude Combat en Premier et elle doit être la prochaine unité que vous choisissez pour combattre (12.04).
+
+++ LA FOI EST L’ARMURE LA PLUS ROBUSTE. LA HAINE EST L’ARME LA PLUS FIABLE ++
+
+57
+
+ACTIONS
+
+Les Actions représentent des tâches vitales que vos forces doivent accomplir, qu’il
+s’agisse de chercher de l’archéotechnologie ou d’exécuter un rituel blasphématoire.
+OÙ TROUVER 
+LES ACTIONS
+
+Les actions que les
+joueurs peuvent
+utiliser se trouvent
+dans d’autres
+publications comme
+les packs de missions.
+Tous les joueurs
+peuvent utiliser les
+actions de base,
+tandis que d’autres
+actions auront des
+restrictions, comme
+une faction d’armée.
+
+EFFECTUER DES ACTIONS 16.01
+
+Certaines règles permettent aux unités d’effectuer des actions.
+Chaque action stipule :
+▪ S’ENTREPREND : Quand elle est entreprise.
+▪ UNITÉS : Quelles unités peuvent l’effectuer.
+▪ LIMITE D’UTILISATION : Combien de fois des unités amies
+peuvent l’entreprendre.
+▪ S’ACCOMPLIT : Quand elle est accomplie.
+▪ EFFET : Quels effets son accomplissement entraîne.
+▪ Les éventuelles restrictions supplémentaires qui s’appliquent.
+
+ENTREPRENDRE UNE ACTION
+Une unité est éligible pour entreprendre une action sauf si une
+ou plusieurs des conditions suivantes s’appliquent à cette unité :
+▪ Elle n’est pas sur le champ de bataille.
+▪ C’est une unité d’AÉRODYNE/FORTIFICATION.
+▪ Elle est ébranlée.
+▪ Elle a une caractéristique de CO de 0 ou de “-”.
+▪ Elle est engagée (sauf si c’est une unité TITANESQUE).
+▪ Elle a fait un mouvement d’avance ou de retraite à ce tour.
+▪ Elle a entrepris une autre action à ce tour.
+Si une unité entreprend une action, jusqu’à la fin du tour :
+▪ Elle n’est pas éligible pour tirer (sauf les unités TITANESQUES).
+▪ Elle n’est pas éligible pour déclarer une charge.
+
+ACCOMPLIR UNE ACTION
+Si une unité qui entreprend une action fait un mouvement (hormis
+un mouvement d’insertion ou de consolidation) ou quitte le
+champ de bataille, elle n’accomplit pas cette action. Sinon, quand
+une action est accomplie, sa section “Effet” est déclenchée.
+Exemple d’action à
+vocation illustrative
+uniquement.
+
+16
+58
+
+DÉPLOYER LE DISPOSITIF
+
+ÊTRE UTILISÉ)
+EXEMPLE D’ACTION (NE PEUT PAS
+cours de la bataille,
+le
+rser
+Sans pour autant renve
+ra l’effort de guerre.
+déployer ce dispositif servi
+
+S’ENTREPREND : À votre phase de Tir.
+dans une zone de
+UNITÉS : 1 unité d’INFANTERIE qui est
+déploiement.
+de
+zone
+votre
+dans
+terrain qui n’est pas
+tour.
+par
+fois
+Une
+:
+ION
+LIMITE D’UTILISAT
+S’ACCOMPLIT : À la fin du tour.
+unité et dans
+EFFET : Placez 1 marqueur à 1" de votre
+cette zone de terrain.
+
+60
+
+RÈGLES AVANCÉES
+
+61
+
+RÈGLES AVANCÉES
+
+MONSTRES ET VÉHICULES
+17
+62
+
+En raison de leur taille imposante et de leur nature implacable, les Monstres et
+les Véhicules fonctionnent différemment sur le champ de bataille. Cette section
+détaille les règles supplémentaires requises pour utiliser ces unités.
+
+DÉPLACER LES MONSTRES
+ET LES VÉHICULES 17.01
+
+Chaque fois que vous effectuez un mouvement normal ou
+d’avance avec une unité, les figurines de MONSTRE/VÉHICULE
+de l’unité peuvent se déplacer à travers les figurines amies
+et ennemies (sauf les autres figurines de MONSTRE/VÉHICULE).
+
+CHÂSSIS 17.02
+
+Certaines figurines n’ont pas de socle ; nombre de celles-ci sont
+des figurines de MONSTRE/VÉHICULE. Ces figurines ont le mot-clé
+CHÂSSIS, de même que d’autres figurines imposantes. Chaque fois
+qu’une règle se réfère à la position d’une figurine par rapport à
+n’importe quoi d’autre sur le champ de bataille (ex. en mesurant
+les distances), si cette figurine a le mot-clé CHÂSSIS, sauf mention
+contraire, mesurez jusqu’à et depuis le point le plus proche de cette
+figurine (donc pas nécessairement depuis son socle, si elle en a un).
+Lorsqu’on fait pivoter une figurine à CHÂSSIS dans le cadre d’un
+mouvement, si cette figurine n’a pas de socle, faites-la pivoter dans
+n’importe quel sens sur son axe central, en la maintenant debout.
+TIRER EN ÉTANT
+ENGAGÉ AVEC DES
+MONSTRES/VÉHICULES
+
+Une unité engagée
+avec une unité de
+MONSTRE/VÉHICULE
+ennemie n’est quand
+même pas éligible
+pour tirer, et ne
+peut donc pas faire
+d’attaques de tir
+contre cette unité de
+MONSTRE/VÉHICULE,
+sauf si l’unité est
+éligible pour tirer alors
+qu’elle est engagée
+(ex. parce qu’elle utilise
+le tir en combat
+rapproché).
+
+TIRER SUR DES MONSTRES
+ET DES VÉHICULES ENGAGÉS 17.03
+
+ votre phase de Tir, les unités de MONSTRE/VÉHICULE qui sont
+À
+engagées peuvent être choisies comme cibles d’attaques de tir.
+Chaque fois qu’une figurine effectue une attaque de tir qui
+cible une telle unité, soustrayez 1 au jet de touche (hormis les
+attaques effectuées avec des armes de [COMBAT RAPPROCHÉ]
+par des figurines engagées avec la cible).
+
+MONSTRES/VÉHICULES ENGAGÉS – TIR
+
+LE VÉHICULE peut tirer sur cette unité
+d’INFANTERIE en utilisant le tir en combat
+rapproché. En résolvant ces attaques,
+soustrayez 1 aux jets de touche (attaques effectuées
+avec des armes de [COMBAT RAPPROCHÉ] exclues).
+
+A
+
+A
+
+-1 AU JET DE TOUCHE
+
+Le VÉHICULE peut tirer sur cette unité
+d’INFANTERIE en utilisant le tir en
+combat rapproché. En résolvant ces
+attaques, soustrayez 1 aux jets de touche. Comme
+l’unité d’INFANTERIE est engagée, les armes à
+[DÉFLAGRATION] ne peuvent pas le cibler, mais elles
+peuvent cibler d’autres unités non engagées.
+
+B
+
+Cette unité d’INFANTERIE peut tirer sur le VÉHICULE
+en utilisant le tir normal. En résolvant ces attaques,
+soustrayez 1 aux jets de touche. Comme le VÉHICULE
+est engagé, les armes à [DÉFLAGRATION] ne peuvent
+pas le cibler, mais elles peuvent cibler d’autres unités
+non engagées.
+
+-1 AU JET DE TOUCHE
+
+B
+
+Cette unité d’INFANTERIE est engagée, mais elle peut
+tirer sur le VÉHICULE en utilisant le tir en combat
+rapproché. Ce faisant, elle peut seulement faire des
+attaques avec ses armes de [COMBAT RAPPROCHÉ] et
+peut seulement cibler le VÉHICULE avec lequel elle
+est engagée.
+
+63
+
+RÈGLES AVANCÉES
+
+TRANSPORTS
+
+Les figurines de TRANSPORT peuvent convoyer des passagers sur le champ de
+bataille. Cette section explique comment utiliser de telles figurines lors de vos
+batailles, et comment les unités peuvent y embarquer et en débarquer.
+
+CAPACITÉ DE TRANSPORT 18.01
+
+Les figurines de TRANSPORT ont une capacité de transport
+indiquée sur leur fiche technique. Elle détermine le type et le
+nombre maximum de figurines amies qui sont éligibles pour y
+embarquer. Plusieurs unités peuvent être embarquées dans la
+même figurine de TRANSPORT en même temps, à condition que
+sa capacité de transport soit suffisante.
+Avant la bataille, à l’étape Déclarer les Formations de Bataille, vos
+unités peuvent commencer embarquées à bord de n’importe
+quelle figurine de TRANSPORT amie dont la capacité de transport
+restante est suffisante pour toute l’unité.
+
+EMBARQUER 18.02
+
+Une fois que le premier round de bataille a commencé, une
+unité amie peut embarquer dans une figurine de TRANSPORT
+amie après avoir effectué un mouvement normal, d’avance ou
+de retraite, si toutes les conditions suivantes sont respectées :
+▪ Chaque figurine de l’unité est à 3" ou moins du TRANSPORT.
+▪ L’unité n’a pas été placée sur le champ de bataille à ce tour.
+▪ L’unité est éligible pour embarquer dans ce TRANSPORT,
+comme décrit sur la fiche technique du TRANSPORT.
+▪ Il reste à ce TRANSPORT une capacité de transport suffisante
+pour chaque figurine de l’unité.
+Quand une unité embarque, le joueur actif la retire du champ de
+bataille et la met de côté ; elle est à présent embarquée dans ce
+TRANSPORT et n’est plus sur le champ de bataille.
+
+DÉBARQUER 18.03
+
+À la phase de Mouvement du joueur actif, chaque unité amie
+embarquée dans une figurine de TRANSPORT peut en débarquer
+en effectuant un mouvement de débarquement (voir ci-contre).
+Si une figurine de TRANSPORT est détruite, avant de la
+retirer du champ de bataille, le joueur actif doit effectuer un
+mouvement de débarquement d’urgence (voir ci-contre) avec
+chaque unité y étant embarquée.
+
+18
+64
+
+++ SOYEZ FORT DANS VOTRE IGNORANCE ++
+
+MOUVEMENT DE DÉBARQUEMENT 18.04
+DISTANCE DE PLACEMENT :
+- Débarquement Rapide/Tactique : 3"
+- Débarquement de Combat : 6"
+ÉLIGIBLE SI : Tous les points suivants s’appliquent à votre unité :
+▪ Embarquée dans une figurine de TRANSPORT qui est sur
+le champ de bataille.
+▪ N’a pas embarqué dans le TRANSPORT à cette phase.
+▪ Le TRANSPORT n’a pas effectué de mouvement d’avance
+ni de retraite à cette phase.
+
+VOIR AUSSI
+EMBARQUER
+
+► Pas sur le Champ de Bataille
+
+DÉBARQUER
+
+▪ Jets de Risque 06.03
+► Effets de Règles Persistants
+
+EFFET : Votre unité est placée comme décrit dans Placement (03.02).
+AVANT DE SE DÉPLACER : Choisissez le mode de débarquement :
+� Débarquement Rapide : Si le TRANSPORT a fait un
+mouvement normal ou d’arrivée à cette phase, vous
+devez choisir ce mode.
+� Débarquement Tactique : Sinon, si le TRANSPORT est resté
+immobile ou n’a pas encore été choisi pour se déplacer
+à cette phase, si vous pouvez placer votre unité comme
+décrit ci-dessous, vous devez choisir ce mode.
+� Débarquement de Combat : Sinon, vous devez choisir
+ce mode. Faites un jet de risque pour chaque figurine
+de votre unité.
+EN SE DÉPLAÇANT : Placez chaque figurine de votre unité
+entièrement dans la distance de placement du TRANSPORT.
+▪ Débarquement Rapide : Si le TRANSPORT a fait un
+mouvement d’arrivée à ce tour, chaque figurine doit
+suivre les mêmes règles que le TRANSPORT devait suivre
+en résolvant ce mouvement.
+▪ Débarquement de Combat : Chaque figurine peut être
+placée engagée avec une ou plusieurs unités ennemies
+avec lesquelles le TRANSPORT est engagé.
+APRÈS D’ÊTRE DÉPLACÉ :
+▪ Débarquement Rapide : Jusqu’à la fin du tour, votre unité
+n’est pas éligible pour déclarer une charge.
+▪ Débarquement Tactique : Choisissez votre unité pour
+effectuer un mouvement normal ou d’avance.
+▪ Débarquement de Combat : Votre unité est ébranlée et,
+jusqu’à la fin du tour, elle n’est pas éligible pour déclarer
+une charge.
+
+DÉBARQUEMENT
+RAPIDE
+
+Quand une unité
+utilise le mode
+débarquement
+rapide après que son
+TRANSPORT a effectué
+un mouvement
+d’arrivée, les figurines
+doivent suivre les
+mêmes règles et
+restrictions que
+suivait le TRANSPORT.
+Par exemple, si le
+TRANSPORT doit être
+placé à plus de 8" des
+unités ennemies, et
+non dans la zone de
+déploiement adverse,
+il en va de même pour
+l’unité qui débarque.
+
+MOUVEMENT DE DÉBARQUEMENT D’URGENCE 18.05
+DISTANCE DE PLACEMENT : 6"
+ÉLIGIBLE SI : Votre unité est embarquée dans une figurine de
+TRANSPORT qui vient juste d’être détruite.
+EFFET : Votre unité est placée comme décrit dans Placement (03.02).
+AVANT DE SE DÉPLACER : Faites un jet de risque pour chaque
+figurine de votre unité (06.03).
+EN SE DÉPLAÇANT : Placez chaque figurine de votre unité
+entièrement dans la distance de placement du TRANSPORT,
+aussi proche que possible de lui. Chaque figurine qui ne peut
+pas être placée ainsi est détruite.
+APRÈS S’ÊTRE DÉPLACÉ : Votre unité est ébranlée et, jusqu’à
+la fin du tour, n’est pas éligible pour déclarer une charge.
+
+65
+
+RÈGLES AVANCÉES
+
+UNITÉS ATTACHÉES
+
+Les héros de votre armée combattent rarement seuls. En général, ils rejoignent
+des guerriers, et forment une unité attachée qui agit comme une seule entité. Cette
+section explique comment former des unités attachées et leur fonctionnement.
+
+FORMER DES UNITÉS ATTACHÉES 19.01
+Certaines unités ont l’aptitude Meneur ou Appui indiquée sur
+leur fiche technique (voir ci-dessous). On appelle respectivement
+ces unités des unités de meneur et des unités d’appui. Ces deux
+aptitudes permettent à ces unités de mener d’autres unités amies
+(appelées unités de gardes du corps) pour former des unités
+attachées. Une unité attachée est une seule unité au regard
+de toutes les règles. Les unités de meneur et d’appui peuvent
+seulement mener des unités de gardes du corps spécifiques,
+comme indiqué sur l’appli Warhammer 40,000.
+
+MENEUR 24.22 / APPUI 24.34
+
+Les héros les plus puissants combattent en première ligne.
+Avant la bataille, à l’étape Rassembler les Armées, pour chaque
+unité de meneur et d’appui de votre armée, vous pouvez choisir
+1 unité de gardes du corps amie que cette unité peut mener.
+Cette unité mènera alors l’unité de gardes du corps pour
+la bataille et forme une unité attachée avec elle.
+Sauf mention contraire, chaque unité de gardes du corps
+peut seulement avoir 1 unité de meneur et 1 unité d’appui lui
+étant attachées.
+
+ATTAQUER DES
+UNITÉS ATTACHÉES 19.02
+
+À chaque attaque qui cible une unité attachée, si l’unité
+contient une ou plusieurs figurines de gardes du corps, utilisez
+la caractéristique d’E la plus élevée des figurines de gardes
+du corps de cette unité en résolvant les attaques, même si
+une unité de meneur/appui de cette unité attachée a une
+caractéristique d’E différente. Si l’unité ne contient que des
+figurines de meneur/appui, utilisez plutôt la caractéristique
+d’E la plus élevée de ces figurines en résolvant les attaques.
+Les règles qui sont déclenchées quand une unité est détruite
+sont déclenchées seulement quand la dernière figurine qui a
+commencé la bataille dans une unité attachée est détruite.
+
+19
+66
+
+++ LA DOULEUR EST UNE ILLUSION PROVOQUÉE PAR LA PEUR ++
+
+MOTS-CLÉS DES
+UNITÉS ATTACHÉES 19.03
+
+Une unité attachée a tous les mots-clés de toutes les unités qui la
+composent. De fait, une unité attachée est affectée par la moindre
+règle s’appliquant aux unités ayant n’importe lequel de ces motsclés. Les figurines d’une unité attachée ne gagnent pas les motsclés des autres figurines de cette unité si elles ne les ont pas déjà.
+Souvenez-vous que les attaques ciblent des unités, pas des figurines.
+
+VOIR AUSSI
+APTITUDES DES
+UNITÉS ATTACHÉES
+► Ressuscité
+
+Exemple : Une unité attachée contient une figurine de meneur
+avec le mot-clé PSYKER. Tant que cette figurine fait partie de
+l’unité, ladite unité a le mot-clé PSYKER, même si les figurines de
+gardes du corps n’ont pas ce mot-clé. Si l’unité est attaquée par
+une arme ayant l’aptitude [ANTI‑PSYKER 4+], tout jet de blessure
+non modifié de 4+ obtenu contre l’unité est une blessure critique,
+même si l’attaque n’est pas allouée à la figurine de meneur.
+
+APTITUDES DES
+UNITÉS ATTACHÉES 19.04
+
+Les aptitudes/règles affectant une unique figurine spécifique
+(ex. grâce à une optimisation ou un objet d’équipement)
+s’appliquent toujours seulement à cette figurine, même
+lorsqu’elle fait partie d’une unité attachée.
+Sinon, les aptitudes/règles qui affectent une unité (ou ses figurines)
+s’appliquent à toute figurine d’une unité attachée, jusqu’à ce que la
+source de l’aptitude/règle soit détruite, comme détaillé ci-dessous.
+
+APTITUDES DES UNITÉS ATTACHÉES
+SOURCE DE L’APTITUDE/RÈGLE S’APPLIQUE À L’UNITÉ ATTACHÉE
+Unité de meneur/appui
+Unité de gardes du corps
+(ex. aptitude de fiche technique)
+
+Jusqu’à ce que la dernière figurine de
+l’unité de meneur/appui soit détruite.*
+Jusqu’à ce que la dernière figurine de
+l’unité de gardes du corps soit détruite.
+
+Une figurine spécifique
+(ex. le porteur d’une
+optimisation ou d’un
+objet d’équipement)
+
+SEULE LA MORT 
+MET FIN AU DEVOIR
+
+Les unités de meneur
+et d’appui ont souvent
+des aptitudes qui
+rendent les figurines
+qu’elles mènent plus
+puissantes. De la
+même façon, certaines
+aptitudes d’unités
+de gardes du corps
+peuvent améliorer la
+puissance des unités
+qui les mènent. Les
+règles à gauche
+signifient qu’une fois
+que les figurines qui
+conféraient de tels
+effets sont détruites,
+cette unité attachée
+cesse d’en bénéficier.
+Cependant, si ces
+figurines venaient à
+être ressuscitées plus
+tard, ces aptitudes
+s’appliqueraient
+à nouveau à leur
+unité attachée.
+
+Jusqu’à ce que cette figurine soit détruite.
+
+* Ceci signifie que les unités de meneur/appui continuent à bénéficier
+de leurs propres aptitudes “tant que cette figurine mène une unité”
+même après que leur unité de gardes du corps a été détruite, à
+condition qu’elles aient commencé la bataille dans une unité attachée.
+
+Dans tous les cas ci-dessus, si la dernière figurine a été détruite
+suite à une attaque, l’aptitude qu’elle conférait à l’unité attachée
+s’applique jusqu’à ce que l’unité attaquante ait résolu toutes
+ses attaques.
+
+67
+
+RÈGLES AVANCÉES
+
+RÉSERVES STRATÉGIQUES
+20
+68
+
+Les réserves stratégiques sont des unités qui arrivent sur le champ de bataille à
+divers moments, soit parce qu’elles ont été gardées en retrait au déploiement,
+soit parce qu’elles ont une aptitude leur permettant d’être repositionnées.
+
+PLACER DES UNITÉS EN 
+RÉSERVE STRATÉGIQUE 20.01
+
+Avant la bataille, à l’étape Déclarer les Formations de Bataille,
+vous pouvez choisir une ou plusieurs unités amies (sauf les
+FORTIFICATIONS) à placer en réserve stratégique. Au lieu
+de placer ces unités sur le champ de bataille pendant le
+déploiement, mettez-les de côté ; ce sont des unités de réserve
+stratégique, et elles arriveront plus tard au combat.
+Sauf mention contraire, la somme des valeurs en points de
+toutes vos unités de réserve stratégique (y compris celles
+embarquées dans des TRANSPORTS eux-mêmes placés en
+réserve stratégique) ne peut pas dépasser 50% de votre limite
+en points pour votre format de bataille.
+
+UNITÉS REPOSITIONNÉES 20.02
+
+Certaines règles permettent à des unités d’être retirées du
+champ de bataille et placées en réserve stratégique pendant
+la bataille. Les unités qui utilisent de telles règles sont appelées
+unités repositionnées. En plus des autres règles qui s’appliquent
+à de telles unités (comme où elles peuvent et ne peuvent pas
+arriver), toutes les règles suivantes s’y appliquent :
+▪ Si ces règles sont utilisées à la phase de Mouvement,
+elles peuvent être utilisées sur des unités qui se sont
+déjà déplacées à cette phase.
+▪ Une unité repositionnée qui est placée au même tour
+où elle a effectué un mouvement d’avance, de retraite ou
+de débarquement compte quand même comme ayant fait un
+mouvement d’avance, de retraite or de débarquement à ce tour.
+▪ Quand de telles unités sont retirées du champ de bataille,
+toute règle qui les affectait pour une durée précise ou dans
+des circonstances précises continue de les affecter tant que
+cette durée et/ou ces circonstances s’appliquent.
+Exemple : Une unité qui était à portée d’une aptitude d’aura
+quand elle a été retirée du champ de bataille ne sera plus
+affectée par cette aptitude d’aura si elle n’en est plus à portée
+quand elle effectue un mouvement d’arrivée, mais une unité
+qui était ébranlée quand elle a été retirée du champ de
+bataille sera toujours ébranlée si elle effectue un mouvement
+d’arrivée au même tour.
+
+++ LA STÈLE DU MARTYR EST LA CLÉ DE VOÛTE DE L’IMPERIUM ++
+
+ARRIVER DES
+RÉSERVES STRATÉGIQUES 20.03
+
+Pour arriver sur le champ de bataille, chaque unité de réserve
+stratégique doit effectuer un mouvement d’arrivée (voir cidessous). Sauf mention contraire, ces unités ne peuvent faire
+ainsi qu’à partir du deuxième round de bataille.
+
+VOIR AUSSI
+ARRIVER DES 
+RÉSERVES STRATÉGIQUES
+
+► Pas sur le Champ de Bataille
+► Effets de Règles Persistants
+► Placer de Grandes Figurines
+
+MOUVEMENT D’ARRIVÉE 20.04
+DISTANCE DE PLACEMENT : 6"
+ÉLIGIBLE SI : Votre unité est en réserve stratégique (hormis
+les unités embarquées dans des TRANSPORTS qui sont euxmêmes en réserve stratégique).
+EFFET : Votre unité est placée comme décrit dans Placement (03.02).
+EN SE DÉPLAÇANT : Placez votre unité entièrement à la
+distance de placement d’un ou plusieurs bords de champ
+de bataille et à plus de 8" à l’horizontale des unités ennemies.
+▪ Avant le Troisième Round de Bataille : Ce faisant,
+aucune figurine ne peut être placée dans la zone
+de déploiement adverse.
+APRÈS D’ÊTRE DÉPLACÉ : Sauf mention contraire, jusqu’au
+début de la prochaine phase de Charge, votre unité n’est pas
+éligible pour effectuer tout autre type de mouvement.
+
+À la fin du troisième round de bataille, sauf mention contraire,
+toutes les unités de réserve stratégique qui n’ont pas effectué
+un ou plusieurs mouvements d’arrivée sont détruites, avec les
+exceptions suivantes :
+▪ Unités embarquées dans des TRANSPORTS qui ont effectué
+un mouvement d’arrivée pendant la bataille.
+▪ Unités repositionnées (voir ci-contre).
+
+69
+
+RÈGLES AVANCÉES
+
+VOL ET ÉLAN
+
+Cette section complète les règles de base sur le mouvement et explique comment
+certaines unités peuvent voler par-dessus les obstacles ou s’élancer sur l’ennemi.
+
+MOUVEMENTS D’ÉLAN 21.01
+
+Certaines règles permettent à une unité d’effectuer
+un mouvement d’élan, comme décrit ci-dessous.
+
+MOUVEMENT D’ÉLAN 21.02
+DISTANCE MAXIMALE : Comme spécifié par la règle autorisant
+ce type de mouvement.
+ÉLIGIBLE SI : Tous les points suivants s’appliquent :
+▪ La règle autorisant ce type de mouvement a été déclenchée.
+▪ Votre unité n’est pas ébranlée.
+▪ Votre unité est non engagée.
+▪ Votre unité ne s’est pas déplacée à cette phase.
+EFFET : Votre unité se déplace comme décrit dans Mouvement (03).
+AVANT DE SE DÉPLACER : Choisissez comme cible d’élan
+l’unité ennemie la plus proche.
+EN SE DÉPLAÇANT :
+▪ Chaque figurine doit finir son mouvement engagée avec
+la cible d’élan si possible.
+▪ Chaque figurine qui ne peut pas finir son mouvement
+engagée avec la cible d’élan doit finir son mouvement
+aussi proche que possible de la cible d’élan.
+APRÈS D’ÊTRE DÉPLACÉ :
+▪ Votre unité ne peut pas être engagée avec une ou
+plusieurs unités ennemies qui n’étaient pas la cible d’élan.
+▪ Votre unité ne peut pas se déplacer à nouveau à cette phase.
+
+EFFECTUER UN MOUVEMENT D’ÉLAN
+
+A
+▪ L’unité A tire, et détruit deux
+figurines de l’unité B.
+▪ L’unité B a une aptitude qui lui
+permet de faire un mouvement
+d’élan de D6" après qu’une unité
+ennemie a tiré, si une ou plusieurs
+de ses figurines ont été détruites
+par ces attaques. Le joueur actif
+jette 1 D6, et obtient un 4.
+
+21
+70
+
+▪ L’unité B fait un mouvement
+d’élan, chacune de ses figurines
+survivantes se déplaçant de
+4" maximum vers de l’unité
+ennemie la plus proche (l’unité C).
+Elle finit ce mouvement engagée
+avec l’unité.
+
+4"
+B
+C
+
+++ LE SALAIRE DE LA TRAHISON EST LA VENGEANCE ++
+
+FIGURINES VOLANTES 21.03
+
+On dit des figurines qui ont le mot-clé VOL, et des unités dont
+de telles figurines font partie, qu’elles sont capables de VOLER.
+Certaines règles se réfèrent aussi à de telles figurines/unités
+comme étant des figurines VOLANTES/unités VOLANTES.
+
+VOIR AUSSI
+MOUVEMENTS D’ÉLAN
+► Séquençage de Règles
+
+Chaque fois qu’une unité VOLANTE est choisie pour faire un mouvement normal, d’avance, de retraite ou de charge, avant de déplacer
+la moindre figurine de cette unité, le joueur actif peut annoncer
+qu’elle va décoller. En ce cas, quand vous résolvez le mouvement :
+▪ Soustrayez 2" à la distance maximale.
+▪ Chaque fois qu’une figurine VOLANTE se déplace :
+▫ Ignorez toutes les distances verticales au regard de la
+distance qu’elle a parcourue.
+▫ Elle peut se déplacer à travers tous les types de figurines
+(figurines ennemies et de MONSTRE/VÉHICULE incluses).
+▫ Elle peut se déplacer à l’horizontale et à la verticale à
+travers toutes les catégories d’élément de terrain.
+
+DÉCOLLER
+
+▪ Cette Exo-armure Riptide peut VOLER.
+Elle effectue un mouvement d’avance
+avec une distance maximale de 16".
+
+14"
+
+▪ Avant de déplacer l’unité, le joueur
+actif annonce qu’elle va décoller. La
+distance maximale du mouvement
+est réduite à 14", mais en effectuant ce
+mouvement, l’Exo-armure Riptide peut
+se déplacer à travers toutes les unités
+ennemies (y compris les VÉHICULES)
+et tous les éléments de terrain, en
+ignorant la distance verticale qu’on
+aurait normalement comptée pour
+monter sur et descendre de ces
+éléments de terrain.
+
+71
+
+72
+
+RÈGLES AVANCÉES
+
+AUTRES RÈGLES ET APTITUDES
+22
+
+En plus des aptitudes de base présentées ailleurs, nombre d’unités ont accès
+à d’autres règles et types d’aptitudes qui fonctionnent comme décrit ci-dessous.
+
+APTITUDES D’AURA 22.01
+
+Les aptitudes qui affectent des figurines ou des unités dans une
+portée donnée sont des aptitudes d’aura, et sont identifiées par
+le mot “Aura”.
+Tant qu’une figurine ayant une aptitude d’aura est sur le champ
+de bataille, elle est toujours à portée de sa propre aptitude d’aura.
+Une unité peut être affectée par plus d’une aptitude d’aura à la
+fois, mais si une unité est à portée de la même aptitude d’aura
+plus d’une fois, cette aptitude d’aura ne s’applique à cette unité
+qu’une seule fois.
+
+APTITUDES DE FACTION 22.02
+
+Certaines aptitudes sont communes à chaque unité appartenant
+à une faction particulière : ce sont des aptitudes de faction
+(aussi appelées règles d’armée), et elles sont listées dans la
+section Aptitudes de Faction d’une fiche technique.
+Sauf mention contraire, les aptitudes de faction d’une unité
+s’appliquent seulement si la faction d’armée que vous avez
+choisie en rassemblant votre armée correspond à un mot-clé
+de faction listé sur la fiche technique de cette unité.
+
+APTITUDES PSYCHIQUES 22.03
+
+Les aptitudes indiquées par le mot “Psychique” sont des aptitudes
+psychiques. Si une aptitude psychique entraîne la perte d’un ou
+plusieurs points de vie pour une figurine, on dit de chacune de ces
+blessures qu’elle a été infligée par une attaque psychique (ceci
+peut s’avérer important pour le déclenchement d’autres règles).
+
+APTITUDES D’ÉQUIPEMENT 22.04
+
+Les aptitudes qui se gagnent quand une unité (ou une de
+ses figurines) a un objet d’équipement particulier sont des
+aptitudes d’équipement, et sont listées dans la section
+Aptitudes d’Équipement d’une fiche technique.
+Si une unité a un objet d’équipement qui a une aptitude
+d’équipement, cette aptitude s’applique à cette unité. Si
+une figurine d’une unité a un objet d’équipement qui a une
+aptitude d’équipement, cette figurine est le porteur de cet objet
+d’équipement, et cette aptitude s’applique jusqu’à ce que cette
+figurine soit détruite.
+
+++ LA SAGESSE EST L’AMORCE DE LA PEUR ++
+
+TIR PLONGEANT 22.05
+
+Chaque fois qu’une figurine effectue une attaque de tir qui cible
+une unité visible contenant une ou plusieurs figurines au niveau
+du sol, si une ou plusieurs des conditions suivantes s’appliquent,
+améliorez de 1 la caractéristique de CT de l’attaque :
+▪ La figurine attaquante est sur une section d’un élément de
+terrain qui est à 3" ou plus de hauteur.
+▪ La figurine attaquante a le mot-clé IMPOSANT et l’unité cible
+est à 12" ou moins.
+
+TIR PLONGEANT
+Toutes ces figurines attaquantes sont sur une section d’élément
+de terrain qui est à 3" ou plus de hauteur, et l’unité cible
+contient des figurines au niveau du sol, donc Tir Plongeant
+améliore de 1 la caractéristique de CT de ces attaques.
+
++1 CT
+Cette figurine attaquante est au
+niveau du sol, mais elle a le mot-clé
+IMPOSANT. L’unité cible est à 12" ou
+moins et contient des figurines au
+niveau du sol, donc Tir Plongeant
+améliore de 1 la caractéristique
+de CT de ces attaques.
+
++1 CT
+
+73
+
+RÈGLES AVANCÉES
+
+AÉRODYNES
+
+Les AÉRODYNES jouent un rôle unique, bien que limité, sur les champs de bataille
+de Warhammer 40,000. Affrontant des rivaux dans le ciel, mitraillant des troupes
+au sol ou s’adonnant à des bombardements, ils sont toujours en mouvement.
+
+DÉPLOIEMENT 23.01
+
+▪ À l’étape Déclarer les Formations de Bataille, toutes
+les unités d’AÉRODYNE doivent être placées en réserve
+stratégique (20.01).
+
+MOUVEMENT 23.02
+
+▪
+Les unités d’AÉRODYNE sont seulement éligibles pour effectuer
+un mouvement d’arrivée (20.04) ; elles ne sont pas éligibles
+pour effectuer d’autres types de mouvement.
+▪ À la fin du tour adverse, toutes les unités d’AÉRODYNE de votre
+armée qui sont sur le champ de bataille doivent être placées
+en réserve stratégique.
+▪ Chaque fois qu’une unité effectue le moindre type de
+mouvement, ses figurines peuvent se déplacer à travers des
+figurines d’AÉRODYNE.
+▪ Chaque fois qu’une unité effectue un mouvement d’insertion,
+de consolidation ou d’élan, sauf si ladite unité peut VOLER,
+lorsqu’elle effectue ce mouvement, ignorez les unités
+d’AÉRODYNE au regard de la sélection d’unités ennemies
+et pour déterminer l’unité ennemie la plus proche.
+▪ Ê tre engagé avec seulement une ou plusieurs unités
+d’AÉRODYNE n’empêche pas une unité d’être éligible pour
+effectuer un mouvement normal ou d’avance.
+
+TIR 23.03
+
+▪ La règle Tir Plongeant (22.05) n’a pas d’effet sur les attaques
+effectuées par, ou qui ciblent, les unités d’AÉRODYNE.
+
+CHARGE ET COMBAT 23.04
+
+▪
+Les unités d’AÉRODYNE ne sont pas éligibles pour déclarer une
+charge, et elles peuvent seulement effectuer des attaques de
+mêlée qui ciblent les unités VOLANTES.
+▪ Seules les unités VOLANTES peuvent choisir des unités
+d’AÉRODYNE comme cible de charge, et seules les figurines
+VOLANTES peuvent effectuer des attaques de mêlée qui ciblent
+les unités d’AÉRODYNE.
+
+23
+74
+
+++ QU’IMPORTE CE QUE PENSE LE XÉNO. LE HAÏR SUFFIT ++
+
+76
+
+RÉFÉRENCES
+
+77
+
+APTITUDES DE BASE
+24
+78
+
+Cette section présente les aptitudes les plus courantes de Warhammer 40,000.
+Quand elles apparaîtront ailleurs, elles seront en général seulement mentionnées
+par leur nom.
+
+APTITUDES 24.01
+
+Nombre d’unités ont des aptitudes de base listées sur leur fiche
+technique, et des aptitudes d’arme listées sur leur profil d’arme.
+Les aptitudes d’arme sont présentées entre crochets en corps gras,
+ex. [DÉFLAGRATION]. Les armes sont souvent décrites en utilisant
+une aptitude particulière dont elles disposent, ex. les armes à
+[DÉFLAGRATION] sont celles avec l’aptitude [DÉFLAGRATION].
+Si une aptitude d’arme est suivie d’un ou plusieurs mots-clés, à
+chaque attaque de cette arme, l’aptitude s’applique seulement si
+l’unité cible a un ou plusieurs de ces mots-clés.
+Exemple : L’aptitude [TOUCHES FATALES: VÉHICULE] s’applique
+seulement aux attaques qui ciblent une unité de VÉHICULE.
+L’aptitude [TOUCHES SOUTENUES 1: INFANTERIE/BÊTES]
+s’applique seulement aux attaques qui ciblent une
+unité d’INFANTERIE/BÊTES.
+
+APTITUDES DUPLIQUÉES 24.02
+Plusieurs occurrences de la même aptitude de base ou
+aptitude d’arme ne se cumulent pas, quels que soient les
+nombres ou les mots-clés qui y figurent. En pareil cas, le
+joueur en contrôle doit choisir quelle occurrence il applique
+à chaque instant donné. Dans le cas d’aptitudes d’arme
+en plusieurs exemplaires, cette sélection doit être faite à
+chaque attaque de l’unité, à l’étape Choisir les Armes.
+▪ Plusieurs occurrences d’aptitudes de base incluant un
+nombre comptent comme dupliquées même si ce nombre
+change. Toutefois, dans le cas d’Éclaireurs, vous devez choisir
+le nombre le plus bas qui n’est pas partagé par toutes les
+figurines de l’unité (ex. si toutes les figurines de l’unité ont
+à la fois Éclaireurs 6" et Éclaireurs 8", vous pouvez choisir
+Éclaireurs 8" car toutes ses figurines le partagent, mais si
+une unité contient une figurine avec Éclaireurs 6" et cinq
+avec Éclaireurs 8", vous devez choisir Éclaireurs 6").
+▪ Plusieurs occurrences d’aptitudes d’arme incluant un
+nombre (ex. [TOUCHES SOUTENUES 1]) comptent comme
+dupliquées même si ce nombre varie (ex. le joueur en
+contrôle doit choisir entre [TOUCHES SOUTENUES 1] et
+[TOUCHES SOUTENUES 2]).
+▪ Plusieurs occurrences d’aptitudes d’arme incluant un
+mot-clé comptent comme dupliquées même si ce motclé change (ex. le joueur en contrôle doit choisir entre
+[ANTI‑VÉHICULE 4+] et [ANTI‑INFANTERIE 2+]).
+
+++ LE ZÈLE EST UNE EXCUSE EN SOI ++
+
+[À RISQUE] 24.15
+
+Les armes alimentées par des sources
+d’énergie instables posent un risque
+substantiel à l’utilisateur et ceux
+qui l’entourent.
+Chaque fois qu’une unité est choisie
+pour tirer ou choisie pour combattre,
+après que cette unité a résolu toutes ses
+attaques, faites autant de jets de risque
+(06.03) pour elle que le nombre d’armes
+[À RISQUE] que vous avez choisies à
+l’étape Choisir les Armes.
+
+[ABATTAGE] 24.06
+
+Les guerriers suffisamment forts ou
+habiles peuvent faucher l’ennemi par
+d’amples coups de leurs serres et lames.
+Cette aptitude revêt toujours la forme
+[ABATTAGE X]. Chaque fois que vous
+rassemblez les dés d’attaque pour une
+arme d’[ABATTAGE], si vous avez choisi
+une seule cible pour toutes les attaques
+de l’arme, ajoutez X dés d’attaque
+supplémentaires par tranche de 5 figurines
+qui étaient dans l’unité cible à l’étape
+Choisir les Cibles (arrondi à l’inférieur).
+Exemple : Si une arme d’[ABATTAGE 1]
+avec une caractéristique d’A de 3
+cible 1 unité contenant 16 figurines,
+vous rassemblerez trois dés d’attaque
+supplémentaires pour l’arme (pour
+un total de six dés pour l’arme).
+
+AGENT SOLITAIRE 24.24
+
+Les assassins et autres agents clandestins
+sont difficiles à repérer dans le tumulte de
+la bataille.
+Sauf si elle fait partie d’une unité attachée,
+cette unité n’est pas visible des figurines
+ennemies sauf si elles sont à 12" ou moins
+de cette unité, et elle ne peut pas être
+ciblée par des armes à [TIR INDIRECT]
+sauf si la figurine attaquante est à 12" ou
+moins de cette unité.
+Si cette aptitude revêt la forme
+Agent Solitaire X", sauf si elle fait partie
+d’une unité attachée, cette unité n’est
+pas visible des figurines ennemies sauf
+si elles sont à X" ou moins de cette
+unité, elle ne peut pas être ciblée par
+des armes à [TIR INDIRECT] sauf si la
+figurine attaquante est à X" ou moins
+de cette unité.
+
+[ANTI] 24.03 
+
+Certaines armes sont la némésis d’un
+ennemi particulier.
+Cette aptitude revêt toujours la forme
+[ANTI‑X Y+]. À chaque attaque d’une
+arme [ANTI], si l’unité cible a le mot-clé
+indiqué par X, un jet de blessure non
+modifié de Y+ est une blessure critique.
+Exemple : Une attaque effectuée avec
+une arme [ANTI‑VÉHICULE 4+] contre
+une unité de VÉHICULE résultera en
+une blessure critique sur un jet de
+blessure non modifié de 4+, tandis
+qu’une attaque effectuée avec une
+arme [ANTI‑PSYKER 2+] contre une
+unité PSYKER résultera en une blessure
+critique sur un jet de blessure non
+modifié de 2+.
+
+79
+
+APTITUDES DE BASE
+
+APPUI 24.34
+
+[BLESSURES DÉVASTATRICES] 24.10
+
+On assigne parfois des combattants
+spécialisés aux escouades de première
+ligne pour accroître leur efficacité.
+
+Certaines armes sont si puissantes
+qu’elles se rient des armures et peuvent
+faucher plusieurs ennemis d’un coup.
+
+Voir Unités Attachées (19).
+
+À chaque attaque d’une arme à
+[BLESSURES DÉVASTATRICES] qui
+résulte en une blessure critique, la
+séquence d’attaque pour cette attaque
+se termine et l’unité cible subit
+autant de blessures mortelles que la
+caractéristique D de l’arme. Celles-ci sont
+infligées après avoir résolu les dégâts
+normaux infligés par ces attaques.
+
+[ASSAUT] 24.04
+
+Crosses pliables, canons sciés et
+armatures légères permettent de
+tirer avec certaines armes facilement
+en mouvement.
+Les unités incluant une ou plusieurs
+figurines avec une arme d’[ASSAUT]
+peuvent tirer en utilisant le tir
+d’assaut (10.05).
+
+[ATTAQUES BONUS] 24.11
+
+Certains guerriers vont au combat
+sur des montures qui piétinent les
+ennemis. D’autres manient des armes
+supplémentaires avec lesquelles ils font
+pleuvoir des coups.
+Chaque fois qu’une unité qui contient
+une ou plusieurs figurines avec une arme
+à [ATTAQUES BONUS] combat, lesdites
+figurines effectueront des attaques
+avec ces armes en plus de toute autre.
+À l’étape Choisir les Armes (04.01), pour
+chacune de ces figurines, vous devez
+choisir :
+▪ Toutes les armes à [ATTAQUES BONUS]
+de cette figurine.
+▪ Une des autres armes de mêlée de
+cette figurine, si possible.
+
+Les blessures mortelles infligées par des
+armes à [BLESSURES DÉVASTATRICES]
+peuvent endommager un maximum de
+1 figurine pour chaque blessure critique ;
+toutes les blessures mortelles restantes
+infligées par cette attaque sont perdues.
+Exemple : Une attaque effectuée avec une
+arme à [BLESSURES DÉVASTATRICES]
+avec une caractéristique de D de 3
+résulte en une blessure critique contre
+une Escouade Intercessor, et inflige donc
+3 blessures mortelles. Les 2 premières
+blessures mortelles suffisent à détruire
+1 figurine d’Intercessor, donc la blessure
+mortelle restante est perdue.
+
+COMBAT EN PREMIER 24.13
+
+Certains guerriers attaquent à une vitesse
+foudroyante, et placent leurs coups avant
+que l’ennemi ne puisse réagir.
+Tant que toutes les figurines d’une unité
+ont cette aptitude, cette unité est une
+unité qui Combat en Premier.
+Voir l’étape Résolvez les Combats des
+Unités qui Combattent en Premier de
+la phase de Combat (12.04).
+
+24
+80
+
+++ QUICONQUE REJETTE LA BÉNÉDICTION DE L’EMPEREUR RENONCE À TOUT ESPOIR ++
+
+[COMBAT RAPPROCHÉ] 24.07
+
+Les armes conçues pour les combats
+rapprochés se manient aisément en mêlée.
+Les unités contenant une ou plusieurs
+figurines avec une arme de [COMBAT
+RAPPROCHÉ] peuvent tirer en utilisant
+le tir en combat rapproché (10.06).
+Quand vous utilisez un autre type de tir,
+pour chaque figurine de cette unité (sauf
+les figurines de MONSTRE/VÉHICULE), vous
+pouvez choisir une seule des options
+suivantes avec laquelle effectuer des
+attaques :
+▪ Une ou plusieurs de ses armes de
+[COMBAT RAPPROCHÉ].
+▪ Une ou plusieurs de ses autres armes
+de tir.
+
+[DÉFLAGRATION] 24.05
+
+Les explosifs peuvent faucher plusieurs
+guerriers d’un seul coup, mais il est mal
+avisé de les employer à bout portant.
+Chaque fois que vous rassemblez
+les dés d’attaque pour une arme à
+[DÉFLAGRATION], ajoutez 1 dé d’attaque
+supplémentaire par tranche de 5 figurines
+qui étaient dans l’unité cible à l’étape
+Choisir les Cibles (arrondi à l’inférieur).
+Si cette aptitude revêt la forme
+[DÉFLAGRATION X], chaque fois que vous
+rassemblez les dés d’attaque pour une
+telle arme, ajoutez plutôt X dés d’attaque
+supplémentaires par tranche de 5 figurines
+qui étaient dans l’unité cible à l’étape
+Choisir les Cibles (arrondi à l’inférieur).
+
+DESTRUCTION NÉFASTE 24.08
+
+Explosion de munitions, ichor caustique
+ou spasmes d’agonies cinglants, certaines
+cibles sont nuisibles même dans la défaite.
+Cette aptitude revêt toujours la
+forme Destruction Néfaste X. Chaque
+fois qu’une figurine de cette unité
+est détruite, après que les unités
+qui y étaient embarquées (le cas
+échéant) ont fait leurs mouvements
+de débarquement d’urgence, jetez
+1 D6. Sur un 6, cette figurine subit une
+destruction néfaste ; chaque unité à 6"
+ou moins de cette figurine subit autant
+de blessures mortelles que le X (s’il
+s’agit d’un nombre aléatoire, faites un jet
+séparé pour chaque unité à 6" ou moins).
+Exemple : Un Impulsor avec une unité
+d’Intercessors embarquée est détruit
+par des attaques de tir. D’abord, on
+résout toute attaque non résolue
+effectuée par l’unité attaquante.
+Puis les Intercessors effectuent un
+mouvement de débarquement
+d’urgence. Puis on fait le jet pour
+l’aptitude Destruction Néfaste, et sur un
+6, on résout l’aptitude. Enfin, l’Impulsor
+est retiré du champ de bataille.
+
+DISCRÉTION 24.33
+
+Certains guerriers peuvent échapper aux
+regards, et aux balles, de leurs ennemis.
+Si toutes les figurines d’une unité ont
+cette aptitude, à chaque attaque de tir
+qui cible l’unité, l’unité a le bénéfice
+du couvert contre l’attaque (13.08).
+
+Exemple : Si une arme à
+[DÉFLAGRATION 2] avec une
+caractéristique d’A de 3 cible une
+unité contenant 12 figurines, vous
+rassemblerez quatre dés d’attaque
+supplémentaires pour l’arme (pour
+un total de sept dés pour l’arme).
+
+81
+
+APTITUDES DE BASE
+
+ÉCLAIREURS 24.31
+
+Les éclaireurs forment l’avant-garde de
+bien des armées. À l’insu de l’ennemi, ils
+précèdent la force principale.
+Cette aptitude revêt toujours la forme
+Éclaireurs X". À l’étape Résoudre les
+Aptitudes de Prébataille, si toutes les
+figurines d’une unité ont cette aptitude,
+vous pouvez faire l’un des points suivants :
+▪ Si cette unité est en réserve
+stratégique, vous pouvez la placer
+n’importe où entièrement dans votre
+zone de déploiement.
+▪ Si cette unité est entièrement dans
+votre zone de déploiement, elle peut
+effectuer un mouvement d’éclaireur
+(voir ci-dessous).
+▪ Si cette unité est embarquée dans
+un TRANSPORT ASSIGNÉ qui est
+entièrement dans votre zone de
+déploiement, et si toutes les figurines
+embarquées dans ce TRANSPORT
+ASSIGNÉ ont l’aptitude Éclaireurs, ce
+TRANSPORT ASSIGNÉ peut effectuer
+un mouvement d’éclaireur.
+
+MOUVEMENT D’ÉCLAIREUR 24.32
+DISTANCE MAXIMUM :
+Le X" dans Éclaireurs X".
+ÉLIGIBLE SI : C’est l’étape Résoudre
+les Aptitudes de Prébataille, et votre
+unité est entièrement dans votre
+zone de déploiement.
+EFFET : Votre unité se déplace
+comme décrit dans Mouvement (03).
+APRÈS LE MOUVEMENT : Votre
+unité doit être à plus de 8" à
+l’horizontale des unités ennemies.
+
+24
+82
+
+FRAPPE EN PROFONDEUR 24.09
+
+Il y a bien des façons de déployer des
+troupes au front, que ce soit via des
+tunnels, la téléportation ou des méthodes
+plus ésotériques encore.
+Chaque fois que cette unité effectue
+un mouvement d’arrivée (20.04), si
+toutes les figurines de cette unité ont
+cette aptitude, elle peut être placée
+n’importe où sur le champ de bataille
+à plus de 8" à l’horizontale des unités
+ennemies, y compris dans la zone de
+déploiement adverse.
+
+[FUSION] 24.25
+
+Les armes à fusion projettent des rayons
+cuisants dont la puissance est amplifiée
+à courte portée.
+Cette aptitude revêt toujours la forme
+[FUSION X]. À chaque attaque d’une
+figurine avec une arme à [FUSION], si
+l’unité cible était à mi-portée ou moins
+de l’arme à l’étape Choisir les Cibles,
+jusqu’à ce que les attaques de l’unité
+attaquante aient été résolues, ajoutez X
+à la caractéristique de D de l’arme.
+Exemple : Une figurine cible une
+unité qui est à mi-portée ou moins
+d’une arme à [FUSION 2] dont la
+caractéristique de D est D6. Lorsqu’on
+résout ces attaques, cette arme a une
+caractéristique de D de D6+2.
+
+[IGNORE LE COUVERT] 24.18
+
+Certaines armes sont conçues pour
+bouter les formations ennemies hors
+de positions retranchées.
+À chaque attaque d’une arme qui
+[IGNORE LE COUVERT], la cible ne peut
+pas avoir le bénéfice du couvert contre
+l’attaque (13.08), y compris grâce à
+des règles qui donnent à une figurine
+ou une unité le bénéfice du couvert
+(ex. Discrétion).
+
+++ GARE À L’ENNEMI INTÉRIEUR ++
+
+INFILTRATEURS 24.20
+
+[LOURD] 24.16
+
+Nombre d’armées emploient des unités de
+reconnaissance qui restent dissimulées en
+attendant le moment de frapper.
+
+Les armes lourdes sont dévastatrices,
+mais elles requièrent un appui stable
+pour une efficacité maximale.
+
+Pendant le déploiement, Si toutes les
+figurines d’une unité ont cette aptitude,
+elle peut être placée n’importe où sur
+le champ de bataille à plus de 8" à
+l’horizontale de la zone de déploiement
+adverse et des unités ennemies.
+
+À votre phase de Tir, à chaque attaque
+faite avec une arme [LOURDE], ajoutez
+1 au jet de touche si tous les points
+suivants s’appliquent à l’unité attaquante :
+
+INSENSIBLE À LA DOULEUR 24.12
+
+Certains guerriers refusent obstinément
+de succomber, même criblés de
+blessures fatales.
+
+▪ L’unité est non engagée.
+▪ L’unité n’a pas été placée sur le champ
+de bataille à ce tour.
+▪ Aucune figurine de l’unité ne s’est
+déplacée de plus de 3" à ce tour.
+
+MARCHEUR SUPER-LOURD 24.35
+
+Cette aptitude revêt toujours la forme
+Insensible à la Douleur X+. Chaque fois
+qu’une figurine avec cette aptitude est
+censée perdre un point de vie, jetez 1 D6 :
+sur X+, ce point de vie n’est pas perdu.
+
+Créatures monstrueuses et machines
+de guerre gigantesques surplombent
+le champ de bataille comme des
+dieux manifestés, qui enjambent
+les combattants pour écraser tous
+les obstacles.
+
+[JUMELÉ] 24.38
+
+Chaque fois qu’une unité avec cette
+aptitude effectue un mouvement
+normal, d’avance ou de retraite :
+
+Les armes doubles sont souvent associées
+au même système de visée pour en
+accroître la létalité.
+À chaque attaque d’une arme [JUMELÉE],
+vous pouvez relancer le jet de blessure.
+
+[LANCE] 24.21
+
+Les lances sont fatales lorsque le guerrier
+qui les manie charge tête baissée.
+À chaque attaque d’une arme [LANCE],
+si l’unité de la figurine qui attaque a
+effectué un mouvement de charge
+à ce tour, ajoutez 1 au jet de blessure.
+
+▪ Les figurines de cette unité peuvent
+se déplacer à travers les figurines
+(y compris les figurines de MONSTRE/
+VÉHICULE, mais figurines TITANESQUES
+exclues) et peuvent se déplacer à
+l’horizontale à travers des sections
+d’éléments de terrain qui font 4”
+ou moins de hauteur.
+▪ Avant de déplacer cette unité, vous
+pouvez décider que toutes les figurines
+de l’unité aient le mot-clé MOBILE
+jusqu’à la fin de ce mouvement.
+Dans ce cas, quand ce mouvement
+se termine, jetez 1 D6 : sur 1, l’unité
+est ébranlée.
+Note de Conception : Gagner le mot-clé
+MOBILE pour la durée d’un mouvement
+permettra à cette unité de se déplacer
+horizontalement à travers les éléments
+de terrain dense (13.06).
+
+83
+
+APTITUDES DE BASE
+
+MENEUR 24.22
+
+Les attaques de précision peuvent viser
+des cibles de valeur au milieu d’une foule.
+
+Voir Unités Attachées (19).
+
+Lorsqu’on résout des attaques faites avec
+une ou plusieurs armes de [PRÉCISION],
+au début de l’étape Ordre d’Allocation
+(05.03), si l’unité cible contient une ou
+plusieurs figurines de PERSONNAGE visibles
+d’une ou plusieurs figurines attaquantes,
+le joueur actif peut choisir 1 groupe
+d’allocation qui contient une des figurines
+de PERSONNAGE visibles. En ce cas, jusqu’à
+ce que les attaques soient résolues, ou
+jusqu’à ce que ce groupe de PERSONNAGE
+soit détruit (selon ce qui arrive en premier),
+ce groupe de PERSONNAGE est le groupe
+d’allocation actuel.
+
+[PISTOLET] 24.27
+
+On peut utiliser les pistolets pour tirer
+à bout portant.
+[PISTOLET] et [COMBAT RAPPROCHÉ]
+sont identiques au regard des règles.
+Voir [COMBAT RAPPROCHÉ].
+Note de Conception : [PISTOLET]
+est une aptitude qui existait
+précédemment et qui sera supplantée
+par [COMBAT RAPPROCHÉ] au fur
+et à mesure de l’enrichissement
+de la présente édition de
+Warhammer 40,000. Les deux sont
+fonctionnellement les mêmes, mais
+le nom de la seconde sied mieux aux
+armes qui fonctionnent de cette façon.
+
+PONT DE TIR 24.14
+
+Certains transports ont des trappes ou
+des plates-formes depuis lesquelles les
+passagers peuvent tirer.
+Cette aptitude revêt toujours la forme
+Pont de Tir X. À votre phase de Tir, chaque
+fois que ce TRANSPORT est choisi pour
+tirer, si une ou plusieurs unités y sont
+embarquées, résolvez la séquence suivante :
+
+24
+84
+
+[PRÉCISION] 24.28
+
+Les héros les plus puissants combattent
+en première ligne.
+
+1. C hoisissez jusqu’à X figurines
+embarquées dans ce TRANSPORT
+(sauf les figurines qui ont déjà été
+choisies pour tirer à cette phase).
+2. Pour chaque figurine choisie, choisissez
+une de ses armes de tir (sauf les armes
+à [TIR UNIQUE]).
+3. Jusqu’à ce que ce TRANSPORT ait résolu
+toutes ses attaques, il a toutes les armes
+choisies en plus de ses autres armes.
+4. Jusqu’à la fin du tour, les unités
+embarquées dans ce TRANSPORT
+ne sont pas éligibles pour tirer.
+
+[PSYCHIQUE] 24.29
+
+Certaines armes canalisent la puissance
+psychique du porteur et renforcent ses coups.
+À chaque attaque d’une arme [PSYCHIQUE],
+vous pouvez ignorer certains ou tous
+les modificateurs à la caractéristique
+de CT ou de CC de l’attaque, et certains
+ou tous les modificateurs au jet de
+touche. Les attaques effectuées avec des
+armes [PSYCHIQUES] sont appelées des
+attaques psychiques (ceci est important
+pour le déclenchement d’autres règles).
+
+STATIONNAIRE 24.17
+
+Certains aéronefs sont dotés de
+propulseurs vectoriels ou de technologie
+antigrav leur permettant de voler sur
+place, idéal pour traquer leur proie ou
+déployer les troupes embarquées.
+Chaque fois que cette unité décolle
+(21.03), ne soustrayez pas 2" à la
+distance maximale.
+
+[TIR INDIRECT] 24.19
+
+[TORRENT] 24.37
+
+Les projectiles des armes à tir indirect
+passent par-dessus ou autour des obstacles
+de sorte que nul n’est à l’abri de leur fureur.
+
+Les armes à torrent libèrent des langues de
+feu, des nuages de gaz ou autres auxquels
+leurs cibles ne peuvent se soustraire.
+
+Les unités incluant une ou plusieurs figurines avec une arme à [TIR INDIRECT]
+peuvent tirer en utilisant le tir indirect (10.07).
+
+À chaque attaque d’une arme à
+[TORRENT], cette attaque touche
+automatiquement la cible.
+
+[TIR RAPIDE] 24.30
+
+Ces armes permettent des tirs précis à longue
+portée, ou des rafales à courte portée.
+Cette aptitude revêt toujours la forme
+[TIR RAPIDE X]. Chaque fois que vous
+rassemblez les dés d’attaque d’une arme
+à [TIR RAPIDE], ajoutez X dés d’attaque
+supplémentaires si l’unité cible est à
+mi-portée ou moins de l’arme à l’étape
+Choisir les Cibles.
+Exemple : Si une arme à [TIR RAPIDE 1]
+avec une caractéristique d’A de 1 cible une
+unité à mi-portée, vous pouvez rassembler
+un dé d’attaque supplémentaire pour
+l’arme (pour un total de deux pour l’arme).
+
+[TIR UNIQUE] 24.26
+
+Certaines armes sont si rares, complexes
+ou fastidieuses à recharger qu’on ne peut
+les utiliser qu’une seule fois.
+Chaque arme ayant cette aptitude peut
+seulement être choisie pour effectuer des
+attaques une seule fois par bataille.
+Si une figurine détruite est restituée
+à une unité, aucune de ses armes à
+[TIR UNIQUE] ayant déjà été choisies
+pour effectuer des attaques pendant
+la bataille ne peut être choisie pour
+effectuer des attaques à nouveau.
+Si une nouvelle unité est ajoutée à une
+armée, toutes les armes à [TIR UNIQUE]
+de cette unité peuvent être choisies pour
+effectuer des attaques une seule fois
+par bataille.
+
+[TOUCHES FATALES] 24.23
+
+Certaines armes peuvent infliger des
+blessures fatales à n’importe quelle cible,
+quelle que soit sa robustesse.
+À chaque attaque d’une arme à
+[TOUCHES FATALES] qui résulte en une
+touche critique, vous pouvez choisir
+que l’attaque blesse automatiquement
+la cible.
+Note de Conception : Faire le choix de
+blesser automatique la cible signifie
+qu’on ne fait pas de jet de blessure
+pour l’attaque. Vous n’êtes pas obligé
+de faire ce choix, car il signifie que
+l’attaque ne peut pas résulter en une
+blessure critique, et qu’elle ne peut
+donc pas déclencher d’autres aptitudes
+comme [BLESSURES DÉVASTATRICES].
+
+[TOUCHES SOUTENUES] 24.36
+
+Certaines armes infligent une pluie de
+coups qui réduisent l’ennemi en pièces.
+Cette aptitude revêt toujours la
+forme [TOUCHES SOUTENUES X].
+À chaque attaque d’une arme à
+[TOUCHES SOUTENUES] qui résulte en
+une touche critique, l’attaque résulte en
+autant de touches supplémentaires sur
+la cible que le X.
+Exemple : Une attaque effectuée avec
+une arme à [TOUCHES SOUTENUES 2]
+résulte en une touche critique. Cette
+attaque touche donc la cible trois fois
+(une fois grâce à la touche critique, et
+deux fois grâce à l’aptitude [TOUCHES
+SOUTENUES 2]).
+
+++ LA VIGILANCE EST VOTRE BOUCLIER ++
+
+85
+
+À SUIVRE DANS L’APPLI
+
+APPENDICE DES RÈGLES
+86
+
+APPUI NUMÉRIQUE
+L’appli Warhammer 40,000 contient une liste étendue de définitions, de règles d’interactions
+rares et une foire aux questions (FAQ).
+Ces ressources numériques sont conçues pour clarifier vos doutes et faire en sorte que
+vos batailles soient les plus fluides possible. De fait, elles sont révisées et mises à jour
+régulièrement. Les pages suivantes présentent un aperçu de ce contenu d’appui.
+
+EFFECTIF INITIAL 
+ET DEMI-EFFECTIF
+Le nombre de figurines qu’une unité contient au début du premier round
+de bataille est son effectif initial. L’effectif initial d’une unité attachée
+est le nombre de figurines que cette unité contient au début du premier
+round de bataille.
+Certaines règles se réfèrent à des unités étant en dessous de leur effectif
+initial, ou à – ou en dessous de leur – demi-effectif. Le sens de ces
+termes varie selon l’effectif initial d’une unité, comme ci-dessous.
+
+CERTAINES UNITÉS NE
+PEUVENT PAS ÊTRE À
+DEMI-EFFECTIF
+
+Si la caractéristique de
+PV d’une figurine ou si
+l’effectif initial d’une
+unité ne peut pas
+être divisé par deux
+de façon égale, cette
+figurine ou unité ne
+peut pas être à demieffectif (mais elle peut
+être en dessous de son
+demi-effectif comme
+décrit à droite).
+
+EFFECTIF DE L’UNITÉ
+EFFECTIF INITIAL 
+DE 1
+
+EFFECTIF INITIAL 
+DE 2 OU PLUS
+
+EN DESSOUS DE
+L’EFFECTIF INITIAL
+
+Les points de vie
+restants de la figurine
+sont inférieurs à sa
+caractéristique de PV.
+
+Le nombre de
+figurines restant dans
+l’unité est inférieur à
+son effectif initial.
+
+À DEMI-EFFECTIF
+
+Les points de vie
+Le nombre de
+restants de la figurine figurines restant dans
+sont la moitié de sa l’unité est la moitié de
+caractéristique de PV.
+son effectif initial.
+
+EN DESSOUS DU 
+DEMI-EFFECTIF
+
+Les points de vie
+restants de la figurine
+sont inférieurs
+à la moitié de sa
+caractéristique de PV.
+
+Le nombre de
+figurines restant dans
+l’unité est inférieur
+à la moitié de son
+effectif initial.
+
+Exemple : Un Capitaine (1 figurine) est attaché à une unité d’Intercessors
+(5 figurines). Cette unité attachée a un effectif initial de 6. Si trois
+Intercessors sont détruits, l’unité sera à demi-effectif. Si quatre Intercessors
+sont détruits, l’unité sera en dessous de son demi-effectif. Si tous les
+Intercessors sont détruits, le Capitaine restant sera en dessous de
+son demi-effectif, malgré le fait qu’il a tous ses points de vie.
+
+++ VOIS LE XÉNO, TUE LE XÉNO ++
+
+AJOUTER UNE NOUVELLE UNITÉ 
+À VOTRE ARMÉE
+
+VOIR AUSSI
+
+Certaines règles ajoutent une nouvelle unité à votre armée pendant
+une bataille. L’effectif initial de cette unité est déterminé quand elle
+est ajoutée à votre armée, mais en dehors de cela, il est déterminé de
+la même manière que pour les autres unités.
+
+EFFECTIF INITIAL
+ET DEMI-EFFECTIF
+
+DÉTRUIT
+Au cours d’une bataille, les figurines subissent des dégâts, perdent des
+points de vie et peuvent être détruites. Quand toutes les figurines d’une
+unité ont été détruites, l’unité est détruite.
+Quand une figurine est détruite, résolvez d’abord les règles éventuelles
+qui se déclenchent quand elle est détruite, puis elle est retirée du champ
+de bataille. Si de telles règles s’appliquent, et si la figurine a été détruite
+suite à une attaque, sauf mention contraire, ces règles sont seulement
+résolues et la figurine est seulement retirée après que les attaques de
+l’unité attaquante ont été résolues. Sauf mention contraire, les figurines
+et unités détruites ne peuvent pas utiliser d’aptitudes, ni être choisies
+ou ciblées par des règles.
+
+► Récupérer des Points de Vie Perdus
+► Ressuscité
+
+Scannez le code ci-dessous pour
+installer dès maintenant l’appli
+Warhammer 40,000.
+
+CARACTÉRISTIQUES DE
+MOUVEMENT DIFFÉRENTES
+Lors d’un mouvement normal ou d’avance, si des figurines de l’unité
+qui se déplace ont des caractéristiques de M différentes, la distance
+maximale pour ce mouvement sera différente pour ces figurines.
+Par exemple, si une unité fait un mouvement normal et si toutes les
+figurines de cette unité ont une caractéristique M de 6" à l’exception
+d’une figurine avec une caractéristique M de 9", la distance maximale
+de cette figurine pour ce mouvement est 9", tandis que la distance
+maximale des autres figurines est 6". Lorsque l’unité effectue ce
+mouvement, toutes les autres restrictions doivent être respectées.
+
+ÉLIGIBLE POUR COMBATTRE,
+MAIS INCAPABLE DE COMBATTRE
+Pendant la séquence de Combat, quand la séquence revient à un joueur
+afin qu’il choisisse une unité pour combattre, si toutes les unités de ce
+joueur qui sont éligibles pour combattre sont à plus de 5" des unités
+ennemies, ce joueur peut à la place choisir de passer pour que la séquence
+revienne à son adversaire qui choisit alors une unité. Si les deux joueurs
+passent successivement, ou si un joueur passe alors qu’il ne reste à son
+adversaire aucune unité éligible pour combattre, l’étape Combat prend fin.
+Note de Conception : Parfois, toutes les cibles d’une unité auront été
+détruites avant qu’elle ait une chance de combattre, et elle n’aura pas de
+cible assez proche à engager avec un mouvement d’insertion. En pareil
+cas, un joueur peut choisir de passer et d’attendre pour voir si une autre
+unité ennemie termine un mouvement d’insertion assez proche pour être
+attaquée plus tard à cette phase.
+
+UNITÉS À MOTS-CLÉS DISPARATES
+Certaines unités peuvent contenir des figurines aux mots-clés différents,
+parce qu’il s’agit d’une unité attachée, suite à des séparations listées sur
+sa fiche technique et/ou des objets d’équipement. Lorsque c’est le cas,
+une unité a tous les mots-clés de toutes ses figurines, mais ses figurines
+ne gagnent pas les mots-clés des autres figurines de l’unité si elles ne les
+ont pas déjà. Souvenez-vous que les attaques sont effectuées contre des
+unités, pas contre des figurines.
+
+87
+
+À SUIVRE DANS L’APPLI
+
+APPENDICE DES RÈGLES
+88
+
+OBJECTIFS N’ÉTANT PAS 
+DANS UNE ZONE DE TERRAIN
+
+FAQ
+Q : Une unité sans arme de tir est-elle
+éligible pour tirer à la phase de Tir de
+son joueur en contrôle ?
+
+Si la position d’un objectif ne coïncide pas
+avec une zone de terrain, vous devez indiquer
+la position de cet objectif avec un marqueur
+plat et circulaire de 40 mm de diamètre, centré
+sur ce point : ceci s’appelle un pion d’objectif.
+Les figurines peuvent se déplacer à travers
+les pions d’objectif et peuvent terminer un
+mouvement sur les pions d’objectif.
+
+R : Oui. Quand bien même l’unité ne peut
+pas effectuer d’attaque de tir, elle reste
+éligible pour tirer, ce qui peut l’affecter
+pour d’autres règles, ex. entreprendre
+une action.
+
+Une figurine est à portée d’un pion d’objectif
+tant qu’elle est à 3" ou moins à l’horizontale
+et à 5" ou moins à la verticale de ce pion
+d’objectif. Quand on mesure les distances
+jusqu’à et depuis un pion d’objectif, on mesure
+depuis et jusqu’à sa partie la plus proche.
+
+Q : Quand mon unité tire en utilisant le
+tir en combat rapproché, les figurines
+de MONSTRE/VÉHICULE de mon unité
+peuvent-elles cibler une unité engagée
+avec des armes à [DÉFLAGRATION] ?
+
+RESSUSCITÉ
+Quand une règle ressuscite, ranime ou restitue
+des figurines à une unité, un nombre spécifique
+de figurines détruites est ajouté à l’unité. Ceci
+ne peut pas amener une unité à dépasser son
+effectif initial. Ces figurines sont ajoutées avec
+tout équipement et optimisation avec lesquels
+elles ont commencé la bataille et, sauf mention
+contraire, sont restituées avec tous leurs
+points de vie restants.
+Les figurines restituées à une unité sur le champ
+de bataille doivent être placées comme suit :
+▪ En cohésion avec des figurines de l’unité
+qui ont commencé cette phase sur le champ
+de bataille (c.-à-d. des figurines qui étaient
+déjà sur le champ de bataille quand cette
+règle a été utilisée).
+▪ Elles peuvent être engagées avec une
+ou plusieurs unités ennemies, mais
+seulement si ces unités ennemies étaient
+déjà engagées avec l’unité à laquelle ces
+figurines sont restituées.
+Si une figurine de meneur ou d’appui qui était
+dans une unité attachée est détruite puis
+ressuscitée par la suite, elle fait toujours partie
+de cette unité attachée et doit y être restituée
+si possible.
+
+R : Non.
+Q : Quand mon unité tire sur une unité de
+MONSTRE/VÉHICULE engagée, les figurines
+de mon unité peuvent-elles cibler cette
+unité avec des armes à [DÉFLAGRATION] ?
+R : Non.
+Q : Une unité qui est éligible pour effectuer
+un combat de débordement peut-elle être
+choisie pour ce faire si elle n’est pas aussi
+éligible pour combattre ?
+R : Non. Parfois, une unité peut devenir
+engagée après le début de l’étape Combat,
+pour devenir ensuite non engagée plus tard
+à cette étape. Si cela se produit, et si elle n’est
+plus éligible pour combattre, elle ne peut
+pas effectuer de combat de débordement.
+Q : Une unité peut-elle embarquer dans
+un TRANSPORT après avoir effectué un
+mouvement d’éclaireur?
+R : Non. Les mouvements d’éclaireur se
+produisent après l’étape Résoudre les
+Aptitudes de Prébataille, qui vient après
+l’étape Déclarer les Formations de Bataille
+et avant l’étape Commencer la Bataille.
+

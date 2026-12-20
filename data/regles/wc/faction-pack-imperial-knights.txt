@@ -1,0 +1,1204 @@
+CHEVALIERS IMPÉRIAUX
+PACK DE FACTION : VERSION 1.3
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+▪ Chevalier Acastus Astérius, Chevalier Acastus Porphyrion
+▫ Section Mots-clés: Ajoutez “PERSONNAGE”.
+▫ Sections Aptitudes : Ajoutez une nouvelle aptitude :
+“Une Classe à Part : Cette unité ne peut recevoir aucune
+optimisation, sauf mention contraire.”
+▪ Chevalier Cerastus Achéron – Armes de Tir et de Mêlée
+Mettez à jour comme suit :
+Canon à Flammes Achéron [IGNOR LE COUVERT, TORRENT]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+D6+6
+
+N/A
+
+10
+
+-2
+
+2
+
+Poing Tronçonneur Reaper - frappe
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+14
+
+-4
+
+6
+
+Poing Tronçonneur Reaper - balayage
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+15
+
+3+
+
+9
+
+-3
+
+2
+
+▪ Chevalier Cerastus Castigateur – Armes de Mêlée
+Mettez à jour comme suit :
+Lame de Guerre Tempest - frappe
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+14
+
+-4
+
+6
+
+Lame de Guerre Tempest - balayage
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+15
+
+3+
+
+9
+
+-3
+
+2
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Dominus Briseurs d'Ennemis������������������������������������������������������������������2
+Forgepacte de Questeurs��������������������������������������������������������������������������3
+Liges Éclaireurs�������������������������������������������������������������������������������������������4
+Compagnie de Sans-fief����������������������������������������������������������������������������5
+Fiches Techniques�������������������������������������������������������������������������7
+Chevalier Destrier����������������������������������������������������������������������������������������7
+Mises à Jour de Règles������������������������������������������������������������������9
+
+DOMINUS BRISEURS D’ENNEMIS
+L’ENNEMI TREMBLE DE TERREUR FACE AUX CHEVALIERS DE CLASSE DOMINUS QUI CONQUIÈRENT LE CHAMP DE BATAILLE
+
+RÈGLES DE DÉTACHEMENT
+
+PLUIE DE DÉVASTATION
+Se grouper à couvert fonctionne peut-être contre les armes de petit
+calibre, mais face à des Chevaliers de classe Dominus, cela ne fait
+que concentrer et magnifier la fureur de leur puissance de feu.
+Les attaques des unités de DOMINUS des CHEVALIERS IMPÉRIAUX
+amies qui ciblent une unité dans une zone de terrain ont +1 aux
+jets de touche.
+
+OPTIMISATIONS
+
+PLATE BÉNIE
+Certaines plaques d’armure de ce Chevalier sont des antiquités
+révérées datant de plusieurs millénaires ; leur durabilité témoigne
+des secrets de construction qui se sont perdus dans les brumes
+du temps.
+Figurine de DOMINUS des CHEVALIERS IMPÉRIAUX seulement.
+Cette figurine a +1 en E.
+
+AUTOCHARGEURS ARCHÉOTECHNOLOGIQUES
+Ces composants anciens et précieux sont installés avec une grande
+révérence ; leur fonction est de maintenir la cadence de tir de
+l’arsenal des Chevaliers de classe Dominus.
+Figurine de DOMINUS des CHEVALIERS IMPÉRIAUX seulement. Cette
+unité peut relancer les jets pour déterminer les A d’une arme.
+
+FOULÉE TREMBLE-TERRE
+
+1PC
+
+STRATAGÈME DOMINUS BRISEURS D’ENNEMIS
+En exploitant le biréacteur de son armure Chevalier, le
+pilote pousse ses activateurs à leur limite pour obtenir une
+poussée d’accélération.
+
+QUAND : À votre phase de Mouvement, quand une unité de DOMINUS
+des CHEVALIERS IMPÉRIAUX amie est choisie pour être déplacée.
+CIBLE : Cette unité de DOMINUS des CHEVALIERS IMPÉRIAUX.
+EFFET : Votre unité a +2" en M.
+
+TEMPÊTE DE FEU BRISEUSE D’ENNEMIS
+
+1PC
+
+STRATAGÈME DOMINUS BRISEURS D’ENNEMIS
+Il faut un noble doué et un esprit de la machine stable pour
+déchaîner un tel arsenal à bout portant sur les menaces
+qui approchent.
+
+QUAND : À votre phase de Tir, quand une unité de DOMINUS des
+CHEVALIERS IMPÉRIAUX amie engagée est choisie pour tirer.
+CIBLE : Cette unité de DOMINUS des CHEVALIERS IMPÉRIAUX.
+EFFET : Les attaques de tir à [DÉFLAGRATION] de votre unité :
+▪ N’ont pas [DÉFLAGRATION].
+▪ Ont +1 en A.
+
+TRAUMATISÉ PAR LES TIRS
+STRATAGÈME DOMINUS BRISEURS D’ENNEMIS
+Le tir d’un Chevalier de Classe Dominus est tel que ceux qui y
+survivent sont souvent réduits à quelques malheureux courant à
+couvert et priant pour leur vie.
+
+QUAND : À votre phase de Tir, quand une unité de DOMINUS des
+CHEVALIERS IMPÉRIAUX amie a tiré.
+CIBLE : Cette unité de DOMINUS des CHEVALIERS IMPÉRIAUX.
+EFFET : Choisissez une unité ennemie touchée par ces attaques.
+L’unité ennemie choisie fait un jet d’ébranlement, avec ‑1 à ce jet.
+
+1PC
+
+FORGEPACTE DE QUESTEURS
+LES NOBLES CHEVALERESQUES RÉPONDENT À L’APPEL POUR LUTTER AUX CÔTÉS DES CLADES DE L’ADEPTUS MECHANICUS
+
+RÈGLES DE DÉTACHEMENT
+
+ALLIANCE ENGRENÉE
+Les Nobles des maisons du Questor Mechanicus luttent souvent
+aux côtés des armées des mondes-forges. Tous sont liés dans leur
+dévotion envers le Culte de la Machine.
+Les figurines de CHEVALIERS IMPÉRIAUX amies ont l’aptitude
+suivante :
+Ciblage Assisté (Aura) : Tant qu’une unité de l’ADEPTUS
+MECHANICUS amie est à 6" ou moins de cette figurine, les attaques
+de tir de l’unité de l’ ADEPTUS MECHANICUS ont :
+▪ +1 en CT.
+▪ [LOURD].
+
+Les figurines de TECHNOPRÊTRE amies ont aptitude suivante :
+Gage des Sacristains : À votre phase de Commandement, vous
+pouvez choisir une figurine de CHEVALIERS IMPÉRIAUX amie à 3"
+ou moins de cette figurine et qui n’a pas été choisie pour cette
+aptitude à cette phase. Dans ce cas, la figurine choisie soigne
+D3 points de vie.
+Alliés de l’Adeptus Mechanicus : Vous pouvez inclure des unités
+de TECHNOPRÊTRE DOMINUS/TECHNOPRÊTRE MANIPULUS/MARÉCHAL/
+RANGERS/PATROUILLEURS dans votre armée (voir le Codex : Adeptus
+Mechanicus). La valeur en points combinée de ces unités ne peut
+pas dépasser 500 points.
+
+OPTIMISATIONS
+
+MAGOS QUESTORIS
+Expert dans les mécanismes et les systèmes d’armes des Chevaliers
+Impériaux, ce Technoprêtre a enseigné son art aux Sacristains. Il
+marche à présent dans l’ombre de ces machines et exécute des
+réparations de terrain.
+Figurine de TECHNOPRÊTRE seulement. Lorsque vous utilisez
+l’aptitude Gage des Sacristains de cette figurine, la figurine de
+CHEVALIER IMPÉRIAL choisie soigne 2 points de vie supplémentaires.
+
+CHEVALIER DE L’OPUS MACHINA (AURA)
+Dévot du credo de l’Omnimessie, ce Noble est inspiré par la présence
+sanctifiée de l’Adeptus Mechanicus, et lutte alors avec un fanatisme
+et une vigueur exacerbés.
+Figurine de CHEVALIER IMPÉRIAL seulement. Tant qu’une unité de
+l’ADEPTUS MECHANICUS amie est à 6" ou moins de cette figurine, les
+attaques de mêlée de l’unité de l’ADEPTUS MECHANICUS ont +1 en CC
+et en PA.
+
+GRÂCE DE L’OMNIMESSIE
+
+1PC
+
+STRATAGÈME FORGEPACTE DE QUESTEURS
+Les adorateurs du Dieu-Machine font preuve d’une foi si résolue
+qu’ils bravent les grêles de tirs, convaincus que l’Omnimessie
+les protège.
+
+QUAND : À n’importe quelle phase, quand une unité de CHEVALIERS
+IMPÉRIAUX amie subit une blessure mortelle.
+CIBLE : Cette unité de CHEVALIERS IMPÉRIAUX.
+EFFET : Votre unité a Insensible à la Douleur 5+ contre les
+blessures mortelles.
+
+VENGEANCE DU CULTE DE LA MACHINE
+
+1PC
+
+STRATAGÈME FORGEPACTE DE QUESTEURS
+Ceux qui osent faucher les créations du Dieu-Machine font
+l’objet de l’ire vengeresse de l’Adeptus Mechanicus.
+
+QUAND : À n’importe quelle phase, quand une unité de CHEVALIERS
+IMPÉRIAUX TITANESQUE amie est détruite par une unité ennemie.
+CIBLE : Une unité de l’ADEPTUS MECHANICUS amie.
+EFFET : Cette unité ennemie est marquée jusqu’à la fin de la bataille :
+▪ Tant qu’une unité est marquée, les attaques des unités de
+l’ADEPTUS MECHANICUS amies qui la ciblent peuvent relancer les
+jets de blessure.
+
+DANS L’OMBRE DES GÉANTS
+STRATAGÈME FORGEPACTE DE QUESTEURS
+Pendant que l’ennemi est occupé à affronter les immenses
+Chevaliers, les serviteurs de l’Omnimessie sont libres
+d’accomplir des missions cruciales.
+
+QUAND : À votre phase de Mouvement, quand une unité de l’ADEPTUS
+MECHANICUS amie est choisie pour faire un mouvement d’avance/
+de retraite.
+CIBLE : Cette unité de l’ADEPTUS MECHANICUS.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour entreprendre une action.
+
+1PC
+
+UNIQUE : ARMIGERS
+
+LIGES ÉCLAIREURS
+DES ARMIGÈRES AVANCENT RAPIDEMENT TELS DES LIMIERS POUR LEURS NOBLES MAÎTRES
+
+RÈGLES DE DÉTACHEMENT
+
+CHASSÉS DE LEURS TANIÈRES
+Au moment où les fidèles liges localisent et identifient l’ennemi, ils
+partagent leurs données de ciblage avec leurs Seigneurs et Dames.
+Tant qu’une unité d’ARMIGÈRE amie est affectée par une aptitude de
+Lige, ses attaques de tir ont [IGNORE LE COUVERT].
+Ce détachement a l’étiquette ARMIGÈRES et ne peut pas être pris
+avec un autre détachement d’ARMIGÈRES.
+
+FOUET NEURAL
+
+1PC
+
+STRATAGÈME LIGES ÉCLAIREURS
+Les pilotes nobles n’ont que faire des liges paniqués, et ne
+pensent qu’à renforcer leur obéissance par pression mentale.
+
+QUAND : À la phase de Commandement.
+CIBLE : Une unité de CHEVALIERS IMPÉRIAUX TITANESQUE amie.
+EFFET : Choisissez une unité d’ARMIGÈRE amie ébranlée et à 12" ou
+moins de votre unité. Cette unité d’ARMIGÈRE n’est plus ébranlée.
+
+CONDITIONNEMENT PAR HEAUME
+
+1PC
+
+STRATAGÈME LIGES ÉCLAIREURS
+
+OPTIMISATIONS
+
+ACTIONNEURS GYROSTABILISÉS AMÉLIORATION
+Courant sur la longe mentale reliant les Trônes et les Heaumes
+Mechanicum, le murmure de spectres ancestraux pousse les liges
+à agir en toute hâte.
+Unité d’ARMIGÈRE seulement. Cette unité a le mot-clé MOBILE.
+
+DÉBORDEMENT ANCESTRAL AMÉLIORATION
+Malgré le travail supplémentaire requis de la part des Sacristains,
+quand les Armigères sont utilisés comme chiens de chasse en
+terrain dense, cela vaut la peine d’augmenter leur agilité.
+Unité d’ARMIGÈRE seulement. Quand vous ciblez cette unité avec
+le stratagème Tir en État d’Alerte/Intervention Héroïque, cette
+utilisation se fait à ‑1 PC.
+
+Certains liges de longue date sont si soumis à l’obéissance
+efficiente de leur Heaume Mechanicum qu’ils peuvent recevoir des
+ordres neuraux à une distance accrue.
+
+QUAND : À votre phase de Commandement, quand une unité de
+CHEVALIERS IMPÉRIAUX amie utilise une aptitude de Lige.
+CIBLE : Cette unité de CHEVALIERS IMPÉRIAUX.
+EFFET : Lors du choix d’une figurine d’ARMIGÈRE pour cette aptitude
+de Lige, vous pouvez en choisir une à 18" ou moins de votre unité
+(sauf les figurines déjà affectées par une aptitude de Lige).
+
+HONORÉ DE SERVIR
+STRATAGÈME LIGES ÉCLAIREURS
+Déterminés à prouver qu’ils sont dignes d’une place aux côtés de
+leurs supposés supérieurs, les liges obéissent sur-le-champ au
+moindre ordre de leurs maîtres.
+
+QUAND : À votre phase de Tir, quand une unité d’ARMIGÈRE amie
+a tiré.
+CIBLE : Cette unité d’ARMIGÈRE.
+EFFET : Ces attaques n’empêchent pas votre unité d’être éligible pour
+entreprendre une action.
+
+1PC
+
+COMPAGNIE DE SANS-FIEF
+De nombreux Sans-fief deviennent légendaires, que ce soit pour leurs hauts faits ou en vertu de leur nature
+étrange et surnaturelle. La plupart combattent en solitaire, toutefois, lorsque le destin réunit plusieurs de
+ces vagabonds, ils peuvent vaincre des armées entières, et faire résonner leur nom dans l’histoire. Chaque
+Sans-fief apporte des talents uniques et sa propre expérience. Certains manient des armes du Moyen-Âge
+Technologique. D’autres sont experts contre un ennemi particulier, des parangons d’un type de guerre
+singulier, ou sont devenus extralucides et dangereux au contact de quelque sorcellerie ou phénomène
+cosmique. En combinant ces capacités et tactiques inhabituelles, les Sans-fief peuvent surprendre l’ennemi
+en attaquant de façon peu orthodoxe et en déchaînant des armes et des pouvoirs inattendus. Chaque noble
+parmi eux est un vétéran qui sait où placer ses tirs et ses coups pour infliger une dévastation maximale.
+Face à des adversaires aussi titanesques et habiles, rares sont les ennemis capables de résister.
+
+RÈGLE DE DÉTACHEMENT
+CHEVALIERS DE LÉGENDE
+
+Les guerriers de cette trempe sont
+vraiment indomptables. Mus par des
+serments mortels, appuyés par une
+technologie ancienne ou scintillant
+d’énergie surnaturelle, ils traversent les
+pires tempêtes de feu pour en émerger
+victorieux à l’autre bout.
+Les figurines de Chevaliers Impériaux
+de votre armée ont l’aptitude Insensible
+à la Douleur 6+. De plus, au début de
+votre phase de Commandement, chaque
+figurine de Chevalier Impérial de votre
+armée récupère 1 PV perdu.
+
+OPTIMISATIONS
+
+GARDIEN MYSTÉRIEUX
+
+Ce Sans-fief surgit de nulle part, telle une force
+élémentaire vengeresse lancée contre les ennemis
+de l’Empereur de l’Humanité. À la fin de la bataille,
+il disparaît aussi mystérieusement qu’il était apparu.
+Figurine de Chevalier Impérial seulement. (Une fois
+par bataille, par armée) À la fin du tour adverse, si
+cette unité est non engagée, vous pouvez utiliser cette
+aptitude. Dans ce cas :
+■ Placez cette unité en réserve stratégique.
+■ Cette unité a Frappe en Profondeur jusqu’au début
+de votre prochaine phase de Tir.
+■ Cette unité doit faire un mouvement d’arrivée à
+votre prochaine phase de Mouvement (y compris
+à votre premier tour).
+
+SANCTUAIRE
+
+Par une projection de champs ioniques à modulation
+rapide, ce générateur unique enveloppe le Chevalier d’une
+énergie qui le protège des attaques au corps à corps.
+Figurine de Chevalier Impérial seulement. Le porteur
+a une sauvegarde invulnérable de 5+.
+
+PORTE-JUSTICE
+
+On dit qu’une fois démarrée, cette arme renommée ne
+cesse point de vrombir tant qu’elle n’a pas assouvi son
+désir de justice.
+Figurine de Chevalier Impérial seulement. Améliorez
+de 2 la caractéristique d’Attaques des armes de mêlée
+dont le porteur est équipé et, chaque fois que le porteur
+fait une attaque de mêlée, ajoutez 1 au jet de Touche.
+
+ŒIL DU CHASSEUR
+
+Ce collecteur de données exceptionnel entoure le noble
+d’une holo-projection où apparaissent les signatures
+biologiques et mécaniques, et son regard pénètre les
+terrains les plus denses comme s’ils n’existaient pas.
+
+5
+
+Figurine de Chevalier Impérial seulement.
+Les armes de tir dont le porteur est équipé
+ont l’aptitude [IGNORE LE COUVERT].
+
+1PC
+
+NOBLE SACRIFICE
+
+BARRAGE À BOUT PORTANT
+
+COMPAGNIE DE SANS-FIEF – STRATAGÈME DE FAIT ÉPIQUE
+
+COMPAGNIE DE SANS-FIEF – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Sentant que la fin est proche, le pilote surcharge le
+réacteur à plasma de son Chevalier pour emporter
+ses ennemis avec lui.
+
+La fureur d’un Chevalier à bout portant est dévastatrice.
+
+1PC
+
+CIBLE : 1 unité de Chevaliers Impériaux de votre
+armée qui n’a pas été choisie pour tirer à cette phase.
+
+QUAND : À n’importe quelle phase.
+CIBLE : 1 unité de Chevaliers Impériaux de votre
+armée qui vient d’être détruite. Vous pouvez cibler l’unité
+avec ce Stratagème même si elle vient d’être détruite.
+
+EFFET : Jusqu’à la fin de la phase, quand vous faites
+des attaques de tir avec des armes à Déflagration,
+les figurines de votre unité peuvent cibler des unités
+ennemies à Portée d’Engagement de votre unité (à
+condition qu’aucune autre unité ami ne soit également
+à Portée d’Engagement de l’unité ennemie). De plus,
+jusqu’à la fin de la phase, votre unité ne subit pas de
+pénalité à ses jets de Touche à cause du fait d’être
+à Portée d’Engagement d’une ou plusieurs unités
+ennemies, mais à chaque attaque d’une figurine de
+votre unité avec une arme à Déflagration qui cible une
+unité à Portée d’Engagement de votre unité, sur un jet
+de Touche non modifié de 1, votre unité subit 1 blessure
+mortelle après avoir résolu toutes ses attaques.
+
+EFFET : L’aptitude Destruction Néfaste de votre unité
+inflige des blessures mortelles sur un jet d’un D6 de
+4+ au lieu de seulement 6, en ajoutant 1 au résultat
+si c’est une unité d’Armigères.
+
+LA FORCE DE L’EXIL
+COMPAGNIE DE SANS-FIEF – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Les Sans-fief ont appris au fil des années à se battre
+sans soutien et opèrent plus efficacement quand ils
+sont seuls.
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+SURVIVANT DE LA LUTTE
+
+CIBLE : 1 unité de Chevaliers Impériaux de votre
+armée qui n’a pas été choisie pour tirer ou combattre
+à cette phase.
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, s’il n’y a aucune autre
+unité amie à 9" de votre unité, relancez tout jet de
+Touche de 1 et relancez tout jet de Blessure de 1.
+
+COMPAGNIE DE SANS-FIEF – STRATAGÈME DE FAIT ÉPIQUE
+
+Les feux de la guerre ont durci le cœur de ce Sans-fief.
+
+1PC
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+attaque cible votre unité, si la caractéristique de
+Force de l’attaque est supérieure à la caractéristique
+d’Endurance de votre unité, soustrayez 1 au jet
+de Blessure.
+
+COMPAGNIE DE SANS-FIEF – STRATAGÈME D’ÉQUIPEMENT
+
+Face à l’adversaire, l’esprit de la machine du Chevalier
+piaffe et, gagné lui aussi par l’appel du combat, le
+Noble qui le pilote donne la pleine puissance aux
+locomoteurs pour courir sus à l’ennemi..
+
+MANŒUVRE DE FLANQUEMENT
+
+QUAND : À votre phase de Mouvement.
+
+COMPAGNIE DE SANS-FIEF – STRATAGÈME DE RUSE STRATÉGIQUE
+
+CIBLE : 1 unité de Chevaliers Impériaux de
+votre armée.
+EFFET : Jusqu’à la fin de la phase, si votre unité
+Avance, ne faites pas un jet d’Avance pour elle. À
+la place, jusqu’à la fin de la phase, ajoutez 6" à la
+caractéristique de Mouvement des figurines de votre
+unité, ou 9" à la place si votre unité est une unité
+d’Armigères ou de Destrier.
+
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité de Chevaliers Impériaux de votre
+armée qui a été choisie comme cible d’une ou
+plusieurs attaques de l’unité attaquante.
+
+À BRIDE ABATTUE
+
+1PC
+
+QUAND : À votre phase de Tir.
+
+1PC
+
+Avides de gloire, les Chevaliers Armigères
+s’empressent de se redéployer en pleine bataille
+pour déborder l’ennemi par le flanc.
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : 1 unité d’Armigères de votre armée qui est à
+9" d’un ou plusieurs bords du champ de bataille et qui
+n’est à Portée d’Engagement d’aucune unité ennemie.
+EFFET : Retirez votre unité du champ de bataille
+et placez-la en Réserve Stratégique.
+
+6
+
+CHEVALIER DESTRIER
+M
+
+E
+
+12" 10
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+18
+
+6+
+
+8
+
+5+ SAUVEGARDE INVULNÉRABLE* * Contre les attaques
+de tir seulement
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Canon gatling châtieur [ASSAUT]
+
+24"
+
+12
+
+3+
+
+6
+
+-1
+
+2
+
+BASE : Destruction Néfaste D6
+
+Bombarde Frag [ASSAUT, DÉFLAGRATION, TIR RAPIDE D6+3]
+
+24"
+
+D6+3
+
+3+
+
+7
+
+-1
+
+2
+
+Mitrailleuse Questoris [ASSAUT, TIR RAPIDE 3]
+
+36"
+
+6
+
+3+
+
+4
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Tronçonneuse Reaper Bellatus – frappe
+
+Mêlée
+
+5
+
+3+
+
+12
+
+-3
+
+D3+3
+
+Tronçonneuse Reaper Bellatus – balayage
+
+Mêlée
+
+10
+
+3+
+
+8
+
+-2
+
+2
+
+Lance Choc du Tonnerre – frappe [LANCE]
+
+Mêlée
+
+4
+
+3+
+
+12
+
+-3
+
+D3+3
+
+Lance Choc du Tonnerre – balayage [LANCE]
+
+Mêlée
+
+8
+
+3+
+
+6
+
+-3
+
+2
+
+Pieds titanesques
+
+Mêlée
+
+4
+
+4+
+
+7
+
+-1
+
+2
+
+FACTION : Code Chevaleresque, Marcheur Super-lourd
+Propulseurs de Fusée : Chaque fois que cette unité est choisie
+pour faire un mouvement Normal ou d’Avance, jusqu’à la fin de
+la phase, ajoutez D3" à sa caractéristique de Mouvement.
+Charge Tonnerre : Si cette figurine est équipée d’une lance
+Choc du Tonnerre et d’une tronçonneuse Reaper Bellatus,
+ajoutez 2 à la caractéristique d’Attaques des armes de mêlée
+dont cette figurine est équipée.
+Tir de Saturation : À chaque attaque de tir de cette figurine
+qui cible une unité à portée d’un ou plusieurs pions d’objectif,
+l’attaque a l’aptitude [IGNORE LE COUVERT].
+
+ENDOMMAGÉ : 1-6 PV RESTANTS
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Véhicule, Marcheur, Titanesque, Imposant, Bellatus,
+Personnage, Imperium, Chevalier Destrier
+
+Tant que cette figurine a 1-6 PV restants, soustrayez 4 à sa
+caractéristique de Contrôle d’Objectif et à chacune de ses
+attaques, soustrayez 1 au jet de Touche.
+
+MOTS-CLÉS DE FACTION :
+Chevaliers Impériaux
+
+CHEVALIER DESTRIER
+Le Chevalier Destrier est agile et rapide. Grâce à des propulseurs de fusée, son
+pilote habile peut conférer une vitesse accrue à sa charge, et élaguer les rangs
+ennemis avec une lance Choc du Tonnerre ou une tronçonneuse Reaper Bellatus
+avant de faucher ce qui reste avec une grêle de munitions de canon gatling
+châtieur ou d’obus de bombarde Frag.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Cette figurine peut remplacer son canon gatling châtieur par 1 des choix suivants :
+◦ 1 tronçonneuse Reaper Bellatus*
+◦ 1 lance Choc du Tonnerre*
+
+■ 1 Chevalier Destrier
+Cette figurine est équipée de : 1 canon gatling châtieur ;
+1 bombarde Frag ; 1 mitrailleuse Questoris ; 1 pieds titanesques.
+
+■ Cette figurine peut remplacer sa bombarde Frag par 1 des choix suivants :
+◦ 1 tronçonneuse Reaper Bellatus*
+◦ 1 lance Choc du Tonnerre*
+* Une figurine ne peut pas être équipée de plus d’une tronçonneuse Reaper Bellatus
+ou de plus d’une lance Choc du Tonnerre.
+
+MOTS-CLÉS : Véhicule, Marcheur, Titanesque, Imposant, Bellatus,
+Personnage, Imperium, Chevalier Destrier
+
+MOTS-CLÉS DE FACTION :
+Chevaliers Impériaux
+
+CHEVALIERS IMPÉRIAUX
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l’expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Marcheur Super-lourd
+Remplacez par :
+“Chaque fois qu’une unité avec cette aptitude fait un mouvement
+normal/d’avance/de retraite:
+▪ Les figurines de cette unité peuvent se déplacer à travers des
+figurines ennemies (y compris les figurines de MONSTRE/VÉHICULE,
+sauf les figurines TITANESQUES) et peuvent se déplacer à l’horizontale
+à travers les sections d’éléments de terrain dont la hauteur de
+dépasse pas 4”.
+Avant de déplacer l’unité, vous pouvez choisir que toutes ses figurines
+aient le mot-clé MOBILE jusqu’à la fin de ce mouvement. Dans ce cas,
+une fois que ce mouvement est fini, jetez un D6 : sur un jet de 1, l’unité
+subit D3 blessures mortelles.”
+Code Chevaleresque, 4e paragraphe
+Remplacez par :
+“La première fois que le Fait défini pour votre armée est accompli, votre
+Serment est respecté et, jusqu’à la fin de la bataille, votre armée devient
+Honorée et vous gagnez 1PC, ou 2PC si vous déterminez votre Fait et/ou
+votre Qualité au hasard (les PC gagnés de la sorte sont une exception
+aux Règles de Base qui limitent à 1 le nombre maximum de PC que vous
+pouvez gagner par round de bataille).”
+Code Chevaleresque, Fait “Nous promettons de prélever un lourd tribut”
+Remplacez par :
+“Ce fait est accompli à la fin du round de bataille si le nombre d’unités
+ennemie détruite à ce round de bataille est supérieur au numéro du
+round de bataille, même si ces unités sont ramenées ultérieurement
+sur le champ de bataille (par exemple, deux unités détruites au premier
+round de bataille).”
+
+DÉTACHEMENT DE LANCE DE GARDIENS DES PORTES
+Règle de Détachement Défenseurs Intrépides
+Remplacez par :
+“Au début du premier round de bataille, choisissez deux objectifs pour
+être vos fondations. Placez un marqueur de fondation circulaire de
+40mm sur chacun. Quand vous tirez une ligne depuis n’importe quelle
+partie d’un marqueur de fondation jusqu’à n’importe quelle partie de
+l’autre, si n’importe quelle partie du socle d’une figurine (ou de sa coque
+si elle n’a pas de socle) traverse cette ligne, l’unité de la figurine est dite
+sur votre ligne défensive.
+Tant qu’une unité de CHEVALIER IMPÉRIAL de votre armée est sur votre
+ligne défensive, cette unité a l’aptitude suivante :
+Contre la Horde : À chaque attaque d’une figurine de cette unité qui
+cible une unité ennemie visible, vous pouvez ignorer certains ou tous
+les modificateurs au jet de Touche, et les armes dont sont équipées les
+figurines de cette unité ont l’aptitude [TOUCHES SOUTENUES 1].”
+
+DÉTACHEMENT DE LANCE DE FRAPPE VALEUREUSE
+Règle de Détachement Audace Chevaleresque
+Remplacez par :
+“Chaque fois qu’une unité de CHEVALIERS IMPÉRIAUX de votre armée
+Avance, jusqu’à la fin du tour, les armes de tir dont sont équipées
+les figurines CHEVALIERS IMPÉRIAUX de votre armée ont l’aptitude
+[ASSAUT].”
+Stratagème Piétinez-les !, section Cible
+Remplacez par :
+“Une unité de CHEVALIERS IMPÉRIAUX de votre armée qui n’a pas été
+choisie pour combattre à cette phase.”
+Stratagème À Bride Abattue, section Cible
+Remplacez par :
+“Une unité de CHEVALIERS IMPÉRIAUX de votre armée qui n’a pas été
+choisie pour se déplacer à cette phase.”
+Stratagème Réaction Tactique, section Cible
+Remplacez 9" par 8"
+
+FICHES TECHNIQUES
+Chevalier Acastus Astérius, Chevalier Acastus Porphyrion, Canis Rex,
+Chevalier Cerastus Achéron, Chevalier Cerastus Atrapos, Chevalier
+Cerastus Castigateur, Chevalier Cerastus Lancier, Chevalier Castellan,
+Chevalier Croisé, Chevalier Défenseur, Chevalier Errant, Chevalier
+Galant, Chevalier Paladin, Chevalier Précepteur, Chevalier Vaillant,
+Chevalier Vigilant, Chevalier Questoris Magaera, Chevalier Questoris
+Styrix – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Canis Rex, Chevalier Croisé, Chevalier Défenseur, Chevalier Errant,
+Chevalier Galant, Chevalier Paladin, Chevalier Précepteur, Chevalier
+Vigilant - Section Endommagé
+Remplacez par  :
+“Tant qu’il reste 1-9 PV à cette figurine, soustrayez 5 à sa caractéristique
+de Contrôle d’Objectif et à chacune de ses attaques, soustrayez 1 au jet
+de Touche.”
+Canis Rex, Chevalier Castellan, Chevalier Croisé, Chevalier Défenseur,
+Chevalier Errant, Chevalier Galant, Chevalier Paladin, Chevalier
+Précepteur, Chevalier Vaillant, Chevalier Vigilant
+Remplacez la caractéristique de CO par “10”.
+Chevalier Errant, Chevalier Paladin, Chevalier Précepteur, Chevalier
+Vigilant – Armes de Mêlée
+Mettez à jour comme suit :
+Tronçonneuse Reaper - frappe
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+14
+
+-4
+
+6
+
+Tronçonneuse Reaper - balayage
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+15
+
+3+
+
+9
+
+-3
+
+2
+
+Gantelet Thunderstrike - frappe
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+3+
+
+20
+
+-3
+
+8
+
+Gantelet Thunderstrike - balayage
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+10
+
+3+
+
+10
+
+-2
+
+3
+
+Chevalier Castellan, Chevalier Vaillant - Section Endommagé
+Remplacez par :
+“Tant qu’il reste 1-10 PV à cette figurine, soustrayez 5 à sa caractéristique
+de Contrôle d’Objectif et à chacune de ses attaques, soustrayez 1 au jet
+de Touche.”
+Canis Rex, Legendary Freeblade Ability
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand vous
+ciblez cette unité avec un stratagème de base, cette utilisation coûte -1 PC.”
+Chevalier Castellan, Armes de Tir
+Mettez à jour comme suit :
+Décimateur à Plasma - standard [DÉFLAGRATION]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+D6+3
+
+3+
+
+9
+
+-3
+
+2
+
+Décimateur à Plasma - surcharge [DÉFLAGRATION, À RISQUE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+D6+3
+
+3+
+
+10
+
+-4
+
+3
+
+Chevalier Castellan, Aptitude Égide Ionique
+Remplacez par :
+“Les unités d’ARMIGÈRE amies à 6" ou moins de cette unité ont
+Insensible à la Douleur 6+.”
+Chevalier Défenseur, Armes de Tir
+Mettez à jour comme suit :
+Exécuteur à Plasma - standard [DÉFLAGRATION]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+D6+3
+
+3+
+
+9
+
+-2
+
+2
+
+Exécuteur à Plasma - surcharge [DÉFLAGRATION, À RISQUE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+D6+3
+
+3+
+
+10
+
+-3
+
+3
+
+Chevalier Vaillant, Armes de Tir
+Mettez à jour comme suit :
+Canon Conflagration [IGNORE LE COUVERT, TORRENT]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+D6+6
+
+N/A
+
+10
+
+-2
+
+2
+
+Chevalier Vaillant, Aptitude Égide Ionique
+Remplacez par :
+“Les unités d’ARMIGÈRE amies à 6" ou moins de cette unité ont
+Insensible à la Douleur 6+.”
+Sire Hekhtur, Section Utilisation de Sire Hekhtur
+Remplacez par :
+“Si votre figurine de Canis Rex est détruite, cette figurine est traitée
+comme une figurine qui débarque d’un TRANSPORT détruit et doit
+effectuer un Débarquement d’Urgence. Sire Hekhtur ne peut être choisi
+comme cible d’aucun de vos Stratagème à l’exception des Stratagèmes
+de Base. Votre figurine/unité de Canis Rex n’est pas considérée comme
+détruite ou comme ayant quitté le champ de bataille tant que Sire
+Hekhtur n’est pas détruit également.”
+
+FAQ
+
+Q : Quand je détermine un Serment supplémentaire dans le cadre
+de la règle de détachement Héros de Légendes du détachement de
+Compagnons Questoris, si je choisis Nous Faisons Vœu d’Abattre le
+Tyran…, quand intervient le choix de la figurine de PERSONNAGE de
+l’armée adverse  ?
+R : Au moment de déterminer votre Serment supplémentaire.
+Q : Les unités de l’Adeptus Mechanicus peuvent-elles utiliser l’aptitude
+Impératifs Doctrinaires lorsqu’elles sont prises au sein d’un Détachement
+de Forgepacte de Questeurs ?
+R : Non.
+

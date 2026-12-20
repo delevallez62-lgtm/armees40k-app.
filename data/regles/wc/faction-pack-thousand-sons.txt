@@ -1,0 +1,1251 @@
+THOUSAND SONS
+
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+▪ Détachement de Servitude du Malewarp, Règle de Détachement
+Flux de Magie, 3e paragraphe
+Remplacez par :
+“Chaque fois qu’une figurine de THOUSAND SONS de votre armée fait
+une Attaque Psychique, relancez tout jet de Blessure de 1. À la place,
+si une figurine de THOUSAND SONS (figurines de VÉCHICULE exclues)
+est entièrement dans le Flux de Magie de votre armée, chaque fois
+qu’elle fait une Attaque Psychique, ajoutez 1 au jet de Blessure.”
+▪ Profanateur, Aptitude Destructeur des Possibles
+Remplacez par :
+“Quand vous utilisez le stratagème Tir en État d’Alerte/Contreoffensive, si vous ciblez cette unité avec ce stratagème, cette
+utilisation coûte ‑1 PC.“
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Rituel de Régénération������������������������������������������������������������������������������2
+Cohorte Sekhetar����������������������������������������������������������������������������������������3
+Serviteurs du Changement�����������������������������������������������������������������������4
+Servitude du Malewarp������������������������������������������������������������������������������5
+Fiches Techniques�������������������������������������������������������������������������7
+Profanateur���������������������������������������������������������������������������������������������������7
+Mises à Jour de Règles������������������������������������������������������������������9
+
+RITUEL DE RÉGÉNÉRATION
+LES THOUSAND SONS DÉCHAÎNENT UN RITE ANCIEN ET INTERDIT QUI OFFRE UNE VIE SANS BORNE
+
+RÈGLES DE DÉTACHEMENT
+
+SORTILÈGE RÉGÉNÉRANT
+Les artifices de cette coterie puisent dans l’énergie du Warp pour
+forcer un changement perpétuel, ressoudant la chair meurtrie et
+les armures, en allant même jusqu’à ramener à la vie les corps les
+plus broyés.
+
+RENAISSANCE INCESSANTE
+Aussitôt qu’ils sont blessés, ces guerriers voient leur
+enveloppe corporelle se régénérer de façon surnaturelle.
+
+QUAND : À n’importe quelle phase, quand une unité de PSYKER
+d’INFANTERIE/MONTÉE des THOUSAND SONS amie subit une
+blessure mortelle.
+CIBLE : Cette unité de PSYKER d’INFANTERIE/MONTÉE des
+THOUSAND SONS.
+
+(Une fois par tour, par unité) Quand une unité de PSYKER des
+THOUSAND SONS amie (unités de MONSTRE exclues) réussit à
+manifester un Rituel, elle soigne D3 points de vie.
+
+EFFET : Votre unité a Insensible à la Douleur 5+ contre les
+blessures mortelles.
+
+OPTIMISATIONS
+
+MAGIE MUTAGÈNE
+
+ÉRUPTION DE VITALITÉ
+Sa carcasse consumée par une gerbe de flammes warp, ce
+champion de Tzeentch sort du brasier en une parodie mutante
+de lui-même.
+Figurine de PSYKER d’INFANTERIE/MONTÉE des THOUSAND SONS
+seulement. (Une fois par bataille, par armée) Quand cette figurine
+est détruite, à la fin de la phase, jetez un D6 :
+▪ Sur 2+, replacez cette figurine sur le champ de bataille aussi près
+que possible de l’endroit où elle a été détruite, non engagée,
+Cette figurine ne fait pas partie d'une unité attachée et elle a un
+effectif initial de 1. Cette figurine a 3 points de vie restants.
+
+MALÉDICTION DE LA VIE
+Un torrent de force virale s’écoule dans ce guerrier mystique,
+ce qui l’abreuve de vitalité alors qu’il se pensait enfin mort.
+Figurine de PSYKER d’INFANTERIE/MONTÉE des THOUSAND SONS
+seulement. Quand cette figurine soigne grâce à l’utilisation de
+la règle de détachement Sortilège Régénérant, vous pouvez
+ajouter 3 au nombre de points de vie soignés.
+
+1PC
+
+STRATAGÈME RITUEL DE RÉGÉNÉRATION
+
+1PC
+
+STRATAGÈME RITUEL DE RÉGÉNÉRATION
+En concentrant l’énergie impie de leur rituel dans les corps des
+ennemis, les champions de Tzeentch provoquent une éruption de
+mutations incontrôlables.
+
+QUAND : Au début de la phase de Combat.
+CIBLE : Une unité de PSYKER des THOUSAND SONS amie engagée.
+EFFET : Choisissez une unité ennemie engagée avec votre unité.
+Jetez six D6 :
+▪ Pour chaque jet de 4+, l’unité ennemie subit 1 blessure mortelle.
+
+MEMBRES MULTIPLES
+STRATAGÈME RITUEL DE RÉGÉNÉRATION
+Le torrent de vie coulant dans ces guerriers est si puissant
+que de leurs corps et même de leur équipement jaillissent des
+membres qui semblent agir de leur propre chef.
+
+QUAND : À votre phase de Mouvement, quand une unité de PSYKER
+d’INFANTERIE/MONTÉE des THOUSAND SONS amie est choisie pour faire
+un mouvement d’avance/de retraite.
+CIBLE : Cette unité de PSYKER d’INFANTERIE/MONTÉE des
+THOUSAND SONS.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour entreprendre une action.
+
+1PC
+
+COHORTE SEKHETAR
+LES ROBOTS SEKHETAR AVANCENT TELLES DES MARIONNETTES DONT LES FILS SONT TIRÉS PAR LEURS MAÎTRES SORCIERS
+
+RÈGLES DE DÉTACHEMENT
+
+ANIMUS ENSORCELÉ
+Certains parmi les sorciers des Thousand Sons ont appris à canaliser
+leur volonté à travers les corps des Robots Sekhetar, ce qui en fait
+des extensions de leur propre corps.
+▪ Les attaques des unités de ROBOTS SEKHETAR amies
+ont [PSYCHIQUE].
+▪ Les unités de PSYKER des THOUSAND SONS amies ont l’aptitude
+suivante :
+Infusion (Aura) : Tant qu’une unité de ROBOTS SEKHETAR amie est
+à 12" ou moins de cette unité, les attaques de mêlée de l’unité de
+ROBOTS SEKHETAR amie ont +1 en CC.
+
+OPTIMISATIONS
+
+REMPART AMBULANT
+Ce Sorcier emploie froidement les Robots Sekhetar comme
+forteresse mobile, en déversant sa sorcellerie pour les réparer
+et maintenir son rempart ambulant en état.
+Figurine de SORCIER/SORCIER EXALTÉ seulement. Cette figurine
+a les aptitudes suivantes :
+▪ Âme Liée : À votre phase de Mouvement, au début ou à la fin
+du mouvement de cette unité, vous pouvez choisir une unité de
+ROBOTS SEKHETAR amie à 3" ou moins de cette figurine. L’unité de
+ROBOTS SEKHETAR choisie soigne D3+1 points de vie.
+▪ Gardiens à Bouclier Cinétique : Tant que cette figurine est à 3"
+ou moins d’une unité de ROBOTS SEKHETAR amie, cette figurine
+a Agent Solitaire.
+
+OCCULUS INFERNUM
+Les tirs des Robots Sekhetar sont dirigés par leur maître sorcier
+à travers leurs sens empruntés.
+Figurine de SORCIER/SORCIER EXALTÉ seulement. À votre phase
+de Mouvement, au début ou à la fin du mouvement de cette unité,
+vous pouvez choisir une unité de ROBOTS SEKHETAR amie à 6" ou
+moins d’elle. Les attaques de tir de l’unité choisie ont +1 en CT
+jusqu’au début de votre prochain tour.
+
+ÉVACUATION OCCULTE
+
+1PC
+
+STRATAGÈME COHORTE SEKHETAR
+Tout en arpentant le champ de bataille, ces Robots Sekhetar
+évacuent des résidus de sorcellerie qui contaminent les sites
+de pouvoir et d’importance.
+
+QUAND : À la fin de votre phase de Mouvement.
+CIBLE : Une unité de ROBOTS SEKHETAR amie.
+EFFET : Choisissez un objectif que votre unité contrôle. Cet objectif
+est sécurisé.
+
+EXTRUSION ECTOPLASMIQUE
+
+1PC
+
+STRATAGÈME COHORTE SEKHETAR
+À l’aide d’une forme limitée de projection astrale, le Sorcier
+prend possession de ces robots, d’où il fait poindre des membres
+ectoplasmiques pour accomplir sa volonté alors même que les
+machines continuent de se battre.
+
+QUAND : À votre phase de Tir, quand une unité de ROBOTS SEKHETAR
+amie à 12" ou moins d’une unité de PSYKER des THOUSAND SONS amie
+entreprend une action.
+CIBLE : Cette unité de ROBOTS SEKHETAR.
+EFFET : Cette action n’empêche pas votre unité d’être éligible
+pour tirer.
+
+CHAMPS WARP
+STRATAGÈME COHORTE SEKHETAR
+Le sorcier dresse un bouclier magique scintillant qui protège
+ses automates.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité de ROBOTS SEKHETAR amie à 12" ou moins d’une unité de
+PSYKER des THOUSAND SONS amie.
+CIBLE : Cette unité de ROBOTS SEKHETAR.
+EFFET : Les attaques de tir qui ciblent votre unité avec une F
+supérieure à son E ont ‑1 aux jets de blessure.
+
+1PC
+
+UNIQUE : MUTANT
+
+SERVITEURS DU CHANGEMENT
+LES OSTS DU CHANGEMENT DE TZEENTCH SONT LÂCHÉS, ET LA RÉALITÉ SE RÉVULSE EN LEUR PRÉSENCE
+
+RÈGLES DE DÉTACHEMENT
+
+HORDES MUTANTES SCRUTATRICES
+Sous les yeux multiples des maints serviteurs de Tzeentch,
+la réalité fluctue, en exposant l’ennemi aux hardes de mutants
+qui se précipitent sur lui.
+▪ Les unités de TZAANGORS amies ont LIGNE.
+▪ À votre phase de Tir, tant qu’une unité de MUTANT amie est
+en train de tirer, les unités ennemies ont +6" en portée
+de détection.
+Ce détachement a l’étiquette MUTANT et ne peut pas être pris avec
+un autre détachement MUTANT.
+
+OPTIMISATIONS
+
+DESTINS RÉPRIMÉS
+Quel espoir l’ennemi a-t-il de vaincre ou repousser la horde lorsque
+d’un maléfice, la panique se mue en courage et la mort certaine en
+triomphe naissant ?
+Figurine de CHAMAN TZAANGOR seulement. À votre phase de
+Mouvement, au début ou à la fin du mouvement de cette unité,
+vous pouvez choisir une unité de MUTANTS amie ébranlée à 6" ou
+moins de cette figurine. L’unité choisie n’est plus ébranlée.
+
+BUISSON D’OS TRANCHANTS AMÉLIORATION
+D’horribles mutations ont rendu ce Rejeton dégénéré
+particulièrement dangereux au corps à corps.
+Unité de REJETONS seulement. Les attaques de mêlée de cette
+unité ont :
+▪ +1 en PA.
+▪ [ABATTAGE 1].
+
+DÉPLACEMENT PRISMATIQUE
+
+1PC
+
+STRATAGÈME SERVITEURS DU CHANGEMENT
+Telle une lueur projetée à travers les facettes d’une gemme,
+les guerriers aéroportés de Tzeentch semblent apparaître et
+s’évanouir, puis réapparaître ailleurs en fondant sur l’ennemi
+comme une pointe acérée.
+
+QUAND : À votre phase de Mouvement, quand une unité
+d’INFANTERIE/MUTANT MONTÉE amie est choisie pour faire un
+mouvement d’avance/de retraite.
+CIBLE : Cette unité d’INFANTERIE/MUTANT MONTÉE.
+EFFET :
+▪ Les attaques de tir de votre unité ont [ASSAUT] jusqu’à la fin du tour.
+▪ Ce mouvement n’empêche pas votre unité d’être éligible pour
+tirer/déclarer une charge.
+
+INSTABILITÉ TEMPORELLE
+
+1PC
+
+STRATAGÈME SERVITEURS DU CHANGEMENT
+Le temps s’écoule différemment autour de ces guerriers, leur
+laissant un ample délai pour agir tandis que leurs ennemis
+semblent chanceler mollement autour d’eux.
+
+QUAND : À votre phase de Mouvement, quand une unité
+d’INFANTERIE/MUTANT MONTÉE amie est choisie pour faire un
+mouvement d’avance/de retraite.
+CIBLE : Cette unité d’INFANTERIE/MUTANT MONTÉE.
+EFFET : À un tour où votre unité a fait un mouvement d’avance/
+de retraite, ce dernier ne l’empêche pas d’être éligible pour
+entreprendre une action.
+
+LA TERRE SE TORTILLE
+STRATAGÈME SERVITEURS DU CHANGEMENT
+La trame de la réalité semble fondre comme de la cire devant
+cette abomination, en s’écartant sur son passage.
+
+QUAND : À votre phase de Mouvement, quand une unité de MONSTRE
+MUTANT amie est choisie pour être déplacée.
+CIBLE : Cette unité de MONSTRE MUTANT.
+EFFET : Votre unité a le mot-clé MOBILE.
+
+1PC
+
+SERVITUDE DU MALEWARP
+Les ritualistes empyréens qui dirigent ces servitudes manient la magie sans entrave. Ils cherchent
+à tailler en lambeaux le voile entre la réalité et le Warp, renforçant ainsi leurs arts occultes en
+libérant une énergie démoniaque sur leurs ennemis faibles d’esprit. Ces sorciers dirigent leurs
+pantins Rubricae pour s’emparer des sites de pouvoir, en puisant à la source de tout potentiel
+arcanique pour exécuter des rituels obscurs et jeter des sorts meurtriers. Tandis que les
+courants empyréens montent en puissance, le champ de bataille se vrille sous l’effet de l’énergie
+mutagène du Warp, dopant les pouvoirs des Sorciers et nimbant leurs serfs d’une auréole de force
+ésotérique débridée. Par les flammes du Warp et le feu infernal, ils balayent l’ennemi du champ de
+bataille, et Tzeentch récolte les âmes des victimes.
+
+RÈGLE DE DÉTACHEMENT
+FLUX DE MAGIE
+
+À mesure que la servitude s’empare de
+nouveaux sites, le flux d’énergie occulte
+augmente, et le voile entre la réalité
+et le Warp s’érode. La puissance de
+l’influx peut devenir si grande qu’elle
+peut engendrer des mutations et doit
+donc être canalisée par les Sorciers de la
+servitude. Avec brio, ils manient cette
+énergie mutagène, en siphonnant l’excès
+de magie pour se renforcer eux-mêmes
+ainsi que les guerriers sous leurs ordres,
+tout en gardant le contrôle de leur rituel
+en expansion permanente.
+Certaines zones du champ de bataille se
+trouvent dans le Flux de Magie de votre
+armée, comme suit :
+■ Votre zone de déploiement est toujours
+dans le Flux de Magie de votre armée.
+■ Au début de n’importe quelle phase, si
+vous contrôlez au moins la moitié des
+pions d’objectif dans le No Man’s Land,
+jusqu’à la fin de cette phase, le No
+Man’s Land est dans le Flux de Magie
+de votre armée.
+■ Au début de n’importe quelle phase,
+si vous contrôlez au moins la moitié
+des pions d’objectif dans la zone de
+déploiement adverse, jusqu’à la fin de
+cette phase, la zone de déploiement
+adverse est dans le Flux de Magie de
+votre armée.
+
+5
+
+Chaque fois qu’une figurine de Thousand
+Sons de votre armée fait une Attaque
+Psychique, relancez tout jet de Blessure
+de 1. À la place, si une figurine de
+Thousand Sons (figurines de Véhicule
+exclues) est entièrement dans le Flux de
+Magie de votre armée, chaque fois qu’elle
+fait une Attaque Psychique, ajoutez 1 au
+jet de Blessure.
+
+OPTIMISATIONS
+
+PUISSANCE DES ARCANES
+
+Puisant dans l’énergie Warp qui stagne sur le champ de
+bataille, ce champion imprègne ses armes et celles de ses
+habiles subalternes d’une force à briser les âmes.
+Figurine de Thousand Sons seulement. Ajoutez 1 à la
+caractéristique de Force des armes Psychiques dont
+sont équipées les figurines de l’unité du porteur. À
+la place, tant que l’unité du porteur est entièrement
+dans le Flux de Magie de votre armée, ajoutez 2 à la
+caractéristique de Force des armes Psychiques dont
+sont équipées les figurines de l’unité.
+
+MANIFESTATION RENFORCÉE
+
+Les nombreux yeux de ce seigneur sorcier luisent d’une
+puissance à peine contenue. Ses sorts sont plus mortels,
+mais ce pouvoir destructeur n’est pas sans risque.
+Figurine de Thousand Sons seulement. Tant que l’unité
+du porteur est entièrement dans le Flux de Magie de
+votre armée, vous pouvez ajouter 6" à la portée des
+aptitudes Psychique du porteur qui comportent une
+portée (Rituels inclus) et chaque fois qu’une figurine
+de l’unité du porteur fait un test de Risque pour une
+arme Psychique, vous pouvez relancer le résultat.
+
+ASSAUT EMPYRÉEN
+
+Imprégné de force empyréenne illimitée, ce ritualiste
+libère un torrent de magie destructrice sur ses ennemis.
+Figurine de Thousand Sons seulement. Tant que l’unité
+du porteur est entièrement dans le Flux de Magie de
+votre armée, ajoutez 3 à la caractéristique d’Attaques
+des armes Psychiques de tir dont le porteur est équipé.
+
+COIFFE DE NOCTILITHE
+
+Coiffé de cette crête de sombreroche à polarité
+empyréenne, son porteur devient un foyer mobile
+de puissance Warp débridée.
+Figurine de Thousand Sons seulement. Tant que
+l’unité du porteur est sur le champ de bataille, elle
+est entièrement dans le Flux de Magie de votre armée.
+Les figurines de l’unité ne peuvent pas être choisies
+pour utiliser des Rituels.
+
+1PC
+
+MALÉFICE PROTECTEUR
+
+À TRAVERS LE VOILE
+
+SERVITUDE DU MALEWARP – STRATAGÈME DE FAIT ÉPIQUE
+
+SERVITUDE DU MALEWARP – STRATAGÈME DE FAIT ÉPIQUE
+
+Les Sorciers des Thousand Sons puisent dans l’énergie
+du Warp pour lancer des sorts d’asservissement et
+de protection, et lient ainsi les sites de pouvoir à leur
+volonté arrogante.
+
+1PC
+
+QUAND : À la phase de Commandement.
+
+QUAND : Au début de l’étape des Renforts de votre
+phase de Mouvement.
+
+CIBLE : 1 unité de Psyker des Thousand Sons de
+votre armée à portée d’un pion d’objectif que vous
+contrôlez, si ce pion d’objectif est entièrement dans
+le Flux de Magie de votre armée.
+
+CIBLE : 1 unité de Marines Rubricae ou de
+Terminators du Scarabée Occulte de votre armée
+qui est en Réserve Stratégique.
+
+EFFET : Ce pion d’objectif reste sous votre contrôle
+jusqu’à ce que le Niveau de Contrôle adverse sur
+ce pion d’objectif soit supérieur au vôtre à la fin
+d’une phase.
+
+EFFET : Si c’est une unité de Marines Rubricae,
+jusqu’à la fin de la phase, elle a l’aptitude Frappe
+en Profondeur. Quand votre unité est placée sur le
+champ de bataille en utilisant l’aptitude Frappe en
+Profondeur, si c’est une unité de Terminators du
+Scarabée Occulte elle peut être placée n’importe
+où sur le champ de bataille entièrement dans le
+Flux de Magie de votre armée et à plus de 6" à
+l’horizontale des figurines ennemies.
+
+COLÈRE DES CONDAMNÉS
+SERVITUDE DU MALEWARP – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Avertis de l’imminence de leur trépas, les partisans
+de Tzeentch laissent le flux de magie les traverser, ce
+qui leur offre une bouffée d’énergie meurtrière avant
+que toute force ne quitte leurs corps brisés.
+
+RESTRICTIONS : Si une unité de Terminators du
+Scarabée Occulte est ciblée par ce Stratagème,
+elle n’est pas éligible pour déclarer une charge
+au même tour.
+
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité de Thousand Sons de votre armée
+qui a été choisie comme cible d’une ou plusieurs
+attaques de l’unité attaquante.
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité est détruite, si la figurine n’a
+pas combattu à cette phase, jetez 1 D6, en ajoutant 1
+au résultat si votre unité est entièrement dans le Flux
+de Magie de votre armée : sur 4+, ne la retirez pas du
+jeu. Cette figurine détruite peut combattre après que
+l’unité attaquante a résolu ses attaques, puis elle est
+retirée du jeu.
+
+FLAMMES WARP DESTRUCTRICES
+SERVITUDE DU MALEWARP – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+CIBLE : 1 unité de Psyker des Thousand Sons de
+votre armée qui n’a pas été choisie pour tirer à cette
+phase et qui est entièrement dans le Flux de Magie
+de votre armée.
+EFFET : Jusqu’à la fin de la phase, les armes de tir
+dont sont équipées les figurines de votre unité ont
+l’aptitude [IGNORE LE COUVERT]. Après que votre unité
+a tiré à cette phase, choisissez 1 unité ennemie
+touchée par une ou plusieurs de ces attaques.
+Jusqu’à la fin de la phase, les figurines de l’unité
+choisie ne peuvent pas avoir le Bénéfice du Couvert.
+
+SERVITUDE DU MALEWARP – STRATAGÈME DE RUSE STRATÉGIQUE
+
+En puisant dans la convergence de magie en
+expansion, ce disciple de Tzeentch peut arracher
+au Warp des fils d’énergie temporelle afin de les
+enrouler autour de lui-même et de ses serfs. Grâce
+à la vitesse conférée par cette guirlande de temps
+dérobé, ils esquivent les coups désespérés de
+l’ennemi avant d’attaquer de plus belle.
+
+TEMPÊTE KALÉIDOSCOPIQUE
+
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité de Psyker des Thousand Sons de
+votre armée a Battu en Retraite.
+CIBLE : Cette unité de Psyker des Thousand Sons.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer ou déclarer une charge à un tour où elle a
+Battu en Retraite. Si votre unité est entièrement dans
+le Flux de Magie de votre armée quand elle est ciblée
+par ce Stratagème, jusqu’à la fin du tour, votre unité
+est éligible pour tirer et déclarer une charge à un tour
+où elle a Battu en Retraite.
+
+Les munitions imprégnées par le Warp peuvent se
+nimber de flammes sulfureuses en prononçant une
+simple malédiction, ce qui leur permet de traverser le
+couvert adverse pour frapper leur cible. Ceux qui sont
+touchés par la fusillade sont immolés par un feu azuré.
+QUAND : À votre phase de Tir.
+
+ÉCHEVEAU DU TEMPS
+
+1PC
+
+L’énergie occulte qui se déverse sur le champ de
+bataille fait rapidement s’effondrer le voile entre
+la réalité et le Warp. Il se forme ainsi des failles
+béantes, desquelles émergent des renforts Rubricae
+pour assurer la victoire de la servitude.
+
+SERVITUDE DU MALEWARP – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+À mesure que les Thousand Sons prennent le contrôle
+des sites de pouvoir magique, l’Immaterium se déverse
+dans la réalité en générant des orages ésotériques
+multispectraux qui perturbent les sens des mortels et
+les augures des machines.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité de Psyker des Thousand Sons de
+votre armée qui a été choisie comme cible d’une ou
+plusieurs attaques de l’unité attaquante.
+EFFET :
+• Votre unité a Discrétion.
+
+6
+
+• Si votre unité est entièrement dans le Flux
+de Magie de votre armée, votre unité a ‑3
+en portée de détection.
+
+PROFANATEUR
+M
+
+E
+
+12" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+18
+
+6+
+
+5
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Destructeur à ectoplasma [DÉFLAGRATION]
+
+36"
+
+D6
+
+3+
+
+12
+
+-3
+
+3
+
+Canon Excruciator
+
+36"
+
+6
+
+3+
+
+6
+
+-2
+
+2
+
+BASE : Destruction Néfaste D6
+
+Obusier Hadès [DÉFLAGRATION]
+
+48"
+
+D6+3
+
+3+
+
+10
+
+-1
+
+3
+
+Canon laser Hadès
+
+48"
+
+2
+
+3+
+
+12
+
+-3
+
+D6+1
+
+Conflagrateur lourd [IGNORE LE COUVERT, TORRENT]
+Lance-missiles lourd – Krak
+Lance-missiles lourd – Frag [DÉFLAGRATION]
+Autocanon faucheur lourd
+
+12"
+48"
+48"
+
+D6+3
+2
+2D6
+
+N/A
+3+
+3+
+
+7
+10
+5
+
+-2
+-2
+-1
+
+2
+D6+1
+1
+
+48"
+
+4
+
+3+
+
+9
+
+-2
+
+3
+
+12"
+
+2
+
+3+
+
+10
+
+-4
+
+D6
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+Mêlée
+
+5
+5
+10
+
+3+
+3+
+3+
+
+12
+16
+6
+
+-2
+-3
+-2
+
+2
+D6+1
+1
+
+[BLESSURES DÉVASTATRICES, TOUCHES SOUTENUES 1]
+
+Découpeurs à magma à pyroflux [FUSION 2]
+
+ARMES DE MÊLÉE
+Électrofléau [ATTAQUES BONUS, TOUCHES SOUTENUES 2]
+Pinces cisailleuses – frappe
+Pinces cisailleuses – balayage
+
+Marcheur Crapahuteur : Chaque fois que cette unité fait un
+mouvement Normal, d’Avance ou de Retraite, elle peut passer
+à travers les figurines (figurines Titanesques exclues) et
+les éléments de terrain. Ce faisant, elle peut passer à Portée
+d’Engagement des figurines ennemies, mais ne peut pas finir
+ce mouvement à Portée d’Engagement d’elles, et tout test de
+Fuite Désespérée est automatiquement réussi.
+Destructeur des Possibles : Quand vous utilisez le stratagème
+Tir en État d’Alerte/Contre-offensive, si vous ciblez cette unité
+avec ce stratagème, cette utilisation coûte ‑1 PC.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Tzeentch, Démon, Profanateur
+
+MOTS-CLÉS DE FACTION :
+Thousand Sons
+
+PROFANATEUR
+Ces énormes masses de mécanismes sorciers et de chair
+démoniaque avancent sur des membres de métal en écrasant
+et déchirant tandis que leurs armes lourdes font pleuvoir la mort,
+le tout en ignorant les tirs adverses en transmutant les projectiles
+ou en ressoudant leur chair à mesure qu’ils subissent des dégâts.
+
+OPTIONS D’ÉQUIPEMENT
+■ Cette figurine peut remplacer son obusier Hadès par 1 destructeur à ectoplasma.
+■ Cette figurine peut remplacer ses canons Excruciator par 2 découpeurs à magma à pyroflux.
+■ Cette figurine peut remplacer son conflagrateur lourd par 1 des choix suivants:
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+■ Cette figurine peut remplacer son lance-missiles lourd par 1 des choix suivants:
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Tzeentch, Démon, Profanateur
+
+ENDOMMAGÉ : 1-6 PV RESTANTS
+Tant que cette figurine a 1-6 PV restants, à chacune de ses
+attaques, soustrayez 1 au jet de Touche.
+
+COMPOSITION D’UNITÉ
+■ 1 Profanateur
+Cette figurine est équipée de : 1 obusier Hadès ; 2 canons
+Excruciator ; 1 lance-missiles lourd ; 1 conflagrateur lourd ;
+1 pinces cisailleuses
+
+MOTS-CLÉS DE FACTION :
+Death Guard
+
+THOUSAND SONS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Cabale de Sorciers
+Remplacez le premier paragraphe par :
+“Si votre Faction d’Armée est THOUSAND SONS, au début de votre phase
+de Tir, une ou plusieurs figurines de votre armée ayant cette aptitude
+peuvent tenter des Rituels parmi ceux listés ci-contre. Dans ce cas,
+choisissez une figurine de votre armée ayant cette aptitude qui n’a
+pas encore tenté de Rituel à ce tour et choisissez un Rituel qu’aucune
+figurine de votre armée n’a tenté de manifester à ce tour, puis faites un
+test Psychique pour la figurine en suivant la séquence ci-dessous.”
+Destin Ruiné (Psychique)
+Remplacez par :
+“Choisissez une unité ennemie à 24" ou moins et visible de la figurine
+manifestante. Jusqu’à la fin de la phase, chaque fois qu’une figurine de
+THOUSAND SONS ou des LÉGIONS SCINTILLANTES de votre armée fait une
+attaque qui cible l’unité, relancez tout jet de Touche de 1. À la place, si le
+résultat du test Psychique pour ce Rituel était 10+, vous pouvez relancer
+le jet de Touche.”
+Accélération Temporelle (Psychique)
+Remplacez par :
+“Choisissez une unité de THOUSAND SONS ou des LÉGIONS SCINTILLANTES
+amie qui n’est à Portée d’Engagement d’aucune unité ennemie et
+est à 24" et visible de la figurine manifestante. L’unité peut faire un
+mouvement Normal de D6" maximum. À la place, si le résultat du test
+Psychique pour ce Rituel était 10+, l’unité peut faire un mouvement
+Normal de 6" maximum. Dans tous les cas, jusqu’à la fin du tour,
+l’unité n’est pas éligible pour déclarer une charge.”
+Revers du Destin (Psychique)
+Remplacez par :
+“Choisissez une unité ennemie à 24" ou moins et visible de la figurine
+manifestante. Jusqu’à la fin de la phase, chaque fois qu’une figurine de
+THOUSAND SONS ou des LÉGIONS SCINTILLANTES de votre armée fait une
+attaque qui cible l’unité, améliorez de 1 la caractéristique de Pénétration
+d’Armure de l’attaque. À la place, si le résultat du test Psychique pour ce
+Rituel était 12+, améliorez la caractéristique de Pénétration d’Armure de
+l’attaque de 2.”
+
+DÉTACHEMENT DE CHANGEOST DE LA DUPERIE
+Stratagème Fantômes Éthérés, section Cible
+Remplacez 9" par 8".
+Stratagème Saignée Chronomancienne
+Remplacez par :
+QUAND : Au début de la phase de charge adverse
+CIBLE : Une unité des LÉGIONS SCINTILLANTES ou de PSYKER des
+THOUSAND SONS amie non engagée.
+EFFET : Choisissez une unité ennemie visible et à 12” ou moins de votre
+unité. Quand cette unité ennemie déclare une charge, elle a -1 aux jets
+de charge.
+
+DÉTACHEMENT DE GRANDE COTERIE
+Optimisation Incandaeum
+Remplacez par :
+“Figurine de SORCIER EXALTÉ seulement. Une fois par bataille, quand
+vous choisissez un Rituel à tenter pour le porteur, vous pouvez choisir
+Éclair de Mort, même si une figurine de votre armée a déjà tenté de
+manifester ce Rituel à cette phase.”
+Optimisation Cristal d’Umbraléfice
+Remplacez par :
+“Figurine de THOUSAND SONS seulement. (Une fois par bataille, par
+armée) À votre phase de Commandement, si cette unité est non
+engagée, vous pouvez utiliser cette aptitude. Dans ce cas :
+▪ Si cette unité est sur le champ de bataille, placez-la en
+réserve stratégique.
+▪ Cette unité a Frappe en Profondeur jusqu’au début de votre
+prochaine phase de Tir.
+▪ Cette unité doit faire un mouvement d’arrivée à votre prochaine
+phase de Mouvement (y compris à votre premier tour).”
+
+DÉTACHEMENT DE PHALANGE RUBRICAE
+Stratagème Fusillade Infernale
+▪ Coût en PC : Remplacez par “1PC”.
+▪ Section Effet : Change to ‘Jusqu’à la fin de la phase, tous les pistolets
+bolters Inferno, bolters Inferno, combi-bolters Inferno et armes
+combinées Inferno dont sont équipées les figurines de votre unité
+ont l’aptitude [PSYCHIQUE] et une caractéristique de Force de 5.”
+Stratagème Phalange Inflexible, Section Effet
+Remplacez par :
+“Jusqu’à la fin du tour, les attaques qui ciblent votre unité avec une F
+supérieure à son E ont -1 aux jets de blessure.”
+
+DÉTACHEMENT DE CABALE DES FORGES EMPYRÉENNES
+Stratagème Blindage à Sort-sangsue, section Effet
+Remplacez par :
+“Jusqu'à ce que l'unité attaquante ait fini de faire ses attaques, chaque
+fois qu'une attaque cible votre unité, dégradez de 1 la caractéristique de
+Pénétration d'Armure de cette attaque.”
+
+Stratagème Sève Sorcière, section Cible
+Remplacez par :
+“Une unité de VÉHICULE des THOUSAND SONS de votre armée qui n’a
+pas été choisie pour tirer à cette phase, qui est à 6" ou moins d’une
+ou plusieurs unités de PSYKER des THOUSAND SONS amies.”
+Stratagème Sève Sorcière, Coût en PC
+Remplacez par “2PC”.
+
+DÉTACHEMENT DE PACTE DE FUSEWARP
+
+Ahriman, Prince Démon de Tzeentch, Prince Démon de Tzeentch Ailé,
+Sorcier Exalté, Sorcier Exalté sur Disque de Tzeentch, Magnus le Rouge
+– Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Land Raider du Chaos, Predator Annihilator du Chaos, Predator
+Destructor du Chaos, Rhino du Chaos et Vindicator du Chaos – Section
+Mots-clés
+Ajoutez “CHÂSSIS”.
+
+Optimisation Braillarque
+Figurine de SORCIER ou de MAÎTRE INFERNAL seulement.
+Le porteur a l’aptitude Éclaireurs 6".
+
+Métadrak
+▪ Profil : Remplacez le M par 12" et le CO par “0”.
+▪ Mots-clés : Retirez “AÉRODYNE”.
+
+Stratagème Mirage Déformé, section Effet
+▪ Remplacez 3" par 6".
+▪ Remplacez 9" par 8".
+
+Rhino du Chaos, Aptitudes de Base
+Ajoutez “Pont de Tir 2”.
+
+Règle de Détachement Sacrifice de Fusewarp
+Remplacez par :
+“Chaque fois qu’une unité ennemie est choisie pour tirer ou combattre
+et qu’une ou plusieurs unités de MUTANTS de TZEENTCH d’INFANTERIE ou
+de MUTANTS de TZEENTCH MONTÉS de votre armée sont choisies comme
+cibles d’une ou plusieurs de ces attaques, chacune de ces unités de
+MUTANTS de TZEENTCH peut faire un Sacrifice de Fusewarp. Dans ce
+cas, jusqu’à la fin de la phase, chaque fois qu’une attaque cible l’unité,
+soustrayez 1 au jet de Blessure. À la fin de la phase, cette unité de
+MUTANTS de TZEENTCH subit D3 blessures mortelles.
+Chaque fois qu’une unité de MUTANTS de TZEENTCH d’INFANTERIE ou de
+MUTANTS de TZEENTCH MONTÉS de votre armée est choisie pour tirer ou
+combattre, avant de choisir ses cibles, l’unité peut faire un Sacrifice de
+Fusewarp. Dans ce cas, jusqu’à la fin de la phase, à chaque attaque d’une
+figurine de l’unité, ajoutez 1 au jet de Blessure. À la fin de la phase, cette
+unité de MUTANTS de TZEENTCH subit D3 blessures mortelles.”
+
+FICHES TECHNIQUES
+Modifiez les caractéristiques d’unités ci-dessous comme suit :
+MODIF.
+
+UNITÉS
+
+E6
+
+Terminators du Scarabée Occulte, Sorcier en Armure Terminator
+
+E5
+
+Ahriman, Sorcier Exalté, Sorcier Exalté sur Disque de Tzeentch, Maître
+Infernal, Marines Rubricae, Sorcier
+
+Modifiez les caractéristiques d’armes ci-dessous comme suit :
+ARME
+Arme de Corps à Corps
+Pistolet bolter Inferno
+Bolter Inferno
+
+Combi-bolter Inferno
+
+Arme Combinée
+Inferno
+
+MODIF.
+
+UNITÉS
+
+F5
+
+Marines Rubricae
+
+F5
+PA -2
+
+Ahriman, Sorcier Exalté, Sorcier Exalté sur
+Disque de Tzeentch, Maître Infernal, Marines
+Rubricae, Sorcier
+
+F5
+
+Marines Rubricae
+
+F5
+
+Land Raider Chaos, Predator Annihilator
+du Chaos, Predator Destructor du Chaos,
+Chaos Rhino, Chaos Vindicator, Métabrutus,
+Terminators du Scarabée Occulte, Sorcier en
+Armure Terminator
+
+F5
+
+Land Raider Chaos, Predator Annihilator du
+Chaos, Predator Destructor du Chaos, Chaos
+Rhino, Chaos Vindicator, Sorcier en Armure
+Terminator
+
+Vindicator du Chaos, Profil
+Remplacez le M par 9”.
+Prince Démon de Tzeentch, Aptitude Prestige de Tzeentch
+Remplacez par :
+“Tant qu’une unité d’INFANTERIE des THOUSAND SONS amie est à 6” ou
+moins de cette unité, l’unité amie est dissimulée:
+▪ Quand une unité ennemie est choisie pour tirer, les
+unités amies dissimulée à plus de 12" d’elle ont Discrétion
+jusqu’à ce qu’elle ait tiré.”
+Prince Démon de Tzeentch Ailé, Aptitude Foulée Éthérique
+Remplacez par :
+“À votre phase de Mouvement, quand cette figurine est placée sur le
+champ de bataille en utilisant l’aptitude Frappe en Profondeur, elle peut
+effectuer une foulée éthérique. Dans ce cas :
+▪ Elle peut être placée n’importe où sur le champ de bataille à plus de
+6" à l’horizontale des unités ennemies.
+▪ Jusqu’à la fin du tour, sa Sombre Bénédiction a l’aptitude [TOUCHES
+SOUTENUES D3].
+▪ Jusqu’à la fin du tour, elle n’est pas éligible pour déclarer une charge.”
+Incendiaires, Profil
+Remplacez le Cd par 7+.
+Maître Infernal, Armes de Tir, pistolet bolter Inferno
+Ajoutez “[PISTOLET]”.
+Kairos Fateweaver, Aptitude Une Tête Regarde vers le passé
+Remplacez par :
+“Une fois par tour, quand votre adversaire cible une unité de son armée
+à 12" ou moins de cette figurine avec un stratagème, vous pouvez
+utiliser cette aptitude. Dans ce cas, majorez de 1PC le coût de cette
+utilisation de ce stratagème.”
+Kairos Fateweaver, Armes de Tir, Portail Infernal
+Remplacez les profils par :
+Portail Infernal - Feu Sorcier
+[DÉFLAGRATION, TIR INDIRECT, PSYCHIQUE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+24"
+
+D6+3
+
+2+
+
+9
+
+-2
+
+D3
+
+Portail Infernal - Feu Sorcier Focalisé
+[DÉFLAGRATION, TIR INDIRECT, À RISQUE, PSYCHIQUE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+24"
+
+D3+6
+
+2+
+
+9
+
+-2
+
+3
+
+Mutalithe à Vortex, Aptitude Lueur Immatérielle
+Remplacez par :
+“Tant qu’une figurine de PSYKER THOUSAND SON amie est à 6" ou moins
+de cette figurine, chaque fois que la figurine Canalise le Warp (p. 67),
+ajoutez 1 au résultat du test Psychique. Ceci ne se cumule avec aucun
+autre modificateur au résultat du test Psychique.”
+Duc du Changement, Armes de Tir
+▪ Remplacez les profils de l’Éclair du Changement par :
+Éclair du Changement - Feu Sorcier [PSYCHIQUE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+9
+
+2+
+
+9
+
+-1
+
+1
+
+Éclair du Changement - Feu Sorcier Focalisé
+[À RISQUE, PSYCHIQUE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+9
+
+2+
+
+9
+
+-2
+
+3
+
+▪ Remplacez le profil du bâton de sorcellerie par :
+Bâton de Sorcellerie [PSYCHIQUE]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+6
+
+2+
+
+8
+
+-1
+
+2
+
+Ferrocerberus,
+Aptitude Protecteur Grondant
+Remplacez par :
+▪ “Vous pouvez cibler cette unité avec le stratagème Intervention
+Héroïque, quel que soit le nombre d'autres utilisations de ce
+stratagème à cette phase. Dans ce cas :
+▫ Cette utilisation coûte -1 PC.
+▫ Cette utilisation n'empêche pas d'autres utilisations de ce
+stratagème sur d'autres unités à cette phase.
+▫ Quand cette unité déclare une charge, si une unité de PSYKER
+amie engagée est à 12" ou moins de cette unité, vous pouvez
+utiliser cette partie de cette aptitude. Dans ce cas :
+• Cette unité peut relancer ce jet de charge.
+• Cette unité doit finir ce mouvement de charge engagée avec
+une unité ennemie engagée avec l'unité de PSYKER amie.
+Hurleurs, Profil
+Remplacez le Cd par 7+.
+Robots Sekhetar, Aptitude Sentinelles Prophétiques
+Remplacez par :
+“Une fois par tour, quand vous ciblez cette unité avec le stratagème Tir
+en État d'Alerte/Intervention Héroïque, cette utilisation coûte -1 PC.”
+
+Sorcier en Armure Terminator, Aptitude Destin Funeste
+Remplacez par :
+“Au début de votre phase de Tir, choisissez une unité ennemie qui est
+visible de cette figurine de PSYKER. Jusqu’à la fin de la phase, à chaque
+attaque d’une figurine de cette unité qui cible l’unité ennemie choisie,
+ajoutez 1 au jet de Touche.”
+Tzaangor Éclairés avec Grands Arcs Scelle-destin, Aptitude Tromperie
+Maligne
+Remplacez par :
+“À la phase de Mouvement adverse, si une unité ennemie finit un
+mouvement à 8" ou moins de cette unité, si cette unité n'est à Portée
+d'Engagement d'aucune unité ennemie, elle peut faire un mouvement
+Normal de D6" maximum.”
+
+FAQ
+
+Q : Quand j’utilise le Stratagème Touchés par Tzeentch dans un
+détachement de Pacte de Fusewarp, dois-je déclarer si je tirerai
+ou chargerai après avoir Avancé dès que j’utilise le Stratagème ?
+R : Non, vous pouvez décider plus tard pendant le tour.
+Q : Quand je joue en second, une unité de Tzaangors qui a commencé
+sur le champ de bataille et a été placée en Réserve Stratégique par son
+aptitude Chasseurs Embusqués peut-elle ensuite arriver à mon premier
+tour en utilisant le Stratagème Mirage Déformé ?
+R : Non.
+Q : Un Sorcier Exalté sur Disque de Tzeentch ou un Chamane Tzaangor
+peut-il mener des Tzaangors Éclairés avec Grands arcs scelle-destin ?
+R : Oui.
+Q : Quand j’utilise le Détachement de Phalange Rubricae, si j’attache
+un PERSONNAGE à une unité choisie en utilisant l’Optimisation Rubricae
+Exhumés, est-ce que ce PERSONNAGE gagne également l’aptitude
+Infiltrateurs ?
+R : Oui.
+Q : Lorsque j’utilise la règle d’armée Cabale de Sorciers, dois-je choisir
+de Canaliser le Warp ou non avant de jeter le moindre dé ?
+R : Non.
+Q : Lorsque j’utilise la règle d’armée Cabale de Sorciers, si mon jet donne
+un ou plusieurs doubles ou triples, ma figurine subit-elle D3 blessures
+mortelles seulement si j’ai choisi de Canaliser le Warp ?
+R : Oui.
+Q : Dois-je annoncer dans l’ordre tous mes Rituels de Cabale de Sorciers
+au début de ma phase de Tir ?
+R : Non, vous pouvez choisir une figurine avec la règle Cabale de
+Sorciers, choisir un Rituel à manifester et le tenter, puis répéter le
+processus jusqu’à avoir épuisé le nombre de figurines et/ou de Rituels
+à votre disposition.
+

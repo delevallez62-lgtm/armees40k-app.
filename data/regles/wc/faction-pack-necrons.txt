@@ -1,0 +1,2584 @@
+NÉCRONS
+
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+▪ Détachement de Légion Maudite, Règle de Détachement
+Froide Ferveur
+Ajoutez ce qui suit :
+“Les figurines de NÉKROSOR AMMENTAR amies ont Commandant
+Stratégique.”
+
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Main de la Dynastie������������������������������������������������������������������������������������2
+Fer de Lance Linceul Céleste�������������������������������������������������������������������3
+L'Arsenal du Phaëron���������������������������������������������������������������������������������4
+Arsenal Brise-astres�����������������������������������������������������������������������������������5
+Conclave de Crypteks��������������������������������������������������������������������������������7
+Légion Maudite��������������������������������������������������������������������������������������������9
+Panthéon de Malheur������������������������������������������������������������������������������11
+Fiches Techniques�����������������������������������������������������������������������13
+Macrocytes Canopteks���������������������������������������������������������������������������13
+Arpenteurs Sépulcraux Canopteks������������������������������������������������������15
+Géomancien����������������������������������������������������������������������������������������������17
+Écharde C'tan du Nyctophore���������������������������������������������������������������19
+Écharde C'tan du Dragon du Néant������������������������������������������������������21
+Écharde C'tan du Mystificateur������������������������������������������������������������23
+C'tan Transcendant����������������������������������������������������������������������������������25
+Nékrosor Ammentar��������������������������������������������������������������������������������27
+Mises à Jour de Règles����������������������������������������������������������������29
+
+UNIQUE : DYNASTIE
+
+MAIN DE LA DYNASTIE
+DES PHALANGES DE SOLDATS NÉCRONS S’EMPARENT DU CHAMP DE BATAILLE POUR LEUR DYNASTIE
+
+RÈGLES DE DÉTACHEMENT
+
+PROTOCOLES D’HYPERMOBILITÉ
+Des protocoles de commandement et des impulsions imprègnent les
+corps mécaniques de ces guerriers, ce qui leur confère une vitesse de
+pensée et d’action supérieure.
+▪ Les attaques de tir des unités d’IMMORTELS/GUERRIERS NÉCRONS
+amies ont [ASSAUT].
+▪ Quand une unité d’IMMORTELS/GUERRIERS NÉCRONS amie est
+choisie pour faire un mouvement d’avance, ce dernier ne
+l’empêche pas d’être éligible pour entreprendre une action.
+Ce détachement a l’étiquette DYNASTIE et ne peut pas être pris avec
+un autre détachement de DYNASTIE.
+
+PROTOCOLES PRÉPONDÉRANTS
+
+1PC
+
+STRATAGÈME MAIN DE LA DYNASTIE
+Des directives simples et inéluctables obligent ces Immortels
+à s’emparer de sites stratégiques et redoubler d’efforts pour
+les défendre.
+
+QUAND : À la phase de Commandement.
+CIBLE : Une unité d’IMMORTELS amie.
+EFFET : Votre unité a +1 en CO jusqu’à la fin du tour.
+
+VOLONTÉ DU CONQUÉRANT
+
+1PC
+
+STRATAGÈME MAIN DE LA DYNASTIE
+Déplacés comme des pièces de jeu par la volonté irrésistible de
+leurs maîtres nobles, les soldats nécrons sécurisent rapidement
+davantage de territoire dynastique.
+
+QUAND : À la fin de votre phase de Mouvement.
+
+OPTIMISATIONS
+
+SENTINELLES ANIMÉES AMÉLIORATION
+
+CIBLE : Une unité d’IMMORTELS/GUERRIERS NÉCRONS amie.
+EFFET : Choisissez un objectif que votre unité contrôle. Cet objectif
+est sécurisé.
+
+Guidés au combat par des impératifs majeurs, ces guerriers
+avancent inlassablement pour accomplir la volonté de
+leurs maîtres.
+
+NANOSATURATION
+
+Unité de GUERRIERS NÉCRONS seulement. Cette unité a Éclaireurs 5".
+
+En réponse aux menaces ennemies, ces fantassins nécrons
+descellent des urnes canopteks et libèrent une nuée de
+nanoscarabées localisée pour saturer le site qu’ils occupent.
+
+INSTRUMENTS DE DOMINATION AMÉLIORATION
+Les Nobles ne rechignent pas à la dépense pour améliorer
+l’armement de leurs soldats les plus précieux.
+Unité d’IMMORTELS seulement. Les attaques de tir de cette unité ont
+[TIR RAPIDE 1].
+
+STRATAGÈME MAIN DE LA DYNASTIE
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie qui a
+ciblé une unité d’IMMORTELS/GUERRIERS NÉCRONS amie a tiré.
+CIBLE : Cette unité d’IMMORTELS/GUERRIERS NÉCRONS.
+EFFET : Votre unité tire en utilisant le tir au jugé, mais ce faisant, elle
+peut seulement cibler cette unité ennemie.
+
+1PC
+
+FER DE LANCE LINCEUL CÉLESTE
+TEL UN FLÉAU DES MYTHES ANCIENS, DES ESSAIMS DE NÉCRONS GLISSEURS EMPLISSENT LE CIEL
+
+RÈGLES DE DÉTACHEMENT
+
+DÉPLOIEMENT TRANSDIMENSIONNEL
+Transportés sur le champ de bataille par une technologie de
+permutation dimensionnelle, les Mécanoptères se matérialisent
+dans des champs d’énergie crépitants et mitraillent des cibles prises
+au dépourvu, avec des effets souvent dévastateurs.
+▪ Les unités de MÉCANOPTÈRES amies ont Frappe en Profondeur.
+▪ Quand une unité de MÉCANOPTÈRES amie est choisie pour tirer,
+si elle a fait un mouvement d’arrivée à ce tour, ses attaques de
+tir ont +1 aux jets de touche.
+
+MITRAILLAGE OMNIVERROUILLÉ
+Une fois leurs impératifs de ciblage verrouillés, ces tueurs
+nécrons véloces continuent de marteler leurs cibles sous les
+tirs alors même qu’ils virevoltent d’arrière en avant à travers
+la ligne adverse.
+
+QUAND : À votre phase de Mouvement, quand une unité de NÉCRONS
+MONTÉE amie est choisie pour faire un mouvement de retraite.
+CIBLE : Cette unité de NÉCRONS MONTÉE.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour tirer.
+
+VIF COMME LA MORT
+OPTIMISATIONS
+
+RÉANIMATION RÉCURSIVE AMÉLIORATION
+Des réclamateurs ancillaires capturent la trame moléculaire de
+ces Mécanoptères alors qu’elle vole en éclat, la traînant telle une
+comète jusqu’à la réintégrer à leur propriétaire.
+Unité de MÉCANOPTÈRES seulement. Quand cette unité active ses
+Protocoles de Réanimation, +1 au jet.
+
+FOLIE CROISSANTE AMÉLIORATION
+Tel l’écho de la propre folie meurtrière du Nékrosor, une frénésie de
+mort étreint ces Destroyers Lokhusts, qui tirent sans discontinuer sur
+le champ de bataille.
+Unité MONTÉE de CULTE DESTROYER seulement. Les attaques de tir de
+cette unité ont [ASSAUT].
+
+1PC
+
+STRATAGÈME FER DE LANCE LINCEUL CÉLESTE
+
+1PC
+
+STRATAGÈME FER DE LANCE LINCEUL CÉLESTE
+En réagissant avec une hyper-réactivité androïde, ces glisseurs
+nécrons allument leurs réacteurs et filent à travers le champ
+de bataille.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie finit un mouvement à 8" ou moins d’une unité de NÉCRONS
+MONTÉE amie non engagée.
+CIBLE : Cette unité de NÉCRONS MONTÉE.
+EFFET : Votre unité peut faire un mouvement normal de
+D3+3" maximum.
+
+PROTOCOLES D’ESQUIVE
+STRATAGÈME FER DE LANCE LINCEUL CÉLESTE
+Cette unité aéroportée décrit des trajectoires si rapides et
+imprévisibles à travers les tirs ennemis qu’il est presque
+impossible de lui porter un coup direct.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité de NÉCRONS MONTÉE amie.
+CIBLE : Cette unité de NÉCRONS MONTÉE.
+EFFET : Les attaques de tir qui ciblent votre unité et dont la F est
+supérieure à son E ont -1 aux jets de blessure.
+
+1PC
+
+UNIQUE : HYPERCRYPTE
+
+L’ARSENAL DU PHAËRON
+L’ARSENAL ROYAL DU MONDE-NÉCROPOLE DÉCHAÎNE SES MACHINES DE GUERRE POUR ÉCRASER L’ENNEMI
+
+RÈGLES DE DÉTACHEMENT
+
+RÉACTEURS SURPUISSANTS
+Lorsqu’un souverain nécron déchaîne les machines de guerre
+les plus puissantes de son arsenal, il peut charger ses meilleurs
+Crypteks de les améliorer au préalable.
+Les unités TITANESQUES NÉCRONS amies qui ont le mot-clé VOL ont
++6" en M.
+Ce détachement a l’étiquette HYPERCRYPTE et ne peut pas être pris
+avec un autre détachement d’HYPERCRYPTE.
+
+OPTIMISATIONS
+
+OPTIMISATEUR DE PRÉLOCALISATION
+De délicats optiques transplans permettent à ce chef de scruter
+à travers le portail d’éternité d’un Monolithe et de disséquer les
+défenses et faiblesses de l’ennemi. Ainsi, sa sortie du portail sera
+aussi sanglante que spectaculaire.
+Figurine NÉCRON seulement. Quand cette unité est choisie pour
+tirer, si elle a été placée à ce tour en utilisant l’aptitude Portail
+d’Éternité d’un Monolithe, les attaques de tir de l’unité ont :
+▪ [TOUCHES FATALES].
+▪ Ou : [TOUCHES SOUTENUES 1].
+
+LINCEUL MORTEL (AURA) AMÉLIORATION
+Il émane de cette machine de guerre des champs d’entropie
+spirituelle, d’antiphotons et des ondes soniques oppressantes qui
+suscitent un sentiment de mort imminente telle une ombre projetée
+par son imposant gabarit.
+Unité d’OBÉLISQUE seulement. À l’étape d’Ébranlement adverse,
+si une unité ennemie à 8" ou moins de cette unité est en dessous
+de son effectif initial, elle fait un jet d’ébranlement.
+
+TRAME QUANTIQUE SOUS-SURFACIQUE
+
+1PC
+
+STRATAGÈME L’ARSENAL DU PHAËRON
+Les couches de blindage de cette machine sont entrecoupées
+de mailles de blindage quantique pour absorber et contenir
+les impacts.
+
+QUAND : À la phase de Tir adverse ou à la phase de Combat, quand
+une unité ennemie cible une unité TITANESQUE NÉCRON amie qui a le
+mot-clé VOL.
+CIBLE : Cette unité TITANESQUE NÉCRON qui a le mot-clé VOL.
+EFFET : Les attaques qui ciblent votre unité ont ‑1 en PA jusqu’à ce
+que cette unité ennemie ait attaqué.
+
+IMPULSION DE PARTICULES
+
+1PC
+
+STRATAGÈME L’ARSENAL DU PHAËRON
+Du sommet de la machine de guerre s’étend une onde de particules
+invisibles qui accentue la définition de l’ennemi sur les
+systèmes de ciblage nécrons.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité TITANESQUE NÉCRON amie qui a le mot-clé VOL.
+EFFET : Choisissez une unité ennemie visible et à 12" ou moins de
+votre unité : l’unité choisie a +3" en portée de détection.
+
+TEMPÊTE COSMIQUE
+STRATAGÈME L’ARSENAL DU PHAËRON
+Les conduits transdimensionnels récoltent l’énergie ésotérique
+des corolles stellaires, qu’ils acheminent jusqu’aux
+accumulateurs de cette machine de guerre, laquelle la projette
+à son tour sur l’ennemi sous forme de décharges aveuglantes.
+
+QUAND : À votre phase de Tir, quand une unité d’OBÉLISQUE/CRYPTE
+TESSERACT amie est choisie pour tirer.
+CIBLE : Cette unité d’OBÉLISQUE/CRYPTE TESSERACT.
+EFFET : Les Sphères Tesla de votre unité ont +1 en PA.
+
+1PC
+
+ARSENAL BRISE-ASTRES
+Les armureries des dynasties nécrons renferment une grande variété de trésors mécaniques.
+Certains nobles nécrons préférant les moyens mobiles emploient les plus rapides de ces véhicules,
+comme d’impérieuses consoles de guerre antigrav, des marcheurs imposants et des appareils
+supersoniques alimentés par quelque technologie ésotérique, pour contourner, distancer et
+éliminer leurs ennemis. Tandis que la vague blindée balaye l’adversaire dépassé, des Arches
+Fantômes descendent pour déposer des rangs de Guerriers Nécrons squelettiques. D’autres formes
+d’assemblages asservis et de machines tueuses se joignent à la procession macabre, en ajoutant
+leur puissance de feu à l’ire cosmique, et lorsque l’ennemi est brisé, des soldats dynastiques
+pilotant ou fusionnés avec des plateformes à répulsion s’abattent sur les fuyards.
+
+RÈGLE DE DÉTACHEMENT
+OFFENSIVE IMPLACABLE
+
+Les Nécrons possèdent de terrifiants engins
+de guerre. Quand ils sont mobilisés en
+nombre, ces instruments d’annihilation
+balayent le champ de bataille, afin de
+reconquérir des royaumes perdus et oblitérer
+quiconque serait assez fou pour pénétrer
+sur les territoires de leur ancienne dynastie.
+Chaque fois qu’une figurine de Nécrons
+de votre armée (figurines de Monstre
+exclues) fait une attaque qui cible une
+unité à portée d’un ou plusieurs pions
+d’objectif, ajoutez 1 au jet de Touche.
+De plus, les armes de tir dont sont
+équipées les figurines de Véhicule
+Nécron et de Nécrons Montées (figurines
+Titanesques exclues) de votre armée ont
+l’aptitude [ASSAUT].
+
+OPTIMISATIONS
+
+MAJESTÉ EFFROYABLE (AURA)
+
+Quand ce noble déchaîne la puissance de son armurerie
+cosmique, ses partisans sont assurés de l’importance
+de la bataille. S’ils ne se montrent pas à la hauteur,
+la colère de leur Tétrarque sera terrible.
+Figurine de Tétrarque ou Console de Commandement
+seulement. Tant qu’une unité Nécron amie (unités
+Titanesques exclues) est à 6" du porteur, à chaque
+attaque d’une figurine de l’unité, relancez tout jet de
+Touche de 1 et relancez tout jet de Blessure de 1.
+
+NÉBULOSCOPE MINIATURISÉ
+
+Ce dispositif vampirise les flux de données des engins de
+guerre de la dynastie, et permet à son propriétaire de
+traquer ses ennemis dans plusieurs dimensions, ne leur
+laissant nul endroit où se cacher.
+Figurine Nécron seulement. Les armes de tir dont
+sont équipées les figurines de l’unité du porteur ont
+l’aptitude [IGNORE LE COUVERT].
+
+NOBLE EXIGEANT
+
+Ce noble nécron est un maître de la guerre rapide et
+dirige ses colonnes blindées avec une grande précision.
+Figurine Nécron seulement. À votre phase de
+Commandement, choisissez 1 unité de Véhicule
+Nécron ou de Nécrons Montés (unités Titanesques
+exclues) à 6" du porteur. Jusqu’au début de votre
+prochaine phase de Commandement, l’unité est
+éligible pour tirer à un tour où elle a Battu en Retraite.
+
+CHAMPS DE CHRONO-IMPÉDANCE
+
+Quand il est activé, ce dispositif enveloppe l’engin
+dynastique d’un champ de dilatation temporelle qui
+réduit la force des coups et des projectiles.
+
+5
+
+Figurine Nécron seulement. À votre phase de
+Commandement, choisissez 1 unité de Véhicule
+Nécron ou de Nécrons Montés (unités Titanesques
+exclues) à 6" du porteur. Jusqu’au début de votre
+prochaine phase de Commandement, à chaque
+attaque qui cible une figurine de l’unité, soustrayez
+1 à la caractéristique de Dégâts de l’attaque.
+
+RÉCUPÉRATION IMPITOYABLE
+
+TUNNEL DIMENSIONNEL
+
+ARSENAL BRISE-ASTRES – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+ARSENAL BRISE-ASTRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Les Nécrons sont poussés à reprendre ce qui leur
+appartient, en exterminant tous ceux qui entraveront
+leurs efforts sans la moindre pitié.
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+2PC
+
+CIBLE : 1 unité Nécron (unités Titanesques exclues)
+de votre armée qui n’a pas été choisie pour tirer ou
+combattre à cette phase.
+
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité de Véhicule Nécron ou de
+Nécrons Montés (unités Titanesques exclues)
+de votre armée.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, si la cible de l’attaque
+est à portée d’un ou plusieurs pions d’objectif,
+ajoutez 1 au jet de Blessure.
+
+EFFET : Jusqu’à la fin de la phase, les figurines de
+votre unité peuvent se déplacer à l’horizontale à
+travers les figurines et les éléments de terrain.
+
+ENVELOPPES INFLEXIBLES
+
+SERVITUDE SANS FIN
+
+ARSENAL BRISE-ASTRES – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Faites de métal organique protégé de surcroît par la
+technologie ésotérique des Crypteks, les enveloppes
+de ces véhicules et montures nécrons sont quasi
+invulnérables aux armes conventionnelles.
+
+2PC
+
+ARSENAL BRISE-ASTRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+
+CIBLE : 1 unité Nécron (unités Titanesques
+exclues) de votre armée qui est à portée d’un ou
+plusieurs pions d’objectif que vous contrôlez.
+EFFET : Les Protocoles de Réanimation de votre
+unité s’activent.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une attaque cible une figurine de votre unité, si la
+caractéristique de Force de l’attaque est supérieure à
+la caractéristique d’Endurance de l’unité, soustrayez
+1 au jet de Blessure.
+
+ARSENAL BRISE-ASTRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+La technologie de repli temporel des véhicules de
+la noblesse leur permet de traverser le champ de
+bataille dans des poussées d’hypervélocité.
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité de Véhicule Nécron ou de Nécrons
+Montés (unités Titanesques exclues) de votre
+armée qui n’a pas été choisie pour se déplacer à
+cette phase.
+EFFET : Jusqu’à la fin de la phase, si votre unité
+Avance, ne faites pas un jet d’Avance pour elle.
+À la place, jusqu’à la fin de la phase, ajoutez 6"
+à la caractéristique de Mouvement des figurines
+de votre unité.
+
+6
+
+Si les immondes séides des espèces inférieures
+menacent les territoires dynastiques, les soldats
+nécrons tombés se relèveront pour repousser les intrus.
+QUAND : À la fin de votre phase de Combat.
+
+CIBLE : 1 unité de Véhicule Nécron ou de Nécrons
+Montés (unités Titanesques exclues) de votre
+armée qui a été choisie comme cible d’une ou
+plusieurs attaques de l’unité attaquante.
+
+CHRONODÉCALAGE
+
+Grâce à une technologie de déphasage, les engins
+de guerre des Nécrons peuvent se glisser dans des
+dimensions alternatives en laissant derrière eux
+des traces fantomatiques tandis qu’ils traversent
+la matière solide.
+
+REPOSITIONNEMENT RÉACTIF
+ARSENAL BRISE-ASTRES – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Les sous-routines profondément ancrées dans le
+réseau neuronal des soldats nécrons leur permettent
+de réagir instantanément lorsqu’ils sont verrouillés
+comme cible, afin de se repositionner et d’éviter les
+tirs ou de se rapprocher de l’ennemi.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a tiré.
+CIBLE : 1 unité Nécron de votre armée (unités
+Titanesques exclues) qui était la cible d’une ou
+plusieurs attaques de l’unité attaquante.
+EFFET : Votre unité peut faire un mouvement Normal
+de jusqu’à D6".
+
+CONCLAVE DE CRYPTEKS
+Ce fut lors de la guerre de l’Anomalie Néphilim que Szarekh, le Roi Silencieux, promulgua un décret
+de liberté technologique sans précédent. Aucune arme de technosorcellerie n’était interdite
+au service de la campagne de reconquête galactique des Nécrons. Avec la bénédiction du Roi
+Silencieux, de plus en plus de conclaves de Crypteks aux idées similaires rassemblent pouvoir
+et influence dans tous les domaines nécrons. Certains de ces conclaves se sont formés dans la
+région du Vaste Ultramar, soit en réponse à l’invasion humaine, soit en mesure défensive face
+aux déprédations de la légion maudite d’Ammentar. Ainsi, de puissants Crypteks rivalisent pour
+façonner les meilleures armes et améliorer leurs phalanges d’androïdes. Pour les malheureux qui
+se tiennent sur leur chemin, les conclaves sont synonymes de terreur.
+
+RÈGLE DE DÉTACHEMENT
+AUGMENTATIONS
+TECHNOSORCIÈRES
+
+Qu’il s’agisse de capitaliser sur des résultats
+communs ou de rivaliser pour produire
+les adaptations les plus ingénieuses, les
+Crypteks considèrent le champ de bataille
+comme une opportunité d’éprouver
+leurs dernières découvertes scientifiques
+et technologiques.
+■ Les armes de tir dont sont équipées
+les figurines de Cryptek de votre armée
+ont l’aptitude [ASSAUT].
+■ À votre phase de Tir, chaque fois qu’une
+unité de Cryptek de votre armée est
+choisie pour tirer, choisissez 1 des
+aptitudes suivantes : [ANTI-INFANTERIE 3+],
+[ANTI-MONTÉ 4+], [ASSAUT], [LOURD],
+[IGNORE LE COUVERT]. Jusqu’à la fin de
+la phase, les armes de tir dont sont
+équipées les figurines de l’unité ont
+l’aptitude choisie.
+
+OPTIMISATIONS
+
+BOULIER QUANTIQUE
+
+Ces familiers faits de nuages d’électrons computationnels
+possèdent un intellect analytique qui, lorsqu’on les alimente
+en données, produit des conseils stratégiques de bon aloi.
+Figurine Nécron seulement. Chaque fois que vous
+choisissez l’unité du porteur comme cible d’un
+Stratagème, jetez 1 D6, en ajoutant 1 si elle est à portée
+d’un ou plusieurs objectifs : sur 4+, vous gagnez 1PC.
+
+DÉSINTÉGRATEURS ATOMIQUES
+
+Le Cryptek porte des lentilles projetant sous forme de
+toile une énergie qui se cristallise autour des systèmes
+d’arme nécrons pour accroître leur puissance.
+Figurine de Cryptek seulement. À votre phase de Tir,
+chaque fois que l’unité du porteur est choisie pour
+tirer, quand vous choisissez une aptitude pour la règle
+de Détachement Augmentations Technosorcières,
+vous pouvez aussi choisir parmi les aptitudes
+suivantes : [ANTI-MONSTRE 5+], [ANTI-VÉHICULE 5+].
+
+GANTELET DE COMPRESSION
+
+Enveloppant la main du porteur comme un gant tissé en
+ombre pure, cet étrange accessoire plie l’espace-temps d’un
+simple geste, et compresse momentanément la distance
+relative entre les armes des Nécrons et leurs cibles.
+Figurine Nécron seulement. Ajoutez 6" à la
+caractéristique de Portée des armes de tir dont
+sont équipées les figurines de l’unité du porteur.
+
+BOLAS GRAVITIQUES
+
+Jaillissant du sceptre du porteur sous forme d’énergie
+crépitante, ces électro-entraves se solidifient pour
+soumettre leurs victimes.
+
+7
+
+Figurine de Cryptek seulement. À votre phase de Tir,
+après que le porteur a tiré, choisissez 1 unité ennemie
+touchée par une ou plusieurs de ces attaques (sauf les
+unités Titanesques) ; jusqu’au début de votre prochain
+tour, l’unité ennemie est entravée. Tant qu’une
+unité est entravée, soustrayez 2 à sa caractéristique
+de Mouvement et soustrayez 2 aux jets de Charge
+pour l’unité.
+
+CIBLAGE MOLÉCULAIRE
+
+RENFORCEMENT SYNERGÉTIQUE
+
+CONCLAVE DE CRYPTEKS – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+CONCLAVE DE CRYPTEKS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+L’analyse du maillage moléculaire de la cible permet
+d’outrepasser toutes ses défenses.
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+1PC
+
+CIBLE : 1 unité Nécron de votre armée qui n’a pas
+été choisie pour tirer ou combattre à cette phase.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : 1 unité de Cryptek de votre armée.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, vous pouvez ignorer
+certains ou tous les modificateurs à ce qui suit : la
+caractéristique de Capacité de Tir ou de Capacité de
+Combat de l’attaque ; le jet de Touche. Si votre unité
+a le mot-clé Cryptek, vous pouvez aussi ignorer
+certains ou tous les modificateurs au jet de Blessure.
+
+EFFET : Choisissez 1 figurine Nécron amie (sauf
+les Monstres et Véhicules) à 12" d’une figurine de
+Cryptek de votre unité. Jusqu’à la fin de la phase,
+cette figurine Nécron amie a le mot-clé Cryptek.
+
+POUVOIR INEXPLOITÉ
+CONCLAVE DE CRYPTEKS – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+NUÉE DE MICROSCARABÉES
+CONCLAVE DE CRYPTEKS – STRATAGÈME D’ÉQUIPEMENT
+
+Ces nanoscarabées tourbillonnent autour des
+nécrons pour effectuer des réparations instantanées.
+
+1PC
+
+Des réservoirs quantiques d’énergie enchâssés
+dans les atours martiaux de ce Cryptek relâchent
+un fragment de leur charge pour renforcer les
+Nécrons alentour.
+
+1PC
+
+Accédant à des écheveaux de puissance cosmique
+auxquels il n’aurait jamais osé rêver, le Cryptek
+déchaîne une énergie destructrice terrible.
+QUAND : À votre phase de Tir.
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+
+CIBLE : 1 unité de Cryptek de votre armée qui n’a
+pas été choisie pour tirer à cette phase.
+EFFET : Jusqu’à la fin de la phase, chaque fois
+que votre unité est choisie pour tirer, quand
+vous choisissez une aptitude pour la Règle de
+Détachement Augmentations Technosorcières,
+vous pouvez choisir 1 aptitude supplémentaire
+parmi celles disponibles.
+
+CIBLE : 1 unité d’Infanterie Cryptek de votre armée
+qui a été choisie comme cible d’une ou plusieurs
+attaques de l’unité attaquante.
+EFFET : Si votre unité a le mot-clé Guerriers Nécrons,
+jusqu’à la fin de la phase, les figurines de votre unité ont
+une sauvegarde invulnérable de 5+. Si elle a le mot-clé
+Immortels, jusqu’à la fin de la phase, les figurines de
+votre unité ont une sauvegarde invulnérable de 4+.
+
+SIPHON DES POSSIBLES
+CONCLAVE DE CRYPTEKS– STRATAGÈME DE RUSE STRATÉGIQUE
+
+MALÉDICTION SPIRITUELLE
+CONCLAVE DE CRYPTEKS – STRATAGÈME D’ÉQUIPEMENT
+
+Une portion de l’esprit du Cryptek s’attarde sur le champ
+de bataille assez longtemps pour prendre possession
+de ses serviteurs et se venger à travers eux.
+
+1PC
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a tiré
+ou combattu.
+CIBLE : 1 figurine de Cryptek de votre armée qui
+a été détruite par 1 attaque de l’unité attaquante.
+Vous pouvez utiliser ce Stratagème sur la figurine
+même si elle vient d’être détruite.
+EFFET : Jusqu’à la fin de la bataille, chaque fois qu’une
+figurine Nécron amie fait une attaque qui cible l’unité
+attaquante, vous pouvez relancer le jet de Touche.
+
+8
+
+1PC
+
+Puisant dans l’énergie des potentiels précausaux
+accumulés qui se cristallise autour de sites
+d’importance, le conclave est capable de déclencher les
+matrices de remanifestations de leurs propres forces.
+QUAND : À la phase de Commandement adverse.
+CIBLE : 1 unité Nécron de votre armée à portée
+d’un ou plusieurs pions d’objectif.
+EFFET : Les Protocoles de Réanimation de votre
+unité s’activent. Si c’est une unité de Cryptek,
+elle réanime 1 point de vie supplémentaire.
+
+LÉGION MAUDITE
+La légion maudite du Nékrosor Ammentar écume les étoiles telle une pandémie androïde.
+Ce sont des avatars de la mort, un ost fanatique dans les rangs duquel la démence du Destroyer
+est autorisée à se répandre. Ceux en proie à la folie sont fanatiquement dévoués au Nékrosor,
+et cherchent vivement à partager leur mal avec leurs subalternes. Des phalanges entières
+d’androïdes se ruent au combat, des lumières morbides dansant dans les lentilles de leurs yeux.
+Même les plus modestes Guerriers combattent avec une férocité froide, tandis que les Destroyers
+tuent à une vitesse cauchemardesque et avec l’efficacité d’un fanatisme absolu. À chaque conflit
+qui passe, les rangs de la légion maudite font de nouveaux adeptes, et le sillage de carnage qu’ils
+laissent est toujours plus sanglant.
+
+RÈGLE DE DÉTACHEMENT
+FROIDE FERVEUR
+
+La fureur des Destroyers et, par extension,
+de la légion maudite, n’est pas impétueuse
+ni incontrôlée. Il s’agit plutôt d’une
+annihilation méthodique de l’ennemi,
+lors de laquelle les Destroyers prennent le
+commandement tandis que leur étrange
+démence irradie pour infecter les Nécrons
+à proximité et les inciter, à leur tour, à
+redoubler d’efforts dans le massacre.
+■ Ajoutez 2 à la caractéristique de
+Force des armes dont sont équipées
+les figurines de Culte Destroyer de
+votre armée.
+■ La première fois à chaque tour qu’une
+unité de Culte Destroyer de votre
+armée fait des attaques qui détruisent
+une unité ou la font passer En Dessous
+de son Demi-effectif, après que
+l’unité a fini de résoudre ses attaques,
+jusqu’à la fin du tour, ajoutez 2 à la
+caractéristique de Force des armes
+dont sont équipées les figurines
+Nécrons (sauf les figurines de Culte
+Destroyer, Monstre et Titanesques).
+■ Les figurines de Nékrosor Ammentar
+amies ont Commandant Stratégique.
+
+OPTIMISATIONS
+
+ANKH DE DESTROYER
+
+Cette pièce pectorale insuffle à son hôte une soif de meurtre.
+Figurine de Console de Commandement ou Tétrarque
+seulement. Le porteur a le mot-clé Culte Destroyer.
+Ajoutez 2" à la caractéristique de Mouvement
+des figurines de l’unité du porteur et ajoutez 2 à
+la caractéristique d’Attaques des armes de mêlée
+dont le porteur est équipé.
+
+ESPRIT MEURTRIER
+
+Ce Cryptek emploie exclusivement son intellect pour tuer.
+Figurine de Cryptek seulement. Le porteur a le mot-clé
+Culte Destroyer. Ajoutez 3" à la caractéristique de
+Mouvement du porteur.
+
+MARQUE DU NÉKROSOR
+
+La folie maléfique d’Ammentar en personne brûle dans
+l’esprit de ce guerrier et de ses camarades.
+Figurine de Culte Destroyer seulement. À chaque
+attaque d’une figurine de l’unité du porteur, ajoutez 1
+au jet de Touche.
+
+DIADÈME MAUDIT
+
+Ce bandeau de métal organique inonde le neurocortex
+du porteur de pulsions meurtrières.
+Figurine de Culte Destroyer seulement. Chaque fois
+qu’une unité ennemie est choisie pour tirer, après que
+l’unité a tiré, si une ou plusieurs figurines de l’unité du
+porteur ont été détruites à cause de ces attaques, l’unité
+du porteur peut faire un mouvement d’Élan. Dans ce
+cas, jetez 1 D6 : l’unité du porteur peut se déplacer d’une
+distance en pouces inférieure ou égale au résultat, mais
+elle doit finir ce mouvement aussi près que possible de
+l’unité ennemie la plus proche (sauf les Aérodynes). Ce
+faisant, ces figurines peuvent être déplacées à Portée
+d’Engagement de l’unité ennemie. Une unité ne peut
+pas faire un mouvement d’Élan tant qu’elle est Ébranlée.
+
+9
+
+MEURTRE MÉTHODIQUE
+
+POUSSÉS À LA BOUCHERIE
+
+LÉGION MAUDITE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+LÉGION MAUDITE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+En proie à la folie du Destroyer, ces Nécrons frappent
+et tuent avec une vitesse et une efficacité inhumaine.
+
+Les instincts meurtriers de la folie du Destroyer
+poussent ces tueurs androïdes à tous les efforts
+pour mettre la main sur l’ennemi.
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+CIBLE : 1 unité Nécron (Monstres et Véhicules
+exclus) de votre armée qui n’a pas été choisie pour
+tirer ou combattre à cette phase.
+
+QUAND : À votre phase de Tir ou votre phase de Charge.
+
+1PC
+
+EFFET : Jusqu’à la fin de la phase, les armes dont
+sont équipées les figurines de votre unité ont
+l’aptitude [TOUCHES SOUTENUES 1].
+
+CIBLE : 1 unité de Culte Destroyer de votre armée.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer et déclarer une charge à un tour où elle
+a Avancé.
+RESTRICTIONS : Vous pouvez utiliser ce Stratagème
+une seule fois par tour.
+
+IMAGE DE LA MORT
+DÉMENCE CONTAGIEUSE
+
+LÉGION MAUDITE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Confrontés à leur propre mortalité face à la forme de
+ces spectres androïdes, même les ennemis les plus
+courageux vacillent et tremblent.
+
+1PC
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+
+LÉGION MAUDITE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+QUAND : À votre phase de Charge.
+CIBLE : 1 unité Nécron (Monstres et Véhicules
+exclus) de votre armée qui n’a pas déclaré une
+charge à cette phase.
+
+CIBLE : 1 unité de Culte Destroyer de votre armée
+qui a été choisie comme cible d’une ou plusieurs
+attaques de l’unité attaquante.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois que
+votre unité déclare une charge, si une ou plusieurs
+cibles de cette charge sont à Portée d’Engagement
+d’une ou plusieurs unités amies, ajoutez 2 au jet
+de Charge.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une attaque cible votre unité, soustrayez 1 au
+jet de Touche.
+
+PROTOCOLES MORTIS
+LÉGION MAUDITE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+C’est dans la destruction absolue de leurs
+ennemis que ces Nécrons corrompus trouvent
+une détermination décuplée et un simulacre
+de nouvelle vie.
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de
+Combat, juste après la première fois qu’une unité de
+Culte Destroyer de votre armée a détruit une unité
+ennemie à ce tour.
+CIBLE : 1 unité Nécron amie (Monstres
+et Véhicules exclus) à 9" de l’unité de
+Culte Destroyer.
+EFFET : Les Protocoles de Réanimation de l’unité
+amie ciblée s’activent.
+
+10
+
+Tout porte à croire qu’il suffit qu’un Nécron en voie un
+autre s’adonner à des actes de carnage impitoyable
+pour que la folie du Destroyer s’éveille en lui.
+
+AGRESSIVITÉ CONTRE NATURE
+LÉGION MAUDITE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+2PC
+
+La soldatesque androïde de la légion maudite est
+rendue folle par le désir d’occire ses victimes au
+corps à corps.
+QUAND : À la fin de la phase de Charge adverse.
+CIBLE : 1 unité Nécron (Monstres et Véhicules
+exclus) de votre armée qui est à 6" d’une ou
+plusieurs unités ennemies et qui serait éligible pour
+déclarer une charge contre une ou plusieurs de ces
+unités ennemies si c’était votre phase de Charge.
+EFFET : Votre unité déclare à présent une charge qui
+peut seulement cibler une ou plusieurs de ces unités
+ennemies, et vous résolvez cette charge.
+
+PANTHÉON DE MALHEUR
+Pour la plupart des Nécrons, déchaîner une telle puissance est une stratégie d’ultime recours,
+car elle implique de libérer de leurs oubliettes tesseracts plusieurs échardes C’tan avant de les
+jeter sur l’ennemi. Si les Nécrons emploient de puissants mécanismes pour contrôler les vestiges
+de ces dieux stellaires, ce déploiement demeure risqué car il n’est pas impossible qu’une de
+ces abominations échappe à tout contrôle. De surcroît, concentrer la puissance de plusieurs
+échardes sur un seul champ de bataille a des effets déformants sur la réalité même, et nécessite
+les efforts d’habiles Crypteks et de leurs complexes entraves nécrodermiques pour empêcher
+les échardes C’tan de se libérer. Malgré tout, la dévastation cosmique que sèment plusieurs
+échardes sur un front est sidérante.
+
+RÈGLE DE DÉTACHEMENT
+DISTORSION COSMIQUE
+
+La dissonance quantique et l’érosion
+moléculaire causée par la présence de
+plusieurs échardes C’tan suffit à désagréger
+l’enveloppe physique de l’ennemi à
+l’échelle atomique.
+Les unités de Monstre Nécron de votre
+armée ont l’aptitude suivante :
+Champs de Distorsion (Aura) : Tant
+qu’une unité ennemie est à 6" de cette
+unité, l’unité ennemie est effritée. Tant
+qu’une unité ennemie est effritée, chaque
+fois qu’une attaque cible l’unité, améliorez
+de 1 la caractéristique de Pénétration
+d’Armure de l’attaque.
+Au début de chaque phase, pour chaque
+unité de Monstre Nécron de votre armée,
+l’unité peut subir 3 blessures mortelles.
+Dans ce cas, jusqu’à la fin de la phase, la
+portée de l’aptitude d’Aura Champs de
+Distorsion de l’unité est augmentée à 9".
+Note de Conception : Si votre armée inclut
+plus d’une unité de C’tan Transcendant,
+chacune de ces unités doit prendre
+l’aptitude Longe Relativiste.
+RESTRICTIONS
+
+11
+
+Quand vous rassemblez votre armée,
+chaque unité de Monstre Nécron
+de votre armée a l’aptitude Entrave
+Nécrodermique correspondante indiquée
+à droite, et vous devez augmenter le coût
+en points de chacune de ces unités par
+le montant indiqué dans l’Inventaire du
+Munitorum. Si ceci entraîne le fait que
+votre armée dépasse la limite en points
+pour la bataille jouée, vous ne pouvez
+pas inclure l’unité dans votre armée.
+
+APTITUDES D’ENTRAVE NÉCRODERMIQUE
+
+MATRICE DE SINGULARITÉ
+
+Ce dispositif ésotérique jugule les pouvoirs du Mystificateur
+en un vortex qui dévore les esprits plus faibles.
+Figurine d’Écharde C’tan du Mystificateur seulement.
+Cette figurine a l’aptitude suivante :
+Seigneur de la Duperie (Aura) : Chaque fois que
+votre adversaire cible une unité de son armée avec un
+Stratagème, si l’unité est à 12" de cette figurine, augmentez de 1PC le coût de cette utilisation de ce Stratagème.
+
+AIGUILLON QUANTIQUE
+
+L’énergie de cette entrave se verrouille sur les cibles
+ennemies et incite l’écharde à s’aligner sur celles-ci.
+Figurine d’Écharde C’tan du Nyctophore seulement.
+Cette figurine est éligible pour déclarer une charge à
+un tour où elle a Avancé.
+
+SOURDINE SPIRITUELLE
+
+Ce dispositif draine l’écharde du Dragon du Néant de son
+énergie qui se fixe violemment aux machines alentour.
+Figurine d’Écharde C’tan du Dragon du Néant
+seulement. Une fois par tour, au début de la phase de
+Tir adverse, choisissez 1 unité de Véhicule ennemie
+visible du porteur. L’unité doit faire un test de
+Commandement. Jusqu’à la fin de la phase, à chaque
+attaque d’une figurine de l’unité, soustrayez 1 au jet de
+Touche et, si le test de Commandement avait été raté,
+soustrayez 1 au jet de Blessure également.
+
+LONGE RELATIVISTE
+
+Cette entrave projette l’écharde dans les lignes ennemies.
+Figurine de C’tan Transcendant seulement. À votre
+tour, quand cette unité fait un mouvement d’arrivée/
+avance en utilisant son aptitude Déplacement
+Transdimensionnel, cette unité peut finir ce
+mouvement à plus de 6" à l’horizontale des unités
+ennemies (et non à plus de 8" d’elles). Quand cette
+unité finit ce mouvement à 8" ou moins d’une unité
+ennemie, jusqu’à la fin du tour, elle n’est pas éligible
+pour déclarer une charge.
+
+1PC
+
+CASCADE DISHARMONIQUE
+
+CIBLAGE D’AURA ENTROPHASIQUE
+
+PANTHÉON DE MALHEUR – STRATAGÈME DE FAIT ÉPIQUE
+
+PANTHÉON DE MALHEUR – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Arracher une écharde à la toile de résonance atomique
+et en trancher le lien qui les relie déclenche une violente
+déflagration de dissonance énergétique.
+
+Les sens des androïdes nécrons peuvent cibler
+l’adversaire en lisant les signatures radioactives
+exotiques que les échardes C’tan ont laissé sur lui.
+
+QUAND : À n’importe quelle phase, juste après qu’une
+figurine de Monstre Nécron de votre armée a été
+détruite, avant de faire son jet de Destruction Néfaste.
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+CIBLE : Cette figurine de Monstre Nécron. Vous
+pouvez utiliser ce Stratagème sur la figurine même
+si elle vient d’être détruite.
+
+1PC
+
+CIBLE : 1 unité Nécron (sauf les Monstres) de votre
+armée qui n’a pas été choisie pour tirer ou combattre
+à cette phase.
+
+EFFET : Jusqu’à la fin de la phase, l’aptitude Destruction
+Néfaste de votre figurine inflige des blessures
+mortelles sur un jet d’un D6 de 3+ au lieu de 6.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité qui cible une unité
+ennemie, relancez tout jet de Touche de 1. Si la cible
+de l’attaque est effritée, relancez tout jet de Blessure
+de 1 également.
+
+ÉROSION MOLÉCULAIRE
+
+CHRONODISTORSION
+
+PANTHÉON DE MALHEUR – STRATAGÈME DE RUSE STRATÉGIQUE
+
+PANTHÉON DE MALHEUR – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Face à tant d’échardes de dieux, ceux qui n’ont pas
+la volonté suffisante commencent à se décomposer
+physiquement en une brume moléculaire.
+
+Alors que le champ de bataille vacille à la lisière de
+l’espace et du temps, les Nécrons tués continuent
+d’attaquer à travers les failles de la causalité.
+
+1PC
+
+QUAND : À la phase de Commandement.
+
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+
+CIBLE : 1 unité de Monstre Nécron de votre armée.
+
+CIBLE : 1 unité Nécron de votre armée qui a été
+choisie comme cible d’une ou plusieurs attaques
+de l’unité attaquante.
+
+EFFET : Choisissez 1 unité ennemie effritée visible
+de votre unité. L’unité ennemie doit faire un test
+d’Ébranlement. Ce faisant, soustrayez 1 au résultat.
+En cas d’échec à ce test, l’unité ennemie subit D3+1
+blessures mortelles.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité est détruite, si la figurine n’a
+pas combattu à cette phase, jetez 1 D6, en ajoutant
+1 si l’unité attaquante est effritée : sur 4+, ne retirez
+pas la figurine détruite du jeu ; elle peut combattre
+après que l’unité attaquante a résolu ses attaques,
+puis elle est retirée du jeu.
+
+RESTRICTIONS : Vous pouvez utiliser ce Stratagème
+une seule fois par round de bataille.
+
+TRANSMOGRIFICATION DE MASSE
+PANTHÉON DE MALHEUR – STRATAGÈME DE FAIT ÉPIQUE
+
+DISSOLUTION DE PHASE
+
+La puissance du C’tan pulvérise les meilleurs atouts
+de l’adversaire avant de reconstituer les soldats
+nécrons alentour à l’aide de la matière ainsi dérobée.
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de
+Combat, juste après qu’une unité de Monstre
+Nécron de votre armée a détruit une unité ennemie.
+CIBLE : 1 unité Nécron amie (sauf les Monstres) à
+6" de l’unité de Monstre.
+EFFET : Si l’unité ennemie était effritée au début de la
+phase, les Protocoles de Réanimation de votre unité
+amie s’activent.
+RESTRICTIONS : Vous pouvez utiliser ce Stratagème
+une seule fois par tour.
+
+12
+
+PANTHÉON DE MALHEUR – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+La substance de la réalité se mélange à un
+niveau atomique, et l’adversaire découvre qu’il est
+littéralement, et hideusement, cloué sur place.
+QUAND : À la phase de Mouvement adverse, quand une
+unité ennemie effritée est choisie pour Battre en Retraite.
+CIBLE : 1 unité Nécron de votre armée qui est à Portée
+d’Engagement de l’unité ennemie.
+EFFET : Quand l’unité ennemie Bat en Retraite,
+toutes ses figurines doivent faire un test de Fuite
+Désespérée. Ce faisant, si l’unité ennemie est
+Ébranlée, soustrayez 1 à chacun de ces tests.
+
+MACROCYTES CANOPTEKS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+3
+
+4+
+
+1
+
+8+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Faisceau atomiseur
+
+12"
+
+1
+
+4+
+
+6
+
+-1
+
+1
+
+BASE : Éclaireurs 8"
+
+Scalpel Gauss [TOUCHES FATALES]
+
+18"
+
+1
+
+4+
+
+4
+
+-1
+
+1
+
+Projecteur Tesla [ASSAUT, TOUCHES SOUTENUES 1]
+
+18"
+
+1
+
+4+
+
+5
+
+0
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Griffes
+
+Mêlée
+
+2
+
+4+
+
+4
+
+-1
+
+1
+
+FACTION : Protocoles de Réanimation
+Essaim Harceleur (Aura) : Tant qu’une unité ennemie
+(Monstres et Véhicules exclus) est à 3" de cette unité,
+à chaque attaque d’une figurine de l’unité, soustrayez 1
+au jet de Touche.
+
+APTITUDES D’ÉQUIPEMENT
+Mandibule accélératrice : Au début de la phase de Combat,
+choisissez 1 unité Canoptek amie à 3" de l’unité du porteur.
+Jusqu’à la fin de la phase, améliorez de 1 la caractéristique
+de Capacité de Combat des armes dont sont équipées les
+figurines de l’unité.
+Projecteur de nanoscarabées : Une fois par round de bataille,
+quand une unité de Nécrons amie à 3" du porteur active
+ses Protocoles de Réanimation, le porteur peut utiliser cette
+aptitude. Dans ce cas, l’unité réanime 1 PV supplémentaire.
+
+MOTS-CLÉS : Bêtes, Vol, Canoptek, Macrocytes
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+MACROCYTES CANOPTEKS
+Les Macrocytes Canopteks s’abattent en essaim sur ceux qui sont assez
+fous pour perturber les tombeaux nécrons ou interférer avec leurs maîtres
+crypteks. Capables d’améliorer les systèmes des autres assemblages
+canopteks tout en harcelant et mutilant l’ennemi, ces rapides horreurs
+insectoïdes volantes sont bien plus dangereuses qu’il n’y paraît.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Toutes les figurines de cette unité peuvent chacune remplacer leur scalpel Gauss par
+1 projecteur Tesla.
+■ 1 figurine peut remplacer son scalpel Gauss ou projecteur Tesla par 1 faisceau atomiseur
+et 1 projecteur de nanoscarabées.
+■ 1 figurine peut remplacer son scalpel Gauss ou projecteur Tesla par 1 mandibule accélératrice.
+
+■ 5 Macrocytes Canopteks
+
+MOTS-CLÉS : Bêtes, Vol, Canoptek, Macrocytes
+
+Chaque figurine est équipée de : scalpel Gauss ; griffes.
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+ARPENTEURS SÉPULCRAUX CANOPTEKS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+4
+
+3+
+
+3
+
+8+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Isolateur transdimensionnel
+
+12"
+
+2
+
+4+
+
+4
+
+-2
+
+2
+
+FACTION : Protocoles de Réanimation
+
+Faucheuse Gauss jumelée [TOUCHES FATALES, JUMELÉ]
+
+12"
+
+2
+
+4+
+
+4
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Griffes
+
+Mêlée
+
+4
+
+4+
+
+6
+
+-1
+
+1
+
+Arme Sentinelle : À chaque attaque de tir d’une figurine
+de cette unité qui cible une unité à 12", vous pouvez
+ignorer certains ou tous les modificateurs à ce qui suit :
+la caractéristique de Capacité de Tir de l’attaque ; le jet de
+Touche ; le jet de Blessure.
+
+SUITE CANOPTEK
+Au début de l’étape Déclarer les Formations de Bataille,
+cette unité peut rejoindre 1 autre unité de votre armée qui
+est menée par une figurine de Cryptek (une unité ne peut
+pas avoir plus de 1 unité d’Arpenteurs Sépulcraux jointe
+à elle et ne peut pas avoir à la fois une unité d’Arpenteurs
+Sépulcraux et de Cryptoserfs jointe à elle). Dans ce cas,
+jusqu’à la fin de la bataille, toutes les figurines de cette unité
+comptent comme faisant partie de l’unité de Gardes du Corps,
+et l’Effectif Initial de l’unité de Gardes du Corps est augmenté
+en conséquence.
+
+MOTS-CLÉS : Bêtes, Canoptek, Arpenteurs Sépulcraux
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+ARPENTEURS SÉPULCRAUX CANOPTEKS
+À la fois plateformes d’arme pesantes et fidèles gardes du corps, les Arpenteurs
+Sépulcraux Canopteks luttent généralement aux côtés de leurs maîtres
+crypteks. Ils choisissent et éliminent leurs cibles avec obstination, et leur visée
+est inflexible lorsqu’ils carbonisent leurs victimes ou quand ils les précipitent
+dans des oubliettes dimensionnelles dont on ne peut s’échapper.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 figurine peut remplacer sa faucheuse Gauss jumelée par 1 Isolateur transdimensionnel.
+
+■ 2 Arpenteurs Sépulcraux Canopteks
+Chaque figurine est équipée de : faucheuse Gauss
+jumelée ; griffes.
+
+MOTS-CLÉS : Bêtes, Canoptek, Arpenteurs Sépulcraux
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+GÉOMANCIEN
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+4
+
+4+
+
+4
+
+6+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+2
+
+4+
+
+8
+
+-2
+
+2
+
+BASE : Meneur
+
+18"
+
+D6+2
+
+N/A
+
+4
+
+0
+
+1
+
+FACTION : Protocoles de Réanimation
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Sismolance
+
+Mêlée
+
+2
+
+4+
+
+8
+
+-2
+
+2
+
+Réverbération Tectonique : À votre phase de Mouvement,
+vous pouvez choisir 1 unité ennemie à 18" et visible de
+cette figurine. Jusqu’au début de votre prochaine phase
+de Mouvement, l’unité ennemie est entravée. Tant qu’une
+unité est entravée, soustrayez 2 à sa caractéristique de
+Mouvement et soustrayez 2 à ses jets de Charge.
+
+Sismolance – faisceau réverbérant [FUSION 2]
+Sismolance – ondes de choc
+[IGNORE LE COUVERT, TORRENT]
+
+Contrôle d’Obélisque Nodal : Tant que cette figurine est à
+portée d’un pion d’objectif que vous contrôlez, les unités
+ennemies qui sont placées sur le champ de bataille depuis les
+Réserves ne peuvent pas être placées à 12" de cette figurine.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Personnage, Cryptek, Géomancien
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+GÉOMANCIEN
+Lorsque les Cypteks Nécron étudient la géomancie, ils deviennent les maîtres
+du champ de bataille. Avec leur sismolance, ils agitent les molécules des
+ennemis avec des résultats explosifs. Au même moment, leurs arcanes
+plus ésotériques leur permettent de rendre le paysage temporairement
+insubstantiel ou de dominer les lignes telluriques avec des Obélisques Nodaux.
+
+MENEUR
+
+COMPOSITION D’UNITÉ
+
+Cette figurine peut être attachée aux unités suivantes : Macrocytes Canopteks, Immortels,
+Guerriers Nécrons.
+
+■ 1 Géomancien
+
+Vous pouvez attacher cette figurine à l’une des unités ci-dessus, même si une figurine de Garde Royal
+ou de Noble lui a déjà été attachée. Si c’est le cas, et si l’unité de Gardes du Corps est détruite, les unités
+de Meneur qui lui sont attachées deviennent des unités séparées, avec leurs Effectifs Initiaux d’origine.
+
+Cette figurine est équipée de : sismolance.
+
+PROTOCOLES D’AVANT-GARDE
+Si cette figurine est attachée à une unité de Macrocytes Canopteks à l’étape Déclarer les Formations
+de Bataille, cette figurine a l’aptitude Éclaireurs 8".
+
+MOTS-CLÉS : Infanterie, Personnage, Cryptek, Géomancien
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+ÉCHARDE C’TAN DU NYCTOPHORE
+M
+
+E
+
+10" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+16
+
+6+
+
+4
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Regard de mort
+
+18"
+
+D3
+
+2+
+
+12
+
+-3
+
+D6+3
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Insensible à la Douleur 5+
+
+Mêlée
+
+6
+
+2+
+
+14
+
+-4
+
+D6+2
+
+Mêlée
+
+14
+
+2+
+
+8
+
+-2
+
+2
+
+ARMES DE MÊLÉE
+Faux du Nyctophore – frappe
+[BLESSURES DÉVASTATRICES]
+
+Faux du Nyctophore – balayage
+
+FACTION : Protocoles de Réanimation
+Drain de Vie : À la fin de la phase de Combat, jetez 1 D6 pour
+chaque unité ennemie à 6" de cette figurine : sur 4+, l’unité
+ennemie subit D3 blessures mortelles.
+Nécroderme : À chaque attaque qui cible cette figurine,
+soustrayez 1 à la caractéristique de Dégâts de l’attaque.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Héros Épique, Vol,
+Écharde C’tan du Nyctophore
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+ÉCHARDE C’TAN DU NYCTOPHORE
+L’essence même de la vie saigne lorsqu’elle est exposée à une Écharde
+du C’tan appelé le Nyctophore. Autrefois connu sous le nom d’Aza’gorod,
+l’Inévitable Lame, sa forme spectrale, son capuchon ténébreux et sa faux ont
+paraît-il engendré d’innombrables avatars de la mort dans les légendes des
+cultures primitives de la galaxie tout entière.
+
+DIEU STELLAIRE ASSERVI
+
+COMPOSITION D’UNITÉ
+
+Cette figurine ne peut pas être votre Seigneur de Guerre.
+
+■ 1 Écharde C’tan du Nyctophore – Héros Épique
+Cette figurine est équipée de : regard de mort ;
+Faux du Nyctophore.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Héros Épique, Vol,
+Écharde C’tan du Nyctophore
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+ÉCHARDE C’TAN DU DRAGON DU NÉANT
+M
+
+E
+
+10" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+16
+
+6+
+
+4
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Lance du Dragon du Néant [ANTI-VÉHICULE 2+]
+
+12"
+
+D3
+
+2+
+
+8
+
+-3
+
+D6+2
+
+Tempête voltaïque [DÉFLAGRATION, TOUCHES SOUTENUES 2]
+
+18"
+
+D6+3
+
+2+
+
+7
+
+-1
+
+2
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Insensible à la Douleur 5+
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : Protocoles de Réanimation
+
+Lance du Dragon du Néant – frappe [ANTI-VÉHICULE 2+]
+
+Mêlée
+
+5
+
+2+
+
+12
+
+-4
+
+D6+2
+
+Lance du Dragon du Néant – balayage
+
+Mêlée
+
+10
+
+2+
+
+8
+
+-1
+
+2
+
+Lames caudales canopteks [ATTAQUES BONUS]
+
+Mêlée
+
+6
+
+2+
+
+6
+
+-1
+
+1
+
+Absorption de Matière : Au début de votre phase de Tir,
+choisissez 1 unité de Véhicule ennemie à 12" de cette
+figurine et jetez 1 D6 : sur 2+, l’unité ennemie subit
+D3 blessures mortelles et cette figurine récupère jusqu’à
+ce nombre de PV perdus.
+Nécroderme : À chaque attaque qui cible cette figurine,
+soustrayez 1 à la caractéristique de Dégâts de l’attaque.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Héros Épique, Vol,
+Écharde C’tan du Dragon du Néant
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+ÉCHARDE C’TAN DU DRAGON DU NÉANT
+Les Échardes du Dragon du Néant emplissent l’air autour d’elles d’un son
+distordu et cinglant. D’un geste, elles peuvent défaire les machines de guerre
+des espèces inférieures, puis attirer à elle la matière désintégrée tels des
+trous noirs afin de reconstituer leur enveloppe en constante fluctuation.
+
+DIEU STELLAIRE ASSERVI
+
+COMPOSITION D’UNITÉ
+
+Cette figurine ne peut pas être votre Seigneur de Guerre.
+
+1 Écharde C’tan du Dragon du Néant – Héros Épique
+Cette figurine est équipée de : lance du Dragon du Néant ;
+tempête voltaïque ; lames caudales canopteks.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Héros Épique, Vol,
+Écharde C’tan du Dragon du Néant
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+ÉCHARDE C’TAN DU MYSTIFICATEUR
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+11
+
+3+
+
+16
+
+6+
+
+4
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+6
+
+2+
+
+6
+
+-2
+
+2
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Insensible à la Douleur 5+, Discrétion
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : Protocoles de Réanimation
+
+Poings dorés
+
+Mêlée
+
+8
+
+2+
+
+10
+
+-3
+
+3
+
+Grande Illusion : Si votre armée inclut cette figurine,
+après que les deux joueurs ont déployé leurs armées,
+choisissez jusqu’à trois unités de Nécrons de votre armée
+et redéployez-les. Ce faisant, une ou plusieurs de ces unités
+peuvent être placées en Réserve Stratégique, quel que soit
+le nombre d’unités s’y trouvant déjà.
+
+Folie cosmique
+[ANTI-PERSONNAGE 4+, BLESSURES DÉVASTATRICES, PRÉCISION]
+
+Nécroderme : À chaque attaque qui cible cette figurine,
+soustrayez 1 à la caractéristique de Dégâts de l’attaque.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Héros Épique, Vol,
+Écharde C’tan du Mystificateur
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+ÉCHARDE C’TAN DU MYSTIFICATEUR
+Mephet’ran le Mystificateur a toujours été le plus fourbe de sa monstrueuse
+engeance. Fragmentaire et confinée dans un nécroderme, chaque écharde
+du Mystificateur irradie encore un mélange redoutable de vérités mortelles et
+de mensonges déroutants contre lequel les sens faillibles des mortels sont
+sans défense.
+
+DIEU STELLAIRE ASSERVI :
+
+COMPOSITION D’UNITÉ
+
+Cette figurine ne peut pas être votre Seigneur de Guerre.
+
+1 Écharde C’tan du Mystificateur – Héros Épique
+Cette figurine est équipée de : Folie cosmique ; poings dorés.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Héros Épique, Vol,
+Écharde C’tan du Mystificateur
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+C’TAN TRANSCENDANT
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+11
+
+3+
+
+16
+
+6+
+
+4
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+6
+
+2+
+
+8
+
+-2
+
+2
+
+BASE : Destruction Néfaste D6, Frappe en Profondeur,
+Insensible à la Douleur 5+
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+FACTION : Protocoles de Réanimation
+
+Vrilles crépitantes [TOUCHES SOUTENUES 1]
+
+Mêlée
+
+8
+
+2+
+
+10
+
+-3
+
+D6
+
+Assaut sismique [ASSAUT, TOUCHES SOUTENUES 1]
+
+Déplacement Transdimensionnel : Chaque fois que cette
+figurine est choisie pour Avancer, vous pouvez la retirer
+du champ de bataille et la placer à nouveau n’importe où
+sur le champ de bataille à plus de 9" à l’horizontale des
+unités ennemies.
+Nécroderme : À chaque attaque qui cible cette figurine,
+soustrayez 1 à la caractéristique de Dégâts de l’attaque.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Vol, C’tan Transcendant
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+C’TAN TRANSCENDANT
+Les Échardes des C’tan servent les Nécrons en tant qu’armes vivantes et
+asservies. Les plus puissantes d’entre elles sont les C’tan Transcendants,
+dont les capacités doivent être muselées en utilisant la technologie nécron
+à son plein potentiel. En effet, quand leurs pouvoirs cosmiques sont
+déchaînés, ils déchirent la réalité.
+
+DIEU STELLAIRE ASSERVI
+
+COMPOSITION D’UNITÉ
+
+Cette figurine ne peut pas être votre Seigneur de Guerre.
+
+1 C’tan Transcendant
+
+ÉCHARDE C’TAN
+
+Cette figurine est équipée de : assaut sismique ;
+vrilles crépitantes.
+
+Cette figurine ne peut pas recevoir d’Optimisations.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Vol, C’tan Transcendant
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+NÉKROSOR AMMENTAR
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+10"
+
+8
+
+3+
+
+9
+
+6+
+
+3
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+Désintégrateurs d’hostiles
+[IGNORE LE COUVERT, PISTOLET, TOUCHES SOUTENUES 2]
+
+ARMES DE MÊLÉE
+Lame caudale et câbles constricteurs
+[ATTAQUES BONUS]
+
+Gantelet du Destructeur
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+4
+
+2+
+
+6
+
+-2
+
+1
+
+BASE : Frappe en Profondeur, Combat en Premier
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+6
+
+2+
+
+6
+
+-1
+
+1
+
+Mêlée
+
+6
+
+2+
+
+10
+
+-3
+
+3
+
+APTITUDES D’ÉQUIPEMENT
+Générateur de Champ à Négalithe (Aura) : Tant qu’une unité de Nécrons amie est à 6" du
+porteur, ses figurines ont l’aptitude Insensible à la Douleur 5+ contre les blessures mortelles
+et les Attaques Psychiques.
+
+FACTION : Protocoles de Réanimation
+Disciples Protecteurs : Tant que cette figurine est à 3" d’une
+ou plusieurs autres unités de Culte Destroyer amies, elle a
+l’aptitude Agent Solitaire.
+Folie Meurtrière Infectieuse (Aura) : Tant qu’une unité de
+Nécrons amie (unités de Monstre et Titanesques exclues)
+est à 6" de cette figurine, à chaque attaque d’une figurine
+de l’unité, si la figurine a le mot-clé Culte Destroyer ou si
+l’unité ennemie est la cible éligible la plus proche, l’attaque
+a l’aptitude [TOUCHES SOUTENUES 1].
+Prophète de la Destruction : Chaque fois que cette figurine
+détruit une unité ennemie, choisissez 1 autre unité de Culte
+Destroyer amie à 9" de cette figurine. Jusqu’à la fin de
+la phase, à chaque attaque d’une figurine de l’unité amie
+choisie, relancez tout jet de Blessure de 1.
+
+MOTS-CLÉS : I nfanterie, Personnage, Héros Épique, Culte Destroyer,
+Nékrosor Ammentar
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+NÉKROSOR AMMENTAR
+Telle la mort incarnée, le Nékrosor Ammentar est une horreur même pour les
+autres Nécrons. La folie du Destroyer émane d’Ammentar comme une ferveur
+religieuse, et insuffle à ses légions une férocité meurtrière. Toutefois, aucun
+Nécron n’assassine avec la fureur implacable du Nékrosor, dont le Gantelet du
+Destructeur et les désintégrateurs d’hostiles dévastent tout sur son passage.
+
+COMPOSITION D’UNITÉ
+■ 1 Nékrosor Ammentar – Héros Épique
+Cette figurine est équipée de : désintégrateurs d’hostiles ;
+Gantelet du Destructeur ; lame caudale et câbles
+constricteurs ; générateur de champ à négalithe.
+
+MOTS-CLÉS : I nfanterie, Personnage, Héros Épique, Culte Destroyer,
+Nékrosor Ammentar
+
+MOTS-CLÉS DE FACTION :
+Nécrons
+
+NÉCRONS
+
+MISES À JOUR DE RÈGLES
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+
+Stratagème Protocole du Revenant Éternel, Section Effet
+Remplacez par :
+“À la fin de la phase, placez la figurine détruite sur le champ de bataille,
+non engagée et aussi près que possible de là où elle a été détruite.
+Cette figurine ne fait pas partie d’une unité attachée et son unité a un
+effectif initial de 1. Il reste à cette figurine a la moiité de son nombre de
+points de vie initial.”
+
+DÉTACHEMENT DE COUR CANOPTEK
+
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+
+Stratagème Sous-routines Réactives, section Cible
+Remplacez 9" par 8"
+
+Règle d’Armée Protocoles de Réanimation
+Remplacez par :
+“Si votre Faction d’Armée est NÉCRONS, à votre phase de
+Commandement, chaque unité amie avec cette aptitude qui est sur
+le champ de bataille active ses protocoles de réanimation :
+▪ Quand les Protocoles de Réanimation d’une unité s’activent,
+elle soigne D3 points de vie.”
+
+Stratagème Focalisation Éradicatrice, section Effet
+Remplacez par :
+“Jusqu’à la fin de la phase, les armes dont sont équipées les figurines
+CRYPTEK ou CANOPTEK de votre unité ont l’aptitude [BLESSURES
+DÉVASTATRICES].”
+
+DÉTACHEMENT DE LÉGION D’ANNIHILATION
+Règle de Détachement Protocole d’Annihilation
+Ajoutez ce qui suit :
+“Les figurines de NÉKROSOR AMMENTAR amies ont
+Commandant Stratégique.
+Chaque fois qu’une unité de CULTE DESTROYER de votre armée fait une
+attaque de tir qui cible la cible éligible la plus proche, ajoutez 1 à la
+caractéristique de Pénétration d’Armure de l’attaque.”
+Stratagème Ire Démentielle
+Remplacez par :
+“QUAND : À la phase de Tir adverse, quand une unité ennemie qui a ciblé
+une unité de CULTE DESTROYER/DÉPECEURS amie non engagée à cette
+phase a tiré.
+CIBLE : Cette unité de CULTE DESTROYER/DÉPECEURS.
+EFFET : Votre unité peut faire un mouvement d’élan de D6" maximum.”
+
+DÉTACHEMENT DE DYNASTIE ÉVEILLÉE
+Optimisation Voile de Ténèbres
+Remplacez par :
+“(Une fois par bataille, par armée) À la fin du tour adverse, si cette unité
+est non engagée, vous pouvez utiliser cette aptitude. Dans ce cas :
+▪ Placez cette unité en réserves stratégique.
+▪ Cette unité a Frappe en Profondeur jusqu’au début de votre
+prochaine phase de Tir.
+▪ Cette unité doit faire un mouvement d’arrivée à votre prochaine
+phase de Mouvement (y compris à votre premier tour).”
+
+DÉTACHEMENT DE LÉGION D'HYPERCRYPTE
+Stratagème Précision Cosmique, section Cible
+Remplacez par :
+“1 unité NÉCRONS de votre armée (unités de MONSTRE exclues) qui est
+arrivée à cette phase en utilisant un mouvement d’arrivée à cette phase.”
+Règle de Détachement Hyperphasage, Tableau de Format de la Bataille
+Remplacez par :
+“Incursion : Jusqu’à 1 unité
+Force de Frappe : Jusqu’à 2 unités
+Offensive : Jusqu’à 3 unités”
+
+DÉTACHEMENT DE PHALANGE D'OBÉISSANCE
+Stratagème Obsession Territoriale, section Cible
+Remplacez par :
+“1 unité de FACTIONNAIRES ou du TRIARCAT de votre armée.”
+Règle de Détachement Adversaires Dignes
+Remplacez par :
+“À votre phase de Commandement, choisissez 1 unité ennemie. Jusqu’au
+début de votre prochaine phase de Commandement, à chaque attaque
+d’une unité de NOBLE, de FACTIONNAIRES ou du TRIARCAT de votre
+armée qui cible l’unité choisie, ajoutez 1 au jet de Blessure.”
+
+FICHES TECHNIQUES
+Console de Commandement, Imotekh le Seigneur des Tempêtes,
+Tétrarque, Tétrarque avec Linceul de Translocalisation, Le Roi
+Silencieux, Trazyn l’Infini – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Console d'Annihilation, Console de Commandement, Convergence
+de Domination, Crypte Tesseract, Arche du Jugement Dernier, Arche
+Fantôme, Monolithe, Obélisque, Rôdeur du Triarcat et Mécanopode
+Lourd Seraptek – Section Mots-clés
+Ajoutez “CHÂSSIS”.
+
+Console de Commandement, Aptitude Décharges Malveillantes
+Remplacez par :
+“À votre phase de tir, une fois que cette figurine a tiré, choisissez une
+unité maximum ennemie touchée par une attaque du Destructeur Tesla
+Jumelé de cette figurine à cette phase. Jetez un D6 pour l’unité ennemie
+et un D6 pour chaque autre unité ennemie à 3” ou moins de l’unité
+cible. Sur 5+, l’unité concernée par le jet est frappée par des décharges ;
+après avoir résolu toutes les attaques de cette figurine contre l’unité
+cible, chaque unité frappée par des décharges subit D3 blessures
+mortelles.”
+Chronomancien, Géomancien, Orikan Le Devin, Plasmancien,
+Psychomancien, Technomancien
+▪ Aptitudes de Base : Retirez “Meneur”, et “Appui”.
+▪ Section Meneur : Retirez “Vous pouvez attacher cette figurine à une
+ou plusieurs des unités ci-dessus, même si une unité de GARDE ROYAL
+ou de NOBLE lui a déjà été attachée. Dans ce cas, et si l’unité de Gardes
+du Corps est détruite, les unités de Meneur qui lui sont attachées
+deviennent des unités distinctes, avec leurs effectifs initiaux d’origine.”
+Seigneur Lokhust, Tétrarque, Tétrarque avec Linceul de Translocalisation
+Remplacez par :
+“(Une fois par bataille, par unité) À la fin de n’importe quelle phase, vous
+pouvez utiliser cette aptitude. Dans ce cas, cette unité ressuscite :
+▪ Quand une unité ressuscite, ses Protocoles de Réanimation s’activent,
+mais l’unité soigne D6 points de vie (au lieu de D3 points de vie).
+Vous ne pouvez pas ressusciter plus d’une unité par tour.”
+Chronomancien, Géomancien, Orikan le Devin, Plasmancien,
+Psychomancien, Technomancien – Section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”.
+Réanimateur Canoptek, Aptitude Faisceau de Réanimation
+de Nanoscarabées
+Remplacez par :
+“Tant qu’une unité NÉCRONS amie est à 3” de cette figurine, chaque fois
+que les Protocoles de Réanimation de l’unité amie s’activent, l’unité
+amie soigne D3 points de vie supplémentaires.”
+Console de Commandement
+▪ Section Mots-clés : Ajoutez “NOBLE”.
+▪ Aptitude Orbe de Résurrection : Remplacez par :
+“(Une fois par Bataille, par unité) À la fin de n’importe quelle phase,
+vous pouvez utiliser cette aptitude. Dans ce cas, vous pouvez choisir
+une unité d’INFANTERIE/MONTÉE NÉCRON amie à 6" ou moins de cette
+unité. L’unité choisie ressuscite :
+▫ Quand une unité ressuscite, ses Protocoles de Réanimation
+s’activent, mais elle soigne D6 point de vie (au lieu de D3 points
+de vie). Vous ne pouvez pas ressusciter plus d’une unité par tour.”
+Chronomancien, Aptitude Cape d’Uchronie
+Remplacez par :
+▪ Cette unité a Discrétion.
+▪ Les attaques de mêlée qui ciblent cette unité ont ‑1 aux jets de touche.
+Faucheur, Profil
+Remplacez le M et le CO par “-”.
+Imotekh le Seigneur des Tempêtes, Aptitude Grand Stratège
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+
+Moissonneur
+• Profil : Remplacez le M par 14".
+• Aptitudes de Base : Ajoutez “Stationnaire”.
+• Mots-clés : Retirez “AÉRODYNE”.
+Monolithe, Aptitude Portail d'Éternité
+Remplacez par :
+“À votre phase de mouvement (hormis au premier round de bataille),
+vous pouvez choisir 1 unité d'INFANTERIE NÉCRON qui est soit en réserve
+stratégique, soit sur le champ de bataille (si vous choisissez une unité
+sur le champ de bataille, retirez-la du champ de bataille et placez-la
+en réserve stratégique). L'unité choisie peut faire un mouvement
+d'arrivée, et en faisant ce mouvement d’arrivée, l’unité choisie doit
+être placée entièrement à 6" de cette unité et non engagée (au lieu
+d’à plus de 8" à l’horizontale des unités ennemies), même si c’est dans
+la zone de déploiement adverse. L'unité choisie ne peut pas faire de
+mouvement de charge à ce tour.”
+Moissonneur
+▪ Aptitude, Base : Ajoutez “Frappe en Profondeur”.
+Destroyers Ophydiens, Aptitude Horreurs Fouisseuses
+Remplacez par :
+“À la fin du tour adverse, si cette unité est non engagée, vous pouvez
+utiliser cette aptitude. Dans ce cas :
+▪ Placez cette unité en réserve stratégique.
+▪ Cette unité doit faire un mouvement d’arrivée à votre prochaine
+phase de Mouvement (y compris à votre premier tour).”
+Tétrarque, Tétrarque avec Linceul de Translocalisation, Aptitude
+Que Ma Volonté s’Accomplisse
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Plasmancien, Aptitude Foudre Consciente
+Remplacez par :
+“À votre phase de Tir, choisissez 1 unité ennemie à 18” ou moins et
+visible de cette figurine (à l’exclusion des unités avec l’aptitude Agent
+Solitaire qui ne font pas partie d’une unité Attachée et qui sont à plus
+de 12” de cette figurine) et jetez quatre D6  : pour chaque 4+, l’unité
+ennemie subit 1 blessure mortelle.”
+Le Roi Silencieux
+• Aptitude Souverain de l’Unité :
+Remplacez par “Marche Implacable (Aura) : Tant qu’une unité de NÉCRONS
+amie est à 6” ou moins de la figurine de Szarekh de cette unité, ajoutez
+2” à la caractéristique de Mouvement des figurines de l’unité amie.”
+• Mots-clés : Remplacez par :
+“ – TOUTES LES FIGURINES : VÉHICULE, HÉROS ÉPIQUE, TRIARCAT
+– FIGURINE DE SZAREKH : PERSONNAGE, LE ROI SILENCIEUX”
+C’tan Transcendant, Aptitude Déplacement Transdimensionnel
+Remplacez par :
+“À votre phase de Mouvement, quand cette unité est choisie pour faire un
+mouvement d’avance, vous pouvez utiliser cette aptitude. Dans ce cas :
+▪ Ce mouvement d’avance n’a pas de distance maximale.
+▪ Cette unité peut se déplacer à travers tous types de figurines (y
+compris les figurines ennemies et celles de MONSTRE/VÉHICULE).
+▪ Après s’être déplacée, cette unité doit être à plus de 8" à l’horizontale
+des unités ennemies.”
+
+FAQ
+
+Q : Quand mes Guerriers Nécrons sont à portée de l’Aura de Faisceau
+de Réanimation de Nanoscarabées de mon Réanimateur Canoptek,
+et que j’utilise l’aptitude des Guerriers Nécrons à relancer les jets de
+Protocoles de Réanimation, est-ce que je relance également les D3
+blessures supplémentaires de l’Aura de Faisceau de Réanimation de
+Nanoscarabées ?
+R : Yes.
+Q : Si je cible une unité de Spectres Canopteks avec le stratagème Sousroutines Réactives de la Cour Canoptek, cela peut-il déclencher l’aptitude
+Enveloppe Spectrale de l’unité ?
+R : Non.
+Q : Est-ce qu’un Cryptoserf qui a utilisé l’aptitude Vigueur Systémique
+pour “Combattre après sa Destruction” ultérieurement combat à nouveau
+s’il est restitué à son unité avant que cette dernière ne soit choisie pour
+combattre ?
+R : Oui.
+Q : Lorsqu’on utilise le Stratagème Protocole des Légions Impérissables,
+est-ce que d’autres règles applicables aux Protocoles de Réanimation
+s’appliquent (ex. l’aptitude Leur Nombre Est Légion des Guerriers
+Nécrons) ?
+R : Oui.
+Q : Si j’utilise le Détachement de Cour Canoptek, s’il n’y a aucun pion
+d’objectif dans le No Man’s Land ou dans la zone de déploiement
+adverse, est-ce que ces zones peuvent être dans la Matrice Énergétique
+de mon armée ?
+R : Non.
+Q : Puis-je utiliser le Stratagème Précision Cosmique pour placer une
+unité n’importe où sur le champ de bataille au lieu de seulement
+entièrement à 6" ou moins d’un bord du champ de bataille, même
+si elle n’a pas l’aptitude Frappe en Profondeur ?
+R : Oui.
+Q : Quand elle est placée en utilisant le Stratagème Précision Cosmique,
+est qu’une grande figurine (ex. une Crypte Tesseract) doit suivre les
+règles Placer de Grandes figurines (Appendices de Règles 03.02.02) ?
+R : Oui.
+Q : Quand on utilise le Stratagème Protocole du Tyran Conquérant ou
+l’aptitude Programmé pour Détruire des Destroyers Lokhusts, afin d’être
+éligible pour relancer le jet de Touche, est-ce que l’unité doit également
+être éligible pour relancer tout jet de Touche de 1 ?
+R : Oui (voir “Règles ayant des Conditions et des Effets Multiples,
+Appendices des Règles 02.03.01).
+Q : Quand je place une unité en utilisant l’aptitude Portail d’Éternité
+du Monolithe, est-ce que je dois placer cette unité entièrement à 6" ou
+moins d’un des bords du champ de bataille ?
+R : Non.
+Q : Quand je place une unité en utilisant l’aptitude Portail d’Éternité du
+Monolithe, et que cette unité n’est pas entièrement à 6" ou moins d’un
+des bords du champ de bataille, est-elle éligible pour tirer à ma phase
+de Tir ?
+R : Oui.
+
+Q : Est-ce que l’Optimisation Autodivinateur de la Cour Canoptek
+se déclenche quand l’effet d’une règle d’armée comme le Code
+Chevaleresque (Chevaliers Impériaux) octroie des PC à un joueur,
+ou quand un adversaire défausse une carte de Mission Secondaire
+en échange de 1PC ?
+R : Non dans les deux cas. Elle se déclenche seulement quand votre
+adversaire gagne des PC grâce à une aptitude (et non grâce à une
+règle d’une autre nature).
+Q : Si une unité est retirée du champ de bataille en utilisant la règle
+de Détachement Hyperphasage de Légion d’Hypercrypte et si elle
+a l’aptitude Frappe en Profondeur, peut-elle arriver des Réserves
+au premier round de bataille ?
+R : Non.
+Q : Une unité peut-elle être affectée par un Orbe de Résurrection (ex. celui
+d’une Console de Commandement ou d’un Tétrarque) plus d’une fois par
+tour ?
+R : Non
+

@@ -1,0 +1,205 @@
+{
+ "schema": 1,
+ "items": [
+  {
+   "id": 1,
+   "at": "2026-12-20",
+   "slug": "faction-pack-adepta-sororitas",
+   "titre": "Pack de Faction: Adepta Sororitas",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_adepta_sororitas-noxtw3cu9q-4xxyjy2riq.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 2,
+   "at": "2026-12-20",
+   "slug": "faction-pack-adeptus-mechanicus",
+   "titre": "Pack de Faction: Adeptus Mechanicus",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_adeptus_mechanicus-jlav0uza7o-7pz59pg3k3.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 3,
+   "at": "2026-12-20",
+   "slug": "faction-pack-aeldari",
+   "titre": "Pack de Faction: Aeldari",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_aeldari-rpgsnvvqk9-hgiyx3c5vc.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 4,
+   "at": "2026-12-20",
+   "slug": "faction-pack-astra-militarum",
+   "titre": "Pack de Faction: Astra Militarum",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_astra_militarum-lltm6xxfvr-szadnyadsb.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 5,
+   "at": "2026-12-20",
+   "slug": "faction-pack-chaos-daemons",
+   "titre": "Pack de Faction: Démons du Chaos",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_chaos_daemons-yt801ok1k9-l3wk7yqted.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 6,
+   "at": "2026-12-20",
+   "slug": "faction-pack-chaos-knights",
+   "titre": "Pack de Faction: Chevaliers du Chaos",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_chaos_knights-oicwhznewo-8yj7wwh6fl.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 7,
+   "at": "2026-12-20",
+   "slug": "faction-pack-chaos-space-marines",
+   "titre": "Pack de Faction: Space Marines du Chaos",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_chaos_space_marines-o3t3eugbgm-gdh2wby6r1.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 8,
+   "at": "2026-12-20",
+   "slug": "faction-pack-death-guard",
+   "titre": "Pack de Faction: Death Guard",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_death_guard-itxxcgshgg-tztcd8asca.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 9,
+   "at": "2026-12-20",
+   "slug": "faction-pack-drukhari",
+   "titre": "Pack de Faction: Ligues de Votann",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_leagues_of_votann-8nqwswrnai-tymioh6eni.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 10,
+   "at": "2026-12-20",
+   "slug": "faction-pack-emperor-s-children",
+   "titre": "Pack de Faction: Emperor's Children",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_emperor_s_children-g122tmoju6-1w1ssbyv2r.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 11,
+   "at": "2026-12-20",
+   "slug": "faction-pack-genestealer-cults",
+   "titre": "Pack de Faction: Cultes Genestealers",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_genestealer_cults-3cgd9ghrrr-i7vj0hmcmc.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 12,
+   "at": "2026-12-20",
+   "slug": "faction-pack-grey-knights",
+   "titre": "Pack de Faction: Grey Knights",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_grey_knights-mgnddrbtwa-zxdvfvf7xc.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 13,
+   "at": "2026-12-20",
+   "slug": "faction-pack-imperial-agents",
+   "titre": "Pack de Faction: Agents Impériaux",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_imperial_agents-epbfjdhbhe-efcbx6ycje.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 14,
+   "at": "2026-12-20",
+   "slug": "faction-pack-imperial-knights",
+   "titre": "Pack de Faction: Chevaliers Impériaux",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_imperial_knights-dsk1npgdpw-18q59f5jb5.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 15,
+   "at": "2026-12-20",
+   "slug": "faction-pack-necrons",
+   "titre": "Pack de Faction: Nécrons",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_necrons-mlorojnwri-9hk3jdgcfo.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 16,
+   "at": "2026-12-20",
+   "slug": "faction-pack-tau-empire",
+   "titre": "Pack de Faction: Empire T'au",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_tau_empire-hdhvuuhgdf-hy0kpstfys.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 17,
+   "at": "2026-12-20",
+   "slug": "faction-pack-thousand-sons",
+   "titre": "Pack de Faction: Thousand Sons",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_thousand_sons-fv6e0lhp1j-8raclcs6vd.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 18,
+   "at": "2026-12-20",
+   "slug": "faction-pack-tyranids",
+   "titre": "Pack de Faction: Tyranids",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_tyranids-uhcusg0mxu-jsppvqkcor.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 19,
+   "at": "2026-12-20",
+   "slug": "faction-pack-world-eaters",
+   "titre": "Pack de Faction: World Eaters",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer_40000_faction_pack_world_eaters-tmtcvgdm14-bzcfhxkdgk.pdf",
+   "cat": "faction-packs",
+   "kind": "récent"
+  },
+  {
+   "id": 20,
+   "at": "2026-12-20",
+   "slug": "warhammer-event-companion",
+   "titre": "Compagnon de Rencontre Warhammer",
+   "maj": "09/12/2026",
+   "url": "https://assets.warhammer-community.com/fre_09-12_warhammer40k_event_companion-vhkfs3ohos-bkdhf1lioi.pdf",
+   "cat": "event-companions",
+   "kind": "récent"
+  }
+ ]
+}

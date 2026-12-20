@@ -1,0 +1,1335 @@
+ADEPTA SORORITAS
+PACK DE FACTION : VERSION 1.5
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Chœur de Condamnation��������������������������������������������������������������������������2
+Championnes Sacrées�������������������������������������������������������������������������������3
+Orateurs Sanctifiés�������������������������������������������������������������������������������������4
+Championnes de la Foi������������������������������������������������������������������������������5
+Fiches Techniques�������������������������������������������������������������������������7
+Intranzia Fraye���������������������������������������������������������������������������������������������7
+Sanctificateurs���������������������������������������������������������������������������������������������9
+Célestes Insidiatrices�����������������������������������������������������������������������������11
+Mises à Jour de Règles����������������������������������������������������������������13
+
+CHŒUR DE CONDAMNATION
+DES GUERRIÈRES ANGÉLIQUES ET DES BARRAGES SYMPHONIQUES FRAPPENT L’ENNEMI D’UN JUGEMENT DÉLATEUR
+
+RÈGLES DE DÉTACHEMENT
+
+JUGEMENT ANGÉLIQUE
+Nantis d’une large perspective des positions de l’ennemi hérétique,
+des vétérans angéliques d’un Ordre rugissent des psaumes
+condamnatoires qui font éclater la malfaisance de l’ennemi
+au grand jour.
+Les unités d’INFANTERIE de l’ADEPTA SORORITAS avec le mot-clé VOL
+amies ont l’aptitude suivante :
+Psaumes Condamnatoires : À votre phase de Tir, cette unité
+peut choisir une unité ennemie visible à 12" ou moins. L’unité
+ennemie est condamnée :
+▪ Tant qu’une unité est condamnée, elle a +3" en portée
+de détection.
+
+CANTIQUES MARTIAUX GALVANISANTS
+
+1PC
+
+STRATAGÈME CHŒUR DE CONDAMNATION
+Rugir des bénédictions et des rappels assourdissants du devoir
+sacré ravive le feu de la conviction qui anime l’âme des fidèles
+de l’Empereur-Dieu.
+
+QUAND : Au début de la phase de Commandement.
+CIBLE : Une unité d’INFANTERIE de l’ADEPTA SORORITAS amie ayant
+le mot-clé VOL ou une unité d’EXORCIST amie.
+EFFET : Choisissez une unité de l’ADEPTA SORORITAS amie ébranlée
+et à 6" ou moins de votre unité. L’unité choisie n’est plus ébranlée.
+
+EXORCISME HARMONISÉ
+
+1PC
+
+STRATAGÈME CHŒUR DE CONDAMNATION
+En harmonie avec les hymnes de ciblage de guerrières angéliques,
+les roquettes d’un Exorcist semblent attirées par l’hérésie
+de l’ennemi.
+
+QUAND : À votre phase de Tir, quand une unité d’EXORCIST amie est
+choisie pour tirer.
+
+OPTIMISATIONS
+
+CLAIRON DE L’URGENCE
+Cette pourfendeuse des blasphémateurs passionnée mène ses
+guerrières à réacteurs dorsaux jusqu’à l’ennemi condamné,
+où qu’il se terre.
+Figurine de CHANOINESSE À RÉACTEUR DORSAL seulement. À la fin de
+la phase de Combat adverse, si cette unité est non engagée, vous
+pouvez la placer en réserve stratégique.
+
+CHARGE SYMPHONIQUE AMÉLIORATION
+Ces obus trois fois bénis sont tirés en salves sacrées créant une
+immolation harmonique capable de réduire les ennemis de
+l’Empereur à néant.
+Unité d’EXORCIST seulement. Cette unité peut relancer les jets pour
+déterminer les A d’une arme.
+
+CIBLE : Cette unité d’EXORCIST.
+EFFET : Choisissez une unité visible et à 9" ou moins d’une unité
+INFANTERIE de l’ADEPTA SORORITAS amie ayant le mot-clé VOL. Les
+attaques de tir de votre unité qui ciblent l’unité choisie ont +1 aux
+jets de touche.
+
+REPRISE DÉVASTATRICE
+STRATAGÈME CHŒUR DE CONDAMNATION
+Leur cohésion brisée par des ondes de choc, du shrapnel et des
+hymnes assourdissants, les survivants d’une frappe d’Exorcist
+sont vulnérables à un assaut aéroporté.
+
+QUAND : À votre phase de Tir, quand une unité d’EXORCIST amie
+a tiré.
+CIBLE : Une unité d'INFANTERIE de l'ADEPTA SORORITAS amie ayant
+le mot-clé VOL.
+EFFET : Choisissez une unité ennemie (unités de MONSTRE/
+VÉHIUCLE exclues) touchée par ces attaques de tir. Les attaques
+de tir de votre unité qui ciblent l'unité ennemie choisie ont
+[BLESSURES DÉVASTATRICES].
+
+1PC
+
+UNIQUE : RÉVÉREND
+
+CHAMPIONNES SACRÉES
+D’IMPLACABLES GUERRIÈRES D’ÉLITE EN QUÊTE SACRÉE POUR CHÂTIER LES INFIDÈLES
+
+RÈGLES DE DÉTACHEMENT
+
+QUÊTE SAINTE
+Chargée d’une quête sacrée au service de l’Empereur-Dieu, l’élite
+sacro-sainte d’un Ordre Militant fait montre d’une implacable
+volonté de vaincre.
+Les attaques des unités de CÉLESTES amies ont +1 en CT et CC.
+Ce détachement a l’étiquette RÉVÉREND et ne peut pas être pris avec
+un autre détachement RÉVÉREND
+
+OPTIMISATIONS
+
+ORDONNANCE DE COMPONCTION AMÉLIORATION
+Dans ce coffret cylindrique repose une autorisation de l'Ecclésiarque.
+En sa présence, les guerriers chargés d'une tâche sacrée sont emplis
+de la justesse de leur cause et de la volonté de réussir quelles que
+soient les circonstances.
+Unité de CÉLESTES SACRO-SAINTES seulement. Cette unité a +1 en CO.
+
+PRÉCIPITATION FERVENTE
+La passion avec laquelle cette guerrière conduit sa quête est tel un
+fouet de piété qui pousse ses sœurs à un rythme implacable.
+Figurine de l’ADEPTA SORORITAS seulement. Cette unité a +1" en M.
+
+COUPS SANCTIFIÉS
+
+1PC
+
+STRATAGÈME CHAMPIONNES SACRÉES
+Se dresser face aux fanatiques de l'Adepta Sororitas est
+une condamnation à la destruction par la puissance de leur
+juste fureur.
+
+QUAND : À la phase de Combat, quand une unité de CÉLESTES SACROSAINTES amie est choisie pour combattre.
+CIBLE : Cette unité de CÉLESTES SACRO-SAINTES.
+EFFET : Les attaques de mêlée de votre unité ont +1 en A et en F.
+
+FORCE D'ÂMES DES FIDÈLES
+
+1PC
+
+STRATAGÈME CHAMPIONNES SACRÉES
+En puisant dans leur piété, les guerrières de l'élite sacrosainte peuvent surmonter les assauts ésotériques.
+
+QUAND : À n’importe quelle phase, quand une unité de CÉLESTES
+SACRO-SAINTES amie subit une blessure mortelle.
+CIBLE : Cette unité de CÉLESTES SACRO-SAINTES.
+EFFET : Votre unité a Insensible à la Douleur 5+ contre les blessures
+mortelles jusqu’à la fin de la phase.
+
+DÉTERMINATION INFLEXIBLE
+STRATAGÈME CHAMPIONNES SACRÉES
+Ces guerrières endurcies suivent une discipline stricte,
+physique et spirituelle, afin de déjouer et surclasser l'ennemi.
+
+QUAND : À votre phase de Mouvement, quand une unité de
+CÉLESTES SACRO-SAINTES amie est choisie pour faire un mouvement
+d’avance/de retraite.
+CIBLE : Cette unité de CÉLESTES SACRO-SAINTES.
+EFFET :
+▪ Les attaques de tir de votre unité ont [ASSAUT] jusqu'à la fin
+du tour.
+▪ Ce mouvement n'empêche pas votre unité d’être éligible pour
+tirer/déclarer une charge.
+
+1PC
+
+ORATEURS SANCTIFIÉS
+DE PIEUSES COMMANDANTES MÈNENT LA PROCESSION DE FOI MARTIALE PAR DU CATÉCHISME RUGISSANT
+
+DETACHMENT RULES
+
+HYMNES DE BATAILLE
+Sur le champ de bataille, les fidèles guerrières de l’Adepta Sororitas
+écoutent les hymnes récités par leurs commandantes, dont les
+paroles attisent leur ferveur.
+▪ Les optimisations choisies dans ce détachement ne comptent
+pas dans le nombre total d’optimisations de votre armée.
+▪ Les unités de PERSONNAGE de l’ADEPTA SORORITAS amies ont +1
+en Cd.
+
+ENHANCEMENTS
+
+HAGIOMNIFEX AMÉLIORATION
+Maître du savoir martial sacré, cet orateur véhément, sait qu'il
+n'existe aucune forme d'ennemi que les saints martyrs de
+l'Empereur-Dieu n'ont pas vaincu. Par des sermons amplifiés par
+vox, il rugit les hymnes des hauts faits des saints qui galvanisent
+les fidèles.
+Figurine de PERSONNAGE de l’ADEPTA SORORITAS seulement (unités
+de PÉNITENTS exclues). (Une fois par tour, par unité) Au début d’une
+phase, vous pouvez utiliser cette aptitude. Dans ce cas, choisissez
+une des aptitudes suivantes :
+▪ Rite de Révélation : Pendant que cette unité est en train de tirer,
+les unités ennemies ont +6" en portée de détection
+▪ Sermon d’Intolérance : Les jets d’ébranlement de cette unité
+réussissent automatiquement.
+▪ Catéchisme de Ferveur Rageuse : Cette unité a +1" en M.
+▪ Psaume de Juste Châtiment : Les attaques de cette unité ont
++1 en F.
+▪ Chœur de Répudiation : Les attaques qui ciblent cette unité avec
+une F supérieure à son E ont ‑1 aux jets de blessure.
+
+CHAMPIONNES DE LA FOI
+Lorsque la mission est cruciale, l’Adepta Sororitas mobilise ses guerrières les plus compétentes
+et les plus pieuses. Qu’elles se rassemblent dans les cloîtres d’un sanctuaire, dans un appareil
+de largage fendant des cieux hostiles, ou sur le champ de bataille sous un déluge d’explosion
+et de cadavres, ces championnes du Crédo Impérial triées sur le volet prennent un instant
+pour s’agenouiller et prier l’Empereur-Dieu. C’est seulement après avoir prêté des serments
+irrévocables envers le Maître de l’Humanité, et promis qu’elles mourront plutôt que lui faillir,
+que les Sœurs de Bataille s’avancent. Liées par leur promesse et assurées d’être les meilleurs
+éléments de leur ordre, ces Championnes de la Foi arpentent le champ de bataille avec une
+détermination inébranlable et la conviction féroce de prévaloir quel qu’en soit le prix.
+
+RÈGLE DE DÉTACHEMENT
+JUSTE CAUSE
+
+Qu’il s’agisse d’un membre du clergé
+de haut rang à secourir, d’une relique
+inestimable à récupérer ou d’un
+quelconque archi-hérétique à occire,
+ces guerrières savent que faillir à leur
+promesse de victoire auprès de l’EmpereurDieu serait infiniment pire que la mort ;
+cette certitude en la justesse de leur cause
+les emplit d’une volonté de réussir envers
+et contre tout.
+À votre phase de Commandement, vous
+pouvez choisir jusqu’à 3 unités de l’Adepta
+Sororitas de votre armée (y compris celles
+qui sont embarquées dans des Transports),
+jusqu’au début de votre prochaine phase
+de Commandement, ces unités sont Justes.
+Tant qu’une unité est Juste :
+■ Ajoutez 1" à la caractéristique de
+Mouvement des figurines de l’unité.
+■ Améliorez de 1 la caractéristique
+de Commandement des figurines
+de l’unité.
+■ Améliorez de 1 les caractéristiques de
+Capacité de Combat et de Capacité de
+Tir des armes dont sont équipées les
+figurines d’Escouades de Sœurs de
+Bataille, de Célestes Insidiatrices,
+de Célestes Sacro-saintes et d’Exoharnais Parangon de l’unité.
+MOTS-CLÉS 
+
+Tant qu’une unité de Célestes Sacrosaintes de votre armée n’est pas Ébranlée,
+ajoutez 1 à la caractéristique de Contrôle
+d’Objectif des figurines de Célestes
+Sacro-saintes de l’unité.
+
+5
+
+OPTIMISATIONS
+
+TRIPTYQUE DU JUGEMENT
+
+Chaque volet de cet artéfact sacré dépeint un aspect de
+l’Empereur-Dieu jugeant les mortels. Nulle guerrière de
+la foi ne saurait faillir sous ce triple regard.
+Figurine de l’Adepta Sororitas seulement. À chaque
+attaque d’une figurine de l’unité du porteur, vous
+pouvez ignorer certains ou tous les modificateurs à
+la caractéristique de Capacité de Tir ou de Capacité
+de Combat de l’attaque et/ou certains ou tous les
+modificateurs au jet de Touche.
+
+MARQUE DE LA DÉVOTION
+
+La chair de cette championne brûle d’un serment récent
+dont chaleur miraculeuse ne diminue point. La douleur
+cuisante focalise le courroux de la guerrière.
+Figurine de l’Adepta Sororitas seulement. Ajoutez
+1 à la caractéristique d’Attaques des armes de mêlée
+du porteur. À la place, tant que l’unité du porteur
+est Juste, ajoutez 2 à la caractéristique d’Attaques et
+ajoutez 1 à la caractéristique de Dégâts des armes de
+mêlée du porteur.
+
+YEUX DE L’ORACLE
+
+Arrachés aux orbites d’un sorcier hérétique, ces
+orbes sont scellés dans un reliquaire miniature porté
+autour du cou. Selon la croyance, tourmentés par leur
+emprisonnement, les yeux du traître guident les pieuses
+qui ciblent d’autres champions infernaux.
+Figurine de l’Adepta Sororitas seulement. Les armes
+du porteur ont l’aptitude [PRÉCISION]. Chaque fois que
+l’unité du porteur détruit une figurine de Personnage
+ennemie, vous gagnez 1PC.
+
+AMULETTE SANCTIFIÉE
+
+La foi irradie de cette icône bénite, formant un
+cercle d’abjuration qui tient l’impur en respect et
+laisse cette championne libre d’accomplir son devoir
+envers l’Empereur-dieu.
+Figurine de l’Adepta Sororitas seulement. Les unités
+ennemies placées sur le champ de bataille depuis les
+Réserves ne peuvent pas être placées à 12" du porteur.
+
+1PC
+
+BOUCLIER DU DÉNI
+
+LA VOIE DES VERTUEUX
+
+CHAMPIONNES DE LA FOI – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+CHAMPIONNES DE LA FOI – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Poussées par leur cause singulière et fanatique, les
+guerrières de l’Adepta Sororitas peuvent ignorer leurs
+blessures, au moins jusqu’à la fin du combat.
+
+1PC
+
+QUAND : À n’importe quelle phase, juste après qu’une
+blessure mortelle a été allouée à une unité de
+l’Adepta Sororitas de votre armée.
+
+QUAND : À la phase de Combat.
+
+CIBLE : Cette unité de l’Adepta Sororitas.
+
+EFFET : Jusqu’à la fin du tour, chaque fois qu’une
+figurine de votre unité fait un mouvement
+d’Engagement ou de Consolidation, elle peut se
+déplacer de jusqu’à 6" au lieu de jusqu’à 3". Ce
+faisant, si votre unité est Juste, elle n’a pas à finir ce
+mouvement plus près de la figurine ennemie la plus
+proche, tant qu’elle finit ce mouvement aussi près
+que possible de l’unité ennemie la plus proche.
+
+CIBLE : 1 unité de l’Adepta Sororitas de votre armée
+qui n’a pas été choisie pour combattre à cette phase.
+
+EFFET : Jusqu’à la fin de la phase, les figurines de
+votre unité ont l’aptitude Insensible à la Douleur 6+
+contre les blessures mortelles. À la place, si votre
+unité est Juste, jusqu’à la fin de la phase, ses
+figurines ont l’aptitude Insensible à la Douleur 5+
+contre les blessures mortelles.
+
+NE TOLÉREZ PAS L’INFIDÈLE
+
+BASTION DE FOI
+
+CHAMPIONNES DE LA FOI – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Nul impur ne doit se tenir entre les championnes de
+l’Empereur et leur saint devoir. Il faut faucher ces
+ennemis avec une fureur impitoyable.
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+CHAMPIONNES DE LA FOI – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+CIBLE : 1 unité de l’Adepta Sororitas de votre armée
+qui est Juste et qui n’a pas été choisie pour tirer ou
+combattre à cette phase.
+
+Unies dans leur dévouement indéfectible à respecter
+leurs serments prêtés à Celui Qui Trône, les guerrières
+d’élite de l’Ordre forment un rempart de céramite et de
+foi pour repousser les coups désespérés de l’ennemi.
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité de Célestes Sacro-saintes qui a été
+choisie comme cible d’une ou plusieurs attaques de
+l’unité attaquante.
+
+EFFET : Choisissez l’aptitude [TOUCHES FATALES] ou
+[TOUCHES SOUTENUES 1]. Jusqu’à la fin de la phase,
+les armes dont sont équipées les figurines de votre
+unité ont l’aptitude choisie.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une attaque cible votre unité, soustrayez 1 au
+jet de Touche. De plus, si votre unité est Juste, vous
+pouvez choisir 1 autre unité de Célestes Sacrosaintes de votre armée, qui n’est pas Ébranlée et
+qui est à 6" de votre unité. Jusqu’à la fin de la phase,
+chaque fois qu’une attaque cible cette autre unité
+de Célestes Sacro-saintes, soustrayez 1 au jet de
+Touche également.
+
+AU CŒUR DE L’HÉRÉSIE
+CHAMPIONNES DE LA FOI – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+Quand des parangonnes du Crédo Impérial marchent
+pour exécuter la volonté de l’Empereur-Dieu, rien ne
+peut ralentir leur progression sanctifiée.
+
+Saisissant le moment de plonger une lame brûlante
+dans la ligne ennemie afin d’accomplir leur mission
+sacrée, ces pieuses frappent avec une force irrésistible.
+QUAND : À la phase de Combat.
+CIBLE : 1 unité de l’Adepta Sororitas de votre
+armée qui n’a pas été choisie pour combattre à
+cette phase.
+
+DÉVOUEMENT INFATIGABLE
+
+EFFET : Jusqu’à la fin du tour, améliorez de 1 la
+caractéristique de Force des armes de mêlée dont
+sont équipées les figurines de votre unité 1. Si votre
+unité est Juste, jusqu’à la fin de la phase, améliorez
+également de 1 la caractéristique de Pénétration
+d’Armure des armes de mêlée dont sont équipées
+les figurines de votre unité.
+
+Ces championnes de l’Empereur-Dieu ne cessent
+jamais de se battre et lutter pour la victoire ; elles
+transforment les retraites ponctuelles en nouvelles
+opportunités de purger l’impur et atteindre leur objectif.
+
+CHAMPIONNES DE LA FOI – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité de l’Adepta Sororitas de votre armée
+a Battu en Retraite.
+CIBLE : Cette unité de l’Adepta Sororitas.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer à un tour où elle a Battu en Retraite. À la
+place, si votre unité est Juste, jusqu’à la fin du tour,
+votre unité est éligible pour tirer et déclarer une
+charge à un tour où elle a Battu en Retraite.
+
+6
+
+INTRANZIA FRAYE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+7
+
+3+
+
+8
+
+6+
+
+3
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Bolter lourd [TOUCHES SOUTENUES 1]
+
+36"
+
+3
+
+2+
+
+5
+
+-1
+
+2
+
+BASE : Destruction Néfaste 1, Insensible à la Douleur 5+
+
+Bordée de missiles à fusion [FUSION 2]
+Lance-flammes lourd Ministorum
+
+24"
+
+2
+
+2+
+
+9
+
+-2
+
+D3
+
+12"
+
+D6
+
+N/A
+
+6
+
+-1
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Masse de Sainte Praxedes [TOUCHES SOUTENUES 1]
+
+Mêlée
+
+4
+
+2+
+
+6
+
+-2
+
+2
+
+Trône de Sanction [ATTAQUES BONUS]
+
+Mêlée
+
+4
+
+4+
+
+6
+
+0
+
+1
+
+[IGNORE LE COUVERT, TORRENT]
+
+MOTS-CLÉS : Véhicule, Marcheur, Imperium, Personnage, Pénitent,
+Héros Épique, Intranzia Fraye
+
+FACTION : Actes de Foi
+Dénonciation Vertueuse : Au début de la phase de Combat,
+chaque unité ennemie à 6" de cette figurine doit faire un test
+d’Ébranlement, en soustrayant 1 à ce test.
+Comdamné à l’Exécution : À la fin de votre phase de
+Mouvement, vous pouvez choisir 1 unité ennemie à 18" et
+visible de cette figurine. Jusqu’au début de votre prochaine
+phase de Commandement, chaque fois qu’une figurine de
+l’Adepta Sororitas amie fait une attaque qui cible l’unité
+ennemie choisie, l’attaque a l’aptitude [TOUCHES FATALES].
+
+MOTS-CLÉS DE FACTION :
+Adepta Sororitas
+
+INTRANZIA FRAYE
+Du haut de son Trône de Sanction, Intranzia Fraye châtie l’impur toue en
+déclamant des sentences amplifiées par vox. Les ennemis désignés par ses
+condamnations deviennent la cible de l’ire de ses sœurs, lesquelles redoublent
+d’efforts pour éradiquer ces hérétiques au risque d’être elles-mêmes jugées
+et punies par leur intolérante Dogmata Superior.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 Intranzia Fraye – Héros Épique
+Cette figurine est équipée de : 2 bolters lourds, 2 lanceflammes lourd Ministorum ; 1 bordée de missiles à fusion ;
+1 Masse de Sainte Praxedes ; 1 Trône de Sanction.
+
+MOTS-CLÉS : Véhicule, Marcheur, Imperium, Personnage, Pénitent,
+Héros Épique, Intranzia Fraye
+
+MOTS-CLÉS DE FACTION :
+Adepta Sororitas
+
+SANCTIFICATEURS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+6+
+
+1
+
+7+
+
+1
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+Feu sacré [IGNORE LE COUVERT, TIR UNIQUE, TORRENT]
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D6
+
+N/A
+
+6
+
+-1
+
+2
+
+BASE : Éclaireurs 6"
+
+Tir Unique : Le porteur peut tirer une seule fois par bataille avec cette arme.
+Fuseur [FUSION 2]
+
+12"
+
+1
+
+4+
+
+9
+
+-4
+
+D6
+
+Lance-flammes Ministorum [IGNORE LE COUVERT, TORRENT]
+Lance-flammes léger Ministorum
+
+12"
+
+D6
+
+N/A
+
+5
+
+0
+
+1
+
+12"
+
+D6
+
+N/A
+
+4
+
+0
+
+1
+
+Fusil à plasma – standard [TIR RAPIDE 1]
+
+24"
+
+1
+
+4+
+
+7
+
+-2
+
+1
+
+Fusil à plasma – surcharge [À RISQUE, TIR RAPIDE 1]
+
+24"
+
+1
+
+4+
+
+8
+
+-3
+
+2
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mains brûlantes [BLESSURES DÉVASTATRICES]
+
+Mêlée
+
+1
+
+2+
+
+6
+
+-2
+
+3
+
+Arme de corps à corps
+
+Mêlée
+
+2
+
+3+
+
+3
+
+0
+
+1
+
+Death Cult blades [PRÉCISION]
+
+Mêlée
+
+4
+
+2+
+
+4
+
+-2
+
+1
+
+Arme de mêlée de Sanctificateur
+
+Mêlée
+
+3
+
+3+
+
+3
+
+0
+
+1
+
+[IGNORE LE COUVERT, PISTOLET, TORRENT]
+
+FACTION : Actes de Foi
+Sermon du Ministorum : Tant que cette unité inclut un Prêtre
+du Ministorum, les armes de mêlée dont sont équipées
+les figurines de cette unité ont l’aptitude [TOUCHES SOUTENUES 1].
+Chérubin : Une fois par bataille, après que cette unité
+a accompli un Acte de Foi, vous gagnez 1 dé de Miracle.
+Note de Conception : Placez un pion de Chérubin à côté
+de l’unité, et retirez-le une fois cette aptitude utilisée.
+
+UNITÉ ATTACHÉE
+Si une figurine de Prêtre du Ministorum de votre armée
+avec l’aptitude Meneur peut être attachée à une Escouade
+de Sœurs de Bataille, elle peut être attachée à cette unité
+à la place. Si une figurine de Prêtre du Ministorum de
+votre armée est attachée à cette unité à l’étape Déclarer les
+Formations de Bataille, la figurine gagne l’aptitude Éclaireurs 6".
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Grenades, Imperium, Sanctificateurs
+
+MOTS-CLÉS DE FACTION :
+Adepta Sororitas
+
+SANCTIFICATEURS
+
+APTITUDES D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+Médikit de Salvationniste : À votre phase de Commandement, si le porteur est sur le champ de bataille,
+vous pouvez restituer jusqu’à D3 figurines détruites (figurines de Personnage exclues) à cette unité.
+
+■ 1 Miraculiste
+■ 1 Salvationniste
+■ 1 Assassin du Culte de la Mort
+■ 2 Missionnaires
+■ 4 Sanctificateurs
+
+Simulacrum Imperialis : À la fin de votre phase de Commandement, pour chaque pion d’objectif que
+vous contrôlez et qui a une ou plusieurs unités de votre armée ayant cette aptitude à portée de lui,
+jetez 1 D6 : sur 4+, vous gagnez 1 dé de Miracle d’une valeur égale au résultat de ce jet.
+
+OPTIONS D’ÉQUIPEMENT
+■ 1 figurine de Missionnaire peut remplacer son fusil à plasma par 1 fuseur.
+■ 1 figurine de Missionnaire équipée d’un fusil à plasma peut être équipée de 1 feu sacré
+(le fusil à plasma cette figurine ne peut pas être remplacé).
+■ 1 figurine de Sanctificateur peut remplacer son arme de mêlée de Sanctificateur par 1 lance-flammes
+léger Ministorum et 1 arme de corps à corps.
+■ 1 figurine de Sanctificateur peut remplacer son arme de mêlée de Sanctificateur par 1 arme de corps
+à corps et 1 simulacrum imperialis.
+
+Le Miraculiste est équipé de : feu sacré ; mains brûlantes.
+Le Salvationniste est équipé de : arme de corps à corps ;
+médikit de Salvationniste.
+L’Assassin du Culte de la Mort est équipé de : lames du Culte
+de la Mort.
+1 Missionnaire est équipé de : fusil à plasma ; arme de mêlée
+de Sanctificateur.
+1 Missionnaire est équipé de : lance-flammes Ministorum ;
+arme de mêlée de Sanctificateur.
+Chaque Sanctificateur est équipé de : lance-flammes léger
+Ministorum ; arme de mêlée de Sanctificateur.
+
+MOTS-CLÉS : Infanterie, Grenades, Imperium, Sanctificateurs
+
+MOTS-CLÉS DE FACTION :
+Adepta Sororitas
+
+CÉLESTES INSIDIATRICES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+3
+
+3+
+
+1
+
+7+
+
+1
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+1
+
+3+
+
+4
+
+0
+
+1
+
+FACTION : Actes de Foi
+
+6"
+
+1
+
+3+
+
+8
+
+-4
+
+D3
+
+12"
+
+D6
+
+N\A
+
+4
+
+0
+
+1
+
+Rituale Nullificatus : Les figurines de cette unité ont
+l’aptitude Insensible à la Douleur 4+ contre les attaques
+Psychiques et les blessures mortelles.
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Épée bénite [TOUCHES FATALES]
+Masse de négation
+
+Mêlée
+
+3
+
+3+
+
+4
+
+-2
+
+2
+
+Mêlée
+
+3
+
+3+
+
+4
+
+-1
+
+1
+
+Mêlée
+
+3
+
+4+
+
+6
+
+-2
+
+3
+
+Pistolet bolter Condemnor
+[ANTI-PSYKER 4+, BLESSURES DÉVASTATRICES, PISTOLET]
+
+Pistolet Inferno [FUSION 2, PISTOLET]
+Lance-flammes Léger Ministorum
+[IGNORE LE COUVERT, PISTOLET, TORRENT]
+
+[ANTI-PSYKER 4+, BLESSURES DÉVASTATRICES]
+
+Canne d’admonestation
+[ANTI-PSYKER 4+, BLESSURES DÉVASTATRICES]
+
+Vertu de l’Intolérance : Au début de la bataille, choisissez
+1 unité de l’armée adverse comme proie de cette unité. À
+chaque attaque d’une figurine de cette unité qui cible sa
+proie, l’attaque a l’aptitude [PRÉCISION] et vous pouvez
+relancer le jet de Touche. Cette aptitude peut être utilisée
+même si cette unité est embarquée dans un Transport.
+
+UNITÉ ATTACHÉE
+Si une unité de Personnage de votre armée peut être
+attachée à une unité d’Escouade Dominion, elle peut être
+attachée à cette unité à la place.
+
+MOTS-CLÉS : Infanterie, Grenades, Imperium, Célestes Insidiatrices
+
+MOTS-CLÉS DE FACTION :
+Adepta Sororitas
+
+CÉLESTES INSIDIATRICES
+Les sinistres Célestes Insidiatrices sont spécialisées dans la traque des
+sorcières et autres hérétiques pour les capturer ou les assassiner. Elles se
+rapprochent de leur proie par la ruse et le talent, puis surgissent en déclamant
+des prières et des imprécations. Elles criblent alors la proie de projectiles
+Condemnor avant de la faucher à coups de masse et d’épée.
+
+APTITUDES D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+Simulacrum Imperialis : À la fin de votre phase de Commandement, pour chaque pion d’objectif que
+vous contrôlez et qui a une ou plusieurs unités de votre armée ayant cette aptitude à portée de lui,
+jetez 1 D6 : sur 4+, vous gagnez 1 dé de Miracle d’une valeur égale au résultat.
+
+■ 1 Céleste Insidiatrice Supérieure
+■ 9 Célestes Insidiatrices
+
+Oratoire de Denuncia : Chaque fois que la proie de l’unité du porteur est détruite, vous pouvez choisir
+une nouvelle unité de l’armée adverse comme proie de l’unité du porteur.
+
+Chaque figurine est équipée de : pistolet bolter Condemnor ;
+masse de négation.
+
+OPTIONS D’ÉQUIPEMENT
+■ La Céleste Insidiatrice Supérieure peut remplacer son pistolet bolter Condemnor par 1 pistolet Inferno.
+■ Jusqu’à 2 Célestes Insidiatrices peuvent chacune remplacer leur pistolet bolter Condemnor par
+1 lance-flammes léger Ministorum.
+■ Jusqu’à 2 Célestes Insidiatrices peuvent chacune remplacer leur pistolet bolter Condemnor et leur
+masse de négation par 1 épée bénite.
+■ 1 Céleste Insidiatrice peut remplacer son pistolet bolter Condemnor et sa masse de négation par
+1 canne d’admonestation.
+■ 1 Céleste Insidiatrice peut remplacer son pistolet bolter Condemnor par 1 oratoire de Denuncia.
+■ 1 Céleste Insidiatrice équipée de 1 pistolet bolter Condemnor peut être équipée de 1 simulacrum
+imperialis (le pistolet bolter Condemnor de cette figurine ne peut pas être remplacé).
+
+MOTS-CLÉS : Infanterie, Grenades, Imperium, Célestes Insidiatrices
+
+MOTS-CLÉS DE FACTION :
+Adepta Sororitas
+
+ADEPTA SORORITAS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l’expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+
+Stratagème Flammes Purificatrices, Coût en PC
+Remplacez par “2PC”.
+
+RÈGLES D’ARMÉE
+
+Stratagème Rite de Feu, section Effet
+Remplacez par :
+“Jusqu’à la fin de la phase, à chaque attaque de tir d’une figurine de
+votre unité qui cible une unité ennemie à 6” ou moins et qui est aussi
+à portée d’un objectif, ajoutez 1 au jet de blessure. Si une ou plusieurs
+figurines ennemies ont été détruites suite à ces attaques, choisissez 1
+des figurines détruites; l’unité de la figurine détruite doit faire un test
+d’ébranlement.”
+
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Actes de Foi, section Gagner des Dés de Miracle
+Remplacez par :
+“Si votre Faction d’Armée est ADEPTA SORORITAS, vous gagnez 1 dé
+de Miracle:
+▪ Au début de chaque tour.
+▪ Chaque fois qu’une unité de l’ADEPTA SORORITAS de votre armée
+est détruite.
+Chaque fois que vous gagnez un dé de Miracle, jetez un D6. Le résultat
+obtenu est la valeur de ce dé de Miracle. Cette valeur ne peut pas être
+changée ni relancée, sauf si une règle spécifie le contraire. Gardez de
+côté vos dés de Miracle, il s’agit de votre réserve de dés de Miracle.”
+
+DÉTACHEMENT D’ARMÉE DE LA FOI
+Stratagème Lumière de l’Empereur, Coût en PC
+Remplacez par “2CP”.
+Stratagème Éclat Aveuglant, section Cible et Effet
+Remplacez par :
+“CIBLE : Une unité d’INFANTERIE de l’ADEPTA SORORITAS de votre armée
+qui a été choisie comme cible d’une ou plusieurs attaques de l’unité
+attaquante, ou une unité à RÉACTEUR DORSAL de l’ADEPTA SORORITAS
+amie à 3” d’une telle unité.
+EFFET: Jusqu’à la fin de la phase, chaque fois qu’une attaque cible
+votre unité, soustrayez 1 au jet de Touche. Si vous avez ciblé une
+unité à RÉACTEUR DORSAL de l’ADEPTA SORORITAS de votre armée
+avec ce Stratagème, alors jusqu’à la fin de la phase, tant qu’une unité
+d’INFANTERIE de l’ADEPTA SORORITAS amie est à 3” de l’unité ciblée par
+ce Stratagème, chaque fois qu’une attaque cible ladite unité amie à 3”,
+soustrayez 1 au jet de Touche.”
+
+DÉTACHEMENT DE PORTEUSES DE LA FLAMME
+Stratagème Bouclier de Haine, section Effet
+Remplacez par :
+“Jusqu’à ce que l’unité attaquante a terminé de faire ses attaques,
+à chaque fois qu’une attaque cible votre unité, dégradez de 1 la
+caractéristique de Pénétration d’Armure de l’attaque.”
+Stratagème Ire Enflammée, Coût en PC
+Remplacez par “2PC”.
+
+Règle de Détachement Extermination Fervente
+Remplacez par :
+“Les armes de tir dont sont équipées les figurines de l’ADEPTA SORORITAS
+de votre armée ont l’aptitude [ASSAUT], et chaque fois qu’une attaque
+de ces armes cible une unité à 6”, ajoutez 1 à la caractéristique de Force
+de cette attaque.”
+
+DÉTACHEMENT DE MARTYRS SACRÉS
+Stratagème Souffrance et Sacrifice, section Effet
+Remplacez par :
+“Jusqu’à la fin de la phase, chaque fois qu’une figurine ennemie à Portée
+d’Engagement de votre unité choisit ses cibles, elle doit choisir votre
+unité comme cible de ses attaques.”
+Stratagème Intervention Divine, sections Cible et Effet
+Remplacez par :
+“CIBLE : 1 figurine PERSONNAGE ADEPTA SORORITAS de votre armée qui
+vient d’être détruite. Vous pouvez utiliser ce Stratagème sur cette
+figurine même si elle vient d’être détruite.
+EFFECT: Vous pouvez défausser 1‑3 dés de Miracle. À la fin de la phase,
+replacez cette figurine sur le champ de bataille, non engagée et aussi
+près que possible de là où elle a été détruite. Cette figurine ne fait pas
+partie d’une unité attachée et son unité a un effectif initial de 1. Jetez
+un D3, en ajoutant 1 au résultat pour chaque dé de Miracle défaussé.
+Il reste à cette figurine un nombre de points de vie égal au résultat
+(jusqu’à son nombre de points de vie initial au maximum).”
+
+DÉTACHEMENT D’OST PÉNITENT
+Règle de Détachement En Quête de Rédemption
+Remplacez le premier paragraphe par :
+“Au début de votre phase de Commandement, vous pouvez choisir un
+des Serments d’Expiation suivants pour être actif pour votre armée
+jusqu’au début de votre prochaine phase de Commandement. Vous ne
+pouvez choisir chaque Serment d’Expiation qu’une fois par bataille.”
+Optimisation Catéchisme de Pénitence Divine
+Remplacez par :
+“Figurine de CHANOINESSE, PALATINE ou PRÊTRE DU
+MINISTORUM seulement.
+Le porteur gagne le mot-clé PÉNITENT.”
+
+Stratagème Fanatisme Dévot, sections Quand et Effet
+Remplacez par :
+“QUAND : À la phase de Tir adverse, juste après qu’une unité ennemie
+a tiré.
+EFFET : Votre unité peut faire un mouvement d’élan de D6” maximum.”
+
+FICHES TECHNIQUES
+Chanoinesse, Chanoinesse à Réacteur Dorsal – Aptitude
+Commandement Sacré
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Chanoinesse, Chanoinesse à Réacteur Dorsal, Intranzia Fraye, Junith
+Eruita, Morvenn Vahl – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Célestes Sacrosaintes, section Mots-clés
+Ajoutez “CÉLESTE”.
+Dialogus, Dogmata, Hospitalière, Imagifère – section Aptitudes de Base
+Retirez “Meneur” et ajoutez “Appui”.
+Démonifuge, Aptitude Mystérieux Sauveurs
+Remplacez par :
+“Vous pouvez cibler cette unité avec le Stratagème Intervention
+Héroïque, quel que soit le nombre de fois que vous avez utilisez ce
+stratagème à cette phase. En ce cas:
+▪ Cette utilisation coûte -1 PC.
+▪ Cette utilisation n’empêche pas d’autres utilisations de ce stratagème
+sur d’autres unités à cette phase.”
+Escouade Dominion, Aptitude Lucidité Vertueuse
+Remplacez par :
+“À la phase de Mouvement adverse, si une unité ennemie finit un
+mouvement à 8” ou moins de cette unité, si cette unité n’est à Portée
+d’Engagement d’aucune unité ennemie, elle peut faire un mouvement
+Normal de D6” maximum.”
+Immolator, section Transport, deuxième paragraphe
+Remplacez par :
+“Au début de l’étape Déclarer les Formations de Bataille, vous pouvez
+choisir une ESCOUADE DE SŒURS DE BATAILLE, ESCOUADE DOMINION
+ou ESCOUADE DE SŒURS NOVICES de votre armée. En ce cas, l’unité est
+scindée en deux unités, chacune contenant un nombre aussi égal que
+possible de figurines (quand vous scindez une unité de cette manière,
+notez la composition des nouvelles unités. Si vous scindez une unité
+qui a l’aptitude Chérubins, seule une des nouvelles unités peut utiliser
+l’aptitude Chérubins pendant la bataille ; notez de quelle unité il s’agit).
+Une de ces unités doit commencer la bataille embarquée dans ce
+Transport; l’autre peut commencer la bataille embarquée dans un
+autre Transport, ou elle peut être déployée comme unité séparée.”
+Junith Eruita, aptitude Chaire de la Basilique Sainte Holline
+Remplacez par :
+▪ Cette unité a Discrétion.
+▪ Les attaques de mêlée qui ciblent cette unité ont ‑1 aux jets de touche.
+
+Escouade Retributor Aptitude Tempête de Rétribution
+Remplacez par :
+“À chaque attaque de tir d’une figurine de cette unité, cette figurine peut
+relancer tout jet de Touche de 1 et relancer tout et de Blessure de 1. Si
+une telle attaque cible une unité ennemie qui a détruit une ou plusieurs
+unités de l’ADEPTA SORORITAS de votre armée durant la bataille, ajoutez
+1 au jet de Touche et ajoutez 1 au jet de Blessure également.”
+Sainte Célestine, Aptitude Larmes Guérisseuses
+Remplacez par :
+“Tant que cette unité contient une figurine de Célestine, à votre phase
+de Commandement, vous pouvez restituer une figurine de Geminae
+Superia à cette unité.”
+Triomphe de Sainte Katherine, Aptitude Procession Solennelle
+Remplacez par :
+“Chaque fois que vous gagnez 1 dé de Miracle au début de votre tour,
+si cette figurine est sur le champ de bataille, ne jetez pas 1 D6 pour
+déterminer la valeur de ce dé de Miracle; il a une valeur de 6.”
+Escouade Zéphyrine, Aptitude Prophétie Incarnée
+Remplacez par :
+“Prophétie Incarnée : Chaque fois que cette unité est choisie pour
+combattre, choisissez une des aptitudes suivantes à appliquer aux
+armes de mêlée dont sont équipées les figurines de cette unité jusqu’à
+la fin de la phase:
+▪ [TOUCHES SOUTENUES 1]
+▪ [TOUCHES FATALES]
+Si cette unité a fait un mouvement de Charge à ce tour, jusqu’à la fin
+de la phase, les deux aptitudes ci-dessus (au lieu d’une seule de votre
+choix) s’appliquent aux armes de mêlée dont sont équipées les figurines
+de cette unité.”
+Castigator, Exorcist, Immolator, Rhino Sororitas – section Mots-clés
+Ajoutez le mot-clé “CHÂSSIS”.
+
+FAQ
+
+Q : Quand j’utilise le stratagème Intervention Divine, puis-je utiliser un ou
+plusieurs dés de Miracle qui ont été générés quand le PERSONNAGE a été
+détruit parmi les dés de Miracle que je peux défausser pour ramener ce
+PERSONNAGE ?
+R : Oui.
+Q : Comment fonctionnent les Dés de Miracle durant la séquence d’attaque ?
+R : Pendant la séquence d’attaque, une unité attaquante d’un joueur
+Adepta Sororitas peut utiliser un Acte de Foi lorsqu’elle fait des jets
+de touche (où elle peut substituer un dé de n’importe quel groupe
+d’attaques avant de faire le jet), des jets de blessure (où elle peut
+substituer un dé de n’importe quel groupe de touches avant de faire
+le jet) ou des damage rolls (ou elle peut substituer un dé pour un
+seul jet de dégât avant de faire le jet). Une unité cible d’un joueur
+Adepta Sororitas peut utiliser un Acte de Foi lorsqu’elle fait des jets de
+sauvegarde (où elle peut substituer un dé de d’importe quel groupe
+d’attaques blessantes avant de faire le jet).
+Q : Si un PERSONNAGE avec l’Optimisation Exemple de Sainteté est détruit
+à 12” ou moins d’une Imagifère amie, puis-je utiliser l’aptitude Litanie
+des Œuvres de cette Imagifère pour relancer les résultats des D3 dés de
+Miracle supplémentaires que je gagne grâce à cette Optimisation, avant
+de les ajouter à ma réserve de Dés de Miracle ?
+R : Oui.
+
+Q : Si un PERSONNAGE avec l’Optimisation Verset de Sainte Piété utilise
+cette Optimisation pour activer un Serment d’Expiation au début d’un
+round de bataille, mais si ce PERSONNAGE est détruit avant la fin du round
+en question (ex. à cause d’une attaque ayant l’aptitude [PRÉCISION]),
+est-ce que ce Serment d’Expiation demeure actif pour les figurines
+restantes de l’unité jusqu’au début du prochain round de bataille  ?
+R : Oui.
+Q : Peut-on utiliser un dé de Miracle comme partie d’une relance ?
+R : Oui.
+Q : Si je relance un jet dans lequel j’ai substitué un dé avec un dé de
+Miracle, est-ce que je bénéficie de ce dé de Miracle pour cette relance
+(ex. quand je relance un jet de Charge) ?
+R : Non, ce dé de Miracle est perdu. Notez que votre unité a quand
+même accompli un Acte de Foi.
+Q : Est-ce que le Simulacrum du Calice d’Ébène de l’aptitude Reliques
+des Matriarches du Triomphe de Sainte Katherine peut être utilisé pour
+substituer deux dés à un même jet ?
+R : Non.
+Q : Quand une unité de l’ADEPTA SORORITAS de mon armée est détruite, si
+elle était à 12” ou moins d’une Imagifère amie lorsqu’elle a été détruite,
+est-ce que l’aptitude Litanie des Œuvres de cette Imagifère me permet
+de relancer le résultat du dé de Miracle que je gagne grâce à la règle
+d’armée Actes de Foi ?
+R : Oui.
+

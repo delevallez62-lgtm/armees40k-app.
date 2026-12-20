@@ -1,0 +1,3894 @@
+SPACE MARINES DU CHAOS
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Cabale du Chaos������������������������������������������������������������������������������������������2
+Dévots de la Destruction���������������������������������������������������������������������������3
+Pillards de Meurtre-serre��������������������������������������������������������������������������4
+Champions de Foudrewarp����������������������������������������������������������������������5
+Culte de l'Arkifane���������������������������������������������������������������������������������������7
+Créations de Bile�����������������������������������������������������������������������������������������9
+Chasse Cauchemardesque�������������������������������������������������������������������11
+Maraudeurs de Huron�����������������������������������������������������������������������������13
+Bande de Renégats���������������������������������������������������������������������������������15
+Fiches Techniques�����������������������������������������������������������������������17
+Kravek Morne��������������������������������������������������������������������������������������������17
+Mutilators���������������������������������������������������������������������������������������������������19
+Profanateur������������������������������������������������������������������������������������������������21
+Huron Blackheart�������������������������������������������������������������������������������������23
+Maîtres du Maelström�����������������������������������������������������������������������������25
+Pillards Red Corsairs��������������������������������������������������������������������������������27
+Capitaine-écumeur Red Corsair�����������������������������������������������������������29
+Griffe Némésis������������������������������������������������������������������������������������������31
+Rapaces������������������������������������������������������������������������������������������������������33
+Serres du Warp������������������������������������������������������������������������������������������35
+Mises à Jour de Règles����������������������������������������������������������������37
+
+CABALE DU CHAOS
+UNE CABALE DE SORCIERS BÉNIS PAR LE WARP DÉCHAÎNE SES POUVOIRS SURNATURELS POUR MUTER ET DÉTRUIRE
+
+RÈGLES DE DÉTACHEMENT
+
+SOURCE EMPYRÉENNE
+La sorcellerie d’une cabale attire immanquablement le regard
+des Dieux Sombres et inonde le champ de bataille d’une énergie
+surnaturelle, ce qui exacerbe les dons du Warp accordés aux Space
+Marines du Chaos au service des Sorciers.
+▪ À votre phase de Tir, quand une unité de PSYKER de l’HERETICUS
+ASTARTES amie (unités de DÉMON exclues) est choisie pour tirer,
+si elle fait un Sombre Pacte, ses attaques de tir ont +1 en F.
+▪ À la phase de Combat, quand une unité de PRINCE DÉMON/PRINCE
+DÉMON AILÉ de l’HERETICUS ASTARTES amie (unités de KHORNE
+exclues) est choisie pour combattre, si elle fait un Sombre Pacte,
+ses attaques de mêlée ont :
+▫ +2 en F.
+▫ +1 en PA.
+
+OPTIMISATIONS
+
+TOUCHÉ PAR LE WARP
+Saturé d’énergie empyréenne, ce champion noir a spontanément
+manifesté les pouvoirs mutants d’un véritable psyker.
+Figurine de l’HERETICUS ASTARTES seulement (figurines de
+KHORNE exclues).
+▪ Cette figurine a le mot-clé PSYKER.
+▪ Les armes de cette figurine ont [PSYCHIQUE].
+
+VAISSEAU DU CHAOS
+Tel un paratonnerre, ce démon attire l’énergie occulte du Warp, et
+la libère en une tempête d’horreurs mutagènes alors qu’il se rue
+sur l’ennemi.
+Figurine de DÉMON de l’HERETICUS ASTARTES seulement (figurines
+de KHORNE exclues). Les attaques de mêlée de cette figurine
+ont [LANCE].
+
+VIGUEUR INFERNALE
+
+1PC
+
+STRATAGÈME CABALE DU CHAOS
+Grâce à l’infinie énergie du Warp qui coule en lui, ce champion
+infernal guérit de ses blessures aussi rapidement que l’ennemi
+peut les lui infliger.
+
+QUAND : À votre phase de Commandement.
+CIBLE : Une unité de PSYKER/DÉMON de l’HERETICUS ASTARTES amie
+(unités de KHORNE exclues).
+EFFET : Votre unité soigne D3+1 points de vie.
+
+MALÉDICTION DE LA CHAIR
+
+1PC
+
+STRATAGÈME CABALE DU CHAOS
+En chantant des mots de pouvoir interdit, ce sorcier hérétique
+fait exploser le corps des ennemis sous les mutations, les
+réduisant en tas de viande babillante.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité de PSYKER de l’HERETICUS ASTARTES amie.
+EFFET : Choisissez une unité ennemie visible et à 12" ou moins de
+votre unité. Jetez un D6 :
+▪ Sur un jet de 1, l’unité ennemie choisie subit 1 blessure mortelle.
+▪ Sur 2‑4, l’unité ennemie choisie subit D3 blessures mortelles.
+▪ Sur 5‑6, l’unité ennemie choisie subit 2D3 blessures mortelles.
+Ces blessures mortelles sont infligées par une attaque psychique.
+
+BAIGNÉ DE FLAMMES WARP
+STRATAGÈME CABALE DU CHAOS
+Des sortilèges secondaires font éclore des fleurs empoisonnées
+au cœur de cette manifestation empyréenne, en faisant pleuvoir
+un feu mutant sur l’ennemi.
+
+QUAND : À votre phase de Tir, quand une unité de PSYKER de
+l’HERETICUS ASTARTES amie est choisie pour tirer.
+CIBLE : Cette unité de PSYKER de l’HERETICUS ASTARTES.
+EFFET : Les attaques de tir de votre unité ont [IGNORE LE COUVERT].
+
+1PC
+
+DÉVOTS DE LA DESTRUCTION
+CES GUERRIERS JUBILENT EN DÉCHAÎNANT UNE PUISSANCE DE FEU INFERNALE AU NOM DES DIEUX SOMBRES
+
+RÈGLES DE DÉTACHEMENT
+
+DÉLUGE DE RUINE
+Ces hérétiques ne peuvent pas se contenter de défaire leurs
+ennemis ; ils doivent tout réduire à néant sous leurs tirs.
+Les attaques de tir des unités de HAVOCS/OBLITERATORS amies
+ont [LOURD].
+
+OPTIMISATIONS
+
+PACTE DE DESTRUCTION
+Il est certaines entités démoniaques du Warp désireuses d’offrir
+leurs bienfaits à quiconque sèmera la dévastation en leur
+nom, du moins, aussi longtemps que le carnage retient leur
+attention capricieuse.
+Figurine de TECHMANCIEN seulement.
+▪ Quand cette unité utilise son aptitude Sombres Pactes, elle peut
+relancer les jets de Commandement.
+▪ À votre phase de Tir, une fois que cette unité a tiré, si elle a utilisé
+son aptitude Sombres Pactes et si ces attaques ont détruit une
+figurine ennemie, cette unité soigne 3 PV.
+
+PRIME DE LA RUINE
+
+1PC
+
+STRATAGÈME DÉVOTS DE LA DESTRUCTION
+Alors que redouble la pluie de projectiles et que les feux de la
+ruine s’intensifient, la faveur des Dieux Sombres récompense les
+architectes de cette dévastation.
+
+QUAND : À votre phase de Tir, quand une unité de HAVOCS/
+OBLITERATORS amie est choisie pour tirer.
+CIBLE : Cette unité de HAVOCS/OBLITERATORS.
+EFFET : Quand votre unité utilise l’aptitude Sombres Pactes, ses
+attaques de tir ont :
+▪ [TOUCHES FATALES].
+▪ [TOUCHES SOUTENUES 1].
+
+COLLET DE FLAMMES
+
+1PC
+
+STRATAGÈME DÉVOTS DE LA DESTRUCTION
+Alors même que l’ennemi tente de se soustraire à la pluie
+de ruine, ou de se rapprocher de l’adversaire qui décime si
+cruellement ses rangs, ces Havocs se déplacent pour établir
+de nouvelles lignes de feu et attirer l’ennemi dans un tir
+croisé fatal.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie finit un mouvement à 8" ou moins d’une unité de HAVOCS
+amie non engagée.
+CIBLE : Cette unité de HAVOCS.
+EFFET : Votre unité peut faire un mouvement normal de
+D3+3" maximum.
+
+L’ŒIL DE L’OUBLI
+Ce vil parasite technodémoniaque se loge dans l’orbite vide
+de son hôte, plongeant des vrilles dans son cerveau en se
+nourrissant de son âme en échange des révélations offertes
+par sa vision surnaturelle.
+
+HAINE IMPÉRISSABLE
+
+Figurine de TECHMANCIEN seulement. Quand cette unité est choisie
+pour tirer, choisissez une unité ennemie à 24" ou moins d’elle.
+L’unité ennemie choisie a +6" en portée de détection jusqu’à ce
+que cette unité ait tiré.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité de HAVOCS/OBLITERATORS amie.
+
+STRATAGÈME DÉVOTS DE LA DESTRUCTION
+Étreints par le besoin hystérique d’annihiler leurs ennemis
+jurés, ces tueurs ne succomberont pas aisément.
+
+CIBLE : Cette unité de HAVOCS/OBLITERATORS.
+EFFET : Les attaques qui ciblent votre unité et dont la F est supérieur
+à son E ont -1 aux jets de blessure.
+
+1PC
+
+UNIQUE : CAUCHEMAR
+
+PILLARDS DE MEURTRE-SERRE
+DES VOLS DE RAPACES ET DE SERRES DU WARP S’ABATTENT SUR LEUR PROIE TERRIFIÉE
+
+RÈGLES DE DÉTACHEMENT
+
+FONDEZ SUR LES FAIBLES
+Plus les rangs adverses sont ensanglantés et épars, plus ces Space
+Marines du Chaos sadiques intensifient la brutalité de leurs assauts.
+▪ Les attaques des unités d’INFANTERIE de l’HERETICUS ASTARTES
+amies qui ont le mot-clé VOL et qui ciblent une unité ébranlée
+ou une unité en dessous de son demi-effectif peuvent relancer
+les jets de touche de 1.
+▪ Quand les attaques d’une unité ennemie ciblent une unité
+d’INFANTERIE de l’HERETICUS ASTARTES amie qui a le mot-clé
+VOL, si l’unité ennemie choisie est ébranlée ou à son demieffectif ou en dessous, ces attaques ont -1 aux jets de touche.
+Ce détachement a l’étiquette CAUCHEMAR et ne peut pas être pris
+avec un autre détachement de CAUCHEMAR.
+
+OPTIMISATIONS
+
+TALISMAN DE CAPUCHE D’OMBRE
+Grâce à des incantations d’occultation et de subtils enchantements,
+ce disque d’onyx nimbe son porteur d’une aura pénombrale qui le
+dissimule aux yeux de sa proie.
+Figurine de SEIGNEUR DU CHAOS À RÉACTEUR DORSAL seulement.
+Cette unité a une SvIn de 5+.
+
+PACTE DES RÉMIGES MAUDITES
+Partager son corps avec un démon prédateur a conféré à ce
+champion noir un surcroît de force et de vitesse, au prix d’une
+damnation éternelle.
+Unité de SEIGNEUR DU CHAOS À RÉACTEUR DORSAL seulement.
+▪ Cette figurine a le mot-clé DÉMON.
+▪ Les attaques de mêlée de cette figurine ont +1 en A.
+
+SERRES PLONGEANTES
+
+1PC
+
+STRATAGÈME PILLARDS DE MEURTRE-SERRE
+Dans une poussée de leurs réacteurs dorsaux à la dernière
+seconde, les Space Marines du Chaos percutent l’ennemi lames
+en avant.
+
+QUAND : À la phase de Combat, quand une unité d’INFANTERIE
+de l’HERETICUS ASTARTES amie avec le mot-clé VOL qui a fait un
+mouvement de charge à ce tour est choisie pour combattre.
+CIBLE : Cette unité d’INFANTERIE de l’HERETICUS ASTARTES amie avec
+le mot-clé VOL.
+EFFET : Les attaques de mêlée de votre unité ont [LANCE].
+
+RATISSAGE VOLANT
+
+1PC
+
+STRATAGÈME PILLARDS DE MEURTRE-SERRE
+Surgissant dans et hors des lignes adverses sur des ailes de feu
+noir, ces prédateurs répandent un carnage sanglant.
+
+QUAND : À votre phase de Mouvement, quand une unité
+d’INFANTERIE de l’HERETICUS ASTARTES amie qui a le mot-clé VOL est
+choisie pour faire un mouvement de retraite.
+CIBLE : Cette unité d’INFANTERIE de l’HERETICUS ASTARTES qui a le
+mot-clé VOL.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour déclarer une charge.
+
+TERREURS SOUILLÉES PAR LE WARP
+STRATAGÈME PILLARDS DE MEURTRE-SERRE
+Les Serres du Warp sont si hideuses que les voir approcher
+suffit à transir l’ennemi de peur.
+
+QUAND : À votre phase de Mouvement, quand une unité de SERRES
+DU WARP amie finit un mouvement.
+CIBLE : Cette unité de SERRES DU WARP.
+EFFET : Choisissez une unité ennemie visible (unités de MONSTRE/
+VÉHICULE exclues) à 9" ou moins de votre unité. L’unité ennemie
+choisie fait un jet d’ébranlement, avec -1 à ce jet.
+
+1PC
+
+CHAMPAIONS DE FOUDREWARP
+Quand il faut briser un bastion de l’intérieur, ou lancer une attaque-surprise, certains commandants des
+Space Marines du Chaos optent pour une offensive empyréenne, une tactique risquée, mais dévastatrice.
+Que ce soit grâce au pouvoir d’alliés démoniaques ou par des rites sacrificiels, des failles warp temporaires
+s’ouvrent dans la trame de la réalité. À travers elles, l’élite d’une bande de guerre peut non seulement
+attaquer sans prévenir, mais aussi s’évanouir dans l’Immaterium pour émerger plus loin et frapper de
+nouveau. Des Terminators apparaissent en scintillant et criblent un adversaire sous le choc. Des meutes
+d’Obliterators et de Mutilators pesants s’extirpent de déchirures dans la réalité, les premiers déchaînant
+leur puissance de feu, tandis que les seconds démembrent leurs victimes en mêlée. Un assaut d’une telle
+brutalité suffit souvent à briser l’ennemi avant même le début de la bataille. Ceux qui résistent affrontent
+des tueurs en armures lourdes dont la présence annonce fatalement l’arrivée du reste de la bande pour finir
+le massacre.
+
+RÈGLE DE DÉTACHEMENT
+PORTAILS WARP
+
+Des portails warp scintillants ont été
+ouverts sur tout le champ de bataille, en
+déchirant la réalité suivant des motifs
+occultes. Ils offrent un moyen, bien que
+périlleux et surnaturel, pour l’élite de la
+bande de guerre de traverser le théâtre
+des combats en quelques enjambées
+pour s’attaquer à de nouvelles positions.
+À la fin du tour adverse, vous
+pouvez choisir un nombre d’unités
+de Terminators, Obliterators et
+Mutilators de l’Hereticus Astartes de
+votre armée (sauf les unités qui sont à
+Portée d’Engagement d’une ou plusieurs
+unités ennemies). Le nombre maximum
+d’unités que vous pouvez choisir dépend
+du format de la bataille, comme suit :
+
+FORMAT DE
+LA BATAILLE
+
+NOMBRE D’UNITÉS
+
+Incursion
+
+Jusqu’à 1 unité
+
+Force de Frappe
+
+Jusqu’à 2 unités
+
+Offensive
+
+Jusqu’à 3 unités
+
+Après avoir fait vos choix, retirez ces
+unités du champ de bataille et placez-les
+en Réserve Stratégique.
+
+OPTIMISATIONS
+
+FULGURITE INFERNAL
+
+Cet étrange artefact fut récupéré sur le monde-démon
+d’Utrexismia, réputé pour ses tempêtes. Semblable à
+un éclat de foudre du Warp figé pour l’éternité, il sert
+de point focal pour la téléportation.
+Figurine de l’Hereticus Astartes seulement (figurines
+Damnées exclues). Une fois par bataille, vous pouvez
+cibler l’unité du porteur avec le Stratagème Arrivée
+Précipitée pour 0PC, et vous pouvez le faire même
+si vous avez déjà ciblé une unité différente avec
+ce Stratagème à cette phase.
+
+ŒIL DU WARP
+
+Cette gemme brûlante permet à son porteur de voir à
+travers le voile entre la réalité et le Warp, et de réagir
+instantanément dès qu’il traverse cette membrane.
+Figurine de l’Hereticus Astartes avec l’aptitude Frappe
+en Profondeur seulement. Chaque fois que l’unité du
+porteur est placée sur le champ de bataille, jusqu’à la fin
+du tour, vous pouvez relancer ses jets de Charge.
+
+RUNES D’ANCRAGE D’AKSHUR
+
+Ces symboles sont des runes qui rampent d’un ancien
+grimoire pour se fixer sur la chair, et ancrer le porteur
+dans la réalité, même s’il est immergé dans l’Empyrée.
+Figurine de l’Hereticus Astartes avec l’aptitude Frappe
+en Profondeur seulement. L’unité du porteur peut être
+placée en utilisant l’aptitude Frappe en Profondeur
+à l’étape des Renforts de votre 1re, 2e ou 3e phase de
+Mouvement, quelles que soient les règles de la mission.
+
+TZAGULLA
+
+Ce démon changeforme se nourrit de l’énergie du Warp
+pour se renforcer lui-même ainsi que son porteur.
+
+5
+
+Figurine de l’Hereticus Astartes avec l’aptitude
+Frappe en Profondeur seulement. Améliorez de 1 les
+caractéristiques d’Attaques, de Force et de Pénétration
+d’Armure des armes du porteur. De plus, chaque fois
+que l’unité du porteur est placée sur le champ de bataille
+depuis les Réserves, jusqu’à la fin du tour, améliorez
+de 1 la caractéristique de Dégâts des armes du porteur.
+
+DISLOCATION EMPYRÉENNE
+
+SOUILLÉ PAR DU WARP
+
+CHAMPIONS DE FOUDREWARP – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+CHAMPIONS DE FOUDREWARP – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Ces guerriers sont encore étreints par le Warp, et il
+n’est pas rare que les tirs ennemis traversent leurs
+enveloppes partiellement intangibles sans les blesser.
+
+1PC
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+
+1PC
+
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité de Terminators de l’Hereticus
+Astartes, d’Obliterators ou de Mutilators de
+votre armée, à portée d’un pion d’objectif que
+vous contrôlez.
+
+CIBLE : 1 unité de l’Hereticus Astartes de votre armée
+(unités Damnées exclues) qui a été choisie comme
+cible d’une ou plusieurs attaques de l’unité attaquante.
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une attaque cible votre unité, dégradez de 1 la
+caractéristique de Pénétration d’Armure de l’attaque.
+
+EFFET : Ce pion d’objectif reste sous votre contrôle
+jusqu’à ce que le Niveau de Contrôle adverse sur
+ce pion d’objectif soit supérieur au vôtre à la fin
+d’une phase.
+
+RESTRICTIONS : Vous ne pouvez pas cibler la même
+unité avec les Stratagèmes Dislocation Empyréenne
+et Armure de Corruption à la même phase.
+
+FRAPPE BRISE-SIÈGE
+CHAMPIONS DE FOUDREWARP – STRATAGÈME DE RUSE STRATÉGIQUE
+
+ARMURE DE CORRUPTION
+CHAMPIONS DE FOUDREWARP – STRATAGÈME DE RUSE STRATÉGIQUE
+
+2PC
+
+Ces guerriers sont attirés vers les combattants les
+plus redoutables par leur sentiment de supériorité,
+que l’énergie du Warp convertit en robustesse.
+
+1PC
+
+CIBLE : Jusqu’à deux unités de l’Hereticus Astartes
+de votre armée qui ont été placées grâce à l’aptitude
+Frappe en Profondeur à ce tour et qui n’ont pas été
+choisies pour tirer à cette phase.
+
+CIBLE : 1 unité de Terminators de l’Hereticus
+Astartes, d’Obliterators ou de Mutilators de votre
+armée qui a été choisie comme cible d’une ou plusieurs
+attaques de l’unité attaquante.
+
+EFFET : Jusqu’à la fin de la phase, les armes de tir
+dont sont équipées les figurines de vos unités ont
+l’aptitude [IGNORE LE COUVERT].
+
+EFFET : Jusqu’à la fin du tour, à chaque attaque qui
+cible une figurine de votre unité, soustrayez 1 à la
+caractéristique de Dégâts de l’attaque.
+
+VACILLEMENT WARP
+CHAMPIONS DE FOUDREWARP – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Des éruptions passagères d’énergie empyréenne
+enveloppent cette unité et la font osciller plus
+rapidement à travers l’espace et le temps.
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité de Terminators de l’Hereticus
+Astartes, d’Obliterators ou de Mutilators de
+votre armée.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer et déclarer une charge à un tour où elle
+a Avancé.
+
+6
+
+Ces guerriers se sont entraînés sans relâche à faire
+pleuvoir la mort sur les ennemis retranchés dès
+qu’ils se téléportent au combat.
+QUAND : À votre phase de Tir.
+
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+
+RESTRICTIONS : Vous ne pouvez pas cibler la même
+unité avec les Stratagèmes Armure de Corruption
+et Dislocation Empyréenne à la même phase.
+
+Une énergie immatérielle s’accroche à ces guerriers
+comme des suaires tachés ; ils laissent ainsi leur
+trace sur les lieux qu’ils traversent, lesquels sont
+hantés par des spectres.
+
+PORTAIL DE RANCŒUR
+CHAMPIONS DE FOUDREWARP – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+La faille warp par laquelle ces guerriers ont atteint
+le champ de bataille a été ouverte en direction d’une
+proie choisie par une entité démoniaque vengeresse.
+QUAND : À votre phase de Charge.
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée qui a été placée en utilisant l’aptitude Frappe
+en Profondeur à ce tour et qui n’a pas déclaré de
+charge à cette phase.
+EFFET : Jusqu’à la fin de la phase, chaque fois que
+votre unité déclare une charge, si l’unité ennemie
+éligible la plus proche est choisie comme une des
+cibles de cette charge, ajoutez 2 au jet de Charge.
+
+CULTE DE L’ARKIFANE
+L’influence de Vashtorr l’Arkifane se répand insidieusement dans le temps et l’espace. Son nom impie
+résonne dans le Warp comme le fracas d’un marteau sur l’enclume. Il est loué par les Légionnaires et les
+cultistes, qui se rassemblent afin de lutter pour l’Arkifane et mériter ses bienfaits infernaux. Ces osts
+grouillent de mutations biomécaniques et d’altérations empyréennes. Blindés, Machines Démons et
+Métabrutus sont souvent marqués par la possession des démons liés à leurs coques, auréolés d’énergie
+malveillante ou hérissés d’armes infernales. Les renégats à leurs côtés tremblent sous l’effet de technovirus
+et de cybermutations. Certains emploient des munitions runiques qui perforent les blindages avec une
+facilité surnaturelle. D’autres abritent des familiers technoparasites qui accèdent aux transmissions
+adverses et vomissent les informations glanées dans l’esprit de leur maître. Équipées d’armes forgées
+au-delà des limites de la réalité et renforcées par l’Arkifane, ces sectes réduisent leurs ennemis en
+cendres luisantes.
+
+RÈGLE DE DÉTACHEMENT
+BIENFAITS DE LA
+FORGE DES ÂMES
+
+C’est parmi ces adorateurs que la
+cybersor­cellerie de Vashtorr se voit le
+plus, et tout particulièrement sur les
+machines de guerre employées au combat
+par ces sectes, qui exhibent une variété
+de mutations biomécaniques et de
+pouvoirs démoniaques. Qu’ils soient
+enveloppés de funestefeu, scintillants et
+insubstantiels ou qu’ils fassent repousser
+leur blindage endommagé, ces engins sont
+incroyablement difficiles à détruire.
+Les unités de Véhicule de l’Hereticus
+Astartes de votre armée gagnent
+le mot-clé Démon.
+Les unités de Véhicule de l’Hereticus
+Astartes, de Seigneur de la Discorde et
+de Vashtorr l’Arkifane de votre armée
+gagnent le mot-clé Forge des Âmes.
+Les unités de la Forge des Âmes de votre
+armée ont une sauvegarde invulnérable
+de 5+.
+
+OPTIMISATIONS
+
+FIBRODJINN
+
+Tel un repoussant éther-follet démoniaque de Vashtorr,
+cet infofamilier intangible volette par les canaux vox et
+les panoplies de senseurs, en dérobant des données pour
+le compte de son maître.
+Figurine de l’Hereticus Astartes seulement
+(figurines Damnées exclues). Au début de votre phase
+de Commandement, si le porteur est sur le champ
+de bataille, jetez 1 D6, en ajoutant 1 au résultat
+si le porteur est à portée d’un pion d’objectif que
+vous contrôlez : sur 4+, vous gagnez 1PC.
+
+PUITS CYBINFERNAL
+
+Cet augmétique éther-forgé canalise l’énergie
+démoniaque à travers son porteur jusqu’à
+ses subalternes, en répandant des mutations
+biomécanoïdes et une résistance surnaturelle.
+Figurine de l’Hereticus Astartes seulement (figurines
+Damnées exclues). Les figurines de l’unité du porteur
+ont le mot-clé Forge des Âmes.
+
+MARQUE DE LA FORGE DES ÂMES
+
+Cette rune brûlante atteste du pacte probablement mal
+avisé conclu par son porteur avec l’Arkifane en échange
+d’un surcroît de puissance martiale.
+Figurine de l’Hereticus Astartes seulement (figurines
+Damnées exclues). Chaque fois que le porteur fait une
+attaque, un jet de Touche non modifié de 5+ cause une
+Touche Critique.
+
+COURONNE DE VRILLES
+
+Ce heaume parasite confère la capacité de convoquer des
+nématodes démoniaques semblables à ceux manifestés
+par l’Arkifane en personne. Ces entités fouisseuses
+peuvent ressouder les machines qui faiblissent ou ronger
+l’esprit de ces véhicules sur ordre du porteur.
+
+7
+
+Figurine de Techmancien seulement. Ajoutez 3" à
+la portée des aptitudes Techmancien, Maître des
+Mécanismes et Outrager l’Esprit de la Machine
+du porteur.
+
+1PC
+
+PATTE DE L’AFRIKANE
+
+RÉGÉNÉRATION BIOMÉCANOÏDE
+
+CULTE DE L’ARKIFANE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+CULTE DE L’ARKIFANE – STRATAGÈME DE FAIT ÉPIQUE
+
+Les bienfaits de Vashtorr imprègnent les armes de
+ces guerriers, leur conférant de la puissance en leur
+faisant adopter un aspect encore plus meurtrier.
+
+1PC
+
+QUAND : À n’importe quelle phase.
+
+QUAND : À votre phase de Commandement.
+
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée (unités Damnées exclues) qui n’a pas été
+choisie pour tirer ou combattre à cette phase.
+
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée (unités Damnées exclues).
+EFFET : 1 figurine de votre unité récupère jusqu’à
+D3 PV perdus. À la place, si votre unité a le mot-clé
+Forge des Âmes, 1 figurine de votre unité récupère
+jusqu’à 3 PV perdus.
+
+EFFET : Jusqu’à la fin de la phase, si votre unité est
+choisie pour faire un Sombre Pacte, vous pouvez
+choisir les deux aptitudes afin que les armes de
+l’unité les gagnent.
+
+GERBE DE FEU DE LA FORGE
+
+BIENFAIT DU FUNESTEFEU
+
+CULTE DE L’ARKIFANE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+CULTE DE L’ARKIFANE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+En canalisant les flammes infernales de la forge des
+âmes, cette unité inflige à ses victimes des coups
+et des décharges qui font fondre les armures les
+plus épaisses.
+
+1PC
+
+1PC
+
+CIBLE : 1 unité de la Forge des Âmes de votre armée
+qui n’a pas été choisie pour tirer ou combattre à
+cette phase.
+
+CIBLE : Cette unité de l’Hereticus Astartes.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer à un tour où elle a Avancé. À la place, si
+votre unité a le mot-clé Forge des Âmes, jusqu’à la
+fin du tour, elle est éligible pour tirer et déclarer une
+charge à un tour où elle a Avancée.
+
+OFFRANDE D’ÂMES
+
+VIGUEUR IMPIE
+
+CULTE DE L’ARKIFANE – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Offrir une telle victime en sacrifice rapportera à coup
+sûr la faveur de l’Arkifane, ou permettra d’avancer
+quelque peu le remboursement de la dette envers lui.
+QUAND : À votre phase de Tir ou à la phase de Combat.
+CIBLE : 1 unité de la Forge des Âmes de votre armée
+qui n’a pas été choisie pour tirer ou combattre à
+cette phase.
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité qui cible une unité de
+Personnage, de Monstre ou de Véhicule, vous
+pouvez relancer le jet de Blessure.
+
+8
+
+Une force motrice souillée par le Warp et du plasma
+empyréen coulent dans les machines et les entités
+vivantes, les poussant en avant tout en les dévorant
+de l’intérieur.
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité de l’Hereticus Astartes de votre
+armée a Avancé.
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, améliorez de 1 la
+caractéristique de Pénétration d’Armure de l’attaque.
+
+2PC
+
+Métal, muscles, câbles et tendons fusionnent et
+réparent des dégâts avec des caillots crépitants
+constitués de matière mutante épouvantable.
+
+CULTE DE L’ARKIFANE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Réagissant rapidement aux tirs adverses, l’entité
+liée à cette machine démon dresse des protections
+occultes pour tempérer la fureur de l’ennemi.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a choisi ses cibles.
+CIBLE : 1 unité de la Forge des Âmes de votre armée
+qui a été choisie comme cible d’une ou plusieurs
+attaques de l’unité attaquante.
+EFFET : Jusqu’à la fin de la phase, ajoutez 1 à
+la caractéristique d’Endurance des figurines
+de votre unité.
+
+CRÉATIONS DE BILE
+Composées de bandes abjectes de Space Marines du Chaos augmentés, les diverses créations de
+Bile font étalage de l’ampleur du génie maléfique du Primogéniteur. Qu’ils soient dévoués à ses
+recherches de spécimens rares et de savoir interdit ou bien troqués à des seigneurs ambitieux en
+échange de richesses, ces guerriers altérés étendent la toile d’influence de l’Araignée. À chaque
+nouvelle expérience, le Père des Clones cherche à parfaire l’Œuvre de l’Empereur-Cadavre et à
+rendre encore plus meurtrier le physique transhumain d’un Space Marine. Au combat, ses créations
+utilisent leur force, vitesse, agressivité et endurance augmentées pour traverser les zones de
+mort, se ruer sur l’ennemi et tailler leurs victimes en pièces, alors même que les mutations
+génétiques induites par le Père des Clones commencent à submerger leur organisme modifié.
+
+RÈGLE DE DÉTACHEMENT
+AUGMENTATIONS
+EXPÉRIMENTALES
+
+Les créations de Bile, les Terata, possèdent
+diverses mutations, toutes augmentant leur
+potentiel meurtrier… pour le moment.
+Au début de la bataille, choisissez quelles
+augmentations sont actives pour les
+figurines d’Infanterie de l’Hereticus
+Astartes (figurines Damnées exclues) de
+votre armée jusqu’à la fin de la bataille. Pour
+cela, faites un choix dans la liste suivante,
+ou désignez-en deux au hasard en jetant
+deux D6. Si Fabius Bile est votre Seigneur
+de Guerre, quand vous déterminez au
+hasard vos augmentations, vous pouvez
+relancer un dé ou les deux. Les résultats
+identiques n’ont pas d’effet supplémentaire.
+Accélérants Cholinergiques :
+Ajoutez 1 à la caractéristique
+d’Attaques des armes de mêlée
+dont cette figurine est équipée.
+I njection Hypersurrénale :
+Ajoutez 2" à la caractéristique
+de Mouvement de cette figurine.
+ éactions Paraneurales :
+R
+Améliorez de 1 la caractéristique de
+Capacité de Combat des armes de
+mêlée dont cette figurine est équipée.
+ hitination Supracutanée :
+C
+Améliorez de 1 la caractéristique
+d’Endurance de cette figurine.
+ uscles Macrotenseurs : Ajoutez
+M
+1 à la caractéristique de Force des
+armes de mêlée dont cette figurine
+est équipée.
+
+9
+
+ ptimisation Ophtalmique :
+O
+Améliorez de 1 la caractéristique
+de Capacité de Tir des armes de tir
+dont cette figurine est équipée.
+
+OPTIMISATIONS
+
+PRÉCISION CHIRURGICALE
+
+Ce champion du Chaos étudie l’art abject de Fabius
+Bile, et manie des armes avec la même précision qu’un
+maître chirurgien utilise un scalpel.
+Figurine de l’Hereticus Astartes (figurines Damnées
+exclues) seulement. Les armes de mêlée du porteur
+ont l’aptitude [PRÉCISION].
+
+CARAPACE VIVANTE
+
+D’une pensée, le porteur peut faire s’épaissir sa
+bioarmure, et ainsi accroître sa formidable résistance.
+Figurine de Seigneur du Chaos seulement. Ajoutez 1
+à la caractéristique de Points de Vie du porteur et le
+porteur a l’aptitude Insensible à la Douleur 5+.
+
+HEAUME D’OMNISCIENCE
+
+Ce heaume baroque comprend de nombreux senseurs
+supplémentaires, qui requièrent divers organes
+défigurants pour traiter les stimuli recueillis.
+Figurine d’Infanterie de l’Hereticus Astartes
+(figurines Damnées exclues) seulement. Les unités
+ennemies placées sur le champ de bataille depuis les
+Réserves ne peuvent pas être placées à 12" du porteur.
+
+COBAYE DE PREMIER CHOIX
+
+Seuls les plus forts survivent aux transformations
+cellulaires insidieuses associées à la mystérieuse bioalchimie de Bile.
+Figurine d’Infanterie de l’Hereticus Astartes
+(figurines Damnées exclues) seulement. Ajoutez 1 à
+la caractéristique de Dégâts des armes de mêlée dont
+le porteur est équipé. Chaque fois que le porteur fait
+une attaque de mêlée, vous pouvez relancer le jet
+de Touche.
+
+VISAGES MONSTRUEUX
+
+MUTATION DIFFÉRÉE
+
+CRÉATIONS DE BILE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+CRÉATIONS DE BILE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Les bons soins expérimentaux de Bile ont rendu ces
+guerriers monstrueux. Grouillant d’amas oculaires,
+de mâchoires distendues hérissées de crocs et d’une
+myriade d’autres grotesqueries, ils sont hideux.
+
+1PC
+
+2PC
+
+QUAND : À la phase de Tir adverse ou à la phase de
+Combat, juste après qu’une unité ennemie a choisi
+ses cibles.
+
+QUAND : À votre phase de Commandement.
+CIBLE : 1 unité d’Infanterie de l’Hereticus Astartes
+(unités Damnées exclues) de votre armée.
+
+CIBLE : 1 unité d’Infanterie de l’Hereticus Astartes
+de votre armée qui a été choisie comme cible d’une
+ou plusieurs attaques de l’unité attaquante.
+
+EFFET : Votre unité subit D3 blessures mortelles.
+Puis choisissez 1 augmentation (voir Augmentations
+Expérimentales). Jusqu’au début de votre prochaine
+phase de Commandement, les figurines de votre
+unité ont l’augmentation choisie en plus de toute
+augmentation qu’elles auraient déjà.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une attaque cible votre unité, soustrayez 1 au jet
+de Touche.
+
+LE MAÎTRE NOUS OBSERVE
+
+RÉGÉNÉRATION DIABOLIQUE
+
+CRÉATIONS DE BILE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Sentant le regard intransigeant des plus grandes
+créations de Bile sur le champ de bataille, les
+guerriers mortels et transhumains luttent pour
+impressionner le Primogéniteur.
+
+CRÉATIONS DE BILE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+QUAND : À votre phase de Commandement.
+CIBLE : 1 unité d’Infanterie de l’Hereticus Astartes
+(unités Damnées exclues) de votre armée.
+
+CIBLE : 1 unité d’Infanterie de l’Hereticus Astartes
+de votre armée qui a été choisie comme cible d’une
+ou plusieurs attaques de l’unité attaquante.
+
+EFFET : 1 figurine détruite (figurines de Personnage
+exclues) est restituée à votre unité. À la place, si votre
+unité est de Ligne, D3 figurines détruites (figurines
+de Personnage exclues) lui sont restituées.
+
+SPÉCIMENS POUR L’ARAIGNÉE
+CRÉATIONS DE BILE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Les agents du Père des Clones sont toujours
+en quête de nouveaux cobayes. Ils s’efforcent
+de récolter les corps des plus grands chefs et
+champions en les traînant hors des combats, ce qui
+ne manque pas de démoraliser les ennemis restants.
+QUAND : À la phase de Combat.
+CIBLE : 1 unité d’Infanterie de l’Hereticus Astartes
+de votre armée qui n’a pas été choisie pour combattre
+à cette phase.
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+de mêlée d’une figurine de votre unité qui cible une
+unité de Personnage, vous pouvez relancer le jet de
+Blessure. Après que votre unité a combattu, si une ou
+plusieurs figurines de Personnage ennemies ont été
+détruites à cause de ces attaques, choisissez 1 unité
+ennemie à 6" de votre unité. L’unité ennemie doit
+faire un test d’Ébranlement. À la place, si le Seigneur
+de Guerre ennemi a été détruit à cause de ces
+attaques, chaque unité ennemie à 6" de votre unité
+doit faire un test d’Ébranlement.
+
+10
+
+Pas même la mort ne peut coucher les plus viles
+créations de Fabius Bile.
+
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité est détruite, si la figurine
+n’a pas combattu à cette phase, jetez 1 D6, en
+soustrayant 1 au résultat si c’est une unité Damnée :
+sur 4+, ne la retirez pas du jeu. Cette figurine détruite
+peut combattre après que l’unité attaquante a résolu
+ses attaques, puis elle est retirée du jeu.
+
+2PC
+
+Les expériences de Fabius Bile sont d’une instabilité
+notoire. Dans le feu des combats, il arrive que de
+nouvelles mutations jaillissent dans des gerbes
+d’ichor, et qu’elles soient aussi dangereuses pour
+l’ennemi que pour le cobaye.
+
+AUTOSTIMULANTS
+CRÉATIONS DE BILE – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Des fioles subdermiques injectent des
+autostimulants et des biocatalyseurs dans les
+muscles améliorés des guerriers, leur permettant
+s’accomplir des exploits physiques.
+QUAND : Au début de votre phase de Charge.
+CIBLE : 1 unité d’Infanterie de l’Hereticus Astartes
+de votre armée.
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour déclarer une charge à un tour où elle a Avancé.
+
+CHASSE CAUCHEMARDESQUE
+De nombreuses bandes des Légions Renégates laissent libre cours à la terreur et à la cruauté. Les
+tactiques d’une Chasse Cauchemardesque ont servi à alimenter les rituels sorciers avec la peur
+de leurs victimes, pour semer la discorde et l’effroi chez l’ennemi, ou pour servir de rappel à des
+rivaux. Toutefois, pour certains membres de l’Hereticus Astartes, le meurtre et la torture procurent
+une forme de satisfaction à eux seuls. De tels combattants se glissent sur le champ de bataille, en
+utilisant les ténèbres comme alliés pour se rapprocher de leur proie. Des hurlements d’horreurs
+percent soudain le ciel noir ou se frayent un passage dans la réalité, prêts à démembrer l’ennemi
+de façon spectaculaire. Chaque erreur commise par leur proie paniquée est une faiblesse de plus
+dans laquelle les prédateurs d’une Chasse Cauchemardesque planteront avidement leurs serres.
+
+RÈGLE DE DÉTACHEMENT
+TERREUR MANIFESTE
+
+Poussant des cris amplifiés par vox ou
+couverts de trophées macabres, ces pillards
+de cauchemar possèdent une présence
+terrifiante. Même les adversaires les plus
+stoïques peuvent être ébranlés par leur
+cruauté sadique. Une fois qu’elle a trouvé
+sur eux un point d’accroche, ils deviennent
+des proies faciles.
+À l’étape d’Ébranlement de la phase de
+Commandement adverse, si une unité
+ennemie qui est en dessous de son
+Effectif Initial est à 12" d’une ou plusieurs
+unités de l’Hereticus Astartes de votre
+armée, l’unité ennemie doit faire un
+test d’Ébranlement, en soustrayant 1 au
+résultat. Les unités ennemies affectées
+par cette règle de Détachement n’ont pas
+à faire d’autres tests d’Ébranlement à la
+même phase.
+Chaque fois qu’une figurine de
+l’Hereticus Astartes de votre armée fait
+une attaque qui cible une unité qui est En
+Dessous de son Demi-effectif, ajoutez 1
+au jet de Touche.
+Chaque fois qu’une attaque cible une
+unité de l’Hereticus Astartes de votre
+armée, si la figurine attaquante est
+Ébranlée, soustrayez 1 au jet de Touche.
+Chaque fois qu’une figurine de
+l’Hereticus Astartes de votre armée fait
+une attaque qui cible une unité Ébranlée,
+ajoutez 1 au jet de Blessure.
+
+OPTIMISATIONS
+
+MALÉFICE DU VOILE GRIS
+
+Une malédiction runique est incisée dans l’armure de ce
+guerrier. Il est ainsi dissimulé dans l’esprit de sa proie.
+Figurine de Seigneur du Chaos seulement. Les
+figurines de l’unité du porteur ont l’aptitude Discrétion.
+Tant que l’unité du porteur est à portée d’un ou
+plusieurs pions d’objectif que vous contrôlez, elle
+peut être choisie comme cible d’une attaque de tir
+seulement si la figurine attaquante est à 18".
+
+PROPULSEURS À ÉNERGIE WARP
+
+Baigné d’énergie warp, le réacteur dorsal de ce Seigneur
+ouvre des brèches dans la réalité, ce qui lui permet de se
+replier en un instant.
+Figurine de Seigneur du Chaos à Réacteur Dorsal
+seulement. À la fin de la phase de Combat adverse,
+si l’unité du porteur n’est à Portée d’Engagement
+d’aucune unité ennemie, vous pouvez la retirer du
+champ de bataille et la placer en Réserve Stratégique.
+
+PARASITE TERRORISANT
+
+Un pacte démoniaque scellé dans la peur a permis à
+cette entité de se glisser dans la réalité. Tapie dans l’âme
+de son hôte, elle brise la santé mentale de ceux qui
+l’affrontent et se nourrit de leur terreur.
+Figurine de l’Hereticus Astartes seulement. Au
+début de la phase de Combat, chaque unité ennemie
+à Portée d’Engagement du porteur doit faire un test
+d’Ébranlement, en soustrayant 1 au résultat.
+
+VAUTOUR DE L’AFFLICTION
+
+Ce champion exige d’être à l’avant-garde de la chasse,
+et son avidité d’infliger la souffrance se manifeste sous
+forme d’un assaut audacieux sur les lignes adverses.
+Figurine de Seigneur du Chaos à Réacteur Dorsal
+seulement. Les figurines de l’unité du porteur ont
+l’aptitude Éclaireurs 6".
+
+11
+
+À l’étape Déclarer les Formations de Bataille, le porteur
+peut être attaché à une unité de Serres du Warp.
+
+SERRES PLANTÉES PROFONDÉMENT
+
+ACCÈS DE MALFAISANCE
+
+CHASSE CAUCHEMARDESQUE – STRATAGÈME
+
+CHASSE CAUCHEMARDESQUE – STRATAGÈME
+
+Quand l’indécision et la terreur paralysent l’ennemi,
+le voilà exposé aux assauts les plus cruels.
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+1PC
+
+CIBLE : 1 unité d’Infanterie de l’Hereticus Astartes
+de votre armée qui n’a pas été choisie pour tirer ou
+combattre à cette phase.
+
+Mariant pouvoir impie et vitesse vertigineuse, ces
+guerriers percutent l’ennemi avec toute leur force.
+QUAND : À votre phase de Charge.
+CIBLE : 1 unité d’Infanterie de l’Hereticus
+Astartes de votre armée.
+EFFET : Jusqu’à la fin de la phase, votre unité est
+éligible pour déclarer une charge à un tour où elle
+a Avancé.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité qui cible une unité qui
+est Ébranlée et/ou En Dessous de son Demi-effectif,
+améliorez de 1 la caractéristique de Pénétration
+d’Armure de l’attaque.
+
+TERREUR IMPLACABLE
+CHASSE CAUCHEMARDESQUE – STRATAGÈME
+
+POURSUIVEZ LES FAIBLES
+CHASSE CAUCHEMARDESQUE – STRATAGÈME
+
+1PC
+
+Suffisamment blessés ou encerclés par les corps
+de leurs camarades, les ennemis font montre d’un
+manque de cohésion qui signifie leur perte.
+
+1PC
+
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer et déclarer une charge à un tour où elle a
+Battu en Retraite.
+
+CIBLE : 1 unité d’Infanterie de l’Hereticus
+Astartes de votre armée qui n’a pas été choisie pour
+tirer ou combattre à cette phase.
+
+INCURSION HORRIFIQUE
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité qui cible une unité qui
+est Ébranlée et/ou En Dessous de son Demi-effectif,
+vous pouvez relancer le jet de Touche.
+
+CHASSE CAUCHEMARDESQUE – STRATAGÈME
+
+1PC
+CHASSE CAUCHEMARDESQUE – STRATAGÈME
+
+1PC
+
+Il ne suffit pas de tuer. Les alliés de l’ennemi doivent
+bien comprendre quelles horreurs les attendent.
+QUAND : À la phase de Combat, juste après qu’une
+unité de l’Hereticus Astartes de votre armée a
+détruit une unité ennemie.
+CIBLE : Cette unité de l’Hereticus Astartes.
+EFFET : Chaque unité ennemie à 6" et visible de votre
+unité (unités de Monstre et de Véhicule exclues)
+doit faire un test d’Ébranlement.
+
+12
+
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité d’Infanterie de l’Hereticus Astartes
+de votre armée a Battu en Retraite.
+CIBLE : Cette unité de l’Hereticus Astartes.
+
+QUAND : À votre phase de Tir ou à la phase
+de Combat.
+
+DÉMONSTRATION DE SADISME
+
+Ces guerriers frappent en vagues hurlantes, chaque
+charge aussi brutale que la précédente.
+
+Accompagné d’un tourment sensoriel, un déploiement
+soudain peut faire voler la cohésion ennemie en éclats.
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée qui est arrivée des Réserves à ce tour.
+EFFET : Choisissez 1 unité ennemie (unités de
+Monstre et de Véhicule exclues) à 12" et visible de
+votre unité : l’unité ennemie choisie doit faire un test
+d’Ébranlement, en soustrayant 1 au résultat.
+
+MARAUDEURS DE HURON
+Quand les Red Corsairs vont en guerre, ils savent que Huron Blackheart les observe, que ce soit en personne ou par
+les yeux de ses agents. La peur de l’échec et le courroux du Tyran sont des facteurs motivants efficaces. Des pillards
+en livrée écarlate font tout pour mériter l’approbation de leur commandant tyrannique, en se ruant sur l’ennemi avec
+sauvagerie et en s’emparant de myriades de trésors pour remplir ses coffres. Si le regard du Tyran est posé sur eux,
+les guerriers des Red Corsairs sont poussés à se dépasser, car ceux qui faillissent à Huron Blackheart sont certains
+de subir une mort atroce. Les soldats mortels et les équipages pirates hétéroclites engagent le combat avec une
+dévotion enragée. Les Renégats Transhumains beuglent des cris de guerre et des éloges à leur commandant tout en
+se jetant en mêlée, où ils fauchent l’infanterie adverse un rang après l’autre. Tous s’échinent à massacrer l’ennemi et
+assurer du butin pour leur maître cruel. La colère de Huron Blackheart est telle que la mort est préférable à l’échec.
+
+RÈGLE DE DÉTACHEMENT
+MOTIVATION TYRANNIQUE
+
+Meurtriers et renégats, les Red Corsairs
+luttent pour répondre aux attentes de leur
+maître, en redoublant d’efforts lorsque son
+regard est posé sur eux.
+À votre phase de Commandement,
+choisissez 1 des aptitudes suivantes.
+Jusqu’au début de votre prochaine
+phase de Commandement, chaque unité
+d’Infanterie de l’Hereticus Astartes
+de votre armée a l’aptitude choisie.
+Au début de chaque phase, si une telle
+unité est visible d’une figurine de Huron
+Blackheart amie, jusqu’à la fin de la
+phase, elle a les deux aptitudes suivantes.
+
+Élite de Huron
+
+Triés sur le volet par Huron Blackheart en
+personne, ces guerriers rivalisent de faits
+d’armes pour conserver sa faveur.
+ chaque attaque d’une figurine de cette
+À
+unité, ajoutez 1 au jet de Touche.
+
+Maraudeurs Mobiles
+
+Les Red Corsairs ont une approche militaire
+ultra-mobile et, sous le regard de Huron,
+ils sont d’une agressivité implacable.
+Cette unité est éligible pour tirer et
+déclarer une charge à un tour où elle
+a Battu en Retraite.
+
+13
+
+Note de Conception : Si une unité devient
+éligible pour tirer et déclarer une charge à
+un tour où elle a Battu en Retraite car elle
+est visible de Huron Blackheart, mais si
+après avoir fait un mouvement de Retraite
+elle n’est plus visible de Huron Blackheart,
+l’unité ne sera pas éligible pour tirer à votre
+phase de Tir ni pour déclarer une charge
+à votre phase de Charge à moins d’être à
+nouveau visible de Huron Blackheart au
+début de la phase correspondante.
+
+OPTIMISATIONS
+
+LA VOIX DU TYRAN
+
+Ce champion est un commandant de valeur et il parle
+avec l’autorité de Huron en personne.
+Figurine de l’Hereticus Astartes seulement
+(sauf les figurines Damnées). L’unité du porteur
+a les deux aptitudes de la règle de Détachement
+Motivation Tyrannique.
+
+MENEUR DE RAID
+
+Les assauts mécanisés sont la tactique favorite des Red
+Corsairs, et ce champion excelle dans cette discipline.
+Figurine de l’Hereticus Astartes seulement
+(sauf les figurines Damnées). Chaque fois que
+l’unité du porteur est placée après avoir débarqué
+d’un Transport qui a fait un mouvement Normal
+à ce tour, l’unité du porteur est quand même
+éligible pour déclarer une charge.
+
+RÉPUTATION EFFROYABLE
+
+L’infamie de ce guerrier est telle que sa présence sur
+le champ de bataille suffit à intimider l’ennemi.
+Figurine de l’Hereticus Astartes seulement (sauf
+les figurines Damnées). Chaque fois que l’unité du
+porteur est placée sur le champ de bataille, chaque
+unité ennemie à 6” de l’unité du porteur (ou à 12”
+si l’unité du porteur a été placée grâce à l’aptitude
+Frappe en Profondeur) fait un test d’Ébranlement.
+
+AVIDE DE VERSER LE SANG
+
+Impatient de croiser le fer avec l’ennemi, ce guerrier est
+toujours en première ligne, à lutter au sein de l’avantgarde des forces de Huron Blackheart.
+Figurine de l’Hereticus Astartes seulement.
+Le porteur a l’aptitude Infiltrateurs.
+
+1PC
+
+TUEURS ENDURCIS
+
+DÉLUGE DE FER DES ÉCUMEURS
+
+MARAUDEURS DE HURON – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+MARAUDEURS DE HURON – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Les mortels sous les ordres de Huron ont gagné
+leur place à la suite de réussites sanglantes sur
+d’innombrables champs de bataille.
+
+1PC
+
+QUAND : À votre phase de Commandement.
+
+QUAND : À votre phase de Combat.
+
+CIBLE : 1 unité Damnée de votre armée.
+
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée qui a fait un mouvement de Charge à ce tour.
+
+EFFET : Choisissez 1 des effets suivants :
+
+EFFET : Jusqu’à la fin de la phase, ajoutez 1 aux
+caractéristiques d’Attaques des armes de mêlée
+dont sont équipées les figurines de votre unité.
+
+• Améliorez de 1 la caractéristique de Capacité de Tir
+des armes de tir dont sont équipées les figurines
+de cette unité.
+• Améliorez de 1 la caractéristique d’Attaques des
+armes à Tir Rapide dont sont équipées les figurines
+de cette unité.
+• Améliorez de 1 la caractéristique de Sauvegarde
+des figurines de cette unité.
+Jusqu’au début de votre prochain tour, votre unité
+a le bénéfice de cet effet.
+
+LE BUTIN AUX PRIVILÉGIÉS
+MARAUDEURS DE HURON – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée qui a perdu un ou plusieurs PV à cause de
+ces attaques.
+
+MARAUDEURS DE HURON – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Sur ordre de Huron, les Renégats mortels et
+transhumains se jettent au cœur de la bataille.
+
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer et déclarer une charge à un tour où elle
+a Avancé.
+
+EFFET : Votre unité peut faire un mouvement d’Élan.
+Dans ce cas, jetez 1 D6 : les figurines de votre unité
+se déplacent d’un nombre de pouces maximum égal
+au résultat, mais votre unité doit finir ce mouvement
+aussi près que possible de l’unité ennemie la plus
+proche (Aérodynes exclus). Ce faisant, ces figurines
+peuvent être déplacées à Portée d’Engagement de
+cette unité ennemie.
+
+EMPAREZ-VOUS DU TRÉSOR
+
+ÉLAN D’ENCERCLEMENT
+
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité de l’Hereticus Astartes (Monstres
+et Véhicules exclus) de votre armée.
+
+MARAUDEURS DE HURON – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+Après avoir identifié des cibles d’opportunité, les Red
+Corsairs les poursuivent à une vitesse stupéfiante et
+avec acharnement.
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité de l’Hereticus Astartes (Monstres
+et Véhicules exclus) de votre armée a été choisie
+pour Avancer.
+CIBLE : Cette unité de l’Hereticus Astartes.
+EFFET : Ne faites pas un jet d’Avance pour votre
+unité. À la place, jusqu’à la fin de la phase, ajoutez
+6" à la caractéristique de Mouvement des figurines
+de votre unité.
+
+14
+
+Huron et ses espions observent et jugent en
+permanence. Ceux qui luttent âprement pour abattre
+les ennemis du Tyran sont parfois récompensés.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a tiré.
+
+SUR ORDRE DU TYRAN
+
+1PC
+
+Les Red Corsairs excellent dans la violence furieuse
+du combat en mêlée, en massacrant leurs ennemis
+surclassés dans un déluge d’acier.
+
+MARAUDEURS DE HURON – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+En pleine bataille, ces guerriers s’éclipsent,
+se placent sur le flanc et encerclent l’ennemi.
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : 1 unité de l’Hereticus Astartes (Monstres
+et Véhicules exclus) de votre armée qui est à 6"
+d’un ou plusieurs bords du champ de bataille et
+hors de Portée d’Engagement des unités ennemies.
+EFFET : Retirez votre unité du champ de bataille
+et placez-la en Réserve Stratégique.
+
+BANDE DE RENÉGATS
+Les bandes de traîtres transhumains exploitent parfois les stratégies et les tactiques doctrinaires de leur passé
+de loyaliste, et se délectent de retourner ces compétences contre leurs ennemis. Ces forces de tueurs vengeurs
+et amers sont d’une efficacité létale, et puisent dans des dizaines voire des centaines d’années d’expérience pour
+piller et massacrer. Dirigés par des seigneurs despotiques et des tueurs fous, ces agresseurs s’abattent sur leurs
+malheureuses victimes en pervertissant leur connaissance intime du Codex Astartes à des fins ignobles. Qu’ils
+soient poussés par l’aversion envers ceux qui leur ont fait défaut ou par simple soif de pouvoir, ces pillards meurtriers
+attaquent les convois de ravitaillement et les mondes frontaliers, en frappant d’un poing de fer pour s’emparer des
+ressources dont ils ont besoin. Ces Renégats ont conservé leur intellect et leur férocité, mais ils ne sont plus entravés
+par le carcan de leur ancienne vie. Ils sont libres d’embrasser leur désir enraciné de livrer des guerres contre n’importe
+quel ennemi.
+
+RÈGLE DE DÉTACHEMENT
+NI DIEU NI MAÎTRE
+
+De nombreux Renégats rejettent les dons
+des Dieux Sombres et s’appuient sur leurs
+propres talents pour détruire l’ennemi.
+Quand vous rassemblez votre armée,
+vous ne pouvez pas utiliser la règle
+Cultes des Dieux Sombres. Les figurines
+de l’Hereticus Astartes de votre armée
+perdent l’aptitude Sombres Pactes.
+Les armes de tir dont sont équipées les
+figurines de l’Hereticus Astartes de votre
+armée ont l’aptitude [ASSAUT].
+
+VENDETTA
+
+Les esprits amers sont les plus rancuniers.
+Au début de votre phase de Commandement, choisissez 1 unité de l’armée adverse.
+Jusqu’au début de votre prochaine phase de
+Commandement, cette unité ennemie est
+votre cible de Vendetta. Chaque fois qu’une
+figurine de l’Hereticus Astartes de votre
+armée (sauf les figurines Damnées) fait une
+attaque qui cible votre cible de Vendetta,
+vous pouvez relancer le jet de Touche.
+
+DOCTRINE DÉVOYÉE
+
+Ces Renégats allient leur connaissance du
+Codex Astartes à leur sauvagerie débridée.
+À votre phase de Mouvement, chaque fois
+que vous placez ou choisissez une unité
+de l’Hereticus Astartes (unités Ébranlées
+exclues) de votre armée pour se déplacer,
+elle peut revenir à la Doctrine par Défaut.
+Dans ce cas, elle doit tout d’abord faire
+un test d’Ébranlement. Puis, choisissez
+une des options suivantes :
+
+15
+
+■ Jusqu’à la fin du tour, cette unité est
+éligible pour tirer et déclarer une charge
+à un tour où elle a Battu en Retraite.
+■ Jusqu’à la fin du tour, cette unité est
+éligible pour déclarer une charge à
+un tour où elle a Avancé.
+
+OPTIMISATIONS
+
+LA HAINE EST UNE ARME
+
+La rancœur de ce champion a été trempée comme une
+lame, et il la manie avec une brutale efficacité.
+Figurine de l’Hereticus Astartes seulement. Une
+fois par round de bataille, après que votre cible de
+Vendetta est détruite, si le porteur est sur le champ
+de bataille, vous pouvez choisir 1 unité ennemie
+visible du porteur. Cette dernière devient votre
+cible de Vendetta jusqu’à ce que vous en choisissiez
+une nouvelle.
+
+LES YEUX DU CHASSEUR
+
+L’immersion dans l’énergie mutagène du Warp a altéré
+les yeux de ce guerrier. Ses pupilles verticales et sa vision
+warp lui permettent de toucher ses cibles avec une
+précision troublante.
+Figurine de l’Hereticus Astartes seulement. Les armes
+de tir dont sont équipées les figurines de l’unité du
+porteur ont l’aptitude [IGNORE LE COUVERT].
+
+TROPHÉES FRATRICIDES
+
+Sur les râteliers à trophées de l’armure Terminator de
+ce guerrier sont enfichés les crânes de frères de bataille
+tués de ses propres mains. Ceux qui combattent à ses
+côtés font de leur mieux pour éviter de subir le sort de
+leurs anciens camarades.
+Figurine de Terminator de l’Hereticus Astartes
+seulement. À un tour où l’unité du porteur choisit la
+Doctrine par Défaut, jusqu’à la fin du tour, à chaque
+attaque d’une figurine de cette unité, vous pouvez
+relancer le jet de Touche.
+
+SYMBIOTE EMPYRÉEN
+
+Ce champion de la ruine a été lié à un symbiote
+engendré par le Warp. Les sens prédateurs de ce
+compagnon maléfique indiquent le chemin le plus
+rapide pour atteindre l’ennemi.
+Figurine de l’Hereticus Astartes seulement. Ajoutez 1
+aux jets d’Avance et de Charge pour l’unité du porteur.
+
+JAMAIS À COURT D’ARMES
+
+PRISE DE POSSESSION RENÉGATE
+
+BANDE DE RENÉGATS – STRATAGÈME DE FAIT ÉPIQUE
+
+BANDE DE RENÉGATS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+Des siècles d’expérience de combat combinés
+permettent à ces tueurs renégats d’éliminer
+n’importe quelle cible. Ils fauchent les ennemis
+robustes en ciblant leurs points faibles et éradiquent
+les hordes d’infanterie par des salves rapides.
+
+1PC
+
+CIBLE : 1 unité de l’Hereticus Astartes de
+votre armée à portée d’un pion d’objectif que
+vous contrôlez.
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+EFFET : Ce pion d’objectif reste sous votre contrôle
+jusqu’à ce que le niveau de contrôle adverse sur
+ce pion soit supérieur au vôtre à la fin d’une phase.
+
+EFFET : Choisissez l’aptitude [TOUCHES FATALES] ou
+[TOUCHES SOUTENUES 1]. Jusqu’à la fin de la phase,
+les armes dont sont équipées les figurines de votre
+unité ont l’aptitude choisie.
+
+MUNITIONS CORROMPUES
+BANDE DE RENÉGATS – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+La haine est une motivation redoutable. Ceux qui
+croisent les Space Marines Renégats vivent rarement
+assez longtemps pour regretter leurs actions.
+
+Sans méthodes traditionnelles de réarmement et de
+réapprovisionnement, les Renégats doivent piller
+ou négocier leurs munitions. Qu’ils proviennent des
+cales de vaisseaux dérobés ou soient acquis auprès
+de vendeurs d’armes démoniaques ou dans quelque
+marché noir xéno, ces projectiles sont d’une efficacité
+de premier ordre.
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+QUAND : À votre phase de Tir
+
+CIBLE : 1 unité d’Infanterie de l’Hereticus
+Astartes (sauf les unités Damnées) ou Montée de
+l’Hereticus Astartes de votre armée qui n’a pas été
+choisie pour tirer ou combattre à cette phase.
+
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée qui vient d’être choisie pour tirer.
+
+BANDE DE RENÉGATS – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+de tir d’une figurine de cette unité, améliorez de 1 la
+caractéristique de Pénétration d’Armure de l’attaque.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois que
+votre unité fait une attaque qui cible votre cible de
+Vendetta, ajoutez 1 au jet de Blessure.
+
+RÉACTION DES ÉCUMEURS
+BANDE DE RENÉGATS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+HAINE IMPÉRISSABLE
+BANDE DE RENÉGATS – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+16
+
+QUAND : À votre phase de Mouvement
+
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée qui vient d’être choisie pour tirer ou combattre.
+
+DESTRUCTION VENGERESSE
+
+1PC
+
+Les Renégats ne renoncent pas facilement à leur prise.
+
+1PC
+
+Libérés du joug de l’Empereur, ces guerriers ne sont
+poussés que par la haine, et ils canalisent leur colère
+dans chacun de leurs coups, même le dernier.
+
+1PC
+
+L’infanterie renégate réagit aux tirs adverses en
+ajustant ses plans de bataille sans rompre son
+rythme de progression ; elle se déplace de couvert
+en couvert ou se rapproche de ses assaillants avec
+la vengeance à l’esprit.
+
+QUAND : À la phase de Combat, juste après qu’une
+unité ennemie a choisi ses cibles.
+
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a tiré.
+
+CIBLE : 1 unité de l’Hereticus Astartes de votre
+armée qui a été choisie comme cible d’une ou
+plusieurs attaques de l’unité attaquante.
+
+CIBLE : 1 unité de l’Hereticus Astartes (Monstres
+et Véhicules exclus) de votre armée qui a été
+touchée par une ou plusieurs de ces attaques.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+figurine de votre unité est détruite, si la figurine n’a
+pas combattu à cette phase, jetez 1 D6 : sur 4+,
+ne retirez pas la figurine détruite du jeu ; elle peut
+combattre après que l’unité attaquante a résolu
+ses attaques, puis elle est retirée du jeu.
+
+EFFET : Votre unité peut faire un mouvement Normal
+de D6" maximum.
+
+KRAVEK MORNE
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+5
+
+2+
+
+6
+
+6+
+
+1
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Conflagrateur [IGNORE LE COUVERT, TORRENT]
+
+12"
+
+D6+3
+
+N/A
+
+6
+
+-1
+
+2
+
+Combi-bolter [TIR RAPIDE 2]
+
+24"
+
+2
+
+2+
+
+4
+
+0
+
+1
+
+BASE : Frappe en Profondeur, Meneur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+7
+
+2+
+
+10
+
+-2
+
+2
+
+Mêlée
+
+3
+
+2+
+
+6
+
+-2
+
+2
+
+Point Final et gantelet énergétique
+[BLESSURES DÉVASTATRICES]
+
+Servo-harnais [ATTAQUES BONUS, ANTI-VÉHICULE 2+]
+
+FACTION : Sombres Pactes
+Destruction Tête Baissée : À chaque attaque d’une figurine
+de cette unité qui cible l’unité ennemie éligible la plus proche,
+améliorez de 1 la caractéristique de Pénétration d’Armure
+de l’attaque.
+Architecte de la Ruine : Au début de la bataille, choisissez
+1 unité de l’armée adverse comme ennemi haï de be cette
+figurine. À chaque attaque de cette figurine qui cible son
+ennemi haï, vous pouvez relancer le jet de Blessure. Chaque
+fois que l’ennemi haï de cette figurine est détruit, vous
+pouvez choisir une nouvelle unité de l’armée adverse comme
+ennemi haï de cette figurine.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Chaos, Chaos Universel,
+Terminator, Kravek Morne
+
+MOTS-CLÉS DE FACTION :
+Heretic Astartes
+
+KRAVEK MORNE
+Individu inflexible et concentré sur sa tâche, le Forgeguerre Kravek Morne
+est une arme vivante au service du Primarque Démon Perturabo. Doué d’une
+volonté assez puissante pour dominer même les déments Obliterators et
+Mutilators, il mène l’assaut de monstrueux guerriers d’élite pour éventrer
+les lignes ennemies et les portes des forteresses.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune
+
+■ 1 Kravek Morne – Héros Épique
+Cette figurine est équipée de : conflagrateur ; combi-bolter ;
+servo-harnais ; Point Final et gantelet énergétique.
+
+MENEUR
+Cette figurine peut être attachée aux unités
+suivantes : Escouade Terminator du Chaos,
+Mutilators, Obliterators.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Chaos, Chaos Universel,
+Terminator, Kravek Morne
+
+MOTS-CLÉS DE FACTION :
+Heretic Astartes
+
+MUTILATORS
+M
+
+T
+
+SV
+
+W
+
+LD
+
+OC
+
+5"
+
+7
+
+2+
+
+5
+
+6+
+
+2
+
+5+
+
+INVULNERABLE SAVE
+
+MELEE WEAPONS
+Fleshmetal weapons - clawed sweeps
+Fleshmetal weapons - rending strikes
+Fleshmetal weapons - thunderous blows
+
+RANGE
+
+A
+
+WS
+
+S
+
+AP
+
+D
+
+ABILITIES
+
+Melee
+Melee
+Melee
+
+6
+4
+2
+
+3+
+3+
+3+
+
+6
+9
+12
+
+-2
+-3
+-4
+
+1
+3
+D6+2
+
+CORE: Deep Strike
+FACTION: Dark Pacts
+Crushing Charge: You can re-roll charge rolls made for this
+unit, and each time this unit makes a Charge move, select
+one enemy unit and roll one D6 for each model in this unit
+that is within Engagement Range of that unit: for each 4+, that
+enemy unit suffers D3 mortal wounds.
+
+Before selecting targets for this weapon, select one of its profiles to make attacks with.
+
+KEYWORDS: Infantry, Chaos, Daemon, Mutilators
+
+FACTION KEYWORDS:
+Heretic Astartes
+
+MUTILATORS
+The grotesque, warp-saturated forms of Mutilators shift at will,
+sprouting oversized close-combat weapons and mutant siege
+appendages depending on the foes they face. Bursting from amidst
+coruscating teleportation flares, the hulking brutes charge headlong
+into their shocked victims to butcher everything within arm’s reach.
+
+WARGEAR OPTIONS
+
+UNIT COMPOSITION
+
+■ None
+
+■ 3 Mutilators
+Every model is equipped with: 1 fleshmetal weapons.
+
+KEYWORDS: Infantry, Chaos, Daemon, Mutilators
+
+FACTION KEYWORDS:
+Heretic Astartes
+
+PROFANATEUR
+M
+
+E
+
+12" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+18
+
+6+
+
+5
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Obusier Hadès [DÉFLAGRATION]
+
+48"
+
+D6+3
+
+3+
+
+10
+
+-1
+
+3
+
+Destructeur à ectoplasma [DÉFLAGRATION]
+
+36"
+
+D6
+
+3+
+
+12
+
+-3
+
+3
+
+BASE : Destruction Néfaste D6
+
+Canon Excruciator
+
+36"
+
+6
+
+3+
+
+6
+
+-1
+
+2
+
+Découpeurs à magma [FUSION 2]
+
+12"
+
+2
+
+3+
+
+9
+
+-4
+
+D6
+
+Conflagrateur lourd [IGNORE LE COUVERT, TORRENT]
+
+12"
+
+D6+3
+
+N/A
+
+7
+
+-2
+
+2
+D6+1
+
+Canon laser Hadès
+Autocanon faucheur lourd
+[BLESSURES DÉVASTATRICES, TOUCHES SOUTENUES 1]
+
+Lance-missiles lourd – Krak
+Lance-missiles lourd – Frag [DÉFLAGRATION]
+
+ARMES DE MÊLÉE
+Pinces cisailleuses – frappe
+Pinces cisailleuses – balayage
+Électrofléau [ATTAQUES BONUS, TOUCHES SOUTENUES 2]
+
+48"
+
+2
+
+3+
+
+12
+
+-3
+
+48"
+
+4
+
+3+
+
+9
+
+-1
+
+3
+
+48"
+48"
+
+2
+2D6
+
+3+
+3+
+
+10
+5
+
+-2
+-1
+
+D6+1
+1
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+Mêlée
+
+5
+10
+5
+
+3+
+3+
+3+
+
+16
+6
+12
+
+-3
+-2
+-2
+
+D6+1
+1
+2
+
+FACTION : Sombres Pactes
+Marcheur Crapahuteur : Chaque fois que cette unité fait un
+mouvement Normal, d’Avance ou de Retraite, elle peut passer
+à travers les figurines (figurines Titanesques exclues) et
+les éléments de terrain. Ce faisant, elle peut passer à Portée
+d’Engagement des figurines ennemies, mais ne peut pas finir
+ce mouvement à Portée d’Engagement d’elles, et tout test
+de Fuite Désespérée est automatiquement réussi.
+Fourneau Infernal : Chaque fois que cette unité fait un
+Sombre Pacte, jusqu’à la fin de la phase, à chacune de ses
+attaques, relancez tout jet de Blessure de 1.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Démon, Profanateur
+
+MOTS-CLÉS DE FACTION :
+Heretic Astartes
+
+PROFANATEUR
+Création imposante qui foule le champ de bataille sur des pattes
+à pistons, les Profanateurs sont des Machines Démons possédées
+par des entités abominables. Les ennemis ne sont pas non plus
+à l’abri du Profanateur à distance, car ses canons monstrueux
+peuvent infliger des dommages terrifiants.
+
+OPTIONS D’ÉQUIPEMENT
+■ Cette figurine peut remplacer son obusier Hadès par 1 destructeur à ectoplasma.
+■ Cette figurine peut remplacer ses canons Excruciator 2 découpeurs à magma.
+■ Cette figurine peut remplacer son conflagrateur lourd par 1 des choix suivants :
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+■ Cette figurine peut remplacer son lance-missiles lourd par 1 des choix suivants :
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Démon, Profanateur
+
+ENDOMMAGÉ : 1-6 PV RESTANTS
+Tant que cette figurine a 1-6 PV restants, à chacune de ses
+attaques, soustrayez 1 au jet de Touche.
+
+COMPOSITION D’UNITÉ
+■ 1 Profanateur
+Cette figurine est équipée de : 1 obusier Hadès ; 2 canons
+Excruciator ; 1 lance-missiles lourd ; 1 conflagrateur lourd ;
+1 pinces cisailleuses.
+
+MOTS-CLÉS DE FACTION :
+Heretic Astartes
+
+HURON BLACKHEART
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+5
+
+3+
+
+5
+
+6+
+
+1
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+Lance-flammes lourd de la Griffe du Tyran
+[IGNORE LE COUVERT, PISTOLET, TORRENT]
+
+ARMES DE MÊLÉE
+Griffe du Tyran et arme énergétique exaltée
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+
+D6+2
+
+N/A
+
+6
+
+-1
+
+1
+
+BASE : Frappe en Profondeur, Insensible à la Douleur 5+,
+Meneur
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+6
+
+2+
+
+8
+
+-3
+
+3
+
+FACTION : Sombres Pactes
+Seigneur de Badab (Aura) : Tant qu’une unité d’Infanterie
+de l’Hereticus Astartes amie (unités Ébranlées et unités
+Damnées exclues) est à 6" de cette figurine, ajoutez 1 à la
+caractéristique de Contrôle d’Objectif des figurines de l’unité.
+Savoir de l’Hamadrya (Psychique) : Une fois par round
+de bataille, quand une unité ennemie finit un mouvement
+Normal, d’Avance ou de Retraite à 9" de l’unité de
+cette figurine, si l’unité de cette figurine n’est à Portée
+d’Engagement d’aucune unité ennemie, elle peut faire
+un mouvement Normal de D3+3" maximum.
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Chaos, Chaos Universel,
+Huron Blackheart
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+HURON BLACKHEART
+Surnommé Tyran de Badab, Huron dirige les rapines de ses Red
+Corsairs avec la cruauté d’un roi pirate, toujours accompagné de
+son étrange Hamadrya. Sa Griffe du Tyran est une relique bionique
+dont les serres crépitantes éventrent les armures avant que l’unité
+incinératrice intégrée crache des gerbes de flammes sulfureuses.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 Huron Blackheart – Héros Épique
+Cette figurine est équipée de : Lance-flammes lourd de la
+Griffe du Tyran ; Griffe du Tyran et arme énergétique exaltée.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes : Élus,
+Escouade Terminator du Chaos, Légionnaires, Maîtres
+du Maelström, Pillards Red Corsairs
+
+MOTS-CLÉS : Infanterie, Personnage, Héros Épique, Chaos, Chaos Universel,
+Huron Blackheart
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+MAÎTRES DU MAELSTRÖM
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+4
+
+3+
+
+4
+
+6+
+
+1
+
+GARLON SOULEATER, GARREON LE
+MAÎTRE DES CADAVRES, KATAR GARRIX
+
+6"
+
+3
+
+4+
+
+3
+
+6+
+
+1
+
+CAPITAINE SARGOTTA,
+L’EXÉCUTRICE
+
+ARMES DE TIR
+Pistolet bolter Absolvor [PISTOLET]
+Pistolet bolter [PISTOLET]
+Pistolet laser [PISTOLET]
+Estropieur londaxien [ASSAUT]
+Clé Mentale [PRÉCISION, PSYCHIQUE]
+
+ARMES DE MÊLÉE
+Hache Finale [ANTI-PERSONNAGE 2+, PRÉCISION]
+Gantelet bionique
+Sceptre de force [PSYCHIQUE]
+Sabre énergétique
+Panoplie Reductor
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+12"
+12"
+18"
+12"
+
+1
+1
+1
+3
+1
+
+3+
+3+
+3+
+3+
+2+
+
+5
+4
+4
+4
+6
+
+-1
+-1
+-1
+-1
+-2
+
+2
+1
+1
+1
+D6+1
+
+BASE : Appui
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+Mêlée
+Mêlée
+Mêlée
+
+6
+1
+4
+4
+6
+
+2+
+2+
+2+
+3+
+3+
+
+6
+6
+6
+4
+4
+
+-2
+-2
+-2
+-2
+-2
+
+2
+2
+2
+1
+1
+
+FACTION : Sombres Pactes
+Échantillons de Choix : Tant que le Garreon le Maître des Cadavres
+de cette unité est sur le champ de bataille, à votre phase de
+Commandement, choisissez 1 des options suivantes : vous pouvez
+restituer 1 figurine détruite (sauf les figurines de Personnage)
+à cette unité, ou, si une ou plusieurs unités d’Infanterie de
+l’Hereticus Astartes de votre armée sont en dessous de leur
+Effectif Initial et sont à 3" de cette unité, vous gagnez 1PC.
+État-major de Flotte : Après que les deux joueurs ont déployé
+leur armée, si cette unité est sur le champ de bataille (ou
+dans un Transport dans lequel elle est embarquée et qui est
+sur le champ de bataille), choisissez jusqu’à trois unités de
+l’Hereticus Astartes de votre armée et redéployez-les. Ce
+faisant, vous pouvez placer ces unités en Réserve Stratégique,
+quel que soit le nombre d’unités s’y trouvant déjà.
+Razzia : Une fois par bataille, après que cette unité a fini un
+mouvement Normal, vous pouvez choisir 1 unité ennemie
+visible à 12" d’elle et jeter 1 D6 : sur 2+, l’unité ennemie subit
+D3+1 blessures mortelles.
+
+MOTS-CLÉS : Infanterie, Héros Épique, Grenades, Chaos, Chaos Universel,
+MAÎTRES DU MAELSTRÖM | GARLON SOULEATER : Psyker
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+MAÎTRES DU MAELSTRÖM
+Les lieutenants de Huron Blackheart ont la confiance de leur
+maître, une position privilégiée et tout aussi dangereuse. Quand
+ils se réunissent dans l’ombre du tyran, ils incarnent la cruauté, la
+ruse et la piraterie qui ont permis aux Red Corsairs d’amasser une
+si grande puissance dans le Maelström et au-delà.
+
+COMPOSITION D’UNITÉ
+■ 1 Garreon le Maître des Cadavres – Héros Épique
+■ 1 Garlon Souleater – Héros Épique
+■ 1 Katar Garrix – Héros Épique
+■ 1 Capitaine Sargotta – Héros Épique
+■ 1 L’Exécutrice – Héros Épique
+Garreon le Maître des Cadavres est équipé de : pistolet bolter
+Absolvor ; panoplie Reductor.
+Garlon Souleater est équipé de : Clé Mentale ; sceptre
+de force.
+Katar Garrix est équipé de : pistolet bolter ; Hache Finale.
+La Capitaine Sargotta est équipée de : pistolet laser ;
+sabre énergétique.
+L’Exécutrice est équipée de : Estropieur londaxien ;
+gantelet bionique.
+
+MOTS-CLÉS : Infanterie, Héros Épique, Grenades, Chaos, Chaos Universel,
+MAÎTRES DU MAELSTRÖM | GARLON SOULEATER : Psyker
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+PILLARDS RED CORSAIRS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+4
+
+3+
+
+3
+
+6+
+
+2
+
+ARMES DE TIR
+Pistolet bolter [PISTOLET]
+Bolter
+Lance-flammes léger [IGNORE LE COUVERT, PISTOLET,
+TORRENT]
+Fuseur [FUSION 2]
+
+ARMES DE MÊLÉE
+Gantelet énergétique
+Lame d’écumeur
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+24"
+
+1
+2
+
+3+
+3+
+
+4
+4
+
+0
+0
+
+1
+1
+
+BASE : Infiltrateurs
+
+12"
+
+D6
+
+N/A
+
+3
+
+0
+
+1
+
+FACTION : Sombres Pactes
+
+12"
+
+1
+
+3+
+
+9
+
+-4
+
+D6
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+
+3
+4
+
+3+
+3+
+
+8
+5
+
+-2
+-1
+
+2
+1
+
+Preneurs de Trophées : La première fois que cette unité
+détruit une unité ennemie, jusqu’à la fin de la bataille,
+tant que cette unité n’est pas Ébranlée, ajoutez 1 à la
+caractéristique de Contrôle d’Objectif de ses figurines.
+
+MOTS-CLÉS : Infanterie, Grenades, Chaos, Pillards Red Corsairs
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+PILLARDS RED CORSAIRS
+Impitoyables et cruels, même selon la norme des Space Marines
+renégats, les Pillards Red Corsairs excellent dans les attaques de
+harcèlement. Ils combattent avec une brutalité rusée, en mutilant
+leurs victimes pour faire des prisonniers ou en dépouillant des
+ennemis avant même qu’ils aient rendu leur dernier soupir.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Le Champion Pillard Red Corsair peut remplacer son pistolet bolter par 1 lance-flammes léger.
+■ Par tranche de 5 figurines dans cette unité :
+◦ 1 Pillard Red Corsair peut remplacer son bolter par 1 fuseur
+◦ 1 Pillard Red Corsair peut remplacer sa lame d’écumeur par 1 gantelet énergétique
+
+■ 1 Champion Pillard Red Corsair
+■ 4-9 Pillards Red Corsairs
+Chaque figurine est équipée de : bolter ; pistolet bolter ;
+lame d’écumeur.
+
+UNITÉ ATTACHÉE
+Si une unité de Personnage de votre armée avec l’aptitude
+Meneur peut être attachée à une unité de Légionnaires, elle
+peut être attachée à cette unité à la place.
+
+MOTS-CLÉS : Infanterie, Grenades, Chaos, Pillards Red Corsairs
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+CAPITAINE-ÉCUMEUR RED CORSAIR
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+4
+
+3+
+
+5
+
+6+
+
+1
+
+4+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+Pistolet bolter [PISTOLET]
+Pistolet à plasma – standard [PISTOLET]
+Pistolet à plasma – surcharge [À RISQUE, PISTOLET]
+
+ARMES DE MÊLÉE
+Masse énergétique
+Épée énergétique [TOUCHES SOUTENUES 1]
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+12"
+12"
+
+1
+1
+1
+
+2+
+2+
+2+
+
+4
+7
+8
+
+0
+-2
+-3
+
+1
+1
+2
+
+BASE : Infiltrateurs, Meneur
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+
+5
+7
+
+2+
+2+
+
+5
+5
+
+-2
+-2
+
+2
+1
+
+Pillard Brutal : Chaque fois que l’unité de cette figurine finit
+un mouvement de Charge, jusqu’à la fin du tour, ajoutez 1 à
+la caractéristique de Force des armes de mêlée dont cette
+figurine est équipée et améliorez de 1 les caractéristiques de
+Pénétration d’Armure de ces armes.
+
+FACTION : Sombres Pactes
+
+La Raison du Pillard : Quand cette unité déclare une charge,
+si une unité ennemie à portée d’un objectif est à 12" ou
+moins de cette unité, vous pouvez utiliser cette aptitude.
+Dans ce cas :
+■ Cette unité peut relancer ce jet de charge.
+■ Cette unité doit finir ce mouvement de charge engagée
+avec une ou plusieurs de ces unités ennemies.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Capitaine-écumeur Red Corsair
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+CAPITAINE-ÉCUMEUR RED CORSAIR
+Seigneurs et lieutenants renégats, les Capitaines-écumeurs des Red
+Corsairs sont les maîtres de la guerre sournoise. Ils combinent l’acuité
+stratégique des commandants space marines loyalistes avec la fourberie
+de l’Hereticus Astartes, et exploitent la moindre faiblesse de leurs ennemis
+pour ne laisser aucun survivant.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Cette figurine peut remplacer son épée énergétique par 1 masse énergétique.
+■ Cette figurine peut être équipée de 1 pistolet à plasma.
+
+■ 1 Capitaine-écumeur Red Corsair
+Cette figurine est équipée de : pistolet bolter ;
+épée énergétique.
+
+MENEUR
+Cette figurine peut être attachée aux unités suivantes :
+Élus, Légionnaires, Pillards Red Corsairs
+
+MOTS-CLÉS : Infanterie, Personnage, Chaos, Capitaine-écumeur Red Corsair
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+GRIFFE NÉMÉSIS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+4
+
+3+
+
+2
+
+6+
+
+1
+
+ARMES DE TIR
+Pistolet bolter [PISTOLET]
+Bolter
+Lance-flammes [IGNORE LE COUVERT, TORRENT]
+Bolter lourd [LOURD, TOUCHES SOUTENUES 1]
+Fuseur [FUSION 2]
+Lance-missiles – Frag [DÉFLAGRATION, LOURD]
+Lance-missiles – Krak [LOURD]
+Fusil à plasma – standard [TIR RAPIDE 1]
+Fusil à plasma – surcharge [À RISQUE, TIR RAPIDE 1]
+Pistolet à plasma – standard [PISTOLET]
+Pistolet à plasma – surcharge [À RISQUE, PISTOLET]
+
+ARMES DE MÊLÉE
+Arme maudite
+Épée tronçonneuse Astartes
+Arme de corps à corps
+Lame tronçonneuse nostramienne [TOUCHES SOUTENUES 1]
+Vouge tronçonneur nostramien [TOUCHES SOUTENUES 1]
+Paire d’armes maudites [JUMELÉ]
+Gantelet énergétique
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+24"
+12"
+36"
+12"
+48"
+48"
+24"
+24"
+12"
+12"
+
+1
+2
+D6
+3
+1
+D6
+1
+1
+1
+1
+1
+
+3+
+3+
+N/A
+4+
+3+
+4+
+4+
+3+
+3+
+3+
+3+
+
+4
+4
+4
+5
+9
+4
+9
+7
+8
+7
+8
+
+0
+0
+0
+-1
+-4
+0
+-2
+-2
+-3
+-2
+-3
+
+1
+1
+1
+2
+D6
+1
+D6
+1
+2
+1
+2
+
+BASE : Discrétion
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+Mêlée
+Mêlée
+Mêlée
+Mêlée
+Mêlée
+
+4
+4
+3
+5
+4
+4
+3
+
+3+
+3+
+3+
+3+
+3+
+3+
+3+
+
+5
+4
+4
+4
+8
+5
+8
+
+-2
+-1
+0
+-1
+-2
+-2
+-2
+
+1
+1
+1
+1
+1
+1
+2
+
+FACTION : Sombres Pactes
+Visions de Souffrance (Psychique) : À chaque attaque d’une
+figurine de cette unité qui cible une unité ennemie qui est en
+dessous de son Effectif Initial, ajoutez 1 au jet de Touche. Si
+l’unité ennemie est En Dessous de son Demi-effectif, ajoutez
+1 au jet de Blessure également.
+
+APTITUDES D’ÉQUIPEMENT
+Mange-voix : Les unités ennemies (Monstres et Véhicules
+exclus) ne peuvent pas être ciblées par des Stratagèmes tant
+qu’elles sont à Portée d’Engagement de l’unité du porteur.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Psyker, Chaos, Grenades, Griffe Némésis
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+GRIFFE NÉMÉSIS
+Les Griffes Némésis sont des escouades de Night Lords consumés
+par le sadisme et le besoin de tuer, employées comme troupes de
+terreur par les divers seigneurs de guerre du Chaos de la galaxie.
+Ces tueurs psychopathes usent d’un arsenal effroyable et d’équipement macabre pour instiller la peur et infliger une mort violente.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Le Visionnaire peut remplacer son pistolet bolter ■ 1 Légionnaire peut remplacer son bolter par un
+des choix suivants :
+par 1 pistolet à plasma.
+◦ 1 lance-flammes
+■ Le Visionnaire peut remplacer sa lame tronçonneuse nostramienne par 1 des choix suivants :
+◦ 1 fuseur
+◦ 1 arme maudite
+◦ 1 fusil à plasma
+◦ 1 gantelet énergétique
+■ Jusqu’à quatre Légionnaires peuvent chacun
+remplacer leur bolter par 1 des choix suivants
+■ Chaque Légionnaire (n’importe quel nombre)
+(chaque choix doit être différent) :
+peut remplacer son bolter par 1 épée
+tronçonneuse Astartes.
+◦ 1 arme maudite
+■ Si cette unité inclut 10 figurines, 1 Légionnaire
+◦ 1 vouge tronçonneur nostramien
+peut remplacer son bolter par un des choix
+◦ 1 paire d’armes maudites
+suivants :
+◦ 1 mange-voix et 1 épée tronçonneuse Astartes
+◦ 1 bolter lourd
+◦ 1 lance-missiles
+
+■ 1 Visionnaire
+■ 4-9 Légionnaires
+
+MOTS-CLÉS : Infanterie, Psyker, Chaos, Grenades, Griffe Némésis
+
+Le Visionnaire est équipé de : pistolet bolter ;
+lame tronçonneuse nostramienne.
+Chaque Légionnaire est équipé de : pistolet bolter ; bolter ;
+arme de corps à corps.
+
+UNITÉ ATTACHÉE
+Si une unité de Personnage de votre armée avec l’aptitude
+Meneur (Héros Épiques exclus) peut être attachée à une
+unité de Légionnaires, elle peut être attachée à cette unité
+à la place.
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+RAPACES
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+4
+
+3+
+
+2
+
+6+
+
+1
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+12"
+12"
+12"
+12"
+12"
+24"
+24"
+
+1
+D6
+1
+1
+1
+1
+1
+
+3+
+N/A
+3+
+3+
+3+
+3+
+3+
+
+4
+4
+9
+7
+8
+7
+8
+
+0
+0
+-4
+-2
+-3
+-2
+-3
+
+1
+1
+D6
+1
+2
+1
+2
+
+BASE : Frappe en Profondeur
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Arme maudite
+Épée tronçonneuse Astartes
+Arme de corps à corps
+Arme de mêlée lourde
+Mutations
+
+Mêlée
+Mêlée
+Mêlée
+Mêlée
+Mêlée
+
+4
+4
+3
+3
+4
+
+3+
+3+
+3+
+3+
+3+
+
+5
+4
+4
+8
+5
+
+-2
+-1
+0
+-2
+-2
+
+1
+1
+1
+2
+1
+
+Pistolet bolter [PISTOLET]
+Lance-flammes [IGNORE LE COUVERT, TORRENT]
+Fuseur [FUSION 2]
+Pistolet à plasma – standard [PISTOLET]
+Pistolet à plasma – surcharge [À RISQUE, PISTOLET]
+Fusil à plasma – standard [TIR RAPIDE 1]
+Fusil à plasma – surcharge [À RISQUE, TIR RAPIDE 1]
+
+FACTION : Sombres Pactes
+Effrayant (Aura) : Tant qu’une unité ennemie est à 6"
+de cette unité, chaque fois que l’unité ennemie fait un
+test d’Ébranlement ou de Commandement, soustrayez 1
+au résultat.
+Assaut Terrifiant : Au début de la phase de Combat, chaque
+unité ennemie à Portée d’Engagement d’une ou plusieurs
+unités ayant cette aptitude doit faire un test d’Ébranlement.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Vol, Réacteur Dorsal, Grenades, Chaos, Rapaces
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+RAPACES
+Sous-culture des guerriers du ciel qui a su traverser les frontières
+des Légions, les Rapaces sont tels des oiseaux de proie et unis
+dans le frisson se la chasse. Dans un cri strident amplifié pour
+terroriser leur proie, ils fondent comme des météores, avant de
+faire pleuvoir les coups d’épée et les tirs d’armes de poing.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Le Champion Rapace peut remplacer son pistolet ■ Jusqu’à 2 Rapaces peuvent chacun remplacer
+leur épée tronçonneuse Astartes par 1 des
+bolter par 1 pistolet à plasma.
+options suivantes (vous ne pouvez pas choisir
+■ Le Champion Rapace peut remplacer son épée
+la même option plus d’une fois) :
+tronçonneuse Astartes par 1 des choix suivants :
+◦ 1 lance-flammes et 1 arme de corps à corps
+◦ 1 arme maudite
+
+■ 1 Champion Rapace
+
+◦ 1 arme de mêlée lourde
+■ Par tranche de 5 figurines dans cette unité,
+jusqu’à 2 Rapaces peuvent chacun remplacer
+leur pistolet bolter par 1 pistolet à plasma (les
+épées tronçonneuses Astartes de ces figurines
+ne peuvent pas être remplacées).
+■ Par tranche de 5 figurines dans cette unité,
+jusqu’à 2 Rapaces peuvent chacun remplacer
+leur épée tronçonneuse Astartes par 1 arme
+de mêlée lourde.
+■ Par tranche de 5 figurines dans cette
+unité, 1 Rapace peut remplacer son épée
+tronçonneuse Astartes par 1 mutations.
+
+■ 4-9 Rapaces
+Chaque figurine est équipée de : pistolet bolter ;
+épée tronçonneuse Astartes.
+
+◦ 1 fuseur et 1 arme de corps à corps
+◦ 1 fusil à plasma et 1 arme de corps à corps
+■ Si cette unité inclut 10 figurines, jusqu’à
+2 Rapaces supplémentaires peuvent chacun
+remplacer leur épée tronçonneuse Astartes par
+1 des options suivantes (vous ne pouvez pas
+choisir la même option plus d’une fois) :
+◦ 1 lance-flammes et 1 arme de corps à corps
+◦ 1 fuseur et 1 arme de corps à corps
+◦ 1 fusil à plasma et 1 arme de corps à corps
+
+MOTS-CLÉS : Infanterie, Vol, Réacteur Dorsal, Grenades, Chaos, Rapaces
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+SERRES DU WARP
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+12"
+
+4
+
+3+
+
+2
+
+6+
+
+1
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE MÊLÉE
+Griffes warp [JUMELÉ]
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Mêlée
+
+4
+
+3+
+
+5
+
+-2
+
+1
+
+BASE : Frappe en Profondeur
+FACTION : Sombres Pactes
+Frappe Warp : À la fin de la phase de Combat, si cette unité
+a détruit une ou plusieurs unités ennemies à cette phase et
+n’est à Portée d’Engagement d’aucune unité ennemie, vous
+pouvez retirer cette unité du champ de bataille et la placer
+en Réserve Stratégique.
+
+MOTS-CLÉS : Infanterie, Vol, Réacteur Dorsal, Grenades, Chaos, Démon,
+Serres du Warp
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+SERRES DU WARP
+Apparaissant souvent de l’immaterium, nimbés de flammes impies
+et cuirassés d’armures ayant adopté un aspect démoniaque, les
+Serres du Warp sont des guerriers corrompus plus encore que
+les autres. Ce sont des assassins aéroportés, dont les griffes
+enflammées découpent les armures comme la trame de la réalité.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ Aucune.
+
+■ 1 Champion Serre du Warp
+■ 4-9 Serres du Warp
+Chaque figurine est équipée de : griffes warp.
+
+MOTS-CLÉS : Infanterie, Vol, Réacteur Dorsal, Grenades, Chaos, Démon,
+Serres du Warp
+
+MOTS-CLÉS DE FACTION :
+Hereticus Astartes
+
+SPACE MARINES DU CHAOS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu de
+tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+
+DÉTACHEMENT DE CULTE DU CHAOS
+Détachement Culte du Chaos, Section Mots-clés
+Remplacez par :
+“Les unités ESCOUADE DE GARDES RENÉGATS de votre armée gagnent
+le mot-clé LIGNE.”
+Optimisation Prescience du Warp
+Remplacez par :
+“Figurine APÔTRE NOIR ou DAMNÉE seulement. Tant que le porteur mène
+une unité avec l’aptitude Éclaireurs 6", toutes les figurines de l’unité du
+porteur ont l’aptitude Éclaireurs 6".”
+
+DÉTACHEMENT D'IMPOSTEURS
+Soul Link Enhancement
+Change to:
+‘HERETIC ASTARTES INFANTRY model only. (Once per battle, per army)
+At the start of the first battle round, you can use this ability. If you do,
+select one other friendly HERETIC ASTARTES CHARACTER model: that
+model is soul-linked until the end of the battle. When this model is
+destroyed, if a friendly soul-linked model is on the battlefield, at the
+end of the phase, set this model back up on the battlefield as close
+as possible to where it was destroyed, unengaged, with 3 wounds
+remaining, and that friendly model is no longer soul-linked.’
+Optimisation Fausseté, troisième phrase
+Remplacez par :
+“Dans ce cas, à 1 de vos phases de Mouvement, vous pouvez choisir
+une figurine d’une unité de LÉGIONNAIRE ou d’ÉLUS amie à laquelle
+il reste au moins deux figurines et qui est sur le champ de bataille
+(unités Attachées exclues).”
+Scrambled Coordinates Stratagem, Effect Section
+Change to:
+‘Start of your opponent’s Movement phase.’
+Stratagème Poursuite Acharnée, section Cible
+Remplacez 9" par 8"
+
+DÉTACHEMENT DE SERRES DE LA TERREUR
+Stratagème Descente Hurlante, section Effet
+Remplacez par :
+“Placez votre unité n’importe où sur le champ de bataille à plus de 6"
+à l’horizontale des unités ennemies, mais jusqu’à la fin du tour, elle
+n’est pas éligible pour déclarer une charge. Puis choisissez une unité
+INFANTERIE ou MONTÉE ennemie à 9" ou moins et visible de votre unité :
+cette unité ennemie doit faire un test d’Ébranlement.”
+
+DÉTACHEMENT D’OST DE SIÈGE AFFREMARTEL
+Stratagème Poliorcétique Section Effet
+Remplacez par :
+“Jusqu’à la fin de la phase, chaque fois qu’une unité ennemie choisit une
+unité comme cible d’une charge, soustrayez 1 au jet de Charge (cela ne
+peut se cumuler avec aucun autre modificateur à ce jet de Charge).”
+
+DÉTACHEMENT DE ZÉLOTES PACTISANTS
+Règle de Détachement Marques du Chaos, Restrictions
+Ajoutez la puce suivante :
+“• Une unité peut embarquer dans (ou commencer la bataille embarquée
+dans) un TRANSPORT seulement si ces deux unités ont le même mot-clé
+de la liste ci-dessus.”
+Section Restrictions
+Remplacez par :
+“Une unité de PERSONNAGE/HÉROS ÉPIQUE peut être attaché à une unité
+seulement si les deux unités partagent le même mot-clé de la liste ci-dessus.”
+
+DÉTACHEMENT DE PILLARDS RENÉGATS
+Stratagème Entêtement Indéfectible, section Effet
+Remplacez par :
+“Jusqu’à ce que l’unité attaquante a fini de faire ses attaques, chaque
+fois qu’une attaque cible votre unité, dégradez de 1 la caractéristique
+de Pénétration d’Armure de cette attaque.”
+
+DÉTACHEMENT DE MEUTE DE FORGE DES ÂMES
+Stratagème Frénésie Nourricière, section Cible
+Remplacez par : “Une unité de VEHICULE DÉMON HERETICUS ASTARTES ou
+de VASHTORR L'ARKIFANE de votre armée qui est à Portée d’Engagement
+de l’unité ennemie.”
+Stratagème Ravages Irrésistibles, section Cible
+Remplacez par : “Une unité de VEHICULE DÉMON HERETICUS ASTARTES ou
+de VASHTORR L'ARKIFANE de votre armée qui n’a pas été choisie pour se
+déplacer ou charger à cette phase.”
+Stratagème Poursuite Prédatrice, section Cible
+Remplacez par : “Une unité de VEHICULE DÉMON HERETICUS ASTARTES ou
+de VASHTORR L'ARKIFANE de votre armée qui est à 8" de l’unité ennemie
+et à Portée d’Engagement d’aucune unité ennemie.”
+
+DÉTACHEMENT DE VÉTÉRANS DE LA LONGUE GUERRE
+Optimisation Ivres de Vengeance
+Remplacez par :
+“Figurine HERETICUS ASTARTES seulement (figurines DAMNÉES exclues).
+L’unité du porteur est éligible pour tirer et déclarer une charge à un
+tour où elle a Battu en Retraite. Chaque fois qu’une figurine de l’unité
+du porteur fait une attaque qui cible votre objet de haine, si l’unité
+du porteur a Battu en Retraite à ce tour, ajoutez 1 au jet de Touche, et
+chaque fois que vous choisissez votre objet de haine comme cible de la
+charge de l’unité du porteur, ajoutez 1 au jet de Charge.”
+Stratagème Porteurs de Désespoir, Coût du stratagème et section Quand
+• Coût en CP : remplacez par “1PC”.
+• Section Quand : remplacez par “À la phase de Combat.”
+Stratagème Expérience Millénaire
+Remplacez 9” par 8”
+Stratagème Mépris Manifeste, section Effet
+Remplacez par :
+“Jusqu'à ce que l'unité attaquante ait fini de faire ses attaques, chaque
+fois qu'une attaque cible votre unité, dégradez de 1 la caractéristique de
+Pénétration d'Armure de cette attaque.”
+
+FICHES TECHNIQUES
+Modifiez les caractéristiques d’unités ci-dessous comme suit :
+MODIF.
+
+UNITÉS
+
+E6
+
+Abaddon le Fléau, Motards du Chaos, Seigneur du Chaos en Armure
+Terminator, Escouade Terminator du Chaos, Huron Blackheart, Kravek
+Morne, Sorcier en Armure Terminator
+
+E5
+
+Seigneur du Chaos, Seigneur du Chaos à Réacteur Dorsal, Élus, Cypher,
+Apôtre Noir, Fabius Bile, Haarken Worldclaimer, Légionnaires, Maître des
+Exécutions, Maître de la Possession, Maîtres du Maelström : Garreon le
+Maître des Cadavres, Maîtres du Maelström : Garlon Souleater, Maîtres du
+Maelström : Katar Garrix, Griffe Némésis, Rapaces, Pillards Red Corsairs,
+Capitaine-écumeur Red Corsair, Sorcier, Techmancien, Serres du Warp
+
+PV 3
+
+Havocs
+
+Modifiez les caractéristiques d’armes ci-dessous comme suit :
+ARME
+Épée Tronçonneuse
+Astartes
+
+Pistolet Bolter
+
+Bolter
+
+Combi-bolter
+
+Arme Combinée
+
+MODIF.
+F5
+
+F5
+PA -1
+
+F5
+PA -1
+
+F5
+PA -1
+
+F5
+PA -1
+
+UNITÉS
+Motards du Chaos, Chaos Lord, Havocs,
+Légionnaires, Griffe Némésis, Rapaces
+Motards du Chaos, Seigneur du Chaos à Réacteur
+Dorsal, Élus, Apôtre Noir, Havocs, Légionnaires,
+Seigneur de la Discorde sur Métarôdeur, Maître des
+Exécutions, Maître de la Possession, Maîtres du
+Maelström, Griffe Némésis, Rapaces, Pillards Red
+Corsairs, Capitaine-écumeur Red Corsair, Sorcier
+Élus, Havocs, Légionnaires, Griffe Némésis, Pillards
+Red Corsairs
+Motards du Chaos, Land Raider du Chaos, Seigneur
+du Chaos en Armure Terminator, Predator
+Annihilator du Chaos, Predator Destructor du
+Chaos, Rhino du Chaos, Terminators du Chaos,
+Vindicator du Chaos, Métabrutus, Kravek Morne,
+Sorcier en Armure Terminator
+Motards du Chaos, Land Raider du Chaos, Seigneur
+du Chaos en Armure Terminator, Predator
+Annihilator du Chaos, Predator Destructor du Chaos,
+Rhino du Chaos, Terminators du Chaos, Vindicator
+du Chaos, Élus, Sorcier en Armure Terminator
+
+Arme de Corps à Corps
+
+F5
+
+Motards du Chaos, Havocs, Légionnaires, Griffe
+Némésis, Rapaces
+
+Pistolet Bolter de
+Cypher (tir et mêlée)
+
+F5
+
+Cypher
+
+Hideuses Mutations
+
+F6
+
+Possédés
+
+Lame Tronçonneuse
+Nostramienne
+
+F5
+
+Griffe Némésis
+
+Abaddon le Fléau, Seigneur du Chaos, Seigneur du Chaos en
+Armure Terminator, Seigneur du Chaos à Réacteur Dorsal, Haarken
+Worldclaimer, Prince Démon de l’Hereticus Astartes, Prince Démon
+Ailé de l’Hereticus Astartes, Huron Blackheart, Kravek Morne,
+Seigneur de la Discorde sur Métarôdeur, Capitaine-écumeur Red
+Corsair, Vashtorr l’Arkifane – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Seigneur du Chaos, Seigneur du Chaos en armure Terminator,
+Seigneur du Chaos à Réacteur Dorsal – Aptitude Seigneur du Chaos
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Abaddon le Fléau, Aptitude Sombre Destinée
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Maître des Exécutions, Section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”.
+Land Raider du Chaos, Predator Annihilator du Chaos, Predator
+Destructor du Chaos, Rhino du Chaos, Vindicator du Chaos, Seigneur
+des Crânes de Khorne et Couronne de Noctilithe – Section Mots-clés
+Ajoutez “CHÂSSIS”.
+Métadrak
+▪ Profil : Remplacez le M par 12" et le CO par “0”.
+▪ Mots-clés : Retirez “AÉRODYNE”.
+Abaddon, Aptitude Sombre Destinée
+Remplacez par :
+“Chaque fois que l’unité de cette figurine fait un Sombre Pacte et réussit
+le jet de commandement afférent, si le résultat du test est 7+, vous
+gagnez 1PC.”
+Cultistes Maudits, Aptitude Horde Hurlante
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie a tiré, si une ou
+plusieurs figuries de cette unité ont été détruites à cause de ces attaques,
+cette unité peut faire un mouvement d'élan de D6" maximum.”
+Cypher, Aptitude Agent de la Discorde
+Remplacez par :
+“Agent de la Discorde : Une fois par tour, quand votre adversaire
+cible une unité de son armée à 12" ou moins de cette figurine avec un
+stratagème, vous pouvez utiliser cette aptitude. Dans ce cas, augmentez
+de 1PC le coût en PC de cette utilisation de ce stratagème.”
+Fabius Bile, Aptitude Chirurgeon
+Remplacez par :
+“La première fois que la figurine FABIUS BILE de cette unité est détruite,
+à la fin de la phase, jetez 1 D6 : sur 2+, replacez-la sur le champ de
+bataille, aussi près que possible de là où elle a été détruite et hors de
+Portée d’Engagement des figurines ennemies, avec tous ses PV initiaux.”
+Seigneur du Chaos en Armure Terminator, section Mots-clés
+Ajoutez “SEIGNEUR DU CHAOS”.
+Rhino du Chaos, Options d’Équipement
+Remplacez la deuxième puce par :
+“• Cette figurine peut être équipée de 1 lanceur Havoc ou remplacer
+1 combi-bolter par 1 lanceur Havoc.”
+
+Predator Annihilator du Chaos, Aptitude Annihilator
+Remplacez par :
+“À chaque attaque de tir de cette figurine allouée à une figurine de
+MONSTRE ou de VÉHICULE, vous pouvez relancer le jet de Dégâts.”
+Predator Destructor du Chaos, Armes de Mêlée, Chenilles Blindées
+Remplacez la CC par “4+”.
+Prince Démon de l’Hereticus Astartes, Section Aptitudes
+Ajoutez ce qui suit :
+“Seigneur du Chaos : Tant que cette figurine est à 3" ou moins d’une ou
+plusieurs unités d’INFANTERIE de l’HERETICUS ASTARTES amies, elle a
+l’aptitude Agent Solitaire.”
+Seigneur de la Discorde sur Métarôdeur
+• Caractéristique de Mouvement : Remplacez par 14".
+• Sauvegarde invulnérable : Remplacez par 4+.
+• Aptitude Corrompre l’Esprit de la Machine : Remplacez par “Au début
+de votre phase de Tir, choisissez une unité de VÉHICULE ennemie visible
+à 12" ou moins de cette figurine et jetez 1 D6  : sur 2-3, l’unité ennemie
+subit D3 blessures mortelles ; sur 4-5, l’unité ennemie subit 3 blessures
+mortelles ; sur 6, l’unité ennemie subit D3+3 blessures mortelles.”
+• Aptitude Voleur d’Esprit : Remplacez par “Au début de votre phase
+de Tir, choisissez une unité de VÉHICULE ennemie visible. Jusqu’à la fin
+de la phase, à chaque attaque d’une figurine de l’HERETICUS ASTARTES
+qui cible cette unité ennemie, relancez tout jet de Blessure de 1.”
+• Profil de vouge tronçonneur empaleur : remplacez par :
+Vouge Tronçonneur Empaleur [LANCE]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+2+
+
+8
+
+-3
+
+3
+
+Obliterators, Aptitude Puissance de Feu de Faille Warp
+Remplacez par :
+“Puissance de Feu de Faille Warp (Une fois par bataille, par unité) :
+À votre phase de Tir, quand cette unité est choisie pour tirer, vous
+pouvez utiliser cette aptitude. Dans ce cas, les attaques de tir de cette
+unité ont [TIR INDIRECT].”
+Vashtorr l'Arkifane
+• Section Aptitudes : ajoutez “Machines Démons Inféodées : Tant
+que cette figurine est à 3" ou moins d’une ou plusieurs unités de
+VÉHICULES DÉMON amies, elle a l’aptitude Agent Solitaire.”
+• Aptitude Réordonner la Réalité : Remplacez par “Chaque fois qu’une
+unité ennemie à 18" ou moins de cette figurine cible cette dernière,
+soustrayez 1 au jet de Touche et, jusqu’à la fin de la phase, les armes de
+tir de l’unité ennemie ont l’aptitude [À RISQUE].”
+• Aptitude Mécanismes Impies : Remplacez par “Tant qu’une unité de
+VÉHICULE DÉMON est à 6" ou moins de cette figurine, ajoutez 2 à la carac­
+téristique de Force des armes dont sont équipées les figurines de l’unité.”
+• Profil d’arme du Marteau de Vashtorr : remplacez par :
+Marteau de Vashtorr - Frappe
+[ANTI-VÉHICULE 4+, BLESSURES DÉVASTATRICES]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+6
+
+2+
+
+14
+
+-3
+
+3
+
+Marteau de Vashtorr - Balayage
+[ANTI-VÉHICULE 4+, BLESSURES DÉVASTATRICES]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+12
+
+2+
+
+8
+
+-1
+
+2
+
+Serres du Warp, Aptitude Frappe Warp
+Remplacez par :
+“À la fin de la phase de Combat, si cette unité a détruit une ou plusieurs
+unités ennemies à cette phase et n’est à Portée d’Engagement d’aucune
+unité ennemie, vous pouvez retirer cette unité du champ de bataille et
+la placer en Réserve Stratégique.”
+Rhino du Chaos, Section Transport
+Remplacez par :
+“Cette figurine a une capacité de transport de 12 figurines d'INFANTERIE
+de l'HERETICUS ASTARTES. Elle ne peut pas transporter de figurines
+TERMINATOR, RÉACTEUR DORSAL, MUTILATORS, OBLITERATORS ou
+POSSÉDÉS.”
+Land Raider du Chaos, Section Transport
+Remplacez par :
+“Cette figurine a une capacité de transport de 12 figurines d'INFANTERIE
+de l'HERETICUS ASTARTES (figurines OBLITERATOR ou à RÉACTEUR DORSAL
+exclues). Chaque figurine de POSSÉDÉ, MUTILATOR et TERMINATOR occupe
+la place de 2 figurines.”
+Escouade de Gardes Renégats, Aptitude Force de Défense Dévoyée
+Remplacez par :
+“Tant que cette unité est à portée d'un objectif, elle a +1 en Sv contre les
+attaques de tir.”
+
+FAQ
+
+Q : Si j’utilise la règle Cultes des Dieux Sombres pour ajouter des Marines
+de la Peste à mon armée de Space Marines du Chaos, est-ce que
+l’aptitude Imprégné des Bienfaits de Nurgle des Marines de la Peste a un
+effet quelconque ?
+R : Non
+Q : Lorsque j’utilise l’Optimisation Lien entre les Âmes, est-ce que
+le porteur peut utiliser une aptitude de fiche technique qu’il gagne
+ainsi, même si cette aptitude a déjà été utilisée par une autre figurine
+de PERSONNAGE autant de fois que ses restrictions le permettent
+(ex. “une fois par bataille”, “une fois par phase”) ?
+R : Oui.
+Q : Lorsque j’utilise l’Optimisation Lien entre les Âmes, puis-je choisir une
+figurine de PERSONNAGE de mon armée qui n’est pas sur le champ de
+bataille ?
+R : Oui.
+Q : Mon PERSONNAGE avec l’Optimisation Lien entre les Âmes peut-il
+utiliser cette Optimisation en étant en Réserve/Réserve Stratégique ?
+R : Oui.
+Q : Lorsqu’on remplace les aptitudes de fiche technique du porteur de
+l’Optimisation Lien entre les Âmes par celles de la figurine PERSONNAGE
+choisie, cela inclut-il les aptitudes de Base et de Faction ?
+R : Oui.
+Q : Lorsqu’on remplace les aptitudes de fiche technique du porteur de
+l’Optimisation Lien entre les Âmes par celles de la figurine PERSONNAGE
+choisie, cela inclut-il les unités auxquelles le porteur peut être attaché ?
+R : Non.
+Q : Quand je remplace les aptitudes de fiche technique du porteur de
+l’Optimisation Lien Entre les Âmes, est-ce que les effets persistants
+gagnés par les aptitudes remplacées continuent de s’appliquer au
+porteur de l’Optimisation Lien Entre les Âmes ?
+R : Non.
+
+Q : Si j’utilise le Détachement de Vétérans de la Longue Guerre, puis-je
+choisir une unité embarquée dans un TRANSPORT pour être mon objet de
+haine ?
+R : Oui.
+Q : Pour le Stratagème Pillards Opportunistes, est-ce qu’une unité qui n’a
+pas combattu à cette phase est une cible éligible pour ce Stratagème,
+à condition qu’elle ait été éligible pour combattre à un moment donné
+pendant cette phase ?
+R : Oui.
+Q : Est-ce que je peux utiliser le Stratagème Pillards Opportunistes
+pour Battre en Retraite avec une unité de Serres du Warp, puis utiliser
+l’aptitude Frappe Warp de cette unité pour la placer en Réserve
+Stratégique ?
+R : Si cette unité de Serre du Warp a détruit une ou plusieurs unités
+à cette phase oui, autrement, non.
+Q : Pour l’aptitude Frappe Warp des Serres du Warp, est-ce qu’une
+unité qui n’a pas combattu à cette phase est éligible pour utiliser cette
+aptitude, à condition qu’elle ait été éligible pour combattre à un moment
+donné pendant cette phase ?
+R : Non.
+Q : Quand doit-on retirer la figurine détruite par l’aptitude Exemple
+Brutale de l’Accusateur Renégat ?
+R : Avant de résoudre le Stratagème Tir en État d’Alerte avec cette unité.
+Q : Quand je choisis une unité comme cible du Stratagème Tir en État
+d’Alerte, est-ce que cette unité peut faire un Sombre Pacte ?
+R : Oui, car l’unité est choisie pour tirer.
+Q : Puis-je choisir une unité pour tirer quand il n’y a aucune cible éligible
+de sorte que cette unité puisse faire un Sombre Pacte ?
+R : Non.
+Q : Est-ce que l’aptitude Guerriers Améliorés de Fabius Bile s’applique si
+Fabius commence la bataille comme une partie d’une unité Attachée à
+l’intérieur d’un transport ?
+R : Oui.
+

@@ -246,7 +246,16 @@ function chunkIndex(c){const o={};(c.rules||[]).forEach(x=>{o["rules:"+x.n]={n:x
 function diffNews(oldC,newC){const a=chunkIndex(oldC||{}),b=chunkIndex(newC),add=[],chg=[],del=[];
  Object.keys(b).forEach(k=>{if(!a[k])add.push(k);else if(a[k].h!==b[k].h)chg.push(k)});Object.keys(a).forEach(k=>{if(!b[k])del.push(k)});
  const lbl=k=>({units:"fiche",points:"barème de points",detachments:"détachement",enhancements:"amélioration",stratagems:"stratagème",rules:"règle"}[k.split(":")[0]]);
- return{add:add.map(k=>({k,t:lbl(k),n:b[k].n})),chg:chg.map(k=>({k,t:lbl(k),n:b[k].n})),del:del.map(k=>({k,t:lbl(k),n:a[k].n}))}}
+ const om=c=>{const o={};(c&&c.rules||[]).forEach(x=>o["rules:"+x.n]=x);["units","detachments","enhancements","stratagems"].forEach(k=>((c&&c[k])||[]).forEach(x=>o[k+":"+x.id]=x));return o},oo=om(oldC),nn=om(newC);
+ const det=k=>{const x=oo[k],y=nn[k],d=[];let pt=null;if(!x||!y)return{d,pt};
+  if(x.pts!==y.pts&&(x.pts!=null||y.pts!=null)){pt=[x.pts,y.pts];d.push("Points : "+(x.pts==null?"—":x.pts)+" → "+(y.pts==null?"—":y.pts))}
+  if(x.cp!==y.cp)d.push("Coût : "+x.cp+" PC → "+y.cp+" PC");
+  if(k.indexOf("units:")===0){const sp=o=>(o&&o.pr&&o.pr[0])||{};const A=sp(x),B=sp(y);["M","E","SV","PV","CD","CO"].forEach(f=>{if(A[f]!==B[f])d.push(f+" : "+A[f]+" → "+B[f])});
+   const an=u=>(u.ab||[]).map(z=>z.n),A1=an(x),B1=an(y);B1.filter(z=>A1.indexOf(z)<0).slice(0,3).forEach(z=>d.push("Capacité ajoutée : "+z));A1.filter(z=>B1.indexOf(z)<0).slice(0,3).forEach(z=>d.push("Capacité retirée : "+z));
+   const wn=u=>(u.rw||[]).concat(u.mw||[]).map(z=>z.n+"|"+[z.r,z.a,z.sk,z.s,z.ap,z.d].join("/")),W1=wn(x),W2=wn(y);if(W1.join()!==W2.join())d.push("Profil d'arme modifié")}
+  return{d,pt}};
+ const mk=k=>{const r={k,t:lbl(k),n:b[k].n},z=det(k);r.d=z.d;if(z.pt)r.pt=z.pt;return r};
+ return{add:add.map(k=>({k,t:lbl(k),n:b[k].n,d:[],pt:nn[k]&&nn[k].pts!=null?[null,nn[k].pts]:undefined})),chg:chg.map(k=>mk(k)),del:del.map(k=>({k,t:lbl(k),n:a[k].n,d:[]}))}}
 async function checkUpdate(manual){const lb=LB();await init();
  if(!navigator.onLine&&!manual)return{state:"off"};
  let man;try{const r=await fetch(lb.src+"manifest.json?"+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);man=await r.json()}catch(e){lb.last={at:Date.now(),err:String(e.message||e)};sv();return{state:"err",err:lb.last.err}}

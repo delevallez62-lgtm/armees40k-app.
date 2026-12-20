@@ -1,0 +1,918 @@
+EMPEROR’S CHILDREN
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Brutes Élégantes�����������������������������������������������������������������������������������������2
+Ost Frénétique����������������������������������������������������������������������������������������������3
+Massacre Spectaculaire����������������������������������������������������������������������������4
+Cour du Phénicien���������������������������������������������������������������������������������������5
+Fiches Techniques�������������������������������������������������������������������������7
+Profanateur���������������������������������������������������������������������������������������������������7
+Mises à Jour de Règles������������������������������������������������������������������9
+
+BRUTES ÉLÉGANTES
+LES TERMINATORS SLAANESHIS MARIENT LEUR RÉSISTANCE MONSTRUEUSE À LEURS TALENTS MARTIAUX DE FAÇON TERRIFIANTE
+
+RÈGLES DE DÉTACHEMENT
+
+IVRES DE MEURTRE
+Avides d’exercer leur supériorité avant qu’un rival quelconque
+n’éclipse leurs exploits, les Terminators du Chaos pénètrent dans
+leur arène de prédilection avec un dynamisme horrifiant.
+Quand une unité de TERMINATORS EMPEROR’S CHILDREN amie est
+placée, elle a +1 aux jets de charge jusqu’à la fin du tour.
+
+OPTIMISATIONS
+
+ACCOMPAGNEMENT CACOPHONIQUE
+Tel un parasite s’accrochant à son hôte, l’armure mutante de ce
+Seigneur Kakophoniste se sert des signaux de téléportation des
+Terminators Emperor’s Children, et le propulse à travers l’Empyrée
+pour jaillir sur le champ de bataille en une explosion de couleurs
+et de sons discordants.
+Figurine de SEIGNEUR KAKOPHONISTE seulement.
+▪ Cette figurine a Frappe en Profondeur.
+▪ Les attaques de tir de cette unité ont [IGNORE LE COUVERT].
+
+FÉROCITÉ FRÉNÉTIQUE AMÉLIORATION
+Nullement gênés malgré le gabarit de leur armure, ces Terminators
+aux muscles mutants et aux réflexes dopés par le Warp peuvent
+assaillir l’ennemi avec excès.
+Unité d’ESCOUADE TERMINATOR des EMPEROR’S CHILDREN seulement.
+Les attaques de cette unité ont [TOUCHES SOUTENUES 1].
+
+DÉLICE DE LA DOULEUR
+
+1PC
+
+STRATAGÈME BRUTES ÉLÉGANTES
+Les Terminators des Emperor’s Children sont si bien protégés
+par leurs armures que lorsqu’une attaque ennemie parvient à la
+percer, la sensation est d’une rareté revigorante.
+
+QUAND : À la phase de Tir adverse ou à la phase de Combat, quand
+une unité ennemie cible une unité de TERMINATORS EMPEROR’S
+CHILDREN amie.
+CIBLE : Cette unité de TERMINATORS EMPEROR’S CHILDREN.
+EFFET : Les attaques qui ciblent votre unité avec une F supérieure à
+son E ont -1 aux jets de blessure.
+
+ÂMEFEU PSYCHÉDÉLIQUE
+
+1PC
+
+STRATAGÈME BRUTES ÉLÉGANTES
+Le besoin fervent des Terminators d’annihiler toujours plus
+d’ennemis se manifeste sous forme d’une tempête de feu empyréen
+qui enveloppe leurs coups et les projectiles crachés par
+leurs armes.
+
+QUAND : À votre phase de Tir ou à la phase de Combat, quand
+une unité de TERMINATORS EMPEROR’S CHILDREN amie est choisie
+pour attaquer.
+CIBLE : Cette unité de TERMINATORS EMPEROR’S CHILDREN
+EFFET : Les attaques de votre unité ont +2 en F.
+
+PLONGEON WARP
+STRATAGÈME BRUTES ÉLÉGANTES
+Accoutumés au danger suprême de la téléportation, ces
+Terminators ont recours à la sorcellerie pour plonger dans
+l’Immaterium encore et toujours.
+
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : Une unité de TERMINATORS EMPEROR’S CHILDREN amie
+non engagée.
+EFFET : Placez votre unité en réserve stratégique.
+
+1PC
+
+OST FRÉNÉTIQUE
+VÉRITABLE CŒUR DE CETTE BANDE, TOURMENTEURS ET INFRACTEURS COMBATTENT DANS UN ÉTAT EXTATIQUE
+
+RÈGLES DE DÉTACHEMENT
+
+TRANSE EFFRÉNÉE
+Comme s’ils étaient partout à la fois, les Infracteurs et les
+Tourmenteurs embrassent toutes les sensations que le champ
+de bataille peut offrir, sans le moindre répit.
+Quand une unité de LIGNE d’EMPEROR’S CHILDREN amie est choisie
+pour faire un mouvement d’avance/de retraite, les attaques de ses
+figurines ont [TOUCHES SOUTENUES 1] jusqu’à la fin du tour.
+
+OPTIMISATIONS
+
+COURONNE D’EUPHORIE
+Ce champion de Slaanesh porte un heaume qui absorbe et amplifie
+le carnage frénétique autour de lui, ce qui le plonge dans un état de
+puissance extatique.
+Figurine de SEIGNEUR EXULTANT seulement. Les attaques de mêlée
+de cette figurine ont +1 en F.
+
+MANIE POSSESSIVE
+Après s’être emparés d’un lieu crucial ou d’un trésor fascinant,
+ces guerriers slaaneshis ressentent un besoin si frénétique
+de le conserver qu’ils deviennent insensibles aux plus graves
+des blessures.
+
+QUAND : À la phase de Tir adverse ou à la phase de Combat, quand
+une unité ennemie cible une unité de LIGNE d’EMPEROR’S CHILDREN
+amie à portée d’un objectif.
+CIBLE : Cette unité de LIGNE d’EMPEROR’S CHILDREN.
+EFFET : Les attaques qui ciblent votre unité ont -1 en PA jusqu’à ce
+que cette unité ennemie ait attaqué.
+
+CACOPHONIE DE SOUFFRANCE
+
+1PC
+
+STRATAGÈME OST FRÉNÉTIQUE
+En jetant sur l’ennemi des grenades hurleuses semi-organiques,
+ces guerriers signalent leur présence non seulement par la
+plainte de leurs tirs, mais également par les cris de douleur
+de leurs victimes.
+
+QUAND : Au début de votre phase de Tir.
+CIBLE : Une unité de LIGNE d’EMPEROR’S CHILDREN amie.
+
+PLATE HURLANTE
+
+EFFET : Choisissez une unité ennemie visible et à 12" ou moins de
+votre unité. L’unité ennemie choisie a +6" en portée de détection.
+
+Des émetteurs vox mutants s’ouvrent comme des bouches sur toute
+la grotesque armure de ce guerrier, en vomissant des ondes de choc
+qui accroissent la puissance de feu déjà survoltée de ses alliés.
+
+SATURATION SENSORIELLE ABSOLUE
+
+Figurine de SEIGNEUR EXULTANT seulement. Les attaques de tir de
+cette unité ont +1 en PA.
+
+1PC
+
+STRATAGÈME OST FRÉNÉTIQUE
+
+STRATAGÈME OST FRÉNÉTIQUE
+Loin de se cacher de l’ennemi, ces guerriers lâchent un tel
+barrage de lumière aveuglante et de sons assourdissants que
+ceux qui tentent de les viser sont temporairement privés de
+leurs sens.
+
+QUAND : À votre phase de Tir, quand une unité de LIGNE d’EMPEROR’S
+CHILDREN amie est choisie pour tirer.
+CIBLE : Cette unité de LIGNE d’EMPEROR’S CHILDREN.
+EFFET : Ces attaques de tir n’empêchent pas votre unité d’être cachée.
+
+1PC
+
+MASSACRE SPECTACULAIRE
+LES REGARDS SE TOURNENT VERS LES LAMES INFAILLIBLES, QUI TRANSFORMENT LE CHAMP DE BATAILLE EN ARÈNE
+
+RÈGLES DE DÉTACHEMENT
+
+PROMIS À LA VICTOIRE
+Les Lames Infaillibles sont des guerriers si arrogants, certains
+d’avoir vaincu avant le premier coup donné, qu’ils sont imbus d’une
+assurance impossible à égaler.
+Les unités de LAMES INFAILLIBLES amies ont Combat en Premier.
+
+OPTIMISATIONS
+
+TÉMOINS INSATIABLES AMÉLIORATION
+Le public démoniaque attiré par les exploits de ces Lames
+Infaillibles est impatient que le spectacle commence, et confère ainsi
+une célérité surnaturelle à ceux qu’il en considère les vedettes.
+Unité de LAMES INFAILLIBLES seulement. Cette unité a +2" en M.
+
+GROTESQUERIE CAPTIVANTE AMÉLIORATION
+Incapable de se détourner des traits d’une laideur hypnotique des
+Lames Infaillibles, l’ennemi les fixe, mâchoire serrée, dans une forme
+de fascination horrible tandis que sa mort s’avance élégamment
+vers lui.
+Unité de LAMES INFAILLIBLES seulement. Les unités ennemies
+ne peuvent pas cibler cette unité avec des attaques de tir au jugé.
+
+L’HONNEUR SIED AUX FOUS
+
+1PC
+
+STRATAGÈME MASSACRE SPECTACULAIRE
+Loin d’affronter les champions ennemis en combat singulier, les
+Lames Infaillibles s’abattent sur eux telle une meute de chacals
+rivalisant pour s’arroger le mérite de les avoir occis.
+
+QUAND : À la phase de Combat, quand une unité de LAMES
+INFAILLIBLES amie est choisie pour combattre.
+CIBLE : Cette unité de LAMES INFAILLIBLES.
+EFFET : Les attaques de mêlée de votre unité ont [PRÉCISION].
+
+FRAPPE DÉTERMINÉE
+
+1PC
+
+STRATAGÈME MASSACRE SPECTACULAIRE
+Ignorant avec dédain les piètres combattants sur leur passage,
+les Lames Infaillibles les écartent et s’avancent, hautaines,
+vers leur proie véritable.
+
+QUAND : À votre phase de Charge, quand une unité de LAMES
+INFAILLIBLES amie commence un mouvement de charge.
+CIBLE : Cette unité de LAMES INFAILLIBLES.
+EFFET : Votre unité peut se déplacer à travers les figurines (figurines
+de MONSTRE/VÉHICULE exclues).
+
+IVRES DE TRIOMPHE
+STRATAGÈME MASSACRE SPECTACULAIRE
+Voir leurs ennemis fuir de terreur devant eux ne fait
+qu’attiser le feu dans les veines saturées de substances des
+Lames Infaillibles, les poussant à se précipiter vers leur
+prochain défi.
+
+QUAND : À la phase de Mouvement adverse, quand une unité
+ennemie qui était engagée avec une unité de LAMES INFAILLIBLES
+amie finit un mouvement de retraite, si l’unité de LAMES
+INFAILLIBLES est non engagée.
+CIBLE : Cette unité de LAMES INFAILLIBLES.
+EFFET : Votre unité peut faire un mouvement normal de
+D3+3" maximum.
+
+1PC
+
+COUR DU PHÉNICIEN
+Nombreux sont les Emperor’s Children qui brûlent du désir de se joindre à leur sire génétique
+démoniaque lors de ses sublimes spectacles de débauche artistique. Ces bandes de guerre se
+griment souvent en tant que Cour du Phénicien, une parodie des cercles de champions favoris
+qu’il gratifiait autrefois de sa présence subjuguante. Ces guerriers aux stimulations sensorielles
+excessives s’adonnent à des combats hédonistes, en cherchant à commettre des prouesses
+martiales raffinées dignes de l’approbation fugace du Primarque Démon, et savourer ainsi
+l’adulation qui leur est légitime.
+
+RÈGLE DE DÉTACHEMENT
+PERFORMANCE
+SENSATIONNELLE
+
+Le besoin de nouvelles expériences et
+l’obsession de provoquer toujours plus de
+destruction engendrent chez ces guerriers
+des accès de violence débridée.
+Les unités d’Emperor’s Children de votre
+armée ont l’aptitude suivante :
+Performance Sensationnelle : Chaque fois
+que cette unité est choisie pour combattre,
+si elle a fait un mouvement de Charge à ce
+tour, elle peut utiliser cette aptitude. Dans
+ce cas, jusqu’à la fin de la phase :
+■ Cette unité ne peut pas cibler une unité
+dont elle était Portée d’Engagement au
+début du tour.
+■ Cette unité ne peut pas cibler une unité
+qui était la cible de l’attaque d’une autre
+unité à cette phase
+■ Améliorez de 1 les caractéristiques de
+Force et de Pénétration d’Armure des
+armes de mêlée de cette unité.
+
+MAÎTRE DU CORTÈGE
+
+Fulgrim considère la guerre comme un
+art théâtral, où ses guerriers et l’ennemi
+ne sont que le chœur qui accompagne sa
+propre performance stratégique sinueuse.
+Une fois par round de bataille, quand
+vous ciblez une unité de Fulgrim de
+votre armée avec le Stratagème Brèche
+Sinueuse ou Supériorité Vaniteuse, vous
+pouvez réduire de 1PC le coût de cette
+utilisation de ce Stratagème.
+
+5
+
+OPTIMISATIONS
+
+LARMES DU PHÉNIX
+
+La substance addictive contenue dans ces gouttelettes
+est réputée fracturer la conscience et la santé mentale
+au point que celui qui en absorbe perçoit les moindres
+tentatives de frappe et de parade de ses adversaires.
+Figurine d’Emperor’s Children seulement. À
+chaque attaque de mêlée d’une figurine de l’unité
+du porteur, vous pouvez ignorer certains ou tous
+les modificateurs à la caractéristique de Capacité
+de Combat de cette attaque et certains ou tous les
+modificateurs au jet de Touche et au jet de Blessure.
+
+PROTECTEUR EXALTÉ
+
+Ce champion est un seigneur martial autoritaire, qui
+chérit l’audience et l’adulation des bretteurs les plus
+égocentriques de sa bande de guerre.
+Figurine de Seigneur Exultant seulement. Ajoutez 1"
+à la caractéristique de Mouvement du porteur.
+
+CORRUPTÂME INCARNÉE
+
+La corruption de l’âme de ce guerrier est si totale qu’il
+émane de lui un nimbus d’horreur repoussant.
+Figurine d’Emperor’s Children seulement. Au début
+de la phase de Combat, vous pouvez choisir 1 unité
+ennemie à Portée d’Engagement du porteur ; l’unité
+doit faire un test d’Ébranlement, en soustrayant 1
+au résultat.
+
+ESPRIT D’ARGENT
+
+Cette lame infernale fine semble osciller entre le néant
+et la réalité. Son porteur démoniaque la manie à une
+telle vitesse qu’elle taille l’âme d’une victime en pièces
+avant même qu’elle ne puisse se perdre dans le warp.
+Figurine de Prince Démon des Emperor’s Children
+seulement. Ajoutez 1 aux caractéristiques de Force
+et d’Attaques des armes de mêlée du porteur.
+
+MÉPRIS MANIFESTE
+
+EXCRUCIATION RAPPROCHÉE
+
+COUR DU PHÉNICIEN – STRATAGÈME
+
+COUR DU PHÉNICIEN – STRATAGÈME
+
+Grâce à des mélanges de drogues augmentant leur
+résistance, ou à des armures constellées de runes
+de protection interdites, les Emperor’s Children se
+rient des coups, même des plus puissants.
+
+1PC
+
+1PC
+
+QUAND : À votre phase de Tir.
+
+QUAND : À la phase de Tir adverse ou à la phase
+de Combat.
+
+CIBLE : 1 unité d’Emperor’s Children de votre
+armée qui n’a pas été choisie pour tirer à cette phase.
+
+CIBLE : 1 unité d’Emperor’s Children de
+votre armée.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois
+qu’une figurine d’Emperor’s Children de votre
+unité fait une attaque qui cible une unité éligible à
+12", améliorez de 1 les caractéristiques de Force et
+de Pénétration d’Armure de l’attaque.
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+attaque cible votre unité, si la caractéristique de
+Force de l’attaque est supérieure à la caractéristique
+d’Endurance de votre unité, soustrayez 1 au jet
+de Blessure.
+
+INSPIRATION EUPHORIQUE
+
+SUPÉRIORITÉ VANITEUSE
+
+COUR DU PHÉNICIEN – STRATAGÈME
+
+COUR DU PHÉNICIEN – STRATAGÈME
+
+2PC
+
+À courte portée, les Emperor’s Children ciblent les
+points faibles de l’ennemi avec avidité, en exultant
+à chaque cri de douleur qu’ils provoquent.
+
+L’occasion d’humilier les champions ennemis de
+façon ostentatoire en leur prouvant qu’ils sont des
+adversaires lamentables est une tentation à laquelle
+peu d’Emperor’s Children peuvent résister.
+
+1PC
+
+Ceux qui ont reçu les bienfaits du Prince du Chaos
+sont à l’origine d’accès meurtriers euphoriques
+parmi les Emperor’s Children, qui se précipitent vers
+l’ennemi en poussant des cris d’extase sanguinaires.
+QUAND : À votre phase de Charge.
+CIBLE : 1 unité de Démon des Emperor’s Children
+de votre armée.
+
+QUAND : À la phase de Combat.
+CIBLE : 1 unité d’Emperor’s Children de votre
+armée qui n’a pas été choisie pour combattre à
+cette phase.
+
+EFFET : Jusqu’à la fin de la phase, vous pouvez
+relancer les jets de Charge pour les unités
+d’Emperor’s Children amies à 6" de votre unité.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité qui cible une unité de
+Personnage, vous pouvez relancer le jet de Touche
+et vous pouvez relancer le jet de Blessure.
+
+STIMULUS CATALYTIQUE
+COUR DU PHÉNICIEN – STRATAGÈME
+
+BRÈCHE SINUEUSE
+COUR DU PHÉNICIEN – STRATAGÈME
+
+Le pouvoir conféré par Slaanesh est une chose
+ondoyante, et ses serviteurs démoniaques peuvent
+altérer leur silhouette pour se glisser au-dessus et à
+travers n’importe quel obstacle.
+
+1PC
+
+QUAND : À votre phase de Mouvement ou à votre
+phase de Charge.
+CIBLE : 1 unité de Démon des Emperor’s Children
+de votre armée qui n’a pas été choisie pour se
+déplacer ou charger à cette phase.
+EFFET : Jusqu’à la fin de la phase, chaque fois que
+votre unité fait un mouvement Normal, d’Avance
+ou de Charge, elle peut se déplacer à l’horizontale
+à travers les éléments de terrain.
+
+6
+
+1PC
+
+Vivifiés par la douleur, les Emperor’s Children
+accueillent l’attaque de l’ennemi, tel le catalyseur
+d’une vengeance magistrale.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a tiré.
+CIBLE : 1 unité d’Emperor’s Children de votre
+armée qui a perdu un ou plusieurs PV à cause de
+ces attaques.
+EFFET : Votre unité peut faire un mouvement de
+Stimulus. Dans ce cas, jetez 1 D6 : les figurines de
+votre unité se déplacent d’un nombre de pouces
+maximum égal au résultat, mais votre unité doit finir
+ce mouvement aussi près que possible de l’unité
+ennemie la plus proche (sauf les Aérodynes).
+Ce faisant, ces figurines peuvent être déplacées
+à Portée d’Engagement de l’unité ennemie.
+
+PROFANATEUR
+M
+
+E
+
+12" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+18
+
+6+
+
+5
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Obusier Hadès [DÉFLAGRATION]
+
+48"
+
+D6+3
+
+3+
+
+10
+
+-1
+
+3
+
+Destructeur à ectoplasma [DÉFLAGRATION]
+
+36"
+
+D6
+
+3+
+
+12
+
+-3
+
+3
+
+BASE : Destruction Néfaste D6
+
+Canon Excruciator
+
+36"
+
+6
+
+3+
+
+6
+
+-1
+
+2
+
+Découpeurs à magma [FUSION 2]
+
+12"
+
+2
+
+3+
+
+9
+
+-4
+
+D6
+
+Conflagrateur lourd [IGNORE LE COUVERT, TORRENT]
+
+12"
+
+D6+3
+
+N/A
+
+7
+
+-2
+
+2
+D6+1
+
+Canon laser Hadès
+Autocanon faucheur lourd
+[BLESSURES DÉVASTATRICES, TOUCHES SOUTENUES 1]
+
+Lance-missiles lourd – Krak
+Lance-missiles lourd – Frag [DÉFLAGRATION]
+
+ARMES DE MÊLÉE
+Pinces cisailleuses – frappe [PRÉCISION]
+Pinces cisailleuses – balayage
+Électrofléau [ATTAQUES BONUS, TOUCHES SOUTENUES 2]
+
+48"
+
+2
+
+3+
+
+12
+
+-3
+
+48"
+
+4
+
+3+
+
+9
+
+-1
+
+3
+
+48"
+48"
+
+2
+2D6
+
+3+
+3+
+
+10
+5
+
+-2
+-1
+
+D6+1
+1
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+Mêlée
+
+5
+10
+5
+
+3+
+3+
+3+
+
+16
+6
+12
+
+-3
+-2
+-2
+
+D6+1
+1
+2
+
+FACTION : Ivresse des Sens
+Marcheur Crapahuteur : Chaque fois que cette unité fait un
+mouvement Normal, d’Avance ou de Retraite, elle peut passer
+à travers les figurines (figurines Titanesques exclues) et
+les éléments de terrain. Ce faisant, elle peut passer à Portée
+d’Engagement des figurines ennemies, mais ne peut pas finir
+ce mouvement à Portée d’Engagement d’elles, et tout test de
+Fuite Désespérée est automatiquement réussi.
+Profanation Exutoire : À chaque attaque de cette figurine qui
+cible une unité ennemie qui n’est pas en-dessous de son
+demi-effectif, ajoutez 1 au jet de Touche.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Slaanesh, Démon, Profanateur
+
+MOTS-CLÉS DE FACTION :
+Emperor’s Children
+
+PROFANATEUR
+Monstrueuses Machines-démons biomécaniques, les Profanateurs sont
+possédés par une soif irrépressible d’âmes et de massacre intense.
+Ils sont implacables dans la poursuite de leur gratification, oblitérant
+les cibles dans des grêles de tirs et percutant les formations adverses
+en taillant les guerriers en lambeaux avec leurs pinces cliquetantes.
+
+OPTIONS D’ÉQUIPEMENT
+■ Cette figurine peut remplacer son obusier Hadès par 1 destructeur à ectoplasma.
+■ Cette figurine peut remplacer ses canons Excruciator par 2 découpeurs à magma.
+■ Cette figurine peut remplacer son conflagrateur lourd par 1 des choix suivants:
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+■ Cette figurine peut remplacer son lance-missiles lourd par 1 des choix suivants:
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Slaanesh, Démon, Profanateur
+
+ENDOMMAGÉ : 1-6 PV RESTANTS
+Tant que cette figurine a 1-6 PV restants, à chacune de ses
+attaques, soustrayez 1 au jet de Touche.
+
+COMPOSITION D’UNITÉ
+■ 1 Profanateur
+Cette figurine est équipée de : 1 obusier Hadès ;
+2 canons Excruciator ; 1 lance-missiles lourd ; 1 conflagrateur
+lourd ; 1 pinces cisailleuses
+
+MOTS-CLÉS DE FACTION :
+Emperor’s Children
+
+EMPEROR’S CHILDREN
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+
+DÉTACHEMENT DE FESTIVAL DE L’EXCÈS
+Optimisation Imprégnation Empyréenne
+Remplacez par : “Figurine d’EMPEROR’S CHILDREN seulement. Quand
+vous ciblez cette unité avec le stratagème Intervention Héroïque,
+cette utilisation se fait à -1 PC.”
+
+“Chaque attaque d’une figurine d’EMPEROR’S CHILDREN de votre armée,
+si c’est une figurine de TRANSPORT ou si elle a débarqué d’un TRANSPORT à
+ce tour, relancez tout jet de Touche de 1 et relancez tout jet de Blessure de 1.”
+
+DÉTACHEMENT D'ÉLUS DE SLAANESH
+Stratagème Accès de Vengeance, section Effet
+Remplacez par :
+“QUAND : À la phase de Tir adverse, une fois qu’une unité ennemie qui a
+ciblé une unité de PERSONNAGE EMPEROR’S CHILDREN amie non engagée
+à cette phase a tiré.
+CIBLE : Cette unité de PERSONNAGE EMPEROR’S CHILDREN.
+EFFET : Votre unité peut faire un mouvement d’élan de D6" maximum.
+Si votre unité n’est pas l’unité de Champions Favoris de votre armée,
+vous pouvez relancer le dé pour déterminer la distance de son
+mouvement d’élan.”
+
+Stratagème Armure de l’Exécration, section Effet
+Remplacez par :
+Effet : “Jusqu’à ce que l’unité attaquante ait fini de faire ses attaques,
+chaque fois qu’une attaque cible votre unité, dégradez de 1 la
+caractéristique de Pénétration d’Armure de cette attaque.”
+
+Stratagème Refus de Concéder
+Remplacez par :
+“QUAND : À votre phase de charge, quand une unité de PERSONNAGE
+des EMPEROR’S CHILDREN amie et à 12" ou moins d’une unité ennemie
+engagée déclare une charge.
+CIBLE : Cette unité de PERSONNAGE des EMPEROR’S CHILDREN.
+EFFET :
+▪ Votre unité peut relancer les jets de charge.
+▪ Votre unité doit finir ce mouvement de charge engagée avec une
+ou plusieurs de ces unités ennemies.”
+
+DÉTACHEMENT D'OST INCONSTANT
+
+FICHES TECHNIQUES
+
+Stratagème Sombre Vigueur, section Cible
+Remplacez 9" par 8"
+
+Modifiez les caractéristiques d’unités ci-dessous comme suit :
+
+Stratagème Sombres Apparitions, Section Effet
+Remplacez 9" par 8".
+
+DÉTACHEMENT DE COTERIE D’ORGUEILLEUX
+
+DÉTACHEMENT D’ÉPÉISTES HORS PAIR
+Optimisation Opportuniste Infaillible
+Remplacez par :
+“Vous pouvez cibler cette unité avec le stratagème Intervention
+Héroïque, quel que soit le nombre d’autres utilisations de ce
+stratagème à cette phase. Dans ce cas :
+▪ Cette utilisation coûte -1 PC.
+▪ Cette utilisation n’empêche pas d’autres utilisations de ce stratagème
+sur d’autres unités à cette phase.”
+
+DÉTACHEMENT D’ÉVISCÉRATION RAPIDE
+Stratagème Au Suivant, sections Quand et Cible
+Remplacez par :
+“QUAND : À la fin de la phase de Combat.
+CIBLE : Une unité EMPEROR’S CHILDREN de votre armée qui a détruit une
+unité ennemie à cette phase, et 1 TRANSPORT ami dans lequel elle peut
+embarquer. Votre unité peut embarquer dans ce TRANSPORT à un tour
+où elle a débarqué d’un TRANSPORT.”
+Règle de Détachement Meurtre Motorisé
+Remplacez par :
+
+MODIF.
+
+UNITÉS
+
+E6
+
+Terminators du Chaos, Seigneur Kakophoniste, Lucius l’Éternel
+
+E5
+
+Infracteurs, Seigneur Exultant, Sorcier, Tourmenteurs
+
+PV 3
+
+Marines du Vacarme
+
+Modifiez les caractéristiques d’armes ci-dessous comme suit :
+ARME
+Pistolet Bolter
+Bolter
+Combi-bolter
+Arme Combinée
+
+MODIF.
+F5
+PA -1
+F5
+PA -1
+F5
+PA -1
+F5
+PA -1
+
+UNITÉS
+Lames Infaillibles, Infracteurs, Seigneur
+Exultant, Sorcier, Tourmenteurs
+Tourmenteurs
+Land Raider du Chaos, Rhino du Chaos,
+Terminators du Chaos
+Land Raider du Chaos, Rhino du Chaos,
+Terminators du Chaos
+
+Arme de Corps à Corps
+
+F5
+
+Seigneur Exultant, Seigneur Kakophoniste,
+Marines du Vacarme, Tourmenteurs
+
+Sabre de Duel
+
+F5
+
+Infracteurs
+
+Prince Démon de Slaanesh, Prince Démon de Slaanesh Ailé, Fulgrim,
+Seigneur Exultant, Lucius l’Éternel – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Rejetons du Chaos, Aptitude Horreurs Grouillandes
+Remplacez par :
+“À votre phase de Mouvement, si une unité ennemie finit un
+mouvement à 8" ou moins de cette unité, si cette unité n'est à Portée
+d'Engagement d'aucune unité ennemie, elle peut faire un mouvement
+Normal de 6" maximum.”
+Terminators du Chaos, Aptitude Obsession Létale
+Remplacez par :
+“À votre phase de tir, après que cette unité a tiré, vous pouvez utiliser
+cette aptitude. Dans ce cas, choisissez une unité ennemie touchée par
+ces attaques de tir. Jusqu'à la fin du tour, quand cette unité déclare une
+charge :
+▪ Vous pouvez relancer les jets de charge.
+▪ Cette unité doit finir ce mouvement de charge engagée avec cette
+unité ennemie.”
+Lames Infaillibles, Armes de Mêlée, Lamexquise
+Remplacez les A par “4”.
+Fulgrim, Section Mots-clé
+Ajoutez “MOBILE”.
+Métadrak
+▪ Profil : Remplacez le M par 12", la Sv par “3+” et le CO par “0”.
+▪ Mots-clés : Retirez “AÉRODYNE”.
+Infracteurs, Armes de Mêlée, Arme Énergétique
+Remplacez la caractéristique de Force par “5”.
+Tourmenteurs, Armes de Mêlée, Arme Énergétique
+Remplacez la caractéristique de Force par “5”.
+Land Raider du Chaos et Rhino du Chaos – section Mots-clés
+Ajoutez “CHÂSSIS”.
+
+FAQ
+
+Q : Lorsque j’utilise le Détachement de Coterie d’Orgueilleux, si mon
+SEIGNEUR DE GUERRE n’est pas sur le champ de bataille, puis-je utiliser
+le Stratagème Arrogance Sans Bornes ?
+R : Oui, votre gage à Slaanesh passerait de 0 à 1.
+Q : La même unité peut-elle être affectée plusieurs fois en même
+temps par l’aptitude Crescendo Terrifiant des Marines du Vacarme,
+afin de cumuler les soustractions à ses tests d’Ébranlement et de
+Commandement ?
+R : Oui.
+Q : Lorsque j'utilise le Détachement Festival de l'Excès, au regard de la
+règle Galvanisation Démoniaque, si mon unité a déjà une arme avec
+[TOUCHES SOUTENUES] (ex. La Pavane de Slaanesh de Shalaxi Helbane,
+qui a [TOUCHES SOUTENUES 3]), un jet de Touche non modifié de 5+ pour
+une telle arme cause-t-il une Touche Critique ?
+R : Oui.
+

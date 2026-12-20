@@ -1,0 +1,761 @@
+WORLD EATERS
+
+PACK DE FACTION : VERSION 1.4
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Machines d'Airain����������������������������������������������������������������������������������������2
+Bouchers de Khorne�����������������������������������������������������������������������������������3
+Vaisseaux de la Colère�������������������������������������������������������������������������������4
+Fiches Techniques�������������������������������������������������������������������������5
+Profanateur���������������������������������������������������������������������������������������������������5
+Mises à Jour de Règles������������������������������������������������������������������7
+
+UNIQUE : HÉCATOMBE
+
+MACHINES D’AIRAIN
+LES PUISSANTS BLINDÉS DES WORLD EATERS SONT UNE DÉFERLANTE INEXORABLE DE MACHINES MEURTRIÈRES
+
+RÈGLES DE DÉTACHEMENT
+
+TERREURS SACCAGEUSES
+Être sur le chemin de machines démons khorniennes permet
+de ressentir la terreur instinctive d’une proie acculée.
+Les unités de VÉHICULE DÉMON amies ont l’aptitude suivante :
+Terreur de Khorne : Au début de la phase de Combat, vous
+pouvez choisir une unité ennemie engagée avec cette unité.
+L’unité ennemie choisie fait un jet d’ébranlement, avec -1 à ce
+jet. Vous ne pouvez pas choisir la même unité pour cet effet plus
+d’une fois par phase.
+Ce détachement a l’étiquette HÉCATOMBE et ne peut pas être pris
+avec un autre détachement d’HÉCATOMBE.
+
+LUCIDITÉ APOPLECTIQUE
+
+1PC
+
+STRATAGÈME MACHINES D’AIRAIN
+Cette entité cuirassée est dans un tel état de rage surnaturelle
+que rien ne peut l’éloigner du massacre.
+
+QUAND : À votre phase de Tir ou à la phase de Combat, quand une
+unité de VÉHICULE DÉMON amie est choisie pour attaquer.
+CIBLE : Cette unité de VÉHICULE DÉMON.
+EFFET : Les attaques de votre unité peuvent ignorer les
+modificateurs :
+▪ À la CT.
+▪ À la CC.
+▪ Aux jets de touche et aux jets de blessure.
+
+TRAÎNÉE DE DESTRUCTION
+
+1PC
+
+STRATAGÈME MACHINES D’AIRAIN
+
+OPTIMISATIONS
+
+SERRES BARBARES AMÉLIORATION
+Les serres cruelles de cette machine démon sont réputées avoir été
+façonnées dans les forges du royaume empyréen du Dieu du Sang.
+Unité de FERROCERBERUS seulement. Les Poings de Ferrocerberus
+de cette unité ont [ABATTAGE 2].
+
+ENTITÉ FORGÉE POUR LE MEURTRE AMÉLIORATION
+Sous cette coque blindée brûle l’essence sanguinaire d’un démon
+majeur de Khorne, dont la puissance est à peine contenue.
+Unité de VÉHICULE des WORLD EATERS seulement. Cette unité a le
+mot-clé DÉMON.
+
+Tel un engin de destruction hors de contrôle, cette machine de
+guerre khornienne ouvre une voie à travers les terrains les plus
+denses dans son impatience d’atteindre l’ennemi.
+
+QUAND : À votre phase de Mouvement, quand une unité de VÉHICULE
+DÉMON amie est choisie pour se déplacer.
+CIBLE : Cette unité de VÉHICULE DÉMON.
+EFFET : Votre unité a le mot-clé MOBILE.
+
+ATTISÉ JUSQU’À LA FUREUR
+STRATAGÈME MACHINES D’AIRAIN
+Nargué par la lâcheté de l’ennemi, cet engin de guerre charge
+ceux qui ont l’affront de lui tirer dessus.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie qui
+a ciblé une unité de VÉHICULE DÉMON amie non engagée (unités
+TITANESQUES exclues) a tiré.
+CIBLE : Cette unité de VÉHICULE DÉMON.
+EFFET : Votre unité peut faire un mouvement d’élan de
+D6" maximum.
+
+1PC
+
+BOUCHERS DE KHORNE
+DES BANDES DE WORLD EATERS EN ARMURE TERMINATOR CHARGENT AU CŒUR DE L’ENNEMI
+
+RÈGLES DE DÉTACHEMENT
+
+AVALANCHE ADAMANTINE
+Les Terminators des World Eaters se ruent sauvagement en mêlée,
+où leur masse suffit à broyer les armures et les os.
+Au début de la phase de Combat, si une unité d’ESCOUADE
+TERMINATOR amie est engagée, faites un jet de Bénédictions
+de Khorne et utilisez le résultat pour activer une Bénédiction
+de Khorne. Jusqu’à la fin de la phase, cette Bénédiction de
+Khorne est active pour les unités d’ESCOUADE TERMINATOR amies
+en plus de toutes autres Bénédictions de Khorne qui sont
+actuellement actives.
+
+OPTIMISATIONS
+
+SANCTIFICATION PAR LE MASSACRE AMÉLIORATION
+Ces barbares en armure Terminator ensanglantent le champ
+de bataille, et ce faisant, le consacrent au nom de Khorne.
+Unité d’ESCOUADE TERMINATOR seulement. Cette unité a +1 en CO.
+
+VÉTÉRANS MACULÉS DE SANG AMÉLIORATION
+D’innombrables champs de bataille sanglants ont affûté à l’extrême
+les talents martiaux de ces guerriers.
+Unité d’ESCOUADE TERMINATOR seulement. Les attaques de mêlée
+de cette unité ont +1 en CC.
+
+FÉROCITÉ CONCENTRÉE
+
+1PC
+
+STRATAGÈME BOUCHERS DE KHORNE
+Luttant avec une férocité maniaque, ces tueurs d’élite
+démembrent leurs victimes dans une pluie de coups.
+
+QUAND : À la phase de Combat, quand une unité d’ESCOUADE
+TERMINATOR amie est choisie pour combattre.
+CIBLE : Cette unité d’ESCOUADE TERMINATOR.
+EFFET : Les attaques de mêlée de votre unité ont +1 en A.
+
+UN TROPHÉE POUR LE TRÔNE
+
+1PC
+
+STRATAGÈME BOUCHERS DE KHORNE
+Plus les ennemis que ces guerriers affrontent sont terribles,
+plus grands seront les trophées qu’ils prendront au nom du Dieu
+du Sang.
+
+QUAND : À la phase de Combat, quand une unité d’ESCOUADE
+TERMINATOR amie est choisie pour combattre.
+CIBLE : Cette unité d’ESCOUADE TERMINATOR.
+EFFET : Les attaques de votre unité qui ciblent une unité de
+MONSTRE/VÉHICULE ont +1 aux jets de blessure.
+
+COLÈRE IRRAISONNÉE
+STRATAGÈME BOUCHERS DE KHORNE
+Ces tueurs ont une telle soif de sang qu’ils lutteront en dépit
+des blessures les plus graves.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie cible
+une unité d’ESCOUADE TERMINATOR amie.
+CIBLE : Cette unité d’ESCOUADE TERMINATOR.
+EFFET : Les attaques de tir qui ciblent votre unité ont -1 en D jusqu’à
+ce que cette unité ennemie ait attaqué.
+
+2PC
+
+VAISSEAUX DE LA COLÈRE
+LES CHAMPIONS DE KHORNE GAGNENT LES DONS DE LEUR DÉITÉ GRÂCE PAR LA BARBARIE DÉBRIDÉE
+
+RÈGLES DE DÉTACHEMENT
+
+COLÈRE DE KHORNE
+Chacun des champions khorniens arpente son propre Sentier de la
+Gloire. Par le carnage et les effusions de sang versé, ils gagnent de
+puissants dons martiaux.
+Quand une unité de PERSONNAGE WORLD EATER amie (unités de
+HÉROS ÉPIQUE exclues) est choisie pour combattre, les attaques
+de mêlée des figurines de PERSONNAGE de cette unité peuvent avoir :
+▪ [ABATTAGE 1].
+▪ Ou : +1 en PA.
+
+OPTIMISATIONS
+
+ARCHI-MASSACREUR
+Ce tueur surdoué canalise la plénitude de sa rage dans chacun
+de ses coups, en redoublant d’efforts lorsque le Dieu du Sang
+le regarde.
+Figurine de WORLD EATER seulement. (Une fois par bataille, par
+armée) À votre phase de Commandement, vous pouvez utiliser
+cette aptitude. Dans ce cas, toutes les Bénédictions de Khorne sont
+actives pour cette unité jusqu’au début de votre prochain tour.
+
+PORTAILS VERS LA GLOIRE
+D’un coup de ses armes infernales, cette entité favorisée peut tailler
+un passage dans la trame de la réalité pour atteindre l’ennemi au
+plus vite.
+Figurine de PRINCE DÉMON WORLD EATER seulement. Cette figurine a :
+▪ Le mot-clé MOBILE.
+▪  +1 aux jets de charge.
+
+MÉPRISEZ LE SORCIER
+
+1PC
+
+STRATAGÈME VAISSEAUX DE LA COLÈRE
+Ceux qui sentent les bienfaits de Khorne battre dans leur corps
+et leur esprit peuvent ignorer la sorcellerie hostile grâce à la
+force de leur hargne.
+
+QUAND : À n’importe quelle phase, quand une unité de PERSONNAGE
+WORLD EATER amie (unités de HÉROS ÉPIQUE exclues) subit une ou
+plusieurs blessures mortelles.
+CIBLE : Cette unité de PERSONNAGE WORLD EATER.
+EFFET : Votre unité a Insensible à la Douleur 4+ contre les
+blessures mortelles.
+
+ASPIRER À L’INFAMIE
+
+1PC
+
+STRATAGÈME VAISSEAUX DE LA COLÈRE
+Sentant le regard du Dieu du Sang qui balaye le champ de
+bataille, ce champion laisse libre cours à sa férocité pour
+prouver sa valeur.
+
+QUAND : À la phase de Combat, quand une unité de PERSONNAGE
+WORLD EATER amie (unité de HÉROS ÉPIQUES exclues) est choisie
+pour combattre.
+CIBLE : Cette unité de PERSONNAGE WORLD EATER.
+EFFET : Les attaques de mêlée des figurines de PERSONNAGE de votre
+unité ont :
+▪ +1 en A.
+▪ +2 en F.
+
+PUNIR LES LÂCHES
+STRATAGÈME VAISSEAUX DE LA COLÈRE
+Le Dieu du Sang est réputé pour sa méprise des pleutres.
+Châtier ces êtres indignes est un moyen sûr de gagner sa faveur.
+
+QUAND : À la phase de Mouvement adverse, quand une unité est
+choisie pour faire un mouvement de retraite, si l’unité choisie est
+engagée avec une unité de PERSONNAGE WORLD EATER amie.
+CIBLE : Cette unité de PERSONNAGE WORLD EATER.
+EFFET : Quand une unité ennemie engagée avec votre unité est
+choisie pour faire un mouvement de retraite, l’unité ennemie doit
+utiliser le mode fuite désespérée. Si l’unité ennemie est ébranlée,
+elle a -1 à ces jets de risque.
+
+1PC
+
+PROFANATEUR
+M
+
+E
+
+14" 11
+
+SV
+
+PV
+
+CD
+
+CO
+
+3+
+
+18
+
+6+
+
+5
+
+5+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Destructeur à ectoplasma [DÉFLAGRATION, TIR RAPIDE 2]
+
+36"
+
+D6
+
+4+
+
+12
+
+-3
+
+3
+
+Canon Excruciator [TIR RAPIDE 3]
+
+36"
+
+6
+
+4+
+
+6
+
+-1
+
+2
+
+BASE : Destruction Néfaste D6
+
+Conflagrateur lourd [IGNORE LE COUVERT, TORRENT]
+
+12"
+
+D6+3
+
+N/A
+
+7
+
+-2
+
+2
+
+Obusier Hadès [DÉFLAGRATION, TIR RAPIDE 3]
+
+48"
+
+D6+3
+
+4+
+
+10
+
+-1
+
+3
+
+Canon laser Hadès [TIR RAPIDE 1]
+Lance-missiles lourd – Krak [TIR RAPIDE 1]
+Lance-missiles lourd – Frag [DÉFLAGRATION, TIR RAPIDE 3]
+Autocanon faucheur lourd
+
+48"
+48"
+48"
+
+2
+2
+2D6
+
+4+
+4+
+4+
+
+12
+10
+5
+
+-3
+-2
+-1
+
+D6+1
+D6+1
+1
+
+48"
+
+4
+
+4+
+
+9
+
+-1
+
+3
+
+12"
+
+2
+
+4+
+
+9
+
+-4
+
+D6
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+Mêlée
+Mêlée
+
+7
+6
+12
+
+3+
+3+
+3+
+
+12
+16
+6
+
+-2
+-3
+-2
+
+2
+D6+1
+1
+
+[BLESSURES DÉVASTATRICES, TIR RAPIDE 2, TOUCHES SOUTENUES 1]
+
+Découpeurs à magma [FUSION 2, TIR RAPIDE 1]
+
+ARMES DE MÊLÉE
+Électrofléau [ATTAQUES BONUS, TOUCHES SOUTENUES 2]
+Pinces cisailleuses – frappe
+Pinces cisailleuses – balayage
+
+FACTION : Bénédictions de Khorne
+Marcheur Crapahuteur : Chaque fois que cette unité fait un
+mouvement Normal, d’Avance ou de Retraite, elle peut passer
+à travers les figurines (figurines Titanesques exclues) et
+les éléments de terrain. Ce faisant, elle peut passer à Portée
+d’Engagement des figurines ennemies, mais ne peut pas finir
+ce mouvement à Portée d’Engagement d’elles, et tout test de
+Fuite Désespérée est automatiquement réussi.
+Colère Déchaînée : À la fin de la phase de Mouvement
+adverse, vous pouvez choisir 1 unité ennemie qui a été
+placée sur le champ de bataille à 12” ou moins de cette
+figurine à cette phase ; cette figurine peut soit :
+■ Tirer sur l’unité, mais seulement si c’est une cible éligible.
+■ Déclarer une charge. Cette unité doit finir ce mouvement de
+charge engagée avec l’unité ennemie choisie.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Khorne, Démon, Profanateur
+
+MOTS-CLÉS DE FACTION :
+World Eaters
+
+PROFANATEUR
+Énormes Machines-démons montées sur de multiples pattes, les Profanateurs
+combinent un arsenal lourd et la barbarie absolue en combat rapproché.
+Ceux que les World Eaters jettent au combat sont les prisons enduites de
+runes d’entités féroces du Warp qui déversent leur haine et leur fureur
+sur l’ennemi dans des effusions de sang cataclysmiques.
+
+OPTIONS D’ÉQUIPEMENT
+■ Cette figurine peut remplacer son obusier Hadès par 1 destructeur à ectoplasma.
+■ Cette figurine peut remplacer ses canons Excruciator par 2 découpeurs à magma.
+■ Cette figurine peut remplacer son conflagrateur lourd par 1 des choix suivants:
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+■ Cette figurine peut remplacer son lance-missiles lourd par 1 des choix suivants:
+◦ 1 canon laser Hadès
+◦ 1 autocanon faucheur lourd
+◦ 1 électrofléau (une figurine ne peut pas être équipée de plus de 1 électrofléau)
+
+MOTS-CLÉS : Véhicule, Marcheur, Chaos, Khorne, Démon, Profanateur
+
+ENDOMMAGÉ : 1-6 PV RESTANTS
+Tant que cette figurine a 1-6 PV restants, à chacune de ses
+attaques, soustrayez 1 au jet de Touche.
+
+COMPOSITION D’UNITÉ
+■ 1 Profanateur
+Cette figurine est équipée de : 1 obusier Hadès ; 2 canons
+Excruciator ; 1 lance-missiles lourd ; 1 conflagrateur lourd ;
+1 pinces cisailleuses
+
+MOTS-CLÉS DE FACTION :
+World Eaters
+
+WORLD EATERS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu
+de tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D’ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Bénédictions de Khorne, Soif de Sang Débridée
+Remplacez par :
+Cette unité a +1 aux jets de charge
+
+DÉTACHEMENT DE BANDE DE BERZERKS
+Règle de Détachement Rage Acharnée
+Remplacez par :
+“Les attaques de mêlée des unités de WORLD EATERS amies ont +1 en A.”
+Stratagème Colère du Berzerk, sections Cible et Effet
+Remplacez par :
+“CIBLE : Une unité de BERZERKS DE KHORNE de votre armée qui peut faire
+un mouvement d’élan suite à ces attaques.
+EFFET : Ne jetez pas un D6 pour déterminer à quelle distance les
+figurines de votre unité peuvent se déplacer quand elles font un
+mouvement d’élan. À la place, quand elles font un mouvement d’élan,
+ces figurines peuvent se déplacer de 8" maximum.”
+
+DÉTACHEMENT DE CULTE DU SANG
+Optimisation Seigneur Boucher
+Remplacez par :
+“Figurine d’INFANTERIE des WORLD EATERS seulement. Le porteur
+a l’aptitude Infiltrateurs.”
+
+DÉTACHEMENT DE BOURREAUX MÉCANISÉS
+Stratagème Fureur Débridée, section Effet
+Remplacez par :
+“Une unité de BERZERKS DE KHORNE embarquée dans votre figurine peut
+faire un mouvement de débarquement, puis faire un mouvement
+d’élan de D6+2” maximum.”
+
+DÉTACHEMENT DE DÉMONIAUX DE KHORNE
+Optimisation Disciple de Khorne
+Remplacez par:
+“Figurine de SEIGNEUR SUR JUGGERNAUT seulement. Le porteur a
+l’aptitude Frappe en Profondeur, et il a le mot-clé de Faction LÉGIONS
+DU SANG au lieu du mot-clé de Faction WORLD EATERS.”
+Stratagème Raz-de-démons, Section Effet
+Remplacez par :
+“Choisissez 1 unité des LÉGION DU SANG amie à 6" ou moins de votre
+unité. Une figurine d'ÉQUARRISSEURS détruite, jusqu'à D3 figurines de
+MOLOSSES DE KHORNE détruite, ou jusqu'à D6 figurines de SANGUINAIRES
+détruites sont restituées à cette unité des LÉGION DU SANG avec tous
+leurs PV initiaux.”
+Stratagème Invoqué par le Massacre
+Remplacez par :
+“QUAND : À n’importe quelle phase, quand la dernière figurine d’une
+unité est détruite, avant de la retirer du jeu. (Si l’unité est un TRANSPORT,
+les unités éventuelles embarquées dans cette figurine de TRANSPORT
+doivent tout d’abord en débarquer.)
+CIBLE : Une unité de SANGUINAIRES de votre armée qui est en Réserve.
+EFFET : Placez votre unité n’importe où sur le champ de bataille
+entièrement à 9” ou moins de cette figurine détruite et à plus de 6” à
+l’horizontale des unités ennemies, puis retirez cette figurine détruite
+du jeu.
+RESTRICTIONS : vous ne pouvez pas utiliser ce Stratagème plus d’une
+seule fois par round de bataille.”
+
+DÉTACHEMENT D'ÉCORCHERIE DE POSSÉDÉS
+Stratagème Rôdeurs du Warp, section Effet
+Remplacez par :
+“Jusqu’à la fin de la phase, chaque fois qu’une figurine de votre unité fait
+un mouvement Normal, d’Avance, de Retraite ou de Charge, elle peut
+passer à travers les figurines ennemies (MONSTRES et VÉHICULES exclus).
+Ce faisant, elle peut passer à Portée d’Engagement de ces figurines
+mais, sauf s’il s’agissait d’un mouvement de Charge, elle ne peut pas
+finir ce mouvement à Portée d’Engagement d’elles, et tout test de Fuite
+Désespérée est automatiquement réussi.”
+Stratagème Manifestation Rapide
+Remplacez 3" par 6".
+Règle de Détachement Fureur d'Airain
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie a tiré, si une ou
+plusieurs figurines de cette unité ont été détruites à cause de ces
+attaques, cette unité peut faire un mouvement d'élan de D6" maximum.
+Ce mouvement d'élan est un mouvement de Fureur d'Airain.”
+
+FICHES TECHNIQUES
+Modifiez les caractéristiques d’unités ci-dessous comme suit :
+MODIF.
+
+UNITÉS
+
+E6
+
+Terminators du Chaos
+
+E5
+
+Khârn le Félon, Berzerks de Khorne, Maître des Exécutions
+
+Modifiez les caractéristiques d’armes ci-dessous comme suit :
+ARME
+Pistolet Bolter
+Lame Tronçonneuse
+Combi-bolter
+
+Arme Combinée
+
+MODIF.
+
+UNITÉS
+
+F5
+
+Berzerks de Khorne, Seigneur Invocatus, Maître
+des Exécutions
+
+PA -1
+F5
+
+Berzerks de Khorne
+
+F5
+
+Land Raider du Chaos, Rhino du Chaos,
+Terminators du Chaos, Vindicator du Chaos,
+Métabrutus
+
+PA -1
+F5
+PA -1
+
+Land Raider du Chaos, Rhino du Chaos,
+Terminators du Chaos, Vindicator du Chaos
+
+Angron, Prince Démon de Khorne, Prince Démon de Khorne Ailé,
+Seigneur Invocatus, Seigneur sur Juggernaut – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Angron, Aptitude Attisé par la Rage Ultime
+Remplacez par :
+“Tant qu'une unité de WORLD EATERS amie est à 6" ou moins de cette
+unité, les attaques de mêlée de l'unité amie peuvent :
+▪ Relancer les jets de touche de 1.
+▪ Relancer les jets de blessure de 1.”
+Rhino du Chaos, Aptitude Relever tous les Défis
+Remplacez par :
+“À la phase de Mouvement adverse, quand une unité ennemie finit un
+mouvement à 8" ou moins de cette figurine, les unités embarquées
+dans cette dernière peuvent faire un mouvement de débarquement
+en utilisant le mode débarquement rapide.”
+Terminators du Chaos, Aptitude Fureur Sanguinaire
+Remplacez par :
+▪ “Les attaques de tir de cette unité qui ciblent la cible éligible la plus
+proche peuvent relancer les jets de touche.
+▪ Quand cette unité déclare une charge, vous pouvez utiliser cette
+partie de cette aptitude. Dans ce cas :
+▫ Cette unité peut relancer ce jet de charge.
+▫ Cette unité doit finir ce mouvement de charge engagée avec la
+cible de charge la plus proche.”
+Prince Démon de Khorne, Aptitude Diriger le Massacre
+Remplacez par ce qui suit :
+“Meneur Tacticien (Une fois par round de bataille, par armée) : Quand
+vous ciblez cette unité avec un stratagème de base, cette utilisation
+coûte -1 PC.”
+Profanateur, Aptitude Colère Déchaînée
+Remplacez par :
+“À la fin de la phase de Mouvement adverse, vous pouvez choisir 1 unité
+ennemie qui a été placée sur le champ de bataille à 12” ou moins de
+cette figurine à cette phase ; cette figurine peut soit :
+▪ Tirer sur l’unité, mais seulement si c’est une cible éligible.
+▪ Déclarer une charge. Cette unité doit finir ce mouvement de charge
+engagée avec l’unité ennemie choisie. (notez que même si cette
+charge est réussie, cette figurine ne reçoit aucunbonus de Charge
+à ce tour).”
+
+Octoliés Exaltés, Aptitude Perforer et Déchirer
+Remplacez par :
+“À chaque attaque de mêlée d’une figurine de cette unité qui cible une
+unité de MONSTRE ou de VÉHICULE, jusqu’à la fin de la phase, améliorez
+de 1 la caractéristique de Dégâts de l’attaque.”
+Munifisangs, Aptitude Vitesse Effrénée
+Remplacez par :
+“À la phase de Mouvement adverse, si une unité ennemie finit un
+mouvement à 8" ou moins de cette unité, si cette unité n'est à Portée
+d'Engagement d'aucune unité ennemie, elle peut faire un mouvement
+Normal de D6" maximum.”
+Métadrak
+• Profil : Remplacer le M par 12" et le CO par “0”.
+▪ Mots-clés : Retirez “AÉRODYNE”.
+Berzerks de Khorne, Section Aptitudes
+Ajoutez une nouvelle aptitude :
+“Charge Meurtrière : Si cette unité a fait un mouvement de charge à ce
+tour, ses attaques de mêlée ont +1 en F.”
+Berzerks de Khorne, Chakhals - Icône de Khorne
+Remplacez par :
+“Si l’unité du porteur contient une ou plusieurs Icônes de Khorne, chaque
+fois que l’unité du porteur détruit une unité ennemie, vous gagnez 1 point
+de Bain de Sang. Chaque fois que vous faites un jet de Bénédictions de
+Khorne, jetez 1 D6 supplémentaire pour chaque point de Bain de Sang
+que vous avez, après quoi, tous vos points de Bain de Sang sont perdus.”
+Khârn le Félon, Aptitude Le Félon
+Remplacez par :
+“À la fin de votre phase de Charge, si cette unité est sur le champ de
+bataille, est non engagée, et contient une figurine de garde du corps,
+cette unité fait un jet de commandement :
+▪ Si ce jet de commandement est raté, une figurine de garde du corps
+de cette unité est détruite.”
+Berzerks de Khorne, Aptitude Élan Sanguinaire
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie a tiré, si une
+figurine de cette unité a été détruite à cause de ces attaques, cette unité
+peut faire un mouvement d'élan de D6+2" maximum.”
+Métabrutus, Aptitude Fou Furieux
+Remplacez par :
+“(Une fois par tour, par unité) À la phase de Combat, quand une unité
+ennemie cible cette unité, après que l'unité ennemie a résolu ses
+attaques. Cette unité est éligible pour combattre (même si elle a déjà
+combattu à cette phase) et doit être choisie pour combattre ensuite.”
+Ferrocerberus, Aptitude L'Odeur du Sang
+Remplacez par : “À la phase de Charge, quand cette unité déclare une
+charge :
+▪ Si une unité ennemie en dessous de son effectif initial est à 9" ou
+moins de cette unité, cette dernière a +1 aux jets de charge.
+▪ Ou : Si une unité ennemie en dessous de son demi-effectif est à 9"
+ou moins de cette unité, cette dernière a +2 aux jets de charge.”
+Occilié, Armes de Mêlée, Lacérateur et Griffe Démoniaque
+Remplacez la F par “10”.
+Seigneur des Crânes de Khorne, Land Raider du Chaos, Predator
+Annihilator du Chaos, Predator Destructor du Chaos et Rhino du Chaos
+– Section Mots-clés
+Ajoutez “CHÂSSIS”.
+
+FAQ
+
+Q : Si Angron est détruit et que j’utilise son aptitude Ressuscité dans
+le Sang, est ce que je peux toujours utiliser l’aptitude de Détachement
+Colère de Khorne du Détachement de Vaisseaux de la Colère ?
+R : Oui.
+Q : Lorsque j’utilise le Détachement de Démoniaux de Khorne, puis-je
+choisir un PERSONNAGE avec l’Optimisation Disciple de Khorne comme
+SEIGNEUR DE GUERRE ?
+R : Non.
+Q : Lorsque j’utilise le Détachement de Démoniaux de Khorne, si j’attache
+un Seigneur du Juggernaut avec l’Optimisation Disciple de Khorne à une
+unité d’Équarrisseurs ou de Molosses de Khorne, cette dernière bénéficiet-elle de l’aptitude Bénédictions de Khorne, même si seul le Seigneur sur
+Juggernaut possède ladite aptitude ?
+R : Oui.
+

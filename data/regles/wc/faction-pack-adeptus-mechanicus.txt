@@ -1,0 +1,2015 @@
+ADEPTUS MECHANICUS
+PACK DE FACTION : VERSION 1.5
+Valide pour le jeu égal à partir du 9 décembre 2026
+
+Les pages suivantes contiennent des règles additionnelles et des clarifications qui complètent votre Codex, comme des détachements
+et des fiches techniques supplémentaires, des mises à jour de règles et des errata. Tous ces changements sont aussi mis à jour dans
+l'appli Warhammer 40,000, de même que les valeurs en points de vos unités et détachements.
+
+QUOI DE NEUF ?
+
+▪ Changements aux Mises à Jour de Règles.
+
+SOMMAIRE
+
+Détachements�������������������������������������������������������������������������������2
+Cohorte Acquisitus�������������������������������������������������������������������������������������2
+Seigneurs de la Forge���������������������������������������������������������������������������������3
+Auto-chœur Luminen���������������������������������������������������������������������������������4
+Cohorte d'Éradication���������������������������������������������������������������������������������5
+Clade de Combat Halo-sermonné�����������������������������������������������������������7
+Fiches Techniques�������������������������������������������������������������������������9
+Thulia Ghuld��������������������������������������������������������������������������������������������������9
+Exterminateurs Hastarii�������������������������������������������������������������������������11
+Fusiliers Hastarii���������������������������������������������������������������������������������������13
+Clade de Combat de Servitors���������������������������������������������������������������15
+Mises à Jour de Règles����������������������������������������������������������������17
+
+COHORTE ACQUISITUS
+DES CHASSEURS SKITARII ADAPTÉS IDENTIFIENT ET ÉLIMINENT LES CIBLES DANS LE CADRE DE LA QUÊTE DU SAVOIR
+
+RÈGLES DE DÉTACHEMENT
+
+REPÉRAGE NOOSPHÉRIQUE
+Nantis d’augures de divination optimisés, les Skitarii en repérage
+sont les yeux de leurs maîtres ; leurs senseurs forment des
+toiles noosphériques superposées qui débusquent les ennemis
+du Dieu‑Machine.
+▪ Les unités de PTERAXII/INFILTRATEURS/RANGERS/HUSSARDS
+SERBERYS/SOUFREDOGUES SERBERYS amies ont le mot-clé AUGURE
+DE REPÉRAGE.
+▪ Les unités d’AUGURE DE REPÉRAGE amies ont l’aptitude suivante :
+Augures Optimisés : À votre phase de Tir, cette unité peut
+choisir une unité ennemie visible et à 12" ou moins d’elle.
+L’unité ennemie est analysée :
+▪ Tant qu’une unité est analysée, elle a +3" en portée
+de détection.
+
+EXAMEN DES DÉFAUTS
+
+1PC
+
+STRATAGÈME COHORTE ACQUISITUS
+En concentrant une fraction de seconde des augures implantés,
+les failles de l’ennemi sont exposées et diffusées haut et fort
+auprès des fidèles de l’Omnimessie.
+
+QUAND : À votre phase de Tir, quand une unité de l'ADEPTUS
+MECHANICUS amie est choisie pour tirer.
+CIBLE : Cette unité de l'ADEPTUS MECHANICUS.
+EFFET : Choisissez une unité ennemie visible et à 12" ou moins d'une
+unité d’AUGURE DE REPÉRAGE amie. Les attaques de tir de votre unité
+qui ciblent l’unité ennemie choisie ont [IGNORE LE COUVERT].
+
+AUGURES REPOLARISÉS
+
+1PC
+
+STRATAGÈME COHORTE ACQUISITUS
+Grâce à une recalibration d’implants divinatoires, leur
+absorption d’information peut être redirigée en émission cryptée
+que l’ennemi ne peut aisément déchiffrer.
+
+QUAND : Au début de la phase de Mouvement adverse.
+CIBLE : Une unité d’AUGURE DE REPÉRAGE non engagée amie.
+
+OPTIMISATIONS
+
+DOTATION D’EXPLORATION
+Enveloppé d’un susurre de code de dissimulation et de déflecteurs
+sensoriels implantés, ce commandant a été gratifié de la sainte
+tâche d’étendre l’influence de son monde-forge à la pointe de la
+Quête du Savoir.
+Figurine de MARÉCHAL SKITARII seulement. Cette unité a Infiltrateurs.
+
+CYBERCANIDÉS FURFIFS AMÉLIORATION
+Ces hussards vétérans ont reçu des montures cybernétiques rares,
+qui incorporent des projecteurs d’écran furtif, des servomoteurs
+silencieux et une peau photo-adaptative qui les rendent invisibles
+le temps d’approcher leur proie.
+Unité de HUSSARDS SERBERYS seulement. Cette unité a Agent
+Solitaire 15".
+
+EFFET : Votre unité a -3" en portée de détection jusqu’à la fin du tour.
+
+REPOSITIONNEMENT CLANDESTIN
+STRATAGÈME COHORTE ACQUISITUS
+Sous le couvert d’impulsions binhaires multispectre, il est
+possible d’ouvrir des vecteurs de redéploiement non anticipés
+par l’ennemi et dissimulés à ses yeux.
+
+QUAND : À la fin de la phase de Combat adverse.
+CIBLE : Une unité d’INFILTRATEURS/PTERAXII amie non engagée.
+EFFET : Placez votre unité en réserve stratégique.
+
+1PC
+
+SEIGNEURS DE LA FORGE
+DES MEMBRES ÉMINENTS DU CYBER-CLERGÉ ET DES TECHNOHIÉRARQUES MÈNENT LES DÉVOTS DU DIEU-MACHINE
+
+RÈGLES DE DÉTACHEMENT
+
+PRONOSTIC SCRIPTURAL
+
+1PC
+
+STRATAGÈME SEIGNEURS DE LA FORGE
+
+MANTEAUX GUERRIERS
+Lorsque la bataille s’annonce, de nombreux Technoprêtres adoptent
+une forme guerrière, en remplaçant des appendices délicats par des
+bioniques d’acier qui incorporent des routines d’auto-réparation.
+Certains s’équipent en outre d’émetteurs de sermons à bande étroite,
+qui diffusent un code incompréhensible pour submerger les noyaux
+cogitateurs des véhicules ennemis et les augures de déflexion.
+
+En analysant les données des milliers de sources à la fois,
+un disciple de l’Omnimessie est capable de rationaliser les
+capacités ennemies et dispenser des protocoles d’endurance à
+ses servants.
+
+QUAND : À la phase de Tir adverse ou à la phase de Combat, quand
+une unité ennemie cible une unité de TECHNOPRÊTRE amie qui est à
+portée d’un objectif.
+CIBLE : Cette unité de TECHNOPRÊTRE.
+EFFET : Les attaques qui ciblent votre unité ont -1 en PA jusqu'à ce
+que cette unité ennemie ait attaqué.
+
+Les figurines de TECHNOPRÊTRE amies ont :
+▪ une SvIn de 4+.
+▪ Insensible à la Douleur 5+.
+Les figurines de TECHNOPRÊTRES amies ont l'aptitude suivante :
+Info-sermons Déflecteurs : À votre phase de Tir, quand cette
+unité est choisie pour tirer, si elle n'est pas ébranlée, vous
+pouvez utiliser cette aptitude. Dans ce cas, jetez un D6 :
+▪ Sur 2+, choisissez une unité de VÉHICULE ennemie à 12" ou
+moins de cette unité. L'unité ennemie choisie fait un jet
+d'ébranlement, avec -1 à ce jet. Une unité ne peut pas être
+choisie pour cette aptitude plus d'une fois par tour.
+▪ Ou : Sur 2+, ces attaques de tir n'empêchent pas cette unité
+d'être cachée.
+
+SÉCURITÉS SURCHARGÉES
+Dans une cascade de sermon sacré, des protocoles d’agressivités
+implantés et des déclencheurs biochimiques peuvent être activés
+par un Technoprêtre pour changer un repli supposé en contreattaque féroce.
+
+QUAND : À votre phase de Mouvement, quand une unité de
+TECHNOPRÊTRE amie est choisie pour faire un mouvement
+de retraite.
+CIBLE : Cette unité de TECHNOPRÊTRE.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour tirer/déclarer une charge.
+
+SAINTE AVARICE
+
+OPTIMISATIONS
+
+STRATAGÈME SEIGNEURS DE LA FORGE
+
+PLAQUETTES DYNAMISANTES DE VINGH
+La programmation inimitable de ces plaquettes doctrinaires
+provoque une vive agressivité chez les robots d’un Compilateur
+Cybernétique. Ainsi dirigées, ces machines ont escaladé des éboulis,
+traversé les défenses des héréteks et ouvert un passage à travers
+des space hulks.
+Figurine de COMPILATEUR CYBERNÉTIQUE seulement. Au début du
+premier round de bataille, si cette unité est une unité attachée,
+elle a le mot-clé MOBILE jusqu’à la fin de la bataille.
+
+TL-4Ø9
+Cette modeste cassette tient sa désignation des symboles quasi
+indéchiffrables apposés sur son antique boîtier. Selon le dogme
+théocratique prévalent, cet artefact est une arme, car lorsque son
+iris s’ouvre, il s’en libère un faisceau noir d’une puissance incroyable.
+Figurine de TECHNOPRÊTRE seulement. Cette figurine a l’arme suivante :
+TL-4ø9 [À RISQUE, BLESSURES DÉVASTATRICES]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+24"
+
+3
+
+2+
+
+11
+
+-2
+
+D3+2
+
+1PC
+
+STRATAGÈME SEIGNEURS DE LA FORGE
+
+Lorsqu’un miracle de la technologie est identifié, un
+Technoprêtre fera tout pour le récupérer, en dirigeant
+simultanément son acquisition et le démantèlement de quiconque
+menacerait cette entreprise.
+
+QUAND : À votre phase de Tir, quand une unité de TECHNOPRÊTRE
+amie entreprend une action.
+CIBLE : Cette unité de TECHNOPRÊTRE.
+EFFET : Cette action n’empêche pas votre unité d’être éligible
+pour tirer.
+
+1PC
+
+UNIQUE : PSAUME DE DONNÉES
+
+AUTO-CHŒUR LUMINEN
+DES ÉLECTROPRÊTRES EXPLOITENT LA FORCE MOTRICE GRÂCE À DES CHANTS EXTATIQUES
+
+RÈGLES DE DÉTACHEMENT
+
+CANTIQUES CYBERÉLECTROSTATIQUES
+Les disciples de la Force Motrice rugissent leur dévotion en
+scandant des versets sacrés par émission vocale ou binhaire.
+Des cumulonimbus roulent au-dessus d'eux, et les sectes rivales
+luttent pour prouver la suprématie de leur dogme visionnaire
+avec une intensité coruscante.
+▪ Les attaques de tir des unités de CORPUSCARII amies ont
+[TOUCHES FATALES].
+▪ Quand une unité de FULGURITES a combattu, elle soigne
+D3 points de vie.
+Ce détachement a l'étiquette PSAUME DE DONNÉES et ne peut pas
+être pris avec un autre détachement de PSAUME DE DONNÉES.
+
+OPTIMISATIONS
+
+RELIQUAIRE VOLTAGHEIST
+Les voltagheists abrités dans cette cassette sacrée sont plus
+agressifs et intrusifs que ceux qui protègent les Électroprêtres,
+et leurs impulsions brouillent les senseurs adverses.
+Figurine de TECHNOPRÊTRE seulement. Les unités ennemies ne
+peuvent pas cibler cette unité avec des attaques de tir au jugé.
+
+BRASERO ÉLECTROMIASMATIQUE
+Ce brasero ornementé émet des particules d’encens qui
+tourbillonnent. La brume argentée semble animée d’une vie propre
+et déjoue les tentatives d’abattre les fidèles de l’Omnimessie.
+Figurine de TECHNOPRÊTRE seulement. Cette unité a Discrétion.
+
+ÉCHOS DES GUERRES DES CONDUITS
+
+1PC
+
+STRATAGÈME AUTO-CHŒUR LUMINEN
+Punir les transgresseurs est une tradition longue et rituelle
+au sein des intransigeants Électroprêtres, toujours prompts à
+prouver leur foi dans une violence scintillante.
+
+QUAND : À votre phase de Tir ou à la phase de Combat, quand une
+unité d’ÉLECTROPRÊTRES amie est choisie pour attaquer.
+CIBLE : Cette unité d’ÉLECTROPRÊTRES.
+EFFET : Les attaques de votre unité qui ciblent une unité à portée
+d’un objectif peuvent :
+▪ Relancer les jets de touche de 1.
+▪ Relancer les jets de blessure de 1.
+
+CHANT D'ÉLECTROTRACTION
+
+1PC
+
+STRATAGÈME AUTO-CHŒUR LUMINEN
+Dans un chant binhaire adressé au Courant Divin, les
+Électroprêtres ressentent la montée d'une puissance sacrée. Le
+nimbus crépitant exige un saint circuit qui peut être fermé
+seulement en entrant en contact avec l'ennemi.
+
+QUAND : À votre phase de Mouvement, quand une
+unité d’ÉLECTROPRÊTRES amie est choisie pour faire un
+mouvement d’avance.
+CIBLE : Cette unité d’ÉLECTROPRÊTRES.
+EFFET : Ce mouvement n’empêche pas votre unité d’être éligible
+pour déclarer une charge.
+
+RETOUR D’ÉLAN
+STRATAGÈME AUTO-CHŒUR LUMINEN
+Convertir la force blasphématoire des attaques ennemies en
+énergie pour alimenter un saint élan de riposte est un acte de
+transmutation vertueuse.
+
+QUAND : À la phase de Tir adverse, quand une unité ennemie qui a
+ciblé une unité d’ÉLECTROPRÊTRES amie non engagée a tiré.
+CIBLE : Cette unité d’ÉLECTROPRÊTRES.
+EFFET : Votre unité peut faire un mouvement d'élan de
+D6" maximum.
+
+1PC
+
+COHORTE D’ÉRADICATION
+La fureur des Skitarii est une manifestation de l’Omnimessie sous son aspect le plus belliqueux
+et courroucé. Ces formations sont uniquement dédiées aux stratégies offensives. Des fusillades
+cinglantes sont suivies de charges fanatiques. Les menaces ennemies sont analysées par des
+cogitateurs de combat, puis traitées avec une agressivité exacerbée. Les Technomagi qui dirigent la
+cohorte d’en haut n’ont cure de la survie de leurs guerriers, leur donnant des directives qui font vibrer
+leurs infocâbles d’un accès de barbarie. Aiguillés par les Technoprêtres et Maréchaux Skitarii les plus
+belliqueux, des manipules de Skitarii et des processions d’Électroprêtres se pressent pour tout cribler
+et éventrer sur leur passage. Des éléments blindés et des Servitors viennent en soutien, en écrasant
+des corps éparpillés pour diriger des tirs de suppression contre tout ennemi susceptible de retarder
+la progression. Les pertes sont généralement horribles, cependant, les résultats obtenus valent plus
+que la vie des serviteurs les plus sacrifiables de l’Omnimessie.
+
+RÈGLE DE DÉTACHEMENT
+IMPÉRATIF MEURTRIER
+
+Les Skitarii qui luttent au sein d’un clade
+focalisé vibrent du besoin téléchargé de
+tuer, lequel ne se manifeste toutefois pas
+comme une rage, mais davantage sous la
+forme d’une volonté efficace de procéder
+à l’acquisition d’une cible, de l’abattre avec
+des tirs à bout portant ou des coups précis,
+puis de chercher une nouvelle victime et
+de répéter cette boucle à l’infini.
+Chaque fois qu’une figurine d’une unité de
+Skitarii de votre armée fait une attaque :
+■ Si l’Impératif Protecteur est actif pour
+l’unité, relancez tout jet de Touche de 1.
+■ Si l’Impératif Conquérant est actif pour
+l’unité, relancez tout jet de Blessure de 1.
+
+OPTIMISATIONS
+
+OMNICOGITATEUR
+
+Cet augmétique de cogitation tactique fournit à son
+porteur une profusion de réponses adaptées à une
+situation donnée, même dans le feu des combats.
+Figurine de Maréchal Skitarii seulement. L’Impératif
+Conquérant et l’Impératif Protecteur sont tous les
+deux actifs pour l’unité du porteur.
+
+AMPLIFICATEUR DE SCEAU MARTIAL
+
+Cet appareil étrange puise dans les liaisons qui
+transmettent les impératifs aux Skitarii et les diffuse
+aux autres serviteurs de l’Omnimessie qui ne font
+pas partie de sa soldatesque.
+Figurine de Technoprêtre seulement. Les figurines
+de l’unité du porteur ont le mot-clé Skitarii.
+
+PALES DE CONDENSATEUR
+DE CLASSE BELICOSA
+
+Ces pièces conductrices canalisent l’énergie ésotérique
+dans les systèmes d’armes attenants, en rendant leurs
+esprits de la machine rapaces et belliqueux.
+Figurine de l’Adeptus Mechanicus seulement. Ajoutez
+6" à la caractéristique de Portée des armes de tir dont
+sont équipées les figurines de l’unité du porteur, et
+ajoutez 1 à la caractéristique de Force de ces armes.
+
+FUREUR DE L’OMNIMESSIE
+
+Un Maréchal Skitarii doté de cet augmétique
+thoracique sent la fureur du Dieu-Machine couler
+dans ses veines et dans les armes qu’il manie.
+Figurine de Maréchal Skitarii seulement. Ajoutez
+2 à la caractéristique d’Attaques des armes de mêlée
+dont le porteur est équipé, et améliorez de 1 les
+caractéristiques de Pénétration d’Armure et de
+Dégâts de ces armes.
+
+5
+
+1PC
+
+CHARGE ASSISTÉE PAR SERVOMOTEURS
+
+CIBLEURS À COGITATION DE MENACE
+
+COHORTE D’ÉRADICATION – STRATAGÈME D’ÉQUIPEMENT
+
+COHORTE D’ÉRADICATION – STRATAGÈME D’ÉQUIPEMENT
+
+Grâce à une poussée de force motrice, ces guerriers
+chargent tête baissée et percutent l’ennemi avec fracas.
+QUAND : À la phase de Combat.
+
+1PC
+
+CIBLE : 1 unité de l’Adeptus Mechanicus de votre
+armée qui n’a pas été choisie pour combattre à
+cette phase.
+
+QUAND : À votre phase de Tir.
+
+EFFET : Jusqu’à la fin de la phase, les armes de
+mêlée dont sont équipées les figurines de votre
+unité ont l’aptitude [LANCE].
+
+EFFET : Jusqu’à la fin de la phase, chaque fois qu’une
+attaque de tir faite par une figurine de votre unité est
+allouée à une figurine de Monstre ou de Véhicule,
+vous pouvez relancer le jet de Dégâts.
+
+CIBLE : 1 unité de Véhicule Skitarii de votre armée
+qui n’a pas été choisie pour tirer à cette phase.
+
+AGRESSIVITÉ ACHARNÉE
+
+ASSAUT DE PRÉCISION
+
+COHORTE D’ÉRADICATION – STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+Même lorsqu’ils se replient temporairement face à une
+résistance acharnée, les guerriers de l’Omnimessie ne
+retiennent ni leurs tirs ni leurs coups.
+QUAND : À votre phase de Mouvement, juste après
+qu’une unité de l’Adeptus Mechanicus de votre
+armée a Battu en Retraite.
+
+COHORTE D’ÉRADICATION – STRATAGÈME DE TACTIQUE DE BATAILLE
+
+1PC
+
+EFFET : Jusqu’à la fin du tour, votre unité est éligible
+pour tirer à un tour où elle a Battu en Retraite. À la
+place, si votre unité a le mot-clé Skitarii, votre unité
+est éligible pour tirer et déclarer une charge à un tour
+où elle a Battu en Retraite.
+
+CIBLE : Cette unité de Sicariens.
+EFFET : Jusqu’à la fin de la phase, quand votre
+unité finit un mouvement de Charge, choisissez
+1 unité ennemie à Portée d’Engagement d’elle,
+puis jetez 1 D6 pour chaque figurine de votre unité
+qui est à Portée d’Engagement de l’unité ennemie :
+pour chaque résultat de 4+, l’unité ennemie
+subit 1 blessure mortelle.
+
+COLÈRE DÉBRIDÉE
+COHORTE D’ÉRADICATION – STRATAGÈME D’ÉQUIPEMENT
+
+Grâce à des prières binhaires de désengagement, ces
+guerriers déverrouillent les protocoles de sécurité de
+leurs armes pour en déchaîner toute la puissance.
+
+RIPOSTE ANALYTIQUE
+COHORTE D’ÉRADICATION – STRATAGÈME DE RUSE STRATÉGIQUE
+
+QUAND : À votre phase de Tir.
+CIBLE : 1 unité de Skitarii de votre armée qui n’a pas
+été choisie pour tirer à cette phase.
+EFFET : Choisissez l’aptitude [TOUCHES SOUTENUES 1]
+ou [TOUCHES FATALES]. Jusqu’à la fin de la phase,
+les armes de tir dont sont équipées les figurines de
+votre unité ont l’aptitude choisie. Vous pouvez à la
+place choisir les aptitudes [TOUCHES SOUTENUES 1],
+[TOUCHES FATALES] et [À RISQUE] afin de les
+appliquer à ces armes jusqu’à la fin de la phase.
+
+Menant la charge comme une baïonnette fixée
+au canon d’un fusil, les manipules de Sicariens
+fauchent l’ennemi dans une effusion de sang et
+de membres tranchés.
+QUAND : À votre phase de Charge, juste après
+qu’une unité de Sicariens de votre armée a déclaré
+une charge.
+
+CIBLE : Cette unité de l’Adeptus Mechanicus.
+
+1PC
+
+Des routines de cogitation complémentaires
+identifient les cibles d’importance principale
+et aident à leur élimination rapide.
+
+1PC
+
+Une analyse rapide des menaces déclenche un tir
+de riposte des Skitarii contre les ennemis identifiés
+comme danger immédiat, ce qui prend l’ennemi de
+court et décime ses rangs.
+QUAND : À la phase de Tir adverse, juste après qu’une
+unité ennemie a tiré.
+CIBLE : 1 unité d’Infanterie Skitarii de votre armée
+qui a perdu une ou plusieurs figurines à cause des
+attaques de l’unité attaquante.
+EFFET : Votre unité peut tirer comme si c’était votre
+phase de Tir, mais doit cibler seulement cette unité
+ennemie ce faisant, et seulement si c’est une
+cible éligible.
+
+6
+
+CLADE DE COMBAT
+HALO-SERMONNÉ
+Les Technoprêtres gèrent souvent leurs forces à distance, mais ceux qui dirigent les clades de
+combat poussent cette immixtion à l’extrême, en exerçant un contrôle plus direct sur leurs serfs.
+Projetant des fragments de leur conscience dans la noosphère de bataille, ils supplantent
+l’autonomie de leurs soldats en téléversant données tactiques, coordonnées de ciblage et
+vecteurs directifs dans leurs esprits cybernétiques. Cette assistance est reçue de bon gré par les
+fidèles du Dieu-Machine, qui se sentent bénis par cet influx de sagesse divine et de savoir implanté.
+
+RÈGLE DE DÉTACHEMENT
+TRANSFERT NOOSPHÉRIQUE
+
+Les Technoprêtres peuvent supplanter
+la volonté de leurs serfs et projeter des
+données martiales dans l’esprit de leurs
+guerriers, gratifiant ainsi la soldatesque
+d’un flux ininterrompu de code binhaire
+généré sur mesure avec grande précision.
+À votre phase de Commandement,
+choisissez une ou plusieurs unités de
+l’Adeptus Mechanicus de votre armée
+(unités embarquées dans des Transports
+incluses). Le nombre maximum d’unités
+que vous pouvez choisir dépend du
+format de la bataille, comme suit :
+
+INCURSION :
+FORCE DE FRAPPE :
+OFFENSIVE :
+
+1 UNITÉ
+2 UNITÉS
+3 UNITÉS
+
+Jusqu’au début de votre prochaine
+phase de Commandement, ces unités
+gagnent le mot-clé Halo-commutation.
+Puis, choisissez 1 une des aptitudes
+de Commutation ci-dessous. Jusqu’au
+début de votre prochaine phase de
+Commandement, les unités de votre
+armée avec le mot-clé Halo-commutation
+ont l’aptitude de Commutation choisie :
+
+Dynamisation Électromotrice
+
+Ajoutez 2" à la caractéristique de
+Mouvement des figurines de cette unité.
+
+Corset de Micro-activateurs
+
+Ajoutez 1 à la caractéristique
+d’Endurance des figurines de cette unité.
+
+Protocoles de Prédation
+
+Cette unité est éligible pour déclarer une
+charge à un tour où elle a Avancé.
+
+Servomoteurs Silencieux
+7
+
+Les figurines de cette unité ont
+l’aptitude Discrétion.
+
+OPTIMISATIONS
+
+PLAQUETTES DYADES
+TRANSORACULAIRES
+
+Chargées de protocoles de combat avancé, d’hymnes
+tactiques et de saintes autoécritures, ces plaquettes
+doctrinales confèrent plus d’autonomie et de puissance
+aux assemblages de la Legio Cybernetica.
+Figurine de Compilateur Cybernétique seulement.
+Quand le porteur est attaché à une unité de Robots
+Kastelan, jusqu’à la fin de la bataille, les figurines de
+l’unité gagnent le mot-clé Halo-commutation. L’unité
+ne peut pas être choisie lors du choix d’unités de la
+règle de Détachement Transfert Noosphérique.
+
+RENFORCEMENT COGNITIF
+
+Le guidage à distance du clergé de l’Omnimessie
+permet à ce guerrier de traiter simultanément les
+influx sensoriels et les impératifs encodés.
+Figurine de l’Adeptus Mechanicus seulement
+(figurines de Compilateur Cybernétique exclues).
+L’Impératif Conquérant et l’Impératif Protecteur sont
+tous les deux actifs pour l’unité du porteur.
+
+MATÉRIEL SANCTIFIÉ
+
+Les munitions de cet adepte du Dieu-Machine et de
+ses troupes ont été rituellement ointes et bénies par des
+autosermons, ce qui leur confère une meilleure stabilité.
+Figurine de l’Adeptus Mechanicus seulement. Ajoutez
+6" à la caractéristique de Portée des armes de tir dont
+sont équipées les figurines de l’unité du porteur et,
+à chaque test de Risque pour l’unité, vous pouvez
+relancer le résultat.
+
+LÉTALITÉ TÉLÉCHARGÉE
+
+Grâce à des implants noosphériques, ce commandant
+de terrain reçoit un flux de code binhaire d’exécution et
+de cantiques qui dopent sa force et ses talents martiaux.
+Figurine de Technoprêtre Dominus ou de Technoprêtre
+Manipulus seulement. Ajoutez 3 à la caractéristique
+d’Attaques des armes de mêlée du porteur et ajoutez
+1 à la caractéristique de Dégâts de ses armes de mêlée.
+
+PROTOCOLES D’ÉRADICATION
+
+IMPULSION D’AGRESSIVITÉ
+
+CLADE DE COMBAT HALO-SERMONNÉ
+– STRATAGÈME DE TACTIQUE DE BATAILLE
+
+CLADE DE COMBAT HALO-SERMONNÉ
+– STRATAGÈME DE RUSE STRATÉGIQUE
+
+De nouveaux impératifs affluent d’en haut.
+Les ordres sont simples : éliminer l’ennemi.
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+1PC
+
+CIBLE : 1 unité de l’Adeptus Mechanicus de votre
+armée qui n’a pas été choisie pour tirer ou combattre
+à cette phase.
+
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 figurine de Glisseur Skorpius de votre
+armée qui n’a pas été choisie pour se déplacer à
+cette phase.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, relancez tout jet de
+Blessure de 1, et si l’unité a le mot-clé Halocommutation, relancez tout jet de Touche de 1.
+
+EFFET : Jusqu’à la fin du tour, chaque fois qu’une
+unité de l’Adeptus Mechanicus débarque de votre
+figurine après qu’elle a fait un mouvement Normal,
+l’unité est quand même éligible pour déclarer une
+charge à ce tour.
+
+COMMUTATION DE CIBLAGE
+CLADE DE COMBAT HALO-SERMONNÉ
+– STRATAGÈME DE TACTIQUE DE BATAILLE
+
+Des Technoprêtres expérimentés analysent
+rapidement les failles de l’ennemi et envoient les
+données résultantes à leurs soldats, qui exploitent
+ces points faibles pour détruire leurs cibles.
+
+1PC
+
+QUAND : À votre phase de Tir ou à la phase de Combat.
+
+Des impératifs urgents se déversent dans les
+équipages des unités de transport de Skitarii, les
+pressant de déployer leur cargaison de soldats
+cybernétiques au cœur des combats.
+
+RETRAITE GUIDÉE
+CLADE DE COMBAT HALO-SERMONNÉ
+– STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+CIBLE : 1 unité de l’Adeptus Mechanicus de votre
+armée qui n’a pas été choisie pour tirer ou combattre
+à cette phase.
+
+Depuis un pupitre dans un strategium distant, le
+Technoprêtre en charge prend le contrôle de l’esprit
+de ses alliés, en écartant ses troupes du danger tout
+en lâchant une grêle de tirs meurtriers.
+QUAND : À votre phase de Mouvement, quand une
+unité de l’Adeptus Mechanicus amie est choisie
+pour faire un mouvement de retraite.
+
+EFFET : Jusqu’à la fin de la phase, à chaque attaque
+d’une figurine de votre unité, un jet de Touche non
+modifié de 5+ cause une Touche Critique.
+
+CIBLE : Cette unité de l’Adeptus Mechanicus.
+EFFET :
+• Si votre unité a le mot-clé Halo-commutation,
+elle peut relancer les jets de risque.
+• Ce mouvement de retraite n’empêche pas votre
+unité d’être :
+• Éligible pour tirer.
+• Éligible pour déclarer une charge.
+
+SURCHARGE NEURONALE
+CLADE DE COMBAT HALO-SERMONNÉ
+– STRATAGÈME DE RUSE STRATÉGIQUE
+
+1PC
+
+En projetant sa conscience dans l’esprit de ses serfs,
+un Technoprêtre peut augmenter leurs capacités létales
+de façon substantielle. Il existe un risque de surcharge
+du réseau neuronal limité des unités de combat, mais
+celui-ci est perçu par ces dernières comme l’opportunité
+de donner sa vie au nom de l’Omnimessie.
+
+DIVINATION ANALYTIQUE
+CLADE DE COMBAT HALO-SERMONNÉ
+– STRATAGÈME DE RUSE STRATÉGIQUE
+
+QUAND : À votre phase de Mouvement.
+CIBLE : 1 unité de l’Adeptus Mechanicus de
+votre armée.
+EFFET : Si votre unité a le mot-clé Halo-commutation,
+elle subit D3 blessures mortelles. Choisissez
+1 aptitude de Commutation. Jusqu’au début de votre
+prochaine phase de Commandement, cette aptitude
+est active pour votre unité.
+Note des Concepteurs : Cela signifie que si l’unité
+ciblée a déjà le mot-clé Halo-commutation, elle peut
+être affectée par plusieurs aptitudes de Commutation
+à la fois, mais subit des blessures mortelles pour
+ce faire. Sinon, si votre unité n’a pas le mot-clé
+Halo-commutation, elle a l’aptitude de Commutation
+choisie jusqu’au début de votre prochaine phase de
+Commandement, mais ne bénéficie d’aucune autre
+aptitude de Commutation qui est active.
+
+8
+
+1PC
+
+Les commandants Technoprêtres analysent un flux
+de données colossal pour comprendre le cours de la
+bataille et coordonner les manœuvres de leurs serfs.
+QUAND : À la phase de Mouvement adverse, juste
+après qu’une unité ennemie a fini un mouvement
+Normal, d’Avance ou de Retraite.
+CIBLE : 1 unité d’Infanterie de l’Adeptus
+Mechanicus (unités de Kataphron exclues)
+de votre armée qui est à 9" de l’unité ennemie
+et qui n’est à Portée d’Engagement d’aucune
+unité ennemie.
+EFFET : Votre unité peut faire un mouvement Normal
+de jusqu’à D6", ou de jusqu’à 6" à la place si elle a le
+mot-clé Halo-commutation.
+
+THULIA GHULD
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+8"
+
+8
+
+2+
+
+10
+
+6+
+
+3
+
+4+ SAUVEGARDE INVULNÉRABLE
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+24"
+
+2
+
+2+
+
+12
+
+-3
+
+D6+2
+
+FACTION : Impératifs Doctrinaires
+
+24"
+
+D6+2
+
+2+
+
+6
+
+-2
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Bâton de la Forge Guerrière – frappe
+
+Mêlée
+
+6
+
+2+
+
+10
+
+-2
+
+3
+
+Bâton de la Forge Guerrière – balayage
+
+Mêlée
+
+12
+
+2+
+
+6
+
+-1
+
+1
+
+Résonateur à conversion de classe Jericho –
+impact titanesque [BLESSURES DÉVASTATRICES]
+Résonateur à conversion de classe Jericho –
+onde de choc [DÉFLAGRATION, TOUCHES SOUTENUES 1]
+
+Bâton de la Forge Guerrière : À votre phase de Commandement,
+choisissez 1 des aptitudes de la section Icône Guerrière
+(voir page suivante). Jusqu’au début de votre prochaine
+phase de Commandement, cette figurine a cette aptitude.
+Garde Rapprochée du Mechanicus : Tant que cette figurine
+est à 3" d’une ou plusieurs autres unités de l’Adeptus
+Mechanicus amies, cette figurine a l’aptitude Agent Solitaire.
+Secutor d’Olympus : Au début de votre phase de Tir, choisissez
+1 unité de Véhicule ennemie à 12" de cette figurine et jetez
+1 D6 : sur 2+, l’unité ennemie subit D3+1 blessures mortelles.
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Monstre, Personnage, Mobile, Héros Épique, Imperium,
+Culte Mechanicus, Technoprêtre, Thulia Ghuld
+
+MOTS-CLÉS DE FACTION :
+Adeptus Mechanicus
+
+THULIA GHULD
+Tel un avatar de l’aspect martial de l’Omnimessie,
+Thulia Ghuld inspire une dévotion fanatique aux
+cohortes martiennes qu’elle mène au combat. Avec
+son résonateur à conversion de classe Jericho, elle
+pulvérise les ennemis sous forme d’énergie sonique,
+tandis que son Bâton de la Forge Guerrière émet des
+ondes qui guident ses propres guerriers à la bataille.
+
+ICÔNE GUERRIÈRE
+
+COMPOSITION D’UNITÉ
+
+Dévotion Fanatique : Vous pouvez choisir 1 unité de Skitarii ou de Thulia Ghuld amie à 6" de cette
+figurine ; jusqu’au début de votre prochaine phase de Commandement, l’unité choisie est éligible pour
+tirer et déclarer une charge à un tour où elle a Avancé.
+
+■ 1 Archmagos Terminus Thulia Ghuld – Héros Épique
+
+Tactique d’Adaptation : Vous pouvez choisir 1 unité de Skitarii ou de Thulia Ghuld amie à 6" de cette
+figurine ; jusqu’au début de votre prochaine phase de Commandement, l’unité choisie est éligible pour
+tirer et déclarer une charge à un tour où elle a Battu en Retraite.
+Les Feux de Mars : Vous pouvez choisir 1 unité de Skitarii ou de Thulia Ghuld amie à 6" de cette
+figurine ; jusqu’au début de votre prochaine phase de Commandement, l’Impératif Conquérant et
+l’Impératif Protecteur sont tous les deux actifs pour l’unité choisie.
+
+MOTS-CLÉS : M
+ onstre, Personnage, Mobile, Héros Épique, Imperium,
+Culte Mechanicus, Technoprêtre, Thulia Ghuld
+
+Cette figurine est équipée de : résonateur à conversion
+de classe Jericho ; Bâton de la Forge Guerrière.
+
+COMMANDANT SUPRÊME
+Si cette figurine est dans votre armée, elle doit être votre
+Seigneur de Guerre.
+
+MOTS-CLÉS DE FACTION :
+Adeptus Mechanicus
+
+EXTERMINATEURS HASTARII
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+4
+
+3+
+
+2
+
+7+
+
+1
+
+5+ SAUVEGARDE INVULNÉRABLE
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+18"
+
+1
+
+4+
+
+6
+
+-1
+
+2
+
+FACTION : Impératifs Doctrinaires
+
+30"
+
+2
+
+4+
+
+5
+
+-1
+
+2
+
+15"
+
+2
+
+4+
+
+5
+
+-2
+
+2
+
+Augures de Ciblage à Large Spectre : À chaque attaque d’une
+figurine de cette unité avec un projecteur d’éradication qui
+cible une unité (unités de Monstre et de Véhicule exclues),
+l’attaque a l’aptitude [TOUCHES SOUTENUES 1].
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Arme de corps à corps
+
+Mêlée
+
+1
+
+4+
+
+4
+
+0
+
+1
+
+Arme énergétique
+
+Mêlée
+
+2
+
+4+
+
+5
+
+-2
+
+1
+
+Électro-éclateur d’Hastarii
+[ANTI-VÉHICULE 4+, BLESSURES DÉVASTATRICES]
+
+Projecteur d’Éradication – diffus [ANTI-INFANTERIE 4+]
+Projecteur d’Éradication – concentré
+[ANTI‑INFANTERIE 4+]
+
+Avant de choisir des cibles pour cette arme, choisissez 1 de ses profils avec lequel faire des attaques.
+
+MOTS-CLÉS : Infanterie, Imperium, Skitarii, Hastarii, Exterminateurs
+
+MOTS-CLÉS DE FACTION :
+Adeptus Mechanicus
+
+EXTERMINATEURS HASTARII
+Ces Skitarii en armure lourde font peser leur puissance
+de feu avec une terrible efficacité. Les cônes d’énergie de
+leurs projecteurs d’éradications affectent la cible au niveau
+moléculaire, provoquant des dégâts catastrophiques quand ils
+n’oblitèrent pas complètement leurs victimes. En conjonction
+d’un électro-éclateurs d’épaule, cet arsenal permet aux
+Exterminateurs Hastarii de disloquer le cœur de la ligne adverse.
+
+OPTIONS D’ÉQUIPEMENT
+
+UNITÉ ATTACHÉE
+
+■ Aucune
+
+Si une unité de Personnage de votre armée peut être
+attachée à une unité de Rangers Skitarii, elle peut être
+attachée à cette unité à la place.
+
+UNITÉ COMPOSITION
+■ 1 Exterminateur Hastarius Alpha
+■ 4 Exterminateurs Hastarii
+L’Exterminateur Hastarius Alpha est équipé de :
+électro-éclateur d’Hastarii ; projecteur d’éradication ;
+arme énergétique.
+Chaque Exterminateur Hastarius est équipé de :
+électro‑éclateur d’Hastarii ; projecteur d’éradication ;
+arme de corps à corps.
+
+MOTS-CLÉS : Infanterie, Imperium, Skitarii, Hastarii, Exterminateurs
+
+MOTS-CLÉS DE FACTION :
+Adeptus Mechanicus
+
+FUSILIERS HASTARII
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+5"
+
+4
+
+3+
+
+2
+
+7+
+
+1
+
+5+ SAUVEGARDE INVULNÉRABLE
+
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+24"
+18"
+
+1
+2
+
+4+
+4+
+
+12
+5
+
+-3
+0
+
+D6+1
+1
+
+FACTION : Impératifs Doctrinaires
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Arme de corps à corps
+
+Mêlée
+
+1
+
+4+
+
+4
+
+0
+
+1
+
+Arme énergétique
+
+Mêlée
+
+2
+
+4+
+
+5
+
+-2
+
+1
+
+Arquebuse à neutrons
+Éclateur à phosphore d’Hastarii [IGNORE LE COUVERT]
+
+MOTS-CLÉS : Infanterie, Imperium, Skitarii, Hastarii, Fusiliers
+
+Heaume à Viseur Monoculaire : À chaque attaque d’une
+figurine de cette unité avec une arquebuse à neutrons contre
+une unité de Monstre ou de Véhicule, l’attaque a l’aptitude
+[IGNORE LE COUVERT].
+
+MOTS-CLÉS DE FACTION :
+Adeptus Mechanicus
+
+FUSILIERS HASTARII
+Le rôle des Fusiliers Hastarii est de diriger leur puissance
+de feu contre les éléments ennemis les plus résitants. Tandis
+que leurs éclateurs à phosphore d’épaule repoussent les
+contre-attaques ennemies, les Fusiliers lâchent une salve
+après l’autre, et réduisent les chars d’assaut, l’infanterie
+d’élite et les bêtes monstrueuses en carcasses brûlantes.
+
+OPTIONS D’ÉQUIPEMENT
+
+UNITÉ ATTACHÉE
+
+■ Aucune
+
+Si une unité de Personnage de votre armée peut être
+attachée à une unité de Rangers Skitarii, elle peut être
+attachée à cette unité à la place.
+
+UNITÉ COMPOSITION
+■ 1 Fusilier Hastarius Alpha
+■ 4 Fusiliers Hastarii
+Le Fusilier Hastarius Alpha est équipé de : arquebuse à
+neutrons ; éclateur à phosphore d’Hastarii ; arme énergétique.
+Chaque Fusiller Hastarius est équipé de : arquebuse à neutrons ;
+éclateur à phosphore d’Hastarii ; arme de corps à corps.
+
+MOTS-CLÉS : Infanterie, Imperium, Skitarii, Hastarii, Fusiliers
+
+MOTS-CLÉS DE FACTION :
+Adeptus Mechanicus
+
+CLADE DE COMBAT DE SERVITORS
+M
+
+E
+
+SV
+
+PV
+
+CD
+
+CO
+
+6"
+
+4
+
+44++
+
+2
+
+7+
+
+1
+
+6"
+
+4
+
+44++
+
+1
+
+8+
+
+1
+
+CONTREMAÎTRE
+DE SERVITORS
+SERVITORS DE COMBAT
+ET SERVITORS ARMÉS
+
+6+ SAUVEGARDE INVULNÉRABLE
+ARMES DE TIR
+
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+APTITUDES
+
+Électrofusil lourd [ANTI-VÉHICULE 4+, TIR RAPIDE 1]
+
+30"
+
+1
+
+4+
+
+8
+
+-2
+
+3
+
+FACTION : Impératifs Doctrinaires
+
+Bolter lourd [LOURD, TOUCHES SOUTENUES 1]
+
+36"
+
+3
+
+4+
+
+5
+
+-1
+
+2
+
+Igniteur Incendine [IGNORE LE COUVERT, TORRENT]
+Pistolet Mechanicus [BLESSURES DÉVASTATRICES, PISTOLET]
+Fuseur [FUSION 2]
+
+12"
+12"
+12"
+
+D6
+1
+1
+
+N/A
+4+
+4+
+
+3
+6
+9
+
+0
+-1
+-4
+
+1
+1
+D6
+
+Éclateur à phosphore [IGNORE LE COUVERT, TIR RAPIDE 1]
+
+24"
+
+1
+
+4+
+
+4
+
+0
+
+1
+
+ARMES DE MÊLÉE
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Infopics
+
+Mêlée
+
+4
+
+4+
+
+4
+
+0
+
+1
+
+Servopince
+
+Mêlée
+
+2
+
+4+
+
+4
+
+0
+
+1
+
+MOTS-CLÉS – TOUTES LES FIGURINES : Infanterie, Imperium, Culte Mechanicus,
+Clade de Combat de Servitors | CONTREMAÎTRE : Technoprêtre
+
+Forçage de Réseau : Tant que cette unité inclut une ou
+plusieurs figurines de Technoprêtre, cette unité est :
+■ Éligible pour entreprendre une Action à un tour où elle
+a Avancé.
+■ Éligible pour tirer à un tour où elle a entrepris une Action.
+
+MOTS-CLÉS DE FACTION :
+Adeptus Mechanicus
+
+CLADE DE COMBAT DE SERVITORS
+Pour leurs maîtres de l’Adeptus Mechanicus, les Clades
+de Combat de Servitors sont une manne d’éléments
+polyvalents et sacrifiables. Ils sont souvent chargés de
+récupérer de l’archéotechnologie ou des données, mais leur
+combinaison de puissance de feu, de mordant en combat
+rapproché et de servo-outils permet à leurs Contremaîtres
+de mener à bien toutes les tâches qui leur sont assignées.
+
+OPTIONS D’ÉQUIPEMENT
+
+COMPOSITION D’UNITÉ
+
+■ 1 figurine de Servitor de Combat peut remplacer 1 éclateur à phosphore par 1 fuseur.
+■ Jusqu’à 3 figurines de Servitor de Combat peuvent chacune remplacer 1 éclateur à phosphore
+par 1 igniteur Incendine.
+
+■ 1 Contremaître de Servitors
+
+UNITÉ ATTACHÉE
+
+Le Contremaître de Servitors est équipé de :
+Pistolet Mechanicus ; infopics.
+
+Si une unité de Personnage de votre armée avec l’aptitude Meneur peut être attachée à une unité
+de Brécheurs Kataphron, elle peut être attachée à cette unité à la place.
+
+1 Servitor Armé est équipé de : électrofusil lourd ; servopince.
+
+■ 2 Servitors Armés
+■ 6 Servitors de Combat
+
+1 Servitor Armé est équipé de : bolter lourd ; servopince.
+Chaque Servitor de Combat est équipé de :
+éclateur à phosphore ; servopince.
+
+MOTS-CLÉS – TOUTES LES FIGURINES : Infanterie, Imperium, Culte Mechanicus,
+Clade de Combat de Servitors | CONTREMAÎTRE : Technoprêtre
+
+MOTS-CLÉS DE FACTION :
+Adeptus Mechanicus
+
+ADEPTUS MECHANICUS
+MISES À JOUR DE RÈGLES
+
+Cette section présente des mises à jour et des clarifications pour vos règles de faction, conçues pour améliorer l'expérience de jeu de
+tous les joueurs. Les modifications appliquées après la première itération de ce Pack de Faction seront en rouge.
+
+MISES À JOUR
+RÈGLES D'ARMÉE
+Ajoutez ce qui suit :
+“Commandant Stratégique
+Par l’expérience, l’instinct ou l’artifice, certains chefs peuvent orchestrer
+de magistrales conquêtes stratégiques.
+Au début du round de bataille, si une figurine avec cette aptitude est
+votre SEIGNEUR DE GUERRE, gagnez 1PC.”
+Impératifs Doctrinaires
+Remplacez l'Impératif Protecteur par :
+▪ Les armes de tir dont sont équipées les figurines de cette unité ont
+l’aptitude [LOURD].
+▪ Améliorez de 1 la caractéristique de Capacité de Tir des armes de tir
+dont sont équipées les figurines de cette unité.
+▪ À chaque attaque de mêlée qui cible cette unité, si cette unité a le
+mot-clé LIGNE et/ou si elle est à 6" d’une ou plusieurs unités de
+LIGNE de l’ADEPTUS MECHANICUS amies, soustrayez 1 au jet de Touche.
+Remplacez l'Impératif Conquérant par :
+▪ Les armes de tir dont sont équipées les figurines de cette unité ont
+l’aptitude [ASSAUT].
+▪ Améliorez de 1 la caractéristique de Capacité de Combat des armes
+de mêlée dont sont équipées les figurines de cette unité.
+▪ À chaque attaque d’une figurine de cette unité, si cette unité a le motclé LIGNE et/ou si elle est à 6" d’une ou plusieurs unités de LIGNE
+de l’ADEPTUS MECHANICUS amies, améliorez de 1 la caractéristique de
+Pénétration d’Armure de l’attaque.
+
+DÉTACHEMENT DE COHORTE CYBERNETICA
+Règle de Détachement Programation de Cyber-psaumes
+Remplacez par :
+“Ajoutez 2" à la caractéristique de Mouvement des figurines des unités
+de la LEGIO CYBERNETICA de votre armée. De plus, sauf si l’unité est
+Ébranlée, ajoutez 1 à la caractéristique de Contrôle d’Objectif de ses
+figurines.”
+
+DÉTACHEMENT DE CORPS DES ZONES IRRADIÉES
+Règle de Détachement Bombardement Radioactif,
+Section 1er Round de Bataille, Section L’unité se met à couvert
+Remplacez par :
+“• L’unité est ébranlée.
+• Sur 5+, l’unité subit D3 blessures mortelles.”
+
+DÉTACHEMENT DE COHORTE DE CHASSE SKITARII
+Règle de Détachement Discrétion Optimisée
+Remplacez par :
+“À la phase de Tir adverse, quand une unité ennemie est choisie pour
+tirer, les unités d’INFANTERIE SKITARII/MONTÉES SKITARII/FERROÉCHASSIERS BALLISTARII amies à plus de 12” de ladite unité ennemie
+ont Discrétion jusqu’à ce qu’elle ait tiré.”
+Optimisation Chasseur Voilé
+Remplacez par :
+“Figurine de MARÉCHAL SKITARII seulement. Une fois que les deux
+joueurs ont déployé leurs armées, vous pouvez choisir jusqu’à trois
+unités d’INFANTERIE SITARII de votre armée et les redéployer. Ce
+faisant, n’importe lesquelles de ces unités peuvent être placées en
+Réserve Stratégique, quel que soit le nombre d’unités s’y trouvant déjà.”
+
+FICHES TECHNIQUES
+Belisarius Cawl, Technoprêtre Dominus, Technoprêtre Manipulus,
+Thulia Ghuld – Aptitudes de Faction
+Ajoutez “Commandant Stratégique”.
+Belisarius Cawl, Électroprêtres Corpuscarii, Compilateur Cybernétique,
+Électroprêtres Fulgurites, Robots Kastelan, Technoprêtre Dominus,
+Technaugure, Technoprêtre Manipulus, Technoarchéologue – section
+Aptitudes de Faction
+Ajoutez “Impératifs Doctrinaires”.
+Archéoptère Fusilave et Archéoptère Stratoraptor – section Aptitudes
+de Base
+Retirez “Stationnaire”.
+Archéoptère Fusilave et Archéoptère Stratoraptor – Profils
+Remplacez le M et le CO par “-”.
+Archéoptère Fusilave, Aptitude Râtelier à Bombes
+Remplacez par :
+“À la fin de la phase de Combat adverse, choisissez une unité ennemie
+visible (unités d’Agent Solitaire exclues) à 24” ou moins de cette unité,
+et jetez six D6 pour l’unité choisie:
+Pour chaque 4+, l’unité choisie subit 1 blessure mortelle.”
+Archéoptère Transvector, Profil
+• Profil : Remplacez le M par 14”.
+• Mots-clés : Retirez “AÉRODYNE”.
+Archéoptère Transvector, Aptitude Déploiement Aérien
+Remplacez par :
+“À votre première phase de Mouvement, cette unité peut faire un
+mouvement d’arrivée.”
+
+Belisarius Cawl
+▪ Section Mots-clés : Ajoutez “MOBILE”.
+▪ Caractéristique de Mouvement : remplacez par 8".
+▪ Aptitude Candiques de l'Omnimessie
+Remplacez par :
+“Au début de votre phase de Commandement, choisissez 1 des
+aptitudes de la section Cantiques de l’Omnimessie. Jusqu’au début de
+votre prochaine phase de Commandement, cette figurine a l’aptitude
+choisie.”
+▪ Aptitude Invocation de la Machine Vengeresse
+Remplacez par :
+“Au début de votre phase de Commandement, choisissez une unité
+de l’armée adverse. Jusqu’au début de votre prochaine phase
+de Commandement, l’unité choisie est votre cible de Machine
+Vengeresse. Chaque fois qu’une figurine d’une unité de l’ADEPTUS
+MECHANICUS amie fait une attaque qui cible votre cible de Machine
+Vengeresse, vous pouvez relancer le jet de Touche.”
+▪ Aptitude Mantra de Discipline
+Remplacez par :
+“Cette figurine a le mot-clé LIGNE et a l’aptitude suivante: Courage
+Binhaire (Aura) : Tant qu’une unité de l’ADEPTUS MECHANICUS amie
+est à 6" de cette figurine, ajoutez 1 à la caractéristique de Contrôle
+d’Objectifs de ses figurines et chaque fois que vous faites un test
+d’Ébranlement ou de Commandement pour l’unité, ajoutez 1 au test.”
+▪ Aptitude Psaume-linceul
+Remplacez par :
+“Tant qu’une unité de l’ADEPTUS MECHANICUS amie est à 6" ou moins
+de cette figurine, l’unité a l’aptitude Discrétion.”
+▪ Arme Atomisateur Solaire: Remplacez les A par “3” et les D par “D6”.”
+Compilateur Cybernétique, section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”
+Compilateur Cybernétique
+Ajoutez une nouvelle aptitude :
+“Privation de Données: S’il n’y a aucune figurine de ROBOT KASTELAN
+dans cette unité :
+▪ Cette unité perd le mot-clé VÉHICULE.
+▪ Cette unité a le mot-clé INFANTERIE.”
+Ferro-échassiers Ballistarii, Armes de Tir
+
+Onagre des Dunes
+▪ Remplacez les profils d’armes suivants :
+Lance-missiles Daedalus [ANTI-VOL 2+]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+48"
+
+2
+
+4+
+
+10
+
+-2
+
+D6+1
+
+Faisceau d’éradication - diffus
+[DÉFLAGRATION, TOUCHES SOUTENUES 1]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+3D3
+
+4+
+
+9
+
+-2
+
+2
+
+Faisceau d’éradication - concentré
+[DÉFLAGRATION, TOUCHES SOUTENUES 1]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+18"
+
+3D3
+
+4+
+
+10
+
+-3
+
+3
+
+Laser à neutrons [LOURD]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+48"
+
+3
+
+4+
+
+16
+
+-4
+
+D6+2
+
+Éclateur à phosphore lourd Onagre jumelé
+[IGNORE LE COUVERT, JUMELÉ]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+36"
+
+12
+
+4+
+
+6
+
+-1
+
+2
+
+▪ Ajoutez l’aptitude suivante :
+“Marcheur Crapahuteur : Chaque fois que cette figurine fait un
+mouvement Normal, d’Avance ou de Retraite, elle peut passer à
+travers les figurines de MONSTRE et de VÉHICULE amies et les sections
+des éléments de terrain de 4” ou moins de haut.”
+Hussards Serberys, Aptitude Tactica Obliqua
+Remplacez par : “À la phase de Mouvement adverse, si une unité
+ennemie termine un mouvement à 8” ou moins de cette unité, si cette
+unité n’est à Portée d’Engagement d’aucune unité ennemie, elle peut
+effectuer 1 des choses suivantes:
+• Faire un mouvement Normal de D6” maximum
+• Faire un mouvement Normal de 6” maximum à condition que chaque
+figurine de cette unité finisse ce mouvement entièrement à 6” ou moins
+d’une ou plusieurs unités de LIGNE de l’ADEPTUS MECHANICUS amies.”
+Infiltrateurs Sicariens, Armes de Mêlée
+▪ Remplacez les profils d’armes suivants :
+
+Autocanon Cognis jumelé
+[TOUCHES SOUTENUES 1, JUMELÉ]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+48"
+
+4
+
+4+
+
+9
+
+-1
+
+3
+
+Canon Laser Cognis jumelé
+[TOUCHES SOUTENUES 1, JUMELÉ]
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+48"
+
+2
+
+4+
+
+12
+
+-3
+
+D6+1
+
+Robots Kastelan, aptitude Grille de Déflexion
+Remplacez par :
+“Quand une unité ennemie cible cette unité avec des attaques de tir,
+jusqu’à ce que l’unité ennemie ait tiré, quand cette unité fait un jet de
+sauvegarde :
+▪ Sur un jet de 6 non modifié, l’unité ennemie subit 1 blessure mortelle
+une fois que l’unité ennemie a tiré.”
+
+Arme Énergétique
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+4
+
+4+
+
+4
+
+-2
+
+1
+
+Matraque Taser [SUSTAINED HITS 2]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+3
+
+4+
+
+6
+
+-1
+
+1
+
+FAQ
+
+Corrôdeurs Sicariens, Armes de Mêlée
+▪ Remplacez les profils d’armes suivants :
+
+Q : Quand je choisis une des aptitudes d’Icône Guerrière de Thulia Ghuld,
+quand dois-je choisir l’unité affectée par l’aptitude ?
+R : Quand vous choisissez l’aptitude d’Icône Guerrière que vous
+voulez utilisez.
+
+Épées Transsoniques [BLESSURES DÉVASTATRICES,
+PRÉCISION]
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+4+
+
+5
+
+-1
+
+1
+
+Épées Transsoniques et Griffe-discord
+[ANTI-INFANTERIE 3+, BLESSURES DÉVASTATRICES,
+PRÉCISION]
+
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+5
+
+4+
+
+5
+
+-2
+
+1
+
+Couperet Transsonique et Griffe-discord
+[ANTI-INFANTERIE 3+, PRÉCISION]
+PORTÉE
+
+A
+
+CC
+
+F
+
+PA
+
+D
+
+Mêlée
+
+3
+
+4+
+
+5
+
+-2
+
+2
+
+Maréchal Skitarii, section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”
+Maréchal Skitarii, Aptitude Liaison par Servocrâne
+Remplacez par :
+“Une fois par bataille, au début de n’importe quelle phase, vous pouvez
+choisir une unité SKITARII amie qui est Ébranlée et à 6” ou moins de
+cette figurine. L’unité choisie n’est plus Ébranlée.”
+Désintégrateur Skorpius, Glisseur Skorpius – section Mots-clés
+Ajoutez le mot-clé “CHÂSSIS”.
+Désintégrateur Skorpius, Canon Ferrumite
+▪ Remplacez le profil d’arme suivant :
+Canon Ferrumite
+PORTÉE
+
+A
+
+CT
+
+F
+
+PA
+
+D
+
+48"
+
+3
+
+4+
+
+12
+
+-3
+
+D6+1
+
+Glisseur Skorpius, Aptitudes de Base
+Ajoutez “Pont de Tir 2”.
+Technoarcheologue, section Aptitudes de Base
+Retirez “Meneur”, ajoutez “Appui”
+
+Q : Si je cible une unité avec le Stratagème Ciblage Auto-divinatoire alors
+que l’Impératif Protecteur est actif pour mon armée, dans quel ordre les
+modificateurs à la Capacité de Tir sont-ils appliqués ?
+R : La caractéristique de Capacité de Tir des armes de tir dont les
+figurines de l’unité sont équipées est tout d’abord remplacée par 3+
+grâce au Stratagème, puis améliorée de 1 par l’Impératif Protecteur,
+pour un résultat final de 2+ (en supposant qu’aucun autre modificateur
+ne s’applique).
+

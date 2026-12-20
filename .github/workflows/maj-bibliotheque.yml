@@ -96,12 +96,17 @@ jobs:
               raise SystemExit('Remplacement des personnalisations obsolètes : motif introuvable, publication annulée')
           p.write_text(s, encoding='utf-8')
           PY
+      - name: Documents officiels Warhammer Community (français) - règles, points, packs de faction
+        continue-on-error: true
+        run: |
+          command -v pdftotext >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+          if [ -f data/biblio/regles-fr.json ]; then python3 outils/regles/auto-wc.py; else python3 outils/regles/auto-wc.py --baseline; fi
       - name: Publier s'il y a du nouveau
         run: |
-          if git diff --quiet -- data/biblio index.html && [ -z "$(git ls-files --others --exclude-standard data/biblio)" ]; then echo "inchangée"; exit 0; fi
+          if git diff --quiet -- data/biblio data/regles outils/wc-documents.json index.html && [ -z "$(git ls-files --others --exclude-standard data/biblio data/regles)" ]; then echo "inchangée"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/biblio index.html
+          git add data/biblio data/regles outils/wc-documents.json index.html
           git commit -m "Mise à jour automatique de la bibliothèque V11 ($(date -u +%F))"
           git pull --rebase origin main
           git push origin HEAD:main

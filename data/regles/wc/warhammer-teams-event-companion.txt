@@ -1,0 +1,558 @@
+COMPAGNON DE RENCONTRE
+WARHAMMER
+PAR
+ÉQUIPE
+VERSION 1.1
+QUOI DE NEUF ?
+
+▪ Section Générer des Points de Commandement
+(ci-dessous).
+▪ Mise à jour de l'étape 4 de la séquence de mission :
+Déterminer l'Attaquant et le Défenseur.
+
+INTRODUCTION
+
+Ce document est utilisé aux côtés du Compagnon
+de Rencontre Warhammer pour offrir la meilleure
+expérience aux hobbyistes participant à une
+Rencontre par Équipe, où des équipes luttent les
+unes contre les autres. À chaque ronde une équipe
+en affronte une autre, chaque membre d'une équipe
+disputant alors une bataille contre un membre de
+l'équipe adverse.
+Les recommandations sont présentées comme suit :
+▪ Séquence de Mission de Rencontre par Équipe :
+Des ajustements aux étapes que les joueurs suivent
+normalement pour générer une mission et préparer
+le champ de bataille.
+▪ Appariements et Classement : Des conseils pour
+apparier les joueurs et déterminer le classement
+de façon équitable.
+Pour toutes les autres recommandations – par exemple
+au regard des errata et FAQ – veuillez vous référer au
+Compagnon de Rencontre Warhammer.
+
+GÉNÉRER DES POINTS
+DE COMMANDEMENT
+
+À l'exclusion des PC de Base, chaque joueur gagne un
+maximum de 1PC par round de bataille (y compris le PC
+gagné quand un joueur défausse une carte de Mission
+Secondaire active).
+
+SÉQUENCE DE MISSION DE
+RENCONTRE WARHAMMER PAR ÉQUIPE
+
+Avant de se rendre à une Rencontre Warhammer par Équipe, chaque équipe achève
+l'étape suivante :
+
+1
+
+COMPOSITION D’ÉQUIPE ET RASSEMBLEMENT DES ARMÉES
+C haque équipe doit avoir un capitaine, qui veille à ce que les joueurs rendent
+leurs listes à temps, et que les scores soient remis à la fin de chaque ronde.
+Au sein de chaque équipe, un seul joueur peut utiliser des unités ayant un
+mot-clé de faction donné. Cela signifie normalement qu'un seul joueur peut
+utiliser des unités de chaque Codex, y compris en tant que forces alliées. Cela
+ne s'applique pas aux cas où les règles d'alliés utilisées changent les motsclés de faction, or lorsque des fiches techniques apparaissent dans plusieurs
+Codex avec des mots-clés de faction différents (ex. les Démons du Chaos et les
+Démons de Khorne du Codex: World Eaters).
+Chaque joueur rassemble alors une armée comme décrit dans l'appli
+Warhammer 40,000, avec l'exception suivante : une fois qu'il a rassemblé
+son armée, un joueur choisit une carte de Disposition des Forces qui lui est
+accessible et le note sur sa feuille d'armée.
+Au sein d'une équipe, par tranche de 5 joueurs (arrondi au supérieur), un seul
+joueur peut choisir chaque Disposition des Forces.
+Exemple : Lors d'une Rencontre par Équipes de 5 joueurs, chaque joueur doit
+avoir une Disposition des Forces différente.
+Exemple : Lors d'une Rencontre par Équipes de 8 joueurs, chaque Disposition
+des Forces doit avoir été choisie au moins une fois par un joueur différent ;
+les 3 joueurs restants pouvant alors choisir chacun une seconde itération
+de chaque Disposition des Forces.
+
+Une bataille de Rencontre Warhammer est ensuite disputée en suivant les étapes
+restantes qui suivent (voir page suivante).
+
+2
+
+SYSTÈME D'APPARIEMENTS
+
+À chaque ronde, chaque membre d'une équipe
+disputera une partie contre un membre de l'équipe
+adverse, et les scores cumulés de tous les membres
+de l'équipe détermineront l'issue de la ronde.
+Au début de chaque ronde, les deux équipes qui
+s'affrontent doivent suivre le système d'appariements
+approprié à la taille des équipes, et ce, pour déterminer
+quels joueurs de chaque équipe disputeront une partie
+les uns contre les autres. Les capitaines d'équipe sont
+responsables de la coordination des appariements.
+Une fois qu'un système d'appariement est achevé, chaque
+joueur se rend à sa table attitrée pour jouer. Chaque
+joueur cherche le symbole de Disposition des Forces de
+son adversaire sur sa carte de Disposition des Forces. La
+Mission Principale qui est détaillée sous ce symbole est
+celle du joueur, et décrit comment marquer des PdV.
+Le système d'appariement est divisé en 3 modules, dont
+l'usage est fonction de la taille des équipes, comme suit :
+▪ Équipes de 3 joueurs : Utilisez Engagement Principal.
+▪ Équipes de 4 joueurs : Utilisez Engagement Principal
+et Système de Champions.
+▪ Équipes de 5 joueurs : Utilisez Escarmouche Initiale
+et Engagement Principal.
+▪ Équipes de 6 joueurs : Utilisez Escarmouche Initiale,
+Engagement Principal et Système de Champions.
+▪ Équipes de 7 joueurs : Utilisez Escarmouche Initiale
+deux fois et Engagement Principal.
+▪ Équipes de 8 joueurs : Utilisez Escarmouche
+Initiale deux fois, Engagement Principal et Système
+de Champions.
+
+ESCARMOUCHE INITIALE
+1. Chaque équipe choisit en secret un de ses membres
+comme Défenseur.
+2. Les Défenseurs choisis par chaque équipe sont
+révélés simultanément.
+3. Chaque équipe choisit à présent en secret deux de
+ses membres restants comme Attaquants contre
+le Défenseur adverse.
+4. Les Attaquants choisis par chaque équipe sont
+révélés simultanément.
+5. Chaque équipe choisit à présent en secret lequel des
+deux Attaquants adverses affrontera son Défenseur.
+6. Les Attaquants choisis sont révélés simultanément.
+Cela établit les protagonistes de deux parties.
+7. Le Défenseur de chaque équipe déclare son
+choix d'agencement.
+Note de Conception : Chaque combinaison de Missions
+Principales a trois agencements recommandés, notés A, B
+et C. Ils se trouvent dans l’Appli Warhammer 40,000 et le
+Compagnon de Rencontre Warhammer.
+
+ENGAGEMENT PRINCIPAL
+1. Chaque équipe choisit en secret un de ses membres
+comme Défenseur.
+2. Les Défenseurs choisis par chaque équipe sont
+révélés simultanément.
+3. Chaque équipe choisit à présent en secret deux de
+ses membres restants comme Attaquants contre le
+Défenseur adverse.
+4. Les Attaquants choisis par chaque équipe sont
+révélés simultanément.
+5. Chaque équipe choisit à présent en secret lequel des
+deux Attaquants adverses affrontera son Défenseur.
+6. Les Attaquants choisis sont révélés simultanément.
+Cela établit les protagonistes de deux parties.
+7. Le Défenseur de chaque équipe déclare son
+choix d'agencement.
+8. Les Attaquants refusés de chaque équipe jouent l'un
+contre l'autre. Ces joueurs utiliseront un agencement
+en fonction de la ronde : l'Agencement A est utilisé
+à la ronde 1, le B à la ronde 2 et le C à la ronde 3, en
+répétant ce cycle lors des rondes ultérieures.
+
+SYSTÈME DE CHAMPIONS
+Cela laissera un joueur de chaque équipe, qui
+deviendront les Champions. Ces joueurs utiliseront un
+agencement en fonction de la ronde : l'Agencement A est
+utilisé à la ronde 1, le B à la ronde 2 et le C à la ronde 3,
+en répétant ce cycle lors des rondes ultérieures.
+
+3
+
+CRÉER LE CHAMP DE BATAILLE
+
+4
+
+DÉTERMINER L’ATTAQUANT ET LE DÉFENSEUR
+
+Les missions sont jouées sur des champs de
+bataille rectangulaires de 44" par 60". Les joueurs
+placent des zones de terrain comme indiqué sur
+l’agencement choisi, puis ils placent des éléments de
+terrain sur ces zones de terrain comme indiqué sur
+l’agencement choisi.
+
+Les joueurs consultent l’agencement choisi et
+s’accordent pour déterminer quels bords du champ de
+bataille qu'ils ont agencé correspondent aux bords du
+champ de bataille d’Attaquant et de Défenseur notés sur
+la carte.
+Tirez au dé : le gagnant décide qui sera L'Attaquant et qui
+sera le Défenseur.
+
+5
+
+CHOISIR LES MISSIONS SECONDAIRES
+
+Les cartes de Mission Secondaire détaillent des
+façons supplémentaires de marquer des PdV. Chaque
+joueur note à présent en secret s’il utilisera les Missions
+Secondaires Tactiques ou Fixes. S’il choisit les Missions
+Fixes, il doit également noter les deux Missions Fixes
+qu’il utilisera (voir ci-dessous). Les joueurs révèlent
+ensuite ces choix.
+
+MISSIONS FIXES
+Les Missions Fixes sont marquées du symbole
+ci-contre. Si vous les utilisez, placez les cartes de
+Missions Fixes que vous avez choisies faces visibles.
+Les Missions Fixes ne peuvent pas être défaussées et
+sont actives tout au long de la bataille.
+
+MISSIONS TACTIQUES
+Si vous utilisez les Missions Tactiques, mélangez votre
+pile de Missions Secondaires et posez-la face cachée.
+▪ Au début de votre phase de Commandement, piochez
+deux cartes de votre pile de Missions secondaire
+et posez-les faces visibles ; ces deux Missions
+Secondaires sont actives pour vous.
+(Une fois par Bataille) À la fin de votre phase de
+Commandement, vous pouvez dépenser 1PC pour
+défausser une de vos cartes de Mission Secondaire
+actives et en piocher une nouvelle.
+
+ACCOMPLIR DES MISSIONS SECONDAIRES
+À la fin du tour de chaque joueur, chaque joueur fait ce
+qui suit, en commençant par le joueur dont c’est le tour :
+▪ Tout d’abord, si vous remplissez les conditions d’une
+ou plusieurs de vos Missions Secondaires, vous
+pouvez gagner les PdV spécifiés sur la carte concernée.
+Dans ce cas, si vous utilisez les Missions Secondaires
+Tactiques, défaussez cette carte de Mission
+Secondaire : elle est accomplie.
+▪ Puis, si c’est votre tour et si vous utilisez les Missions
+Secondaires Tactiques, vous pouvez défausser une
+ou plusieurs de vos Missions Secondaires actives.
+Dans ce cas, vous gagnez 1PC.
+
+6
+
+DÉCLARER LES FORMATIONS DE COMBAT
+
+ joueurs notent en secret et dans cet ordre :
+Les
+▪ Lesquelles de leurs unités commenceront la bataille
+embarquées dans quels TRANSPORTS.
+▪ Lesquelles de leurs unités commenceront la bataille
+en réserve stratégique.
+Les joueurs révèlent ensuite leurs choix.
+
+7
+
+DÉPLOYER LES ARMÉES
+
+Les joueurs placent à tour de rôle leurs unités
+(sauf celles qui sont en réserve stratégique), une à la
+fois, entièrement dans leur zone de déploiement, en
+commençant par le Défenseur. Si un joueur place une
+unité TITANESQUE quand c’est son tour de placer une
+unité, il passe son tour suivant pour placer une unité.
+Si un joueur a terminé de déployer ses unités, son
+adversaire déploie alors le reste de ses unités.
+
+8
+
+REDÉPLOYER DES UNITÉS
+
+9
+
+DÉTERMINER LE PREMIER TOUR
+
+10
+
+RÉSOUDRE LES APTITUDES DE PRÉBATAILLE
+
+11
+
+COMMENCER LA BATAILLE
+
+12
+
+TERMINER LA BATAILLE
+
+13
+
+DÉTERMINER LE VAINQUEUR
+
+Certaines règles autorisent de redéployer
+certaines unités après le déploiement des armées.
+Sauf mention contraire, résolvez ces règles à cette
+étape. Les joueurs résolvent ces règles tour à tour, en
+commençant par l’Attaquant. Les unités placées en
+réserve stratégique à cette étape ne comptent pas
+dans la valeur en points combinée de vos unités de
+réserve stratégique.
+
+Tirez au dé : le gagnant prend le premier tour.
+
+Les joueurs résolvent à tour de rôle les règles de
+prébataille que peuvent avoir les unités de leur armée,
+en commençant par le joueur qui prend le premier tour.
+
+Le premier round de bataille commence.
+
+La bataille prend fin après que cinq rounds de
+bataille ont été résolus. Si un joueur n’a pas de figurines
+restantes dans son armée au début de son tour, l’autre
+joueur peut continuer de jouer ses tours jusqu’à ce que
+la bataille se termine.
+
+Chaque joueur marque 10PdV si son armée
+est peinte au standard Paré au Combat. À la fin de la
+bataille, le joueur qui a marqué le plus de PdV est déclaré
+vainqueur. Si les joueurs en ont marqué le même nombre,
+la bataille est une égalité. Le maximum de PdV qu’on peut
+marquer depuis chaque source est détaillé ci-dessous.
+Tout PdV marqué au-delà de ces maximums est ignoré.
+SOURCE DE PdV
+
+PdV MAXIMUM
+
+MISSION PRINCIPALE
+
+45PdV
+Jusqu’à 15PdV par
+round de bataille
+
+MISSIONS SECONDAIRES
+
+45PdV
+Jusqu’à 15PdV par
+round de bataille*
+
+ARMÉE PARÉE AU COMBAT
+
+10PdV
+
+* De plus, vous pouvez gagner un maximum de
+20PdV par carte de Mission Secondaire Fixe.
+
+14
+
+SCORE D'ÉQUIPE
+
+Après avoir déterminé le vainqueur, les deux
+joueurs reçoivent des Points de Bataille (PdB) qui
+s'ajoutent au score de leur équipe en fonction du nombre
+de PdV qu'ils ont marqué pendant la partie.
+Chaque joueur marque un nombre de PdB pour son
+équipe en fonction du différentiel de sa partie individuelle.
+Pour déterminer les PdB, chaque joueur compte ses PdV,
+soustrait ceux de son adversaire, et consulte le tableau cidessous. Le joueur dont la différence est négative compte
+ses PdB dans la colonne "Adversaire"
+Note de Conception : La somme des PdB des deux joueurs
+doit toujours être égale à 20.
+DIFFÉRENCE
+DE PdV
+
+POINTS DE BATAILLE
+DU JOUEUR
+
+POINTS DE BATAILLE
+DE L'ADVERSAIRE
+
+0-5
+
+10
+
+10
+
+6-10
+
+11
+
+9
+
+11-15
+
+12
+
+8
+
+16-20
+
+13
+
+7
+
+21-25
+
+14
+
+6
+
+26-30
+
+15
+
+5
+
+31-35
+
+16
+
+4
+
+36-40
+
+17
+
+3
+
+41-45
+
+18
+
+2
+
+46-50
+
+19
+
+1
+
+51+
+
+20
+
+0
+
+Exemple: Le score final d'une partie est 86-54PdV en
+faveur du joueur A. Le différentiel est de 32 pour le joueur A
+et -32 pour le joueur B. Cela signifie que le joueur A marque
+16PdB pour son équipe, et le joueur B, 4PdB pour la sienne.
+À la fin de la ronde, on fait la somme des PdB de chaque
+équipe, pour savoir qui l'a emporté. Le total de PdB d'une
+équipe doit dépasser celui l'équipe adverse d'au moins
+Y PdB pour compter comme une victoire (où Y est le
+différentiel du tableau ci-dessous) – sinon il y a égalité.
+TAILLE D'ÉQUIPE
+
+DIFFÉRENTIEL
+
+Équipes de 3 joueurs
+
+4
+
+Équipes de 4 joueurs
+
+6
+
+Équipes de 5 joueurs
+
+6
+
+Équipes de 6 joueurs
+
+8
+
+Équipes de 7 joueurs
+
+10
+
+Équipes de 8 joueurs
+
+12
+
+Exemple : Lors d'une Rencontre par Équipes de 5 joueurs,
+à la fin de la ronde, l'Équipe A a marqué 54PdB et l'Équipe
+B en a marqué 46. Comme la différence est d'au moins
+6PdB, l'Équipe a est déclarée vainqueure.
+L'équipe gagnante marque 3 Points d'Équipe (PdE), et
+l'équipe perdante en marque 1. En cas d'égalité, les deux
+équipe marquent 2PdE chacune.
+
+PILE DE MISSIONS
+DE SCEAU CAPITULAIRE :
+NOTES DE CONCEPTION
+CONDITIONS “CUMULATIF” ET “OU”
+Certaines cartes incluent une condition notée “cumulatif”
+qui suit une condition normale. Si un joueur remplit la
+condition cumulative, il gagne les PdV pour celle-ci et pour
+la condition normale.
+Certaines cartes incluent une ou plusieurs conditions
+notées “ou” qui suivent une condition normale. Un joueur
+peut gagner des PdV d’une seule de ces conditions ou de
+la condition normale.
+
+QUITTER LE CHAMP DE BATAILLE
+Certaines cartes se réfèrent à une unité ou des unités
+quittant le champ de bataille. Une unité quitte le champ
+de bataille si elle est détruite, si elle embarque dans un
+TRANSPORT, ou si une règle retire cette unité du champ
+de bataille (ex. pour la placer en réserve stratégique).
+
+UN(E)
+Quand une carte stipule “un(e)”, souligné, cela signifie
+un(e) seul(e), pas un(e) ou plusieurs.
+
+PDV JUSQU’À UNE CERTAINE LIMITE
+Certaines cartes accordent des PdV jusqu’à une certaine
+limite, ex. (jusqu’à 5VP). En pareil cas, les PdV marqués
+au-delà de cette limite sont ignorés.
+
+LORSQUE PIOCHÉE
+Certaines cartes de Mission Secondaire commencent
+par une section “Lorsque Piochée”. Notez que cette
+section s’applique seulement si vous utilisez les Missions
+Secondaires Tactiques.
+
+APPARIEMENTS ET CLASSEMENT
+
+Il y a mille et une façons de gérer une Rencontre
+Warhammer. Les grands concepts comme l’appariement
+des équipes de score égal sont simples, mais les
+nuances d’un tournoi de Warhammer réussi font l’objet
+de maints débats et sont sujettes à évolution. Les
+recommandations suivantes se destinent là encore aux
+nouveaux organisateurs, qui travaillent encore sur leurs
+principes et pratiques, afin d'améliorer l'expérience
+des tournois de Warhammer en général. Ces principes
+sous-tendent la plupart des rencontres officielles Games
+Workshop, et servent à les rendre les plus équitables et
+agréables possibles pour tous les participants.
+
+APPARIER DES ÉQUIPES
+
+Si dans la plupart des tournois l’appariement de la
+première ronde est aléatoire, le reclassement peut se
+faire de plusieurs manières. Le premier critère doit
+presque toujours être le palmares actuel de l'équipe,
+c.-à-d. qu’une équipe à 3-1 rencontrera une autre
+équipe à 3-1 et ainsi de suite. Or, à la plupart des rondes
+les équipes seront nombreuses à avoir le même
+palmarès, donc les critères d’appariement secondaires
+qu’on peut retenir pour un événement peuvent avoir
+un impact sensible sur le ressenti des joueurs. Nous
+recommandons d’apparier les équipes selon les
+critères suivants :
+▪ En premier – aux Points d'Équipe (c.-à-d. le nombre
+victoires, défaites et égalités)
+▪ En deuxième – au nombre total de victoires
+individuelles (c.-à-d. le cumul de toutes les victoires
+individuelles remportées par les membres d'une
+équipe à chaque ronde jusque là)
+▪ En troisième – en tirant au sort entre les équipes
+de même classement
+
+CLASSEMENT PAR ÉQUIPE
+
+Dans de nombreux tournois, la Meilleure Équipe sera
+celle demeurée invaincue à la fin de l'événement.
+Mais il peut arriver qu'on ne joue pas assez de rondes
+pour que se dégage une unique équipe invaincue, et les
+équipes souhaitent souvent connaître leur classement
+même si elles n'ont pas remporté la rencontre. Afin
+de départager les équipes qui ont un même palmarès
+final, nous recommandons de classer les équipes selon
+les critères suivants :
+▪ En premier – au palmarès (victoires, défaites et égalités)
+▪ En deuxième – au nombre total de victoires
+individuelles (c.-à-d. le cumul de toutes les victoires
+individuelles remportées par les membres d'une
+équipe à chaque ronde)
+▪ En troisième – au total de Points de Bataille (c.-à-d.
+le cumul de tous les PdB marqués par les membres
+d'une équipe à chaque ronde)
+

@@ -196,16 +196,22 @@ function saveOvr(key,patch){const lb=LB();lb.ovr=lb.ovr||{};const o=lb.ovr[key]=
     lists+=pushSheetToLists(m)}})}
  sv();return{sheets,lists}}
 /* ----- fenêtre de démarrage : seulement s'il y a du nouveau ----- */
-function majSummary(){const lb=LB(),un=lb.news.filter(n=>!n.seen),app=APPLOG.filter(x=>x.id>(lb.appSeen||0));return{un,app}}
-function popup(){try{const {un,app}=majSummary();if(!un.length&&!app.length)return;if(window.__majPop)return;window.__majPop=1;css();
+function majSummary(){const lb=LB(),un=lb.news.filter(n=>!n.seen),app=APPLOG.filter(x=>x.id>(lb.appSeen||0)),wc=(lb.wc||[]).filter(x=>x.id>(lb.wcSeen||0));return{un,app,wc}}
+async function wcFetch(){try{const lb=LB();const r=await fetch(lb.src+"regles-fr.json?"+Date.now(),{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(!j||!Array.isArray(j.items))return;
+  if(lb.wcSeen==null&&!lb.wc){lb.wcSeen=0}lb.wc=j.items.slice(-40);sv()}catch(_){}}
+function popup(){try{const {un,app,wc}=majSummary();if(!un.length&&!app.length&&!wc.length)return;if(window.__majPop)return;window.__majPop=1;css();
  const nn=a=>un.reduce((s,n)=>s+(n.items[a]||[]).length,0),cr=un.reduce((s,n)=>s+(n.nCreated||0),0),sh=un.reduce((s,n)=>s+((n.prop||{}).sheets||0),0),li=un.reduce((s,n)=>s+((n.prop||{}).lists||0),0);
- const changed=un.flatMap(n=>n.items.add.concat(n.items.chg)).slice(0,8);
+ const changed=un.flatMap(n=>n.items.add.concat(n.items.chg)).filter(i=>!i.pt).slice(0,8);
+ const pts=un.flatMap(n=>n.items.chg.filter(i=>i.pt&&i.pt[0]!=null&&i.pt[1]!=null&&+i.pt[0]!==+i.pt[1])).sort((a,b)=>Math.abs(b.pt[1]-b.pt[0])-Math.abs(a.pt[1]-a.pt[0]));
+ const kd={"récent":"mis à jour","modifié":"modifié","nouveau":"nouveau","retiré":"retiré"};
  let h=`<div class="bib-ov" data-bib="bgp"><div class="bib-pn" style="max-height:80vh"><div class="bib-top"><h2>🆕 Mise à jour</h2><button class="b" data-bib="popx">✕</button></div>`;
+ if(pts.length)h+=`<h4>Points modifiés (${pts.length})</h4><div style="margin:4px 0;max-height:30vh;overflow:auto">${pts.slice(0,14).map(i=>{const d=i.pt[1]-i.pt[0];return`<div style="padding:4px 0;border-top:1px solid var(--bd)"><b>${E(tName(i.n).t)}</b><span class="bib-meta"> · ${E(i.t||"")}</span><br>${i.pt[0]} → <b>${i.pt[1]}</b> pts <span style="color:${d>0?"#c0392b":"#1c8c64"};font-weight:700">(${d>0?"+":""}${d})</span></div>`}).join("")}${pts.length>14?`<p class="bib-meta">Et ${pts.length-14} autre(s) dans « Voir les nouveautés ».</p>`:""}</div>`;
+ if(wc.length)h+=`<h4>Règles officielles (Warhammer Community, en français)</h4><div style="margin:4px 0;max-height:36vh;overflow:auto">${wc.slice().reverse().slice(0,6).map(x=>`<div style="padding:6px 0;border-top:1px solid var(--bd)"><b>${E(x.titre)}</b><span class="bib-meta"> · ${kd[x.kind]||x.kind}${x.maj?" le "+E(x.maj):""}</span>${x.kind==="modifié"?`<ul style="margin:3px 0;padding-left:18px;font-size:13px">${(x.add||[]).slice(0,5).map(t=>`<li><b style="color:#1c8c64">Nouveau :</b> ${E(t)}</li>`).join("")}${(x.del||[]).slice(0,3).map(t=>`<li><b style="color:#c0392b">Remplacé / retiré :</b> ${E(t)}</li>`).join("")}${(x.nAdd||0)>5||(x.nDel||0)>3?`<li class="bib-meta">+ ${Math.max(0,(x.nAdd||0)-5)+Math.max(0,(x.nDel||0)-3)} autre(s) changement(s) dans le document</li>`:""}</ul>`:x.kind==="récent"?`<div class="bib-meta">Document officiel republié ; le détail des changements s'affichera dès la prochaine révision.</div>`:""}${x.url?`<div><a href="${E(x.url)}" target="_blank" rel="noopener">Ouvrir le document officiel (PDF)</a></div>`:""}</div>`).join("")}${wc.length>6?`<p class="bib-meta">Et ${wc.length-6} autre(s) document(s).</p>`:""}</div>`;
  if(un.length)h+=`<h4>Bibliothèque</h4><ul style="margin:4px 0;padding-left:18px"><li><b>${nn("add")}</b> nouveauté${nn("add")>1?"s":""} (fiches, règles, stratagèmes…)</li><li><b>${nn("chg")}</b> modification${nn("chg")>1?"s":""}</li>${cr?`<li><b>${cr}</b> fiche${cr>1?"s":""} créée${cr>1?"s":""} dans ta collection</li>`:""}${sh||li?`<li>${sh} fiche${sh>1?"s":""} de collection et ${li} élément${li>1?"s":""} de liste mis à jour</li>`:""}</ul>${changed.length?`<div style="margin:8px 0;max-height:34vh;overflow:auto">${changed.map(i=>`<div style="padding:6px 0;border-top:1px solid var(--bd)"><b>${E(tName(i.n).t)}</b><span class="bib-meta"> · ${E(i.t||"modification")}</span>${i.d&&i.d.length?`<ul class="bib-meta" style="margin:3px 0;padding-left:18px">${i.d.slice(0,4).map(x=>`<li>${E(x)}</li>`).join("")}</ul>`:""}</div>`).join("")}${nn("add")+nn("chg")>8?`<p class="bib-meta">Et ${nn("add")+nn("chg")-8} autre(s) changement(s) dans « Voir les nouveautés ».</p>`:""}</div>`:""}`;
  if(app.length)h+=`<h4>Application</h4><ul style="margin:4px 0;padding-left:18px">${app.slice(0,5).map(x=>`<li><b>${E(x.t)}</b></li>`).join("")}${app.length>5?`<li class="bib-meta">et ${app.length-5} autre${app.length-5>1?"s":""}</li>`:""}</ul>`;
  h+=`<div class="row" style="gap:8px;margin-top:12px"><button class="b" data-bib="popx" style="flex:1">Fermer</button><button class="b p" data-bib="popn" style="flex:2">Voir les nouveautés</button></div></div></div>`;
  box("bibp").innerHTML=h}catch(e){try{console.error(e)}catch(_){}}}
-function popClose(go){try{const lb=LB();lb.news.forEach(n=>n.seen=true);lb.appSeen=Math.max(lb.appSeen||0,...APPLOG.map(x=>x.id));sv();closeM("bibp");if(go){tab="news";S.mg=true}draw()}catch(_){}}
+function popClose(go){try{const lb=LB();lb.news.forEach(n=>n.seen=true);lb.appSeen=Math.max(lb.appSeen||0,...APPLOG.map(x=>x.id));lb.wcSeen=Math.max(lb.wcSeen||0,...(lb.wc||[]).map(x=>x.id),0);sv();closeM("bibp");if(go){tab="news";S.mg=true}draw()}catch(_){}}
 /* ----- onglet Nouveautés ----- */
 const NW={more:{}};
 function itemBody(key,edit){const it=itemOf(key);if(!it)return`<p class="bib-meta">Cette fiche n'est plus dans la bibliothèque.</p>`;const kind=key.split(":")[0];let h="";
@@ -233,7 +239,7 @@ function nwView(){css();const lb=LB();
    <p class="bib-meta">Version ${E(n.to||"")}${n.prop&&(n.prop.sheets||n.prop.lists)?" · "+n.prop.sheets+" fiche(s) de collection et "+n.prop.lists+" élément(s) de liste mis à jour":""}</p>
    ${g(add.filter(i=>i.k.indexOf("units:")===0),"➕ Nouvelles fiches")}${g(chg.filter(i=>i.k.indexOf("units:")===0),"✎ Fiches modifiées")}${g(add.filter(i=>i.k.indexOf("points:")===0),"⚖ Nouveaux barèmes de points")}${g(chg.filter(i=>i.k.indexOf("points:")===0),"⚖ Barèmes de points modifiés")}${g(add.filter(i=>i.k.indexOf("units:")!==0&&i.k.indexOf("points:")!==0),"➕ Nouvelles règles")}${g(chg.filter(i=>i.k.indexOf("units:")!==0&&i.k.indexOf("points:")!==0),"✎ Règles modifiées")}${del.length?`<h4>Retirées (${del.length})</h4><p class="bib-meta">${E(del.slice(0,12).map(i=>i.n).join(", "))}</p>`:""}</details>`});
  h+=`<h3 style="margin:14px 0 6px">🛠 Application</h3>`+APPLOG.map(x=>`<details class="card bib-nw"><summary><b>${E(x.t)}</b> <span class="bib-meta">${E(x.d)}</span></summary><p>${E(x.s)}</p></details>`).join("");
- try{lb.news.forEach(n=>n.seen=true);lb.appSeen=Math.max(lb.appSeen||0,...APPLOG.map(x=>x.id));sv()}catch(_){}
+ try{lb.news.forEach(n=>n.seen=true);lb.appSeen=Math.max(lb.appSeen||0,...APPLOG.map(x=>x.id));lb.wcSeen=Math.max(lb.wcSeen||0,...(lb.wc||[]).map(x=>x.id),0);sv()}catch(_){}
  return h}
 document.addEventListener("toggle",e=>{const d=e.target;if(!d||!d.dataset||!d.dataset.nwk||!d.open)return;const c=d.querySelector(".bib-nwc");if(c&&!c.dataset.done){c.dataset.done=1;c.innerHTML=itemBody(d.dataset.nwk,false)}},true);
 document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.closest("[data-bibnw]");if(!b)return;e.preventDefault();e.stopPropagation();const a=b.dataset.bibnw;
@@ -334,5 +340,6 @@ window.XV=window.XV||{};XV.news=function(){try{if(!D.ready&&!D.err)init();return
 /* ----- lancement : mise à jour automatique puis fenêtre de résumé ----- */
 setTimeout(async()=>{try{const lb=LB();await init();
  if(lb.auto&&navigator.onLine&&!(lb.last&&Date.now()-lb.last.at<10*60*1000)){const r=await checkUpdate(false);if(r.state==="updated"){try{draw()}catch(_){}}}
+ if(lb.auto&&navigator.onLine)await wcFetch();
  popup()}catch(_){try{popup()}catch(__){}}},1800);
 window.BIBMAJ={unitDiff,saveOvr,applyOvr,majAfter,popup,APPLOG};
