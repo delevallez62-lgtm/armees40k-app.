@@ -1189,6 +1189,61 @@ button.hfov-l:active{background:rgba(120,80,20,.18)}
 .exprev{margin:0 0 12px}.exprevc{max-width:430px;margin:0 auto}.exnv{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:700;margin:10px 0 0}.exnv input{width:20px;height:20px}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&display=swap" rel="stylesheet">
+
+<style id="hammer-mobile-unit-sheet-clarity">
+/* HAMMER — fiche d'unité mobile : lisibilité avant décoration */
+#bibm .bib-ov{padding:0!important;align-items:stretch!important}
+#bibm .bib-pn{width:100%!important;max-width:760px!important;height:100dvh;max-height:100dvh!important;overflow-y:auto;padding:14px 14px calc(18px + env(safe-area-inset-bottom))!important;border-radius:0!important;scrollbar-gutter:stable}
+#bibm .bib-pn>.row>.bld-im{display:none!important}
+#bibm .bib-pn .bib-top{gap:10px;align-items:center}
+#bibm .bib-pn .bib-top h2{font-size:21px;line-height:1.2}
+#bibm .bld-fiche{margin:10px 0;padding:12px;background:#101d17!important;border:1px solid #405448!important;border-radius:14px!important}
+#bibm .bld-nav{gap:8px}
+#bibm .bld-na{width:44px;height:44px;min-width:44px;border:1px solid #52675a;background:#172820;color:#f1cc67;font-size:26px}
+#bibm .bld-nt b{font-size:18px;color:#f1cc67}
+#bibm .bld-nt small{font-size:13px}
+#bibm .bld-fnav{gap:7px;margin:10px 0 4px;padding:2px 1px 6px}
+#bibm .bld-fnav button{min-width:88px;min-height:42px;height:auto;padding:7px 10px;white-space:normal;line-height:1.15;border:1px solid #52675a;background:#14231b;color:#e8eee9;font-size:12px}
+#bibm .bld-fnav button.on{background:#e5bd58;color:#1b170d;border-color:#f5d477}
+#bibm .bld-fst{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+#bibm .bld-fst span{padding:7px 4px;background:#172820;border:1px solid #405448;border-radius:9px}
+#bibm .bld-fst i{font-size:11px;color:#b8c5bd}
+#bibm .bld-fst b{font-size:19px;color:#f1cc67}
+#bibm .bld-fst small{display:block;font-size:10px;color:#aab8af}
+#bibm .bld-sec{margin:16px 0 8px;padding:10px 12px;background:#1a3025!important;color:#f1cc67!important;border:1px solid #405448;border-left:3px solid #d7b052;border-radius:10px;font-size:15px;letter-spacing:0}
+#bibm .bld-fw{margin:8px 0;padding:10px;border:1px solid #405448;border-radius:11px;background:#111f18}
+#bibm .bld-fw>b{display:block;font-size:15px;line-height:1.3}
+#bibm .bld-ws{margin-top:8px!important}
+#bibm .bld-sg{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}
+#bibm .bld-sg span{padding:7px 4px;background:#172820;border:1px solid #405448;border-radius:8px}
+#bibm .bld-sg i{font-size:10px;color:#b8c5bd}
+#bibm .bld-sg b{font-size:16px;color:#f3f5f2}
+#bibm .bld-ab{gap:6px;margin-top:8px}
+#bibm .bld-ab em{padding:4px 9px;border-radius:7px;background:#263a2d;color:#f1d27d;border:1px solid #6b5930;font-size:12px}
+#bibm .bld-fcs{display:grid;grid-template-columns:1fr;gap:8px}
+#bibm .bld-fc{padding:11px 12px;border:1px solid #405448;border-left:2px solid #607669;border-radius:10px;background:#14231b;color:#edf2ee;font-size:14px;line-height:1.35}
+#bibm .bld-fc.on{background:#27351f!important;border-color:#d5b052!important;color:#fff!important;box-shadow:0 0 0 1px rgba(213,176,82,.35) inset!important}
+#bibm .bld-fc.off{opacity:.42}
+#bibm .bld-fo{padding:9px 0;border-top:1px solid #405448}
+#bibm .bld-fo summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;line-height:1.35}
+#bibm .bld-ops{padding:10px 12px;background:#111f18;border:1px solid #405448;border-radius:10px;font-size:14px;line-height:1.5}
+#bibm .bld-unit-ab{margin:12px 0;border:1px solid #405448;border-radius:11px;background:#111f18;overflow:hidden}
+#bibm .bld-unit-ab>summary{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px;font-size:15px;cursor:pointer;color:#f1cc67;list-style:none}
+#bibm .bld-unit-ab>summary::-webkit-details-marker{display:none}
+#bibm .bld-unit-ab-hint{font-size:12px;color:#b8c5bd;font-weight:400}
+#bibm .bld-unit-ab-body{padding:0 10px 10px}
+#bibm .bld-unit-ability{padding:9px 2px;border-top:1px solid #405448}
+#bibm .bld-unit-ability summary{font-size:14px;cursor:pointer}
+#bibm .bld-unit-ability>div{font-size:13px;line-height:1.5}
+#bibm .bld-vd{padding:9px 11px;border-radius:9px;font-size:13px}
+#bibm .bld-bar{position:sticky;bottom:0;z-index:8;margin:14px -14px -18px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:#0e1914;border-top:1px solid #52675a;box-shadow:0 -8px 20px rgba(0,0,0,.25)}
+#bibm .bld-bar .b.p{min-height:48px;font-weight:700}
+@media(min-width:700px){
+ #bibm .bib-ov{padding:16px!important;align-items:center!important}
+ #bibm .bib-pn{height:auto;max-height:94dvh!important;border-radius:16px!important;padding:18px!important}
+ #bibm .bld-fst{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+</style>
 </head>
 <body>
 <div id="sb"></div><header><h1>HAMMER <span class="v11">v11</span><small id="cl"></small><span id="sy" data-s="loc" role="button">💾</span></h1><nav id="nav"></nav><span class="hbn"><button data-act="sban" title="Changer la bannière du site">🖼</button><button data-act="frm" data-k="s" id="fsb" title="Cadrer la bannière">✥</button><button data-act="dsban" id="dsb" title="Retirer la bannière">✕</button></span></header>
@@ -9622,13 +9677,18 @@ function figSheetHtml(c,e,M){const v=EQE.validate(M,c.size,c.figs),sel=Math.min(
  const L=[["Mvt","M"],["End.","E"],["Svg","SV"],["PV","PV"],["Cd","CD"],["CO","CO"]];
  /* caractéristiques finales : profil d'origine (jamais modifié) + natives + effets de l'équipement porté ; une erreur ici ne bloque jamais la fiche */
  let FX=null;try{FX=fxFigure(lib,M,c.size,c.figs,v,sel,p)}catch(_){FX=null}
- let h=`<div class="bib-top"><h2>${E(e.name)}</h2><button class="b" data-bld="figback">← Retour</button></div><div class="bld-fiche"><div class="bld-nav"><button type="button" class="bld-na" data-bld="fignav" data-i="${sel-1}" ${sel<=0?"disabled":""} aria-label="Figurine précédente">‹</button><div class="bld-nt"><b>${E(figName(M,c.figs,sel))}</b><small>Figurine ${sel+1} / ${c.figs.length}</small></div><button type="button" class="bld-na" data-bld="fignav" data-i="${sel+1}" ${sel>=c.figs.length-1?"disabled":""} aria-label="Figurine suivante">›</button></div>${c.figs.length>1?`<div class="bld-fnav">${c.figs.map((g,j)=>`<button type="button" class="${j===sel?"on":""}" data-bld="fignav" data-i="${j}" aria-label="Figurine ${j+1}" ${j===sel?'aria-current="true"':""}>${j+1}</button>`).join("")}</div>`:""}${p?`<div class="bld-fst">${L.map(([n,k])=>{const md=FX&&FX.mods[k];return md?`<span class="fxm" title="Modifié par : ${E(md.effs.join(", "))} (profil d'origine : ${E(md.base)})"><i>${n}</i><b>${E(md.val)}</b><small>profil ${E(md.base)}</small></span>`:`<span><i>${n}</i><b>${E(p[k]!=null?p[k]:"–")}</b></span>`}).join("")}</div>${FX&&FX.cells.length?`<div class="bld-fst bld-fst2">${FX.cells.map(x=>`<span class="${x.src==="equip"?"fxe":"fxn"}" title="${E(x.title)}"><i>${E(x.l)}</i><b>${E(x.v)}</b><small>${x.src==="equip"?"équipement":"natif"}</small></span>`).join("")}</div>`:""}${pnote?`<p class="bld-np" style="margin:6px 0 0">Profil de « ${E(t.name)} » absent des données : valeurs de « ${E(p.n)} » affichées.</p>`:""}`:""}</div>`;
+ let h=`<div class="bib-top"><h2>${E(e.name)}</h2><button class="b" data-bld="figback">← Retour</button></div><div class="bld-fiche"><div class="bld-nav"><button type="button" class="bld-na" data-bld="fignav" data-i="${sel-1}" ${sel<=0?"disabled":""} aria-label="Figurine précédente">‹</button><div class="bld-nt"><b>${E(figName(M,c.figs,sel))}</b><small>Figurine ${sel+1} / ${c.figs.length}</small></div><button type="button" class="bld-na" data-bld="fignav" data-i="${sel+1}" ${sel>=c.figs.length-1?"disabled":""} aria-label="Figurine suivante">›</button></div>${c.figs.length>1?`<div class="bld-fnav">${c.figs.map((g,j)=>`<button type="button" class="${j===sel?"on":""}" data-bld="fignav" data-i="${j}" aria-label="Figurine ${j+1} : ${E(figName(M,c.figs,j))}" ${j===sel?'aria-current="true"':""}>${E(figName(M,c.figs,j).replace(/^(?:Intercessor|Space Marine)\s*/i,""))}</button>`).join("")}</div>`:""}${p?`<div class="bld-fst">${L.map(([n,k])=>{const md=FX&&FX.mods[k];return md?`<span class="fxm" title="Modifié par : ${E(md.effs.join(", "))} (profil d'origine : ${E(md.base)})"><i>${n}</i><b>${E(md.val)}</b><small>profil ${E(md.base)}</small></span>`:`<span><i>${n}</i><b>${E(p[k]!=null?p[k]:"–")}</b></span>`}).join("")}</div>${FX&&FX.cells.length?`<div class="bld-fst bld-fst2">${FX.cells.map(x=>`<span class="${x.src==="equip"?"fxe":"fxn"}" title="${E(x.title)}"><i>${E(x.l)}</i><b>${E(x.v)}</b><small>${x.src==="equip"?"équipement":"natif"}</small></span>`).join("")}</div>`:""}${pnote?`<p class="bld-np" style="margin:6px 0 0">Profil de « ${E(t.name)} » absent des données : valeurs de « ${E(p.n)} » affichées.</p>`:""}`:""}</div>`;
  {const tw=(BLD.figTwins||[]).filter(k=>k!==sel&&k<c.figs.length&&c.figs[k].t===f.t),chg=JSON.stringify(f.c||{})!==BLD.figBase;
   if(tw.length&&!chg)h+=`<div class="bld-twin"><b>🧬 ${tw.length} autre${tw.length>1?"s":""} figurine${tw.length>1?"s":""} ${tw.length>1?"ont":"a"} le même équipement</b> (${tw.map(k=>E(figName(M,c.figs,k))).join(", ")})</div>`;
   if(tw.length&&chg){const n=Math.max(1,Math.min(tw.length,BLD.figTwinN==null?tw.length:BLD.figTwinN));h+=`<div class="bld-twin"><b>🧬 ${tw.length} autre${tw.length>1?"s":""} figurine${tw.length>1?"s":""} avai${tw.length>1?"ent":"t"} le même équipement</b> (${tw.map(k=>E(figName(M,c.figs,k))).join(", ")})${tw.length>1?`<div class="bld-pr" style="margin-top:8px"><span class="bld-pl">Combien en modifier ?</span><span class="bld-st"><button type="button" data-bld="figtwinn" data-d="-1" ${n<=1?"disabled":""} aria-label="Moins">−</button><b>${n}</b><button type="button" data-bld="figtwinn" data-d="1" ${n>=tw.length?"disabled":""} aria-label="Plus">+</button></span></div>`:""}${(()=>{const sim=twinSim(c,M,sel,tw.slice(0,n));return`<div class="bld-tc"><b>${sim.ok.length}</b> figurine${sim.ok.length>1?"s":""} sera${sim.ok.length>1?"ont":""} modifiée${sim.ok.length>1?"s":""} : ${sim.ok.map(k=>E(figName(M,c.figs,k))).join(", ")||"aucune"}${sim.no.length?`<br><span class="bld-tn">${sim.no.length} non éligible${sim.no.length>1?"s":""} (plafond atteint ou option interdite) : ${sim.no.map(k=>E(figName(M,c.figs,k))).join(", ")}</span>`:""}</div>`})()}<button type="button" class="b p" data-bld="figtwin">Appliquer à ${twinSim(c,M,sel,tw.slice(0,n)).ok.length} figurine${twinSim(c,M,sel,tw.slice(0,n)).ok.length>1?"s":""} identique${twinSim(c,M,sel,tw.slice(0,n)).ok.length>1?"s":""}</button></div>`}}
  h+=v.errors.length?`<div class="bld-vd bad">❌ ${v.errors.slice(0,3).map(x=>E(x.msg)).join(" · ")}</div>`:(M.reliable?`<div class="bld-vd ok">✅ Équipement conforme</div>`:`<div class="bld-vd part">🟡 Aucune erreur — vérification partielle</div>`);
+ if(lib&&Array.isArray(lib.ab)&&lib.ab.length){
+  h+=`<details class="bld-unit-ab"><summary><b>✦ Aptitudes de l’unité (${lib.ab.length})</b><span class="bld-unit-ab-hint">Afficher</span></summary><div class="bld-unit-ab-body">`+
+   lib.ab.map(a=>{const t=tAB(a.n);return `<details class="bld-unit-ability"><summary><b>${E(t.t)}</b> ${badge(t.st)}</summary>${trx(a.d,"texte de capacité")}</details>`}).join("")+
+   `</div></details>`;
+ }
  if(CDK.on()){h+=CDK.html(c,e,M,v,sel,FX,lib)}else{
- h+=`<div class="bld-sec">🎒 Ce que porte cette figurine</div>`+((v.final[sel]||[]).map(x=>`<div class="bld-fw"><b>${E(EQE.itemTxt(x.n))}${x.q>1?" ×"+x.q:""}</b>${wprof(e,[x])}${fxItemHtml(lib,x.n)||(wprof(e,[x])?"":'<span class="bld-ws">Profil non disponible</span>')}</div>`).join("")||'<p class="bib-meta">Aucun équipement connu.</p>');
+ h+=`<div class="bld-sec">⚔ Profils des armes équipées</div>`+((v.final[sel]||[]).map(x=>`<div class="bld-fw"><b>${E(EQE.itemTxt(x.n))}${x.q>1?" ×"+x.q:""}</b>${wprof(e,[x])}${fxItemHtml(lib,x.n)||(wprof(e,[x])?"":'<span class="bld-ws">Profil non disponible</span>')}</div>`).join("")||'<p class="bib-meta">Aucun équipement connu.</p>');
  h+=fxBlockHtml(FX);
  const opts=EQE.options(M,c.size,c.figs,sel),fin=(v.final[sel]||[]),hasIt=n=>fin.some(x=>x.q>0&&lckBase(x.n)===lckBase(n));
  h+=CDK.toggleHtml()+`<div class="bld-sec ch">🔁 Que veux-tu changer ?</div>`+(opts.length?opts.map(o=>{const used=c.figs.filter(g=>((g.c||{})[o.rule.id]||[]).length).length,baseW=wob(e,(o.rule.from||[]).map(n=>({n}))),cur=((f.c||{})[o.rule.id]||[]).length;
