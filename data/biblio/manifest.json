@@ -431,8 +431,8 @@
   {
    "id": "lex",
    "file": "lex.json",
-   "sha1": "d9d04eb00e9a93124ee5741c2deff554a8207e59",
-   "bytes": 104915,
+   "sha1": "36e2e2a3a6e87a9166658e9b51ab5e9f0aeddf4b",
+   "bytes": 104931,
    "counts": {
     "words": 3533
    }
