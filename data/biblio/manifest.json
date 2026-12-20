@@ -2,7 +2,7 @@
  "schema": 1,
  "game": "wh40k-11e",
  "rules": "V11",
- "version": "11e-2026-11-12-7cb6104+pa41d7d7+wp2026-12-19+bsf015101+fr16359.120c95",
+ "version": "11e-2026-11-12-7cb6104+pa41d7d7+wp2026-12-19+bsf015101+fr16497.ba3eb9",
  "generated": "2026-12-20",
  "source": {
   "units": "BSData/wh40k-11e (communauté), via gregario/warhammer-oracle (MIT)",
@@ -70,15 +70,6 @@
     "enhancements": 0,
     "stratagems": 10,
     "rules": 49
-   }
-  },
-  {
-   "id": "fr",
-   "file": "fr.json",
-   "sha1": "120c9573da83dfaca463cb29f1b7b280a3247e83",
-   "bytes": 2784337,
-   "counts": {
-    "translations": 16359
    }
   },
   {
@@ -445,6 +436,15 @@
    "counts": {
     "units": 0,
     "bsd": 1590
+   }
+  },
+  {
+   "id": "fr",
+   "file": "fr.json",
+   "sha1": "ba3eb9f4e0f9bf62f7f9fe7ad0c3535e9ba0ed21",
+   "bytes": 2846145,
+   "counts": {
+    "translations": 16497
    }
   }
  ]
