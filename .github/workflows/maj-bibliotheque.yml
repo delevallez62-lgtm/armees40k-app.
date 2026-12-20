@@ -88,9 +88,11 @@ jobs:
               raise SystemExit('Propagation des armes : motif introuvable, publication annulée')
           oldov = 'const df=diffNews(prevC,nw);'
           newov = 'const df=diffNews(prevC,nw);const ovb={};[...df.chg,...df.add,...df.del].forEach(i=>{if(lb.ovr&&lb.ovr[i.k]){ovb[i.k]=lb.ovr[i.k];delete lb.ovr[i.k]}});if(Object.keys(ovb).length){lb.ovrHistory=lb.ovrHistory||[];lb.ovrHistory.unshift({at:Date.now(),version:man.version,items:ovb});lb.ovrHistory=lb.ovrHistory.slice(0,5)}'
-          if oldov in s:
+          if newov in s:
+              pass
+          elif oldov in s:
               s = s.replace(oldov, newov, 1)
-          elif newov not in s:
+          else:
               raise SystemExit('Remplacement des personnalisations obsolètes : motif introuvable, publication annulée')
           p.write_text(s, encoding='utf-8')
           PY
