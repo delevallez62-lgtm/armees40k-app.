@@ -10,18 +10,11 @@ start = s.index('<div class="bld-fnav">')
 end = s.index("</div>", start)
 nav = s[start:end]
 
-# Correct the aria-label expression without nesting a template literal.
+# Replace the complete button label and contents; this avoids nested template literals.
 label_start = nav.index('aria-label="Figurine ')
-label_end = nav.index('" §{j===sel?', label_start)
-label = 'aria-label="Figurine §{j+1} : §{E(figName(M,c.figs,j))}'.replace("§", D)
-nav = nav[:label_start] + label + nav[label_end:]
-
-# Show the model's short name in the button itself.
-old = '>§{j+1}</button>'.replace("§", D)
-new = '>§{E(figName(M,c.figs,j).replace(/^(?:Intercessor|Space Marine)\\s*/i,""))}</button>'.replace("§", D)
-if old not in nav:
-    raise SystemExit("Texte du sélecteur introuvable : arrêt sans modification.")
-nav = nav.replace(old, new, 1)
+button_end = nav.index("</button>", label_start) + len("</button>")
+replacement = r'''aria-label="Figurine §{j+1} : §{E(figName(M,c.figs,j))}" §{j===sel?'aria-current="true"':""}>§{E(figName(M,c.figs,j).replace(/^(?:Intercessor|Space Marine)\s*/i,""))}</button>'''.replace("§", D)
+nav = nav[:label_start] + replacement + nav[button_end:]
 s = s[:start] + nav + s[end:]
 
 # Syntax-check the main inline JavaScript block that contains the unit configurator.
