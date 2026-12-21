@@ -49,20 +49,31 @@ function html(m,f){const S_=typeof S!=="undefined"?S:{};const u=lib(m),szs=sizes
  ${sec([0,2],dr("🏅","Aptitudes de l'unité",apts.map(a=>`<em class="fu-ab">${e(a)}</em>`).join("")+txt.map(t=>`<p>${e(t)}</p>`).join("")||'<p class="fu-mu">Aucune aptitude renseignée.</p>',st.tab===2))}
  ${sec([0,3],dr("📜","Restrictions &amp; règles",`<p class="fu-mu">Les options et restrictions d'équipement se règlent dans le constructeur d'armée, avec les mêmes règles qu'avant.</p><button type="button" class="fu-eqb" data-fu="bld">🔧 Modifier l'équipement</button>`+(m.kw?`<h4>Mots-clés</h4><p>${e(m.kw)}</p>`:"")+(m.equip?`<h4>Équipement</h4><p>${e(m.equip)}</p>`:"")||"",st.tab===3))}
  <footer class="fu-f"><div><span>Total :</span> <b>${cur.pts} pts</b><small>Escouade (${cur.n})</small></div><button type="button" class="fu-add" data-fu="add">+ Ajouter à l'armée</button></footer></div>`}
+let ov=null,pushed=false;
+function draw(){const m=(typeof S!=="undefined"&&S.coll||{})[FU.ref];if(!m){close();return}
+ if(!ov){ov=document.createElement("div");ov.id="fuov";const bg=[document.body,document.documentElement,document.getElementById("m")].map(x=>x&&getComputedStyle(x)).find(c=>c&&(c.backgroundImage!=="none"||!/rgba\(0, 0, 0, 0\)|transparent/.test(c.backgroundColor)));
+  if(bg){["Color","Image","Size","Position","Repeat","Attachment"].forEach(k=>ov.style["background"+k]=bg["background"+k])}document.body.appendChild(ov)}
+ const y=ov.scrollTop;ov.innerHTML=html(m,null);ov.scrollTop=y}
+function close(fromPop){if(ov){ov.remove();ov=null}FU.ref=null;if(pushed&&!fromPop){pushed=false;try{history.back()}catch(_){}}else pushed=false}
+FU.open=ref=>{if(!(typeof S!=="undefined"&&S.coll&&S.coll[ref]))return false;FU.ref=ref;FU.st={tab:0,sz:null,mi:0,ref:null};draw();if(ov)ov.scrollTop=0;try{history.pushState({fu:1},"");pushed=true}catch(_){}return true};
+window.addEventListener("popstate",()=>{if(ov){pushed=false;close(true)}});
+document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-act=cview],[data-act=view]");if(!b||b.closest("#md,#fuov,.ov"))return;
+ let ref=b.dataset.r;if(b.dataset.act==="view"){try{const L=S.lists.find(l=>l.id===S.cur);ref=L&&L.units[+b.dataset.i]&&L.units[+b.dataset.i].ref}catch(_){ref=null}}
+ if(!ref||!FU.open(ref))return;ev.stopPropagation();ev.preventDefault()},true);
 document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-fu]");if(!b)return;ev.stopPropagation();ev.preventDefault();
- const a=b.dataset.fu,v=b.dataset.v,A=window.ARMEES&&ARMEES.A,sync=()=>{try{ARMEES.sync()}catch(_){}};
- if(a==="back"){if(A){A.uref=null;sync();try{window.scrollTo(0,0)}catch(_){}}return}
+ const a=b.dataset.fu,v=b.dataset.v,sync=draw;
+ if(a==="back"){close();return}
  if(a==="tab"){FU.st.tab=+v;sync();return}
  if(a==="sz"){FU.st.sz=+v;FU.st.mi=0;sync();return}
  if(a==="mi"){FU.st.mi=+v;sync();return}
- if(a==="bld"){const S_=S,m=A&&S_.coll[A.uref];if(!m)return;const ls=(S_.lists||[]).filter(l=>(l.units||[]).some(u=>u.ref===m.ref));
+ if(a==="bld"){const S_=S,m=S_.coll[FU.ref];if(!m)return;const ls=(S_.lists||[]).filter(l=>(l.units||[]).some(u=>u.ref===m.ref));
   if(!ls.length){try{toast("Ajoute d'abord cette unité à une liste (bouton en bas), puis modifie son équipement")}catch(_){}return}
-  const go=id=>{const t=document.createElement("button");t.dataset.tab="bld";t.style.display="none";document.body.appendChild(t);t.click();t.remove();
+  const go=id=>{close();const t=document.createElement("button");t.dataset.tab="bld";t.style.display="none";document.body.appendChild(t);t.click();t.remove();
    let n=0;const w=setInterval(()=>{const o=document.querySelector('[data-bld="open"][data-id="'+id+'"]');if(o){clearInterval(w);o.click()}if(++n>20)clearInterval(w)},150)};
   if(ls.length===1){go(ls[0].id);return}
   const ov=document.createElement("div");ov.className="ov";ov.innerHTML=`<div class="pn dlgp"><h2>Dans quelle liste ?</h2>${ls.map(l=>`<button type="button" class="b" style="display:block;width:100%;margin:6px 0;text-align:left" data-l="${e(l.id)}">${e(l.name)}</button>`).join("")}<button type="button" class="b" data-l="" style="width:100%">Annuler</button></div>`;
   ov.addEventListener("click",x=>{const t=x.target.closest("[data-l]");if(!t&&x.target!==ov)return;ov.remove();if(t&&t.dataset.l)go(t.dataset.l)});document.body.appendChild(ov);return}
- if(a==="add"){const S_=S,m=A&&S_.coll[A.uref];if(!m)return;const fc=A.fid,ls=(S_.lists||[]);
+ if(a==="add"){const S_=S,m=S_.coll[FU.ref];if(!m)return;const ls=(S_.lists||[]);
   if(!ls.length){try{toast("Crée d'abord une liste")}catch(_){}return}
   const ov=document.createElement("div");ov.className="ov";ov.innerHTML=`<div class="pn dlgp"><h2>Ajouter à quelle liste ?</h2>${ls.map(l=>`<button type="button" class="b" style="display:block;width:100%;margin:6px 0;text-align:left" data-l="${e(l.id)}">${e(l.name)}</button>`).join("")}<button type="button" class="b" data-l="" style="width:100%">Annuler</button></div>`;
   ov.addEventListener("click",x=>{const t=x.target.closest("[data-l]");if(!t&&x.target!==ov)return;ov.remove();if(!t||!t.dataset.l)return;const L=ls.find(l=>l.id===t.dataset.l);if(!L)return;
@@ -71,6 +82,7 @@ document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.clos
   document.body.appendChild(ov)}
 },true);
 const css=document.createElement("style");css.textContent=`
+#fuov{position:fixed;inset:0;z-index:14;overflow:auto;padding:10px 10px calc(160px + env(safe-area-inset-bottom,0px));-webkit-overflow-scrolling:touch}
 .fu{--g:#d8b45e;color:#ece4d2;padding-bottom:12px}
 .fu-p,.fu-f,.fu-dr,.fu-h{background:rgba(8,20,15,.9);border:1px solid rgba(216,180,94,.4);border-radius:14px;box-shadow:0 2px 14px rgba(0,0,0,.45)}
 .fu-h{display:flex;align-items:center;gap:8px;padding:8px;margin:0 0 10px}
@@ -109,7 +121,7 @@ const css=document.createElement("style");css.textContent=`
 .fu-dr summary::-webkit-details-marker{display:none}.fu-dr summary::after{content:"⌄";margin-left:auto;color:var(--g);font-size:22px}.fu-dr[open] summary::after{content:"⌃"}
 .fu-db{padding:0 12px 12px;font-size:15px}.fu-db p,.fu-db li{margin:4px 0}.fu-db h4{margin:10px 0 4px;color:var(--g)}
 .fu-mu{color:#9fb0a6;font-size:13px}
-.fu-f{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;position:sticky;bottom:calc(66px + env(safe-area-inset-bottom,0px));z-index:6}
+.fu-f{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;position:sticky;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:6}
 .fu-f span{font-size:18px;font-weight:700}.fu-f b{font-size:26px;color:var(--g)}.fu-f small{display:block;color:#cfd8d0}
 .fu-add{flex:1;max-width:260px;min-height:54px;border:0;border-radius:14px;background:linear-gradient(#f1cf6e,#c79a3e);color:#1b1405;font:inherit;font-weight:800;font-size:17px;cursor:pointer;touch-action:manipulation}
 `;document.head.appendChild(css);

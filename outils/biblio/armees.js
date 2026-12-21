@@ -248,8 +248,6 @@ async function pickArmy(){
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar-add[data-tab=bld]");if(!b)return;const f=data().fs.find(x=>x.id===A.fid);if(!f)return;let n=0;
  const t=setInterval(()=>{const s=document.getElementById("bldfac");if(s&&!s.dataset.pre){const k=nk2(f.name),o=[...s.options].find(o=>o.value&&nk2(o.text)===k)||[...s.options].find(o=>o.value&&k.length>3&&nk2(o.text).length>3&&(nk2(o.text).includes(k)||k.includes(nk2(o.text))));
   if(o){s.value=o.value;s.dispatchEvent(new Event("change",{bubbles:true}))}s.dataset.pre=1;clearInterval(t)}if(++n>25)clearInterval(t)},100)});
-/* une unité ouverte depuis Mes armées : fiche immersive */
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar [data-act=cview]");if(!b||!window.FU)return;e.stopPropagation();e.preventDefault();A.uref=b.dataset.r;A.anim="in";sync();try{window.scrollTo(0,0)}catch(_){}if(!wide()&&!pushed){try{history.pushState({ar:1},"");pushed=true}catch(_){}}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar-add[data-act=fnew]");if(!b)return;e.stopPropagation();e.preventDefault();pickArmy()},true);
 const start=()=>{const m=document.getElementById("m")||document.querySelector("main");if(!m){setTimeout(start,300);return}
  header();let busy=false;const run=()=>{if(busy)return;busy=true;try{sync();header()}catch(_){}busy=false};
