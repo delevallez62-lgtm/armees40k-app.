@@ -104,6 +104,11 @@ jobs:
         run: |
           command -v pdftotext >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
           if [ -f data/biblio/regles-fr.json ]; then python3 outils/regles/auto-wc.py; else python3 outils/regles/auto-wc.py --baseline; fi
+      - name: Traduction automatique des textes nouveaux (traducteur local Mozilla, sans IA externe)
+        run: |
+          node --version
+          node outils/biblio/auto-trad.mjs 600 || echo "Traduction automatique ignorée cette fois"
+          python3 outils/biblio/bump-version.py data/biblio || true
       - name: Publier s'il y a du nouveau
         run: |
           if git diff --quiet -- data/biblio data/regles outils/wc-documents.json index.html && [ -z "$(git ls-files --others --exclude-standard data/biblio data/regles)" ]; then echo "inchangée"; exit 0; fi
