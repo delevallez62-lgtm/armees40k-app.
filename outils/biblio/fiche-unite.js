@@ -30,9 +30,9 @@ function html(m,f){const S_=typeof S!=="undefined"?S:{};const u=lib(m),szs=sizes
  const stats=m.stats&&Object.values(m.stats).some(Boolean)?m.stats:(mp||{});const mstats=(mp&&nk(mp.n)!==nk(m.name)&&mp)||stats;
  const grid=s=>`<div class="fu-st">${["M","E","SV","PV","CD","CO"].map(k=>`<div><small>${k}</small><b>${e(stat(s,k))}</b></div>`).join("")}</div>`;
  const W=(m.weapons||[]);
- const eqRow=w=>`<div class="fu-eq"><i>${wimg(w.name)}</i><span><b>${e(w.name)}</b><small>(${/m[êe]l/i.test(w.range)?"Mêlée":"Portée "+e(w.range)})</small></span></div>`;
- const wRow=w=>`<div class="fu-wr"><span class="fu-wn"><i>${wimg(w.name)}</i>${e(w.name)}</span><span>${e(w.range)}</span><span>${e(w.a)}</span><span>${e(w.hit)}</span><span>${e(w.f)}</span><span>${e(w.pa)}</span><span>${e(w.d)}</span><span class="fu-ch">${String(w.caps||"").split(",").map(x=>x.trim()).filter(Boolean).map(x=>`<em>${e(x)}</em>`).join("")||"—"}</span></div>`;
- const opts=((u&&u.wp&&u.wp.opt)||[]).map(x=>`<li>${e(tr(x))}</li>`).join("");
+ const stt=(l,v)=>`<span><small>${l}</small><b>${e(v||"–")}</b></span>`;
+ const wCard=w=>{const im=wimg(w.name),mel=/m[êe]l/i.test(w.range);return`<article class="fu-wc"><div class="fu-wi">${im||`<span>${mel?"⚔":"🎯"}</span>`}</div><div class="fu-wb"><h5>${e(w.name)}</h5><em class="fu-rg">${mel?"Mêlée":"Portée "+e(w.range)}</em><div class="fu-ws">${stt("A",w.a)}${stt("C/T",w.hit)}${stt("F",w.f)}${stt("PA",w.pa)}${stt("D",w.d)}</div>${String(w.caps||"").trim()?`<div class="fu-ch">${String(w.caps).split(",").map(x=>x.trim()).filter(Boolean).map(x=>`<em>${e(x)}</em>`).join("")}</div>`:""}</div></article>`};
+ const wGrp=(t,l)=>l.length?`<h4 class="fu-gh">${t} <small>(${l.length})</small></h4>${l.map(wCard).join("")}`:"";
  const apts=String(m.apt||"").split(",").map(x=>x.trim()).filter(Boolean);
  const txt=(m.text||[]).filter(Boolean);
  const sec=(t,h)=>st.tab===0||t.includes(st.tab)?h:"";
@@ -44,10 +44,10 @@ function html(m,f){const S_=typeof S!=="undefined"?S:{};const u=lib(m),szs=sizes
  <div class="fu-two">${sec([0,1],`<section class="fu-p"><h3>📊 Profil de l'unité</h3>${grid(stats)}</section>`)}${sec([0],`<section class="fu-p"><h3>👥 Effectif &amp; coût</h3><div class="fu-sz">${szs.map(x=>`<button type="button" data-fu="sz" data-v="${x.n}" class="${x.n===cur.n?"on":""}"><b>${x.n} figurine${x.n>1?"s":""}</b><span>${x.pts} pts</span></button>`).join("")||'<span class="fu-mu">Coût non renseigné</span>'}</div></section>`)}</div>
  ${sec([0,1],`<section class="fu-p"><h3>⚔ Composition de l'escouade <small>(${ms.length} figurine${ms.length>1?"s":""})</small></h3><div class="fu-ms">${ms.map((n,i)=>`<button type="button" data-fu="mi" data-v="${i}" class="${i===mi?"on":""}"><i>🪖</i>${e(n)}</button>`).join("")}</div></section>
  <section class="fu-p fu-mod"><div class="fu-mh"><h3>${e(ms[mi]||m.name)}</h3><span><button type="button" data-fu="mi" data-v="${Math.max(0,mi-1)}">‹</button><b>${mi+1} / ${ms.length}</b><button type="button" data-fu="mi" data-v="${Math.min(ms.length-1,mi+1)}">›</button></span></div>
- <div class="fu-two"><div><h4>Profil de la figurine</h4>${grid(mstats)}</div>${sec([0],`<div><h4>Équipement &amp; options</h4>${W.map(eqRow).join("")||'<p class="fu-mu">Aucune arme renseignée.</p>'}</div>`)}</div></section>`)}
- ${sec([0],`<section class="fu-p"><h3>🎯 Profils des armes</h3><div class="fu-wt"><div class="fu-wr fu-wh"><span>Arme</span><span>Portée</span><span>A</span><span>C/T</span><span>F</span><span>PA</span><span>D</span><span>Aptitudes</span></div>${W.map(wRow).join("")||'<p class="fu-mu">Aucune arme renseignée.</p>'}</div></section>`)}
+ <h4>Profil de la figurine</h4>${grid(mstats)}</section>`)}
+ ${sec([0],`<section class="fu-p"><div class="fu-mh"><h3>🎯 Armes</h3><button type="button" class="fu-eqb" data-fu="bld">🔧 Modifier l'équipement</button></div>${wGrp("Armes à distance",W.filter(w=>!/m[êe]l/i.test(w.range)))}${wGrp("Armes de mêlée",W.filter(w=>/m[êe]l/i.test(w.range)))}${W.length?"":'<p class="fu-mu">Aucune arme renseignée.</p>'}</section>`)}
  ${sec([0,2],dr("🏅","Aptitudes de l'unité",apts.map(a=>`<em class="fu-ab">${e(a)}</em>`).join("")+txt.map(t=>`<p>${e(t)}</p>`).join("")||'<p class="fu-mu">Aucune aptitude renseignée.</p>',st.tab===2))}
- ${sec([0,3],dr("📜","Restrictions &amp; règles",(opts?`<h4>Options d'équipement</h4><ul>${opts}</ul>`:"")+(m.kw?`<h4>Mots-clés</h4><p>${e(m.kw)}</p>`:"")+(m.equip?`<h4>Équipement</h4><p>${e(m.equip)}</p>`:"")||'<p class="fu-mu">Aucune règle supplémentaire.</p>',st.tab===3))}
+ ${sec([0,3],dr("📜","Restrictions &amp; règles",`<p class="fu-mu">Les options et restrictions d'équipement se règlent dans le constructeur d'armée, avec les mêmes règles qu'avant.</p><button type="button" class="fu-eqb" data-fu="bld">🔧 Modifier l'équipement</button>`+(m.kw?`<h4>Mots-clés</h4><p>${e(m.kw)}</p>`:"")+(m.equip?`<h4>Équipement</h4><p>${e(m.equip)}</p>`:"")||"",st.tab===3))}
  <footer class="fu-f"><div><span>Total :</span> <b>${cur.pts} pts</b><small>Escouade (${cur.n})</small></div><button type="button" class="fu-add" data-fu="add">+ Ajouter à l'armée</button></footer></div>`}
 document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-fu]");if(!b)return;ev.stopPropagation();ev.preventDefault();
  const a=b.dataset.fu,v=b.dataset.v,A=window.ARMEES&&ARMEES.A,sync=()=>{try{ARMEES.sync()}catch(_){}};
@@ -55,6 +55,13 @@ document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.clos
  if(a==="tab"){FU.st.tab=+v;sync();return}
  if(a==="sz"){FU.st.sz=+v;FU.st.mi=0;sync();return}
  if(a==="mi"){FU.st.mi=+v;sync();return}
+ if(a==="bld"){const S_=S,m=A&&S_.coll[A.uref];if(!m)return;const ls=(S_.lists||[]).filter(l=>(l.units||[]).some(u=>u.ref===m.ref));
+  if(!ls.length){try{toast("Ajoute d'abord cette unité à une liste (bouton en bas), puis modifie son équipement")}catch(_){}return}
+  const go=id=>{const t=document.createElement("button");t.dataset.tab="bld";t.style.display="none";document.body.appendChild(t);t.click();t.remove();
+   let n=0;const w=setInterval(()=>{const o=document.querySelector('[data-bld="open"][data-id="'+id+'"]');if(o){clearInterval(w);o.click()}if(++n>20)clearInterval(w)},150)};
+  if(ls.length===1){go(ls[0].id);return}
+  const ov=document.createElement("div");ov.className="ov";ov.innerHTML=`<div class="pn dlgp"><h2>Dans quelle liste ?</h2>${ls.map(l=>`<button type="button" class="b" style="display:block;width:100%;margin:6px 0;text-align:left" data-l="${e(l.id)}">${e(l.name)}</button>`).join("")}<button type="button" class="b" data-l="" style="width:100%">Annuler</button></div>`;
+  ov.addEventListener("click",x=>{const t=x.target.closest("[data-l]");if(!t&&x.target!==ov)return;ov.remove();if(t&&t.dataset.l)go(t.dataset.l)});document.body.appendChild(ov);return}
  if(a==="add"){const S_=S,m=A&&S_.coll[A.uref];if(!m)return;const fc=A.fid,ls=(S_.lists||[]);
   if(!ls.length){try{toast("Crée d'abord une liste")}catch(_){}return}
   const ov=document.createElement("div");ov.className="ov";ov.innerHTML=`<div class="pn dlgp"><h2>Ajouter à quelle liste ?</h2>${ls.map(l=>`<button type="button" class="b" style="display:block;width:100%;margin:6px 0;text-align:left" data-l="${e(l.id)}">${e(l.name)}</button>`).join("")}<button type="button" class="b" data-l="" style="width:100%">Annuler</button></div>`;
@@ -81,7 +88,17 @@ const css=document.createElement("style");css.textContent=`
 .fu-sz button.on{background:linear-gradient(#f1cf6e,#c79a3e);color:#1b1405;border-color:#f1cf6e}.fu-sz b,.fu-sz span{display:block;font-size:17px}
 .fu-ms{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}.fu-ms button{flex:none;min-width:92px;padding:8px 6px;border-radius:12px;border:1px solid rgba(216,180,94,.35);background:rgba(255,255,255,.05);color:#fff;font:inherit;font-size:13px;cursor:pointer}
 .fu-ms button i{display:block;font-style:normal;font-size:22px}.fu-ms button.on{border-color:#f1cf6e;box-shadow:0 0 0 2px rgba(241,207,110,.6) inset;background:rgba(216,180,94,.18)}
-.fu-mh{display:flex;align-items:center;justify-content:space-between;gap:8px}.fu-mh h3{margin:0}.fu-mh span{display:inline-flex;align-items:center;gap:6px}.fu-mh button{width:40px;height:40px;border-radius:10px;border:1px solid rgba(216,180,94,.45);background:rgba(0,0,0,.35);color:#fff;font-size:20px;cursor:pointer}
+.fu-mh{display:flex;align-items:center;justify-content:space-between;gap:8px}.fu-mh h3{margin:0}.fu-mh span{display:inline-flex;align-items:center;gap:6px}.fu-mh span button{width:40px;height:40px;border-radius:10px;border:1px solid rgba(216,180,94,.45);background:rgba(0,0,0,.35);color:#fff;font-size:20px;cursor:pointer}
+.fu-eqb{border:1px solid rgba(216,180,94,.6);background:rgba(0,0,0,.35);color:var(--g);border-radius:12px;padding:10px 12px;min-height:44px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.fu-gh{margin:14px 0 8px;color:var(--g);font-size:15px;letter-spacing:.04em}.fu-gh small{color:#cfd8d0}
+.fu-wc{display:grid;grid-template-columns:112px 1fr;gap:10px;padding:10px;margin:0 0 10px;border-radius:14px;border:1px solid rgba(216,180,94,.4);background:rgba(255,255,255,.05)}
+.fu-wi{align-self:start;display:grid;place-items:center;min-height:76px;aspect-ratio:4/3;border-radius:10px;background:#16181b;border:1px solid rgba(216,180,94,.25);overflow:hidden}.fu-wi img{width:100%;height:100%;max-height:96px;object-fit:contain;display:block}.fu-wi span{font-size:34px}
+.fu-wb{min-width:0}.fu-wb h5{margin:0 0 4px;font-size:18px;line-height:1.15;color:#fff;overflow-wrap:anywhere}
+.fu-rg{display:inline-block;font-style:normal;font-weight:700;font-size:13px;padding:1px 10px;border-radius:8px;background:rgba(216,180,94,.2);color:var(--g);margin-bottom:6px}
+.fu-ws{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.fu-ws span{text-align:center;padding:4px 0;border-radius:8px;background:rgba(0,0,0,.4);border:1px solid rgba(216,180,94,.22)}
+.fu-ws small{display:block;font-size:11px;color:#cfd8d0;font-weight:700}.fu-ws b{font-size:21px;color:var(--g);line-height:1.15}
+.fu-wc .fu-ch{margin-top:6px}
+@media(max-width:380px){.fu-wc{grid-template-columns:88px 1fr}}
 .fu-eq{display:flex;align-items:center;gap:8px;padding:6px;margin:0 0 6px;border-radius:10px;border:1px solid rgba(216,180,94,.3);background:rgba(255,255,255,.05)}
 .fu-eq i,.fu-wn i{flex:none;width:48px;height:30px;display:grid;place-items:center}.fu-eq img,.fu-wn img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
 .fu-eq span{display:flex;flex-direction:column;min-width:0}.fu-eq b{font-size:14px}.fu-eq small{color:#cfd8d0;font-size:12px}
