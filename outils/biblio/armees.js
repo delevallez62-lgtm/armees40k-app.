@@ -61,7 +61,8 @@ function screen1(d){const all=d.fs.concat(d.sans?[d.sans]:[]);
 function rowList(l,fc){const op=A.menu===l.id;
  return`<div class="ar-li${op?" open":""}"><div class="ar-lh"><button type="button" class="ar-ln" data-act="open" data-id="${l.id}"><b>${e2(l.name)}</b>${l.mission?`<small>${e2((typeof misTag==="function")?misTag(l.mission,l.game):"")}</small>`:""}</button>${lp(l)?`<span class="ar-pt">${fmt(lp(l))} pts</span>`:""}<button type="button" class="ar-dot" data-ar="menu" data-id="${l.id}" aria-label="Actions de la liste">${ICON.dot}</button></div>
  ${op?`<div class="ar-la"><button class="b p" data-act="gstart" data-id="${l.id}">▶ Jouer</button><button class="b" data-chk="${l.id}">✅ Vérifier</button><button class="b" data-act="open" data-id="${l.id}">Gérer</button><button class="b" data-ar="opt2" data-id="${l.id}">Optimiser</button><button class="b" data-act="ren" data-id="${l.id}">Renommer</button><button class="b x" data-act="dlist" data-id="${l.id}">Supprimer</button></div>`:""}</div>`}
-function detail(f){const i=facInfo(f.name),im=pic(f),tab=A.ft;
+function detail(f){if(A.uref&&window.FU&&SS()&&SS().coll[A.uref])return FU.html(SS().coll[A.uref],f);
+ const i=facInfo(f.name),im=pic(f),tab=A.ft;
  const ft=(k,ic,t)=>`<button type="button" class="ar-s${tab===k?" on":""}" ${k==="col"?'data-tab="coll"':k==="opt"?'data-ar="fopt"':`data-ar="ft" data-v="${k}"`}>${ICON[ic]}<span>${t}</span></button>`;
  const hd=`<header class="ar-dh" style="--c:${i.c}">${im?`<img src="${im}" alt="">`:""}<button type="button" class="ar-back" data-ar="back" aria-label="Retour">${ICON.back}</button><div class="ar-dt"><h2>${e2(f.name)}</h2><span class="ar-fm">${f.pts>0?`<span>${ICON.col.replace('width="22" height="22"','width="16" height="16"')} ${fmt(f.pts)} pts</span>`:""}<span>${ICON.lst.replace('width="22" height="22"','width="16" height="16"')} ${f.lists.length} liste${f.lists.length>1?"s":""}</span></span></div>${f.id!=="_"?`<button type="button" class="ar-ed" data-tab="coll" aria-label="Modifier la faction dans la collection">${ICON.edit}</button><button type="button" class="ar-ed ar-rm" data-ar="rm" data-id="${e2(f.id)}" aria-label="Retirer cette armée">${ICON.bin}</button>`:""}</header>
  <div class="ar-subs ar-ft">${ft("apercu","apc","Aperçu")}${ft("unites","uni","Unités")}${ft("listes","lst","Listes")}${ft("col","col","Collection")}${ft("opt","opt","Optimisation")}</div>`;
@@ -77,7 +78,7 @@ function build(){const d=data(),all=d.fs.concat(d.sans?[d.sans]:[]);let f=all.fi
  if(A.sub==="lists")return`<section class="ar-hero ar-h2"><div class="ar-ht"><h2>Mes Armées</h2></div></section>${subBar()}`;
  const an=A.anim||"";A.anim="";return`<div class="ar-grid${f?" det":""}" data-anim="${an}"><div class="ar-l">${screen1(d)}</div>${f?`<div class="ar-r">${detail(f)}</div>`:""}</div>`}
 /* ----- synchronisation avec le rendu existant ----- */
-function sig(){const s=SS();if(!s)return"";return JSON.stringify([Object.assign({},A,{anim:0}),tabNow(),(s.lists||[]).map(l=>[l.id,l.name,l.total,l.ovP,(l.units||[]).length]),(s.fac||[]).map(f=>[f.id,f.name,!!f.banner]),Object.keys(s.coll||{}).length,wide()])}
+function sig(){const s=SS();if(!s)return"";return JSON.stringify([Object.assign({},A,{anim:0}),tabNow(),(s.lists||[]).map(l=>[l.id,l.name,l.total,l.ovP,(l.units||[]).length]),(s.fac||[]).map(f=>[f.id,f.name,!!f.banner]),Object.keys(s.coll||{}).length,wide(),window.FU&&FU.st])}
 function sync(){const m=document.getElementById("m")||document.querySelector("main");if(!m)return;
  const t=tabNow(),isL=t==="lists",isC=t==="coll";
  const old=m.querySelector(":scope > .ar");
@@ -186,7 +187,7 @@ let listY=0,pushed=false;
 const rd=()=>{try{return matchMedia("(prefers-reduced-motion:reduce)").matches}catch(_){return false}};
 function openDet(id){listY=window.pageYOffset||0;A.fid=id;A.ft="apercu";A.menu=null;A.anim="in";sync();try{window.scrollTo(0,0)}catch(_){}
  if(!wide()&&!pushed){try{history.pushState({ar:1},"");pushed=true}catch(_){}}}
-function closeDet(fromPop){if(A.fid==null)return;A.fid=null;A.menu=null;A.anim="out";sync();try{window.scrollTo(0,listY)}catch(_){}
+function closeDet(fromPop){if(A.uref){A.uref=null;sync();try{window.scrollTo(0,0)}catch(_){}if(fromPop){try{history.pushState({ar:1},"");pushed=true}catch(_){}}return}if(A.fid==null)return;A.fid=null;A.menu=null;A.anim="out";sync();try{window.scrollTo(0,listY)}catch(_){}
  if(pushed&&!fromPop){pushed=false;try{history.back()}catch(_){}}else pushed=false}
 window.addEventListener("popstate",()=>{if(pushed&&A.fid!=null){pushed=false;closeDet(true)}else pushed=false});
 /* barre du bas : toucher « Armées » dans une fiche ramène à la liste des armées */
@@ -247,6 +248,8 @@ async function pickArmy(){
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar-add[data-tab=bld]");if(!b)return;const f=data().fs.find(x=>x.id===A.fid);if(!f)return;let n=0;
  const t=setInterval(()=>{const s=document.getElementById("bldfac");if(s&&!s.dataset.pre){const k=nk2(f.name),o=[...s.options].find(o=>o.value&&nk2(o.text)===k)||[...s.options].find(o=>o.value&&k.length>3&&nk2(o.text).length>3&&(nk2(o.text).includes(k)||k.includes(nk2(o.text))));
   if(o){s.value=o.value;s.dispatchEvent(new Event("change",{bubbles:true}))}s.dataset.pre=1;clearInterval(t)}if(++n>25)clearInterval(t)},100)});
+/* une unité ouverte depuis Mes armées : fiche immersive */
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar [data-act=cview]");if(!b||!window.FU)return;e.stopPropagation();e.preventDefault();A.uref=b.dataset.r;A.anim="in";sync();try{window.scrollTo(0,0)}catch(_){}if(!wide()&&!pushed){try{history.pushState({ar:1},"");pushed=true}catch(_){}}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar-add[data-act=fnew]");if(!b)return;e.stopPropagation();e.preventDefault();pickArmy()},true);
 const start=()=>{const m=document.getElementById("m")||document.querySelector("main");if(!m){setTimeout(start,300);return}
  header();let busy=false;const run=()=>{if(busy)return;busy=true;try{sync();header()}catch(_){}busy=false};

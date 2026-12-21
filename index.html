@@ -8778,7 +8778,7 @@ window.BIBPK=function(pk){try{
 window.XV=window.XV||{};XV.bib=function(){try{if(!D.ready&&!D.err)init();return libView()}catch(e){return`<div class="card"><b>Erreur</b><p class="mu">${E(e&&e.message)}</p></div>`}};
 const h0=window.XV.home;if(typeof h0==="function")window.XV.home=function(){let b="";try{const un=LB().news.filter(n=>!n.seen);if(un.length){css();const n=un[0];b=`<div class="bib-ban" data-bib="news">🆕 <b>Bibliothèque V11 mise à jour</b> · ${n.items.add.length} nouveauté(s), ${n.items.chg.length} modifiée(s)<br><span class="bib-meta">Touche pour voir le détail</span></div>`}}catch(_){}return b+h0.apply(this,arguments)};
 window.BIBAUTO=autoMatch;window.BIBCLS=ref=>{try{const l=LB().links[ref];return l?(l.stale?" old":" on"):""}catch(_){return""}};
-window.BIB={hh,facList,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:s=>{const T=tk(s,ETK),set=new Set(T),sc=new Map();set.forEach(w=>{const l=KP.inv[w];if(l&&l.length<=400)l.forEach(id=>sc.set(id,(sc.get(id)||0)+1))});return [...sc.entries()].sort((a,b)=>b[1]-a[1]).slice(0,4).map(([id])=>{const c=KP.arr[id];let i=0;c.set.forEach(w=>{if(set.has(w))i++});return [Math.round(100*i/(c.set.size+set.size-i)),c.en,c.fr]})},kpInfo:()=>({ready:KPREADY,n:KP&&KP.arr.length,sample:KP&&KP.arr.slice(0,2).map(x=>[x.en,x.fr])}),autoTr,learnPair,wLike,trDesc,learnAb,sents,init,D,tWK,tKW,tAB,tName,tPhase,suggest,search,buildCmp,applyCmp,checkUpdate,verify,exportLib,importLib,sha1,LB,gunzip,wToApp,wSig,diffNews};
+window.BIB={hh,facList,kpReset:()=>{KP=null;KPB=false;KPREADY=false;ATC.clear()},kpNear:s=>{const T=tk(s,ETK),set=new Set(T),sc=new Map();set.forEach(w=>{const l=KP.inv[w];if(l&&l.length<=400)l.forEach(id=>sc.set(id,(sc.get(id)||0)+1))});return [...sc.entries()].sort((a,b)=>b[1]-a[1]).slice(0,4).map(([id])=>{const c=KP.arr[id];let i=0;c.set.forEach(w=>{if(set.has(w))i++});return [Math.round(100*i/(c.set.size+set.size-i)),c.en,c.fr]})},kpInfo:()=>({ready:KPREADY,n:KP&&KP.arr.length,sample:KP&&KP.arr.slice(0,2).map(x=>[x.en,x.fr])}),autoTr,learnPair,wLike,trDesc,learnAb,sents,init,D,tWK,tKW,tAB,tName,tPhase,suggest,search,buildCmp,applyCmp,checkUpdate,verify,exportLib,importLib,sha1,LB,gunzip,wToApp,wSig,diffNews,autoMatch};
 // vérification automatique, au plus 1 fois par jour, silencieuse
 /* ---------- mises à jour : détail, propagation, nouvelles fiches, nouveautés, modifications de l'utilisateur ---------- */
 /* Journal de l'application (écrit à la main, plus récent d'abord). id croissant. */
@@ -13904,7 +13904,8 @@ function screen1(d){const all=d.fs.concat(d.sans?[d.sans]:[]);
 function rowList(l,fc){const op=A.menu===l.id;
  return`<div class="ar-li${op?" open":""}"><div class="ar-lh"><button type="button" class="ar-ln" data-act="open" data-id="${l.id}"><b>${e2(l.name)}</b>${l.mission?`<small>${e2((typeof misTag==="function")?misTag(l.mission,l.game):"")}</small>`:""}</button>${lp(l)?`<span class="ar-pt">${fmt(lp(l))} pts</span>`:""}<button type="button" class="ar-dot" data-ar="menu" data-id="${l.id}" aria-label="Actions de la liste">${ICON.dot}</button></div>
  ${op?`<div class="ar-la"><button class="b p" data-act="gstart" data-id="${l.id}">▶ Jouer</button><button class="b" data-chk="${l.id}">✅ Vérifier</button><button class="b" data-act="open" data-id="${l.id}">Gérer</button><button class="b" data-ar="opt2" data-id="${l.id}">Optimiser</button><button class="b" data-act="ren" data-id="${l.id}">Renommer</button><button class="b x" data-act="dlist" data-id="${l.id}">Supprimer</button></div>`:""}</div>`}
-function detail(f){const i=facInfo(f.name),im=pic(f),tab=A.ft;
+function detail(f){if(A.uref&&window.FU&&SS()&&SS().coll[A.uref])return FU.html(SS().coll[A.uref],f);
+ const i=facInfo(f.name),im=pic(f),tab=A.ft;
  const ft=(k,ic,t)=>`<button type="button" class="ar-s${tab===k?" on":""}" ${k==="col"?'data-tab="coll"':k==="opt"?'data-ar="fopt"':`data-ar="ft" data-v="${k}"`}>${ICON[ic]}<span>${t}</span></button>`;
  const hd=`<header class="ar-dh" style="--c:${i.c}">${im?`<img src="${im}" alt="">`:""}<button type="button" class="ar-back" data-ar="back" aria-label="Retour">${ICON.back}</button><div class="ar-dt"><h2>${e2(f.name)}</h2><span class="ar-fm">${f.pts>0?`<span>${ICON.col.replace('width="22" height="22"','width="16" height="16"')} ${fmt(f.pts)} pts</span>`:""}<span>${ICON.lst.replace('width="22" height="22"','width="16" height="16"')} ${f.lists.length} liste${f.lists.length>1?"s":""}</span></span></div>${f.id!=="_"?`<button type="button" class="ar-ed" data-tab="coll" aria-label="Modifier la faction dans la collection">${ICON.edit}</button><button type="button" class="ar-ed ar-rm" data-ar="rm" data-id="${e2(f.id)}" aria-label="Retirer cette armée">${ICON.bin}</button>`:""}</header>
  <div class="ar-subs ar-ft">${ft("apercu","apc","Aperçu")}${ft("unites","uni","Unités")}${ft("listes","lst","Listes")}${ft("col","col","Collection")}${ft("opt","opt","Optimisation")}</div>`;
@@ -13920,7 +13921,7 @@ function build(){const d=data(),all=d.fs.concat(d.sans?[d.sans]:[]);let f=all.fi
  if(A.sub==="lists")return`<section class="ar-hero ar-h2"><div class="ar-ht"><h2>Mes Armées</h2></div></section>${subBar()}`;
  const an=A.anim||"";A.anim="";return`<div class="ar-grid${f?" det":""}" data-anim="${an}"><div class="ar-l">${screen1(d)}</div>${f?`<div class="ar-r">${detail(f)}</div>`:""}</div>`}
 /* ----- synchronisation avec le rendu existant ----- */
-function sig(){const s=SS();if(!s)return"";return JSON.stringify([Object.assign({},A,{anim:0}),tabNow(),(s.lists||[]).map(l=>[l.id,l.name,l.total,l.ovP,(l.units||[]).length]),(s.fac||[]).map(f=>[f.id,f.name,!!f.banner]),Object.keys(s.coll||{}).length,wide()])}
+function sig(){const s=SS();if(!s)return"";return JSON.stringify([Object.assign({},A,{anim:0}),tabNow(),(s.lists||[]).map(l=>[l.id,l.name,l.total,l.ovP,(l.units||[]).length]),(s.fac||[]).map(f=>[f.id,f.name,!!f.banner]),Object.keys(s.coll||{}).length,wide(),window.FU&&FU.st])}
 function sync(){const m=document.getElementById("m")||document.querySelector("main");if(!m)return;
  const t=tabNow(),isL=t==="lists",isC=t==="coll";
  const old=m.querySelector(":scope > .ar");
@@ -14029,7 +14030,7 @@ let listY=0,pushed=false;
 const rd=()=>{try{return matchMedia("(prefers-reduced-motion:reduce)").matches}catch(_){return false}};
 function openDet(id){listY=window.pageYOffset||0;A.fid=id;A.ft="apercu";A.menu=null;A.anim="in";sync();try{window.scrollTo(0,0)}catch(_){}
  if(!wide()&&!pushed){try{history.pushState({ar:1},"");pushed=true}catch(_){}}}
-function closeDet(fromPop){if(A.fid==null)return;A.fid=null;A.menu=null;A.anim="out";sync();try{window.scrollTo(0,listY)}catch(_){}
+function closeDet(fromPop){if(A.uref){A.uref=null;sync();try{window.scrollTo(0,0)}catch(_){}if(fromPop){try{history.pushState({ar:1},"");pushed=true}catch(_){}}return}if(A.fid==null)return;A.fid=null;A.menu=null;A.anim="out";sync();try{window.scrollTo(0,listY)}catch(_){}
  if(pushed&&!fromPop){pushed=false;try{history.back()}catch(_){}}else pushed=false}
 window.addEventListener("popstate",()=>{if(pushed&&A.fid!=null){pushed=false;closeDet(true)}else pushed=false});
 /* barre du bas : toucher « Armées » dans une fiche ramène à la liste des armées */
@@ -14090,6 +14091,8 @@ async function pickArmy(){
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar-add[data-tab=bld]");if(!b)return;const f=data().fs.find(x=>x.id===A.fid);if(!f)return;let n=0;
  const t=setInterval(()=>{const s=document.getElementById("bldfac");if(s&&!s.dataset.pre){const k=nk2(f.name),o=[...s.options].find(o=>o.value&&nk2(o.text)===k)||[...s.options].find(o=>o.value&&k.length>3&&nk2(o.text).length>3&&(nk2(o.text).includes(k)||k.includes(nk2(o.text))));
   if(o){s.value=o.value;s.dispatchEvent(new Event("change",{bubbles:true}))}s.dataset.pre=1;clearInterval(t)}if(++n>25)clearInterval(t)},100)});
+/* une unité ouverte depuis Mes armées : fiche immersive */
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar [data-act=cview]");if(!b||!window.FU)return;e.stopPropagation();e.preventDefault();A.uref=b.dataset.r;A.anim="in";sync();try{window.scrollTo(0,0)}catch(_){}if(!wide()&&!pushed){try{history.pushState({ar:1},"");pushed=true}catch(_){}}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".ar-add[data-act=fnew]");if(!b)return;e.stopPropagation();e.preventDefault();pickArmy()},true);
 const start=()=>{const m=document.getElementById("m")||document.querySelector("main");if(!m){setTimeout(start,300);return}
  header();let busy=false;const run=()=>{if(busy)return;busy=true;try{sync();header()}catch(_){}busy=false};
@@ -14131,6 +14134,108 @@ document.addEventListener("input",e=>{const t=e.target;if(!t||!t.dataset)return;
 document.addEventListener("change",e=>{const t=e.target;if(t&&t.dataset&&t.dataset.pts==="f"){P.f=t.value;paint()}},true);
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-pts=reload]");if(!b)return;e.preventDefault();P.items=null;P.err=null;paint();load()},true);
 window.XV=window.XV||{};XV.pts=function(){return view()};
+})();
+</script>
+<script>
+/* ===== HAMMER · fiche d'unité immersive (ouverte depuis « Mes armées ») =====
+   Affichage seulement : les données viennent de la fiche de collection (S.coll) et de la bibliothèque (BIB). */
+(()=>{
+const FU={st:{tab:0,sz:null,mi:0,ref:null}};
+const e=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nk=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const ROLE=[["Epic Hero","Héros épique"],["Battleline","Infanterie de ligne"],["Character","Personnage"],["Infantry","Infanterie"],["Monster","Monstre"],["Vehicle","Véhicule"],["Walker","Marcheur"],["Mounted","Monté"],["Beast","Bête"],["Swarm","Nuée"],["Fortification","Fortification"]];
+const lib=m=>{try{const B=window.BIB,r=B&&B.D&&B.D.ready&&B.autoMatch(m);return r&&r.u||null}catch(_){return null}};
+const role=(u,m)=>{const kw=(u&&u.kw)||String(m.kw||"").split(",").map(x=>x.trim());for(const[k,f]of ROLE)if(kw.includes(k)||kw.some(x=>nk(x)===nk(f)))return f;return""};
+const tr=t=>{try{const r=window.BIB.trDesc(t);return r&&r.st==="ok"?r.t:t}catch(_){return t}};
+const IC={
+ back:'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 5l-7 7 7 7"/></svg>',
+ book:'<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 5c3-1 7-1 10 2 3-3 7-3 10-2v14c-3-1-7-1-10 2-3-3-7-3-10-2z"/><path d="M12 7v14"/></svg>',
+ eq:"🔫",pf:"📊",ap:"⭐",rg:"📄",pl:"+"};
+const wimg=n=>{try{const i=window.CDK&&CDK.imgInfo(CDK.wid(n));return i&&i.u?`<img src="${i.u}" alt="" loading="lazy">`:""}catch(_){return""}};
+const stat=(p,k)=>{const v=p&&p[k];return v==null||v===""?"–":String(v)};
+function sizes(m,u){let o=[];try{((u&&u.wp&&u.wp.pc&&u.wp.pc.tiers)||[]).forEach(t=>(t.sz||[]).forEach(z=>{if(z.n&&!o.some(x=>x.n===z.n))o.push({n:+z.n,pts:+z.pts})}))}catch(_){}
+ if(!o.length){const n=(u&&u.sz&&u.sz.min)||+m.nb||1,p=+m.pts||(u&&+u.pts)||0;if(p)o=[{n,pts:p}]}return o.sort((a,b)=>a.n-b.n)}
+function models(m,u,total){const out=[];const C=((u&&u.wp&&u.wp.comp)||[]).map(c=>{const x=/^(\d+)(?:\s*[-–]\s*(\d+))?\s+(.+)$/.exec(String(c).trim());return x?{n:+x[1],max:x[2]?+x[2]:+x[1],name:x[3].replace(/\.$/,"").replace(/\s+models?$/i,"")}:null}).filter(Boolean);
+ if(C.length){const base=C.reduce((s,c)=>s+c.n,0);let rest=Math.max(0,(total||base)-base);
+  C.forEach(c=>{let n=c.n;if(c.max>c.n){n=Math.min(c.max,c.n+rest);rest-=n-c.n}for(let i=0;i<n;i++)out.push(c.name)})}
+ if(!out.length){const P=(u&&u.pr)||[];const n=total||1;for(let i=0;i<n;i++)out.push((P[i>0&&P[1]?1:0]||{}).n||m.name)}
+ return out.slice(0,60)}
+const profOfModel=(u,name)=>{const P=(u&&u.pr)||[];return P.find(p=>nk(p.n)===nk(name))||P.find(p=>nk(name).includes(nk(p.n)))||P[0]||null};
+function html(m,f){const S_=typeof S!=="undefined"?S:{};const u=lib(m),szs=sizes(m,u);
+ if(FU.st.ref!==m.ref){FU.st={tab:0,sz:null,mi:0,ref:m.ref}}
+ const st=FU.st;let cur=szs.find(x=>x.n===st.sz)||szs.find(x=>x.pts===+m.pts)||szs[0]||{n:+m.nb||1,pts:+m.pts||0};
+ st.cur=cur;
+ const ms=models(m,u,cur.n),mi=Math.min(st.mi,ms.length-1),mp=profOfModel(u,ms[mi]);
+ const stats=m.stats&&Object.values(m.stats).some(Boolean)?m.stats:(mp||{});const mstats=(mp&&nk(mp.n)!==nk(m.name)&&mp)||stats;
+ const grid=s=>`<div class="fu-st">${["M","E","SV","PV","CD","CO"].map(k=>`<div><small>${k}</small><b>${e(stat(s,k))}</b></div>`).join("")}</div>`;
+ const W=(m.weapons||[]);
+ const eqRow=w=>`<div class="fu-eq"><i>${wimg(w.name)}</i><span><b>${e(w.name)}</b><small>(${/m[êe]l/i.test(w.range)?"Mêlée":"Portée "+e(w.range)})</small></span></div>`;
+ const wRow=w=>`<div class="fu-wr"><span class="fu-wn"><i>${wimg(w.name)}</i>${e(w.name)}</span><span>${e(w.range)}</span><span>${e(w.a)}</span><span>${e(w.hit)}</span><span>${e(w.f)}</span><span>${e(w.pa)}</span><span>${e(w.d)}</span><span class="fu-ch">${String(w.caps||"").split(",").map(x=>x.trim()).filter(Boolean).map(x=>`<em>${e(x)}</em>`).join("")||"—"}</span></div>`;
+ const opts=((u&&u.wp&&u.wp.opt)||[]).map(x=>`<li>${e(tr(x))}</li>`).join("");
+ const apts=String(m.apt||"").split(",").map(x=>x.trim()).filter(Boolean);
+ const txt=(m.text||[]).filter(Boolean);
+ const sec=(t,h)=>st.tab===0||t.includes(st.tab)?h:"";
+ const dr=(ico,t,b,open)=>`<details class="fu-dr"${open?" open":""}><summary><span>${ico}</span>${t}</summary><div class="fu-db">${b}</div></details>`;
+ const tabs=[["Équipement",IC.eq],["Profil",IC.pf],["Aptitudes",IC.ap],["Règles",IC.rg]].map((x,i)=>`<button type="button" data-fu="tab" data-v="${i}" class="${st.tab===i?"on":""}"><i>${x[1]}</i>${x[0]}</button>`).join("");
+ const fac=((S_.fac||[]).find(x=>x.id===m.fac)||{}).name||(f&&f.name)||"";
+ return`<div class="fu"><header class="fu-h"><button type="button" class="fu-b" data-fu="back" aria-label="Retour">${IC.back}</button><div class="fu-t"><h2>${e(m.name)}</h2><span>${e(fac)}${role(u,m)?" • "+e(role(u,m)):""}</span></div><button type="button" class="fu-b" data-fu="tab" data-v="3" aria-label="Règles">${IC.book}</button></header>
+ <nav class="fu-tabs">${tabs}</nav>
+ <div class="fu-two">${sec([0,1],`<section class="fu-p"><h3>📊 Profil de l'unité</h3>${grid(stats)}</section>`)}${sec([0],`<section class="fu-p"><h3>👥 Effectif &amp; coût</h3><div class="fu-sz">${szs.map(x=>`<button type="button" data-fu="sz" data-v="${x.n}" class="${x.n===cur.n?"on":""}"><b>${x.n} figurine${x.n>1?"s":""}</b><span>${x.pts} pts</span></button>`).join("")||'<span class="fu-mu">Coût non renseigné</span>'}</div></section>`)}</div>
+ ${sec([0,1],`<section class="fu-p"><h3>⚔ Composition de l'escouade <small>(${ms.length} figurine${ms.length>1?"s":""})</small></h3><div class="fu-ms">${ms.map((n,i)=>`<button type="button" data-fu="mi" data-v="${i}" class="${i===mi?"on":""}"><i>🪖</i>${e(n)}</button>`).join("")}</div></section>
+ <section class="fu-p fu-mod"><div class="fu-mh"><h3>${e(ms[mi]||m.name)}</h3><span><button type="button" data-fu="mi" data-v="${Math.max(0,mi-1)}">‹</button><b>${mi+1} / ${ms.length}</b><button type="button" data-fu="mi" data-v="${Math.min(ms.length-1,mi+1)}">›</button></span></div>
+ <div class="fu-two"><div><h4>Profil de la figurine</h4>${grid(mstats)}</div>${sec([0],`<div><h4>Équipement &amp; options</h4>${W.map(eqRow).join("")||'<p class="fu-mu">Aucune arme renseignée.</p>'}</div>`)}</div></section>`)}
+ ${sec([0],`<section class="fu-p"><h3>🎯 Profils des armes</h3><div class="fu-wt"><div class="fu-wr fu-wh"><span>Arme</span><span>Portée</span><span>A</span><span>C/T</span><span>F</span><span>PA</span><span>D</span><span>Aptitudes</span></div>${W.map(wRow).join("")||'<p class="fu-mu">Aucune arme renseignée.</p>'}</div></section>`)}
+ ${sec([0,2],dr("🏅","Aptitudes de l'unité",apts.map(a=>`<em class="fu-ab">${e(a)}</em>`).join("")+txt.map(t=>`<p>${e(t)}</p>`).join("")||'<p class="fu-mu">Aucune aptitude renseignée.</p>',st.tab===2))}
+ ${sec([0,3],dr("📜","Restrictions &amp; règles",(opts?`<h4>Options d'équipement</h4><ul>${opts}</ul>`:"")+(m.kw?`<h4>Mots-clés</h4><p>${e(m.kw)}</p>`:"")+(m.equip?`<h4>Équipement</h4><p>${e(m.equip)}</p>`:"")||'<p class="fu-mu">Aucune règle supplémentaire.</p>',st.tab===3))}
+ <footer class="fu-f"><div><span>Total :</span> <b>${cur.pts} pts</b><small>Escouade (${cur.n})</small></div><button type="button" class="fu-add" data-fu="add">+ Ajouter à l'armée</button></footer></div>`}
+document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-fu]");if(!b)return;ev.stopPropagation();ev.preventDefault();
+ const a=b.dataset.fu,v=b.dataset.v,A=window.ARMEES&&ARMEES.A,sync=()=>{try{ARMEES.sync()}catch(_){}};
+ if(a==="back"){if(A){A.uref=null;sync();try{window.scrollTo(0,0)}catch(_){}}return}
+ if(a==="tab"){FU.st.tab=+v;sync();return}
+ if(a==="sz"){FU.st.sz=+v;FU.st.mi=0;sync();return}
+ if(a==="mi"){FU.st.mi=+v;sync();return}
+ if(a==="add"){const S_=S,m=A&&S_.coll[A.uref];if(!m)return;const fc=A.fid,ls=(S_.lists||[]);
+  if(!ls.length){try{toast("Crée d'abord une liste")}catch(_){}return}
+  const ov=document.createElement("div");ov.className="ov";ov.innerHTML=`<div class="pn dlgp"><h2>Ajouter à quelle liste ?</h2>${ls.map(l=>`<button type="button" class="b" style="display:block;width:100%;margin:6px 0;text-align:left" data-l="${e(l.id)}">${e(l.name)}</button>`).join("")}<button type="button" class="b" data-l="" style="width:100%">Annuler</button></div>`;
+  ov.addEventListener("click",x=>{const t=x.target.closest("[data-l]");if(!t&&x.target!==ov)return;ov.remove();if(!t||!t.dataset.l)return;const L=ls.find(l=>l.id===t.dataset.l);if(!L)return;
+   const n={ref:m.ref,size:FU.st.cur?FU.st.cur.n:null,pts:FU.st.cur?FU.st.cur.pts:(m.pts||0)};try{SH.forEach(k=>{if(m[k]!==undefined)n[k]=clone(m[k])})}catch(_){}n.subs=[];n.man=1;L.units=L.units||[];L.units.push(n);
+   try{save()}catch(_){}try{render()}catch(_){}try{toast("Ajoutée à « "+L.name+" » ✓")}catch(_){}});
+  document.body.appendChild(ov)}
+},true);
+const css=document.createElement("style");css.textContent=`
+.fu{--g:#d8b45e;color:#ece4d2;padding-bottom:12px}
+.fu-p,.fu-f,.fu-dr,.fu-h{background:rgba(8,20,15,.9);border:1px solid rgba(216,180,94,.4);border-radius:14px;box-shadow:0 2px 14px rgba(0,0,0,.45)}
+.fu-h{display:flex;align-items:center;gap:8px;padding:8px;margin:0 0 10px}
+.fu-b{flex:none;width:48px;height:48px;border-radius:12px;border:1px solid rgba(216,180,94,.55);background:rgba(0,0,0,.35);color:var(--g);display:grid;place-items:center;cursor:pointer}
+.fu-t{flex:1;min-width:0;text-align:center}.fu-t h2{margin:0;font-size:22px;line-height:1.1;color:#fff}.fu-t span{font-size:14px;color:#cfd8d0}
+.fu-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 10px;padding:4px;background:rgba(8,20,15,.9);border:1px solid rgba(216,180,94,.4);border-radius:14px}
+.fu-tabs button{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:58px;border:0;border-radius:10px;background:transparent;color:#ece4d2;font:inherit;font-weight:700;font-size:11.5px;letter-spacing:0;text-transform:none;padding:0 1px;overflow-wrap:normal;word-break:normal;hyphens:none;cursor:pointer;touch-action:manipulation}
+.fu-tabs i{font-style:normal;font-size:20px}.fu-tabs button.on{background:linear-gradient(#f1cf6e,#c79a3e);color:#1b1405}
+.fu-p{padding:10px 12px;margin:0 0 10px}.fu-p h3{margin:0 0 8px;font-size:17px;color:#fff}.fu-p h3 small{font-weight:400;color:#cfd8d0}.fu-p h4{margin:0 0 6px;font-size:14px;color:#fff}
+.fu-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fu-two>.fu-p{margin:0 0 10px}.fu-two>div{min-width:0}
+@media(max-width:560px){.fu-two:has(.fu-st){grid-template-columns:1fr}}
+.fu-st{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid rgba(216,180,94,.35);border-radius:10px;overflow:hidden}
+.fu-st div{text-align:center;padding:4px 0;border-left:1px solid rgba(216,180,94,.25)}.fu-st div:first-child{border-left:0}.fu-st small{display:block;font-size:12px;color:#cfd8d0;font-weight:700}.fu-st b{font-size:22px;color:var(--g)}
+.fu-sz{display:flex;gap:8px;flex-wrap:wrap}.fu-sz button{flex:1;min-width:110px;padding:8px;border-radius:12px;border:1px solid rgba(216,180,94,.4);background:rgba(255,255,255,.06);color:#fff;font:inherit;cursor:pointer}
+.fu-sz button.on{background:linear-gradient(#f1cf6e,#c79a3e);color:#1b1405;border-color:#f1cf6e}.fu-sz b,.fu-sz span{display:block;font-size:17px}
+.fu-ms{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}.fu-ms button{flex:none;min-width:92px;padding:8px 6px;border-radius:12px;border:1px solid rgba(216,180,94,.35);background:rgba(255,255,255,.05);color:#fff;font:inherit;font-size:13px;cursor:pointer}
+.fu-ms button i{display:block;font-style:normal;font-size:22px}.fu-ms button.on{border-color:#f1cf6e;box-shadow:0 0 0 2px rgba(241,207,110,.6) inset;background:rgba(216,180,94,.18)}
+.fu-mh{display:flex;align-items:center;justify-content:space-between;gap:8px}.fu-mh h3{margin:0}.fu-mh span{display:inline-flex;align-items:center;gap:6px}.fu-mh button{width:40px;height:40px;border-radius:10px;border:1px solid rgba(216,180,94,.45);background:rgba(0,0,0,.35);color:#fff;font-size:20px;cursor:pointer}
+.fu-eq{display:flex;align-items:center;gap:8px;padding:6px;margin:0 0 6px;border-radius:10px;border:1px solid rgba(216,180,94,.3);background:rgba(255,255,255,.05)}
+.fu-eq i,.fu-wn i{flex:none;width:48px;height:30px;display:grid;place-items:center}.fu-eq img,.fu-wn img{max-width:100%;max-height:100%;object-fit:contain;border-radius:4px}
+.fu-eq span{display:flex;flex-direction:column;min-width:0}.fu-eq b{font-size:14px}.fu-eq small{color:#cfd8d0;font-size:12px}
+.fu-wt{overflow-x:auto}.fu-wr{display:grid;grid-template-columns:minmax(150px,2.4fr) repeat(6,minmax(44px,.7fr)) minmax(120px,1.6fr);gap:4px;align-items:center;padding:6px 0;border-top:1px solid rgba(216,180,94,.2);font-size:14px;text-align:center;min-width:600px}
+.fu-wr.fu-wh{border-top:0;color:var(--g);font-weight:700;font-size:13px}.fu-wn{display:flex;align-items:center;gap:6px;text-align:left;font-weight:700}
+.fu-ch em,.fu-ab{display:inline-block;font-style:normal;margin:2px;padding:1px 8px;border-radius:8px;border:1px solid rgba(216,180,94,.6);color:var(--g);font-size:12px}
+.fu-dr{margin:0 0 10px;overflow:hidden}.fu-dr summary{list-style:none;display:flex;align-items:center;gap:10px;padding:14px 12px;font-size:17px;font-weight:700;color:#fff;cursor:pointer;min-height:48px}
+.fu-dr summary::-webkit-details-marker{display:none}.fu-dr summary::after{content:"⌄";margin-left:auto;color:var(--g);font-size:22px}.fu-dr[open] summary::after{content:"⌃"}
+.fu-db{padding:0 12px 12px;font-size:15px}.fu-db p,.fu-db li{margin:4px 0}.fu-db h4{margin:10px 0 4px;color:var(--g)}
+.fu-mu{color:#9fb0a6;font-size:13px}
+.fu-f{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;position:sticky;bottom:calc(66px + env(safe-area-inset-bottom,0px));z-index:6}
+.fu-f span{font-size:18px;font-weight:700}.fu-f b{font-size:26px;color:var(--g)}.fu-f small{display:block;color:#cfd8d0}
+.fu-add{flex:1;max-width:260px;min-height:54px;border:0;border-radius:14px;background:linear-gradient(#f1cf6e,#c79a3e);color:#1b1405;font:inherit;font-weight:800;font-size:17px;cursor:pointer;touch-action:manipulation}
+`;document.head.appendChild(css);
+window.FU=FU;FU.html=html;
 })();
 </script>
 </body></html>
