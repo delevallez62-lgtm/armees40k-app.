@@ -420,31 +420,31 @@
    }
   },
   {
-   "id": "lex",
-   "file": "lex.json",
-   "sha1": "36e2e2a3a6e87a9166658e9b51ab5e9f0aeddf4b",
-   "bytes": 104931,
-   "counts": {
-    "words": 3533
-   }
-  },
-  {
-   "id": "bsd",
-   "file": "bsd.json",
-   "sha1": "52a13ba6242fbd42987cbe2a9faf73e4941e07c0",
-   "bytes": 5226684,
-   "counts": {
-    "units": 0,
-    "bsd": 1590
-   }
-  },
-  {
    "id": "fr",
    "file": "fr.json",
    "sha1": "ba3eb9f4e0f9bf62f7f9fe7ad0c3535e9ba0ed21",
    "bytes": 2846145,
    "counts": {
     "translations": 16497
+   }
+  },
+  {
+   "id": "lex",
+   "file": "lex.json",
+   "sha1": "124965f9946664a4fd39f977e267e4ce40206285",
+   "bytes": 106256,
+   "counts": {
+    "words": 3577
+   }
+  },
+  {
+   "id": "bsd",
+   "file": "bsd.json",
+   "sha1": "495b68f5d72b2b4d4228a57a3dec8d5830d724f3",
+   "bytes": 5226684,
+   "counts": {
+    "units": 0,
+    "bsd": 1590
    }
   }
  ]
