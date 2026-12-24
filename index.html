@@ -8956,6 +8956,17 @@ function pushSheetToLists(m){let n=0;try{(S.lists||[]).forEach(l=>{const fix=p=>
   if(same!==after){p.stats=clone(m.stats);p.apt=m.apt;p.text=clone(m.text);p.kw=m.kw;p.fkw=m.fkw;n++}
   (p.weapons||[]).forEach(w=>{const c=(m.weapons||[]).find(x=>nk(x.name)===nk(w.name));if(c&&wSig(c)!==wSig(w)){["range","a","hit","f","pa","d","caps"].forEach(f=>{w[f]=c[f]});n++}});(p.subs||[]).forEach(fix)};(l.units||[]).forEach(fix)})}catch(_){}return n}
 function unitsOfSheets(){const out=[];Object.values(S.coll||{}).forEach(m=>{const lk=LB().links[m.ref];let u=lk&&D.byId[lk.id];if(!u){const am=autoMatch(m);if(am&&am.level==="ok")u=am.u}if(u)out.push([m,u])});return out}
+/* ----- nouveaux points partout : fiches de collection et unités de listes (une fois par version de points) ----- */
+function repriceAll(force){const res={sheets:0,units:0,ch:[]};try{const lb=LB(),ver=ptsVer();if(!force&&lb.ptsApplied===ver)return res;
+ const pairs=unitsOfSheets();
+ pairs.forEach(([m,u])=>{if(u.pts!=null&&+m.pts!==+u.pts){res.ch.push({n:m.name,o:+m.pts||0,p:+u.pts});m.pts=+u.pts;res.sheets++}});
+ const byRef=new Map(pairs.map(([m,u])=>[m.ref,u]));
+ (S.lists||[]).forEach(l=>{const seen={};(l.units||[]).forEach(p=>{if(p.cfg||p.pm)return;const u=byRef.get(p.ref);if(!u||!p.size)return;seen[u.id]=(seen[u.id]||0)+1;
+  const c=costOf(u,+p.size,seen[u.id]);if(c.pts!=null&&+p.pts!==+c.pts){res.ch.push({n:p.name||(S.coll[p.ref]||{}).name,o:+p.pts||0,p:+c.pts});p.pts=+c.pts;res.units++}})});
+ try{window.BLDSYNC&&window.BLDSYNC()}catch(_){}
+ lb.ptsApplied=ver;sv();try{save()}catch(_){}
+ if(res.sheets||res.units){try{syncAll()}catch(_){}try{draw()}catch(_){}try{toast("💰 Points mis à jour : "+res.sheets+" fiche"+(res.sheets>1?"s":"")+", "+res.units+" unité"+(res.units>1?"s":"")+" de liste")}catch(_){}}
+ }catch(e){try{console.error(e)}catch(_){}}return res}
 async function majAfter(news){const lb=LB();let sheets=0,lists=0,created=[];
  try{const pairs=unitsOfSheets();
   news.items.chg.filter(i=>i.k.indexOf("units:")===0).forEach(i=>{const id=i.k.slice(6),u=D.byId[id],old=PREVU[id];if(!u||!old)return;
@@ -8966,7 +8977,7 @@ async function majAfter(news){const lb=LB();let sheets=0,lists=0,created=[];
   try{syncAll();snapAll()}catch(_){}
  }catch(e){try{console.error(e)}catch(_){}}
  try{window.BLDSYNC&&window.BLDSYNC()}catch(_){}
- news.prop={sheets,lists};news.created=created.slice(0,50);news.nCreated=created.length;PREVU={};sv()}
+ try{const rp=repriceAll(true);sheets+=rp.sheets;lists+=rp.units}catch(_){}news.prop={sheets,lists};news.created=created.slice(0,50);news.nCreated=created.length;PREVU={};sv()}
 /* ----- modification d'une nouveauté par l'utilisateur : enregistrée, appliquée partout ----- */
 function saveOvr(key,patch){const lb=LB();lb.ovr=lb.ovr||{};const o=lb.ovr[key]=lb.ovr[key]||{};
  if(patch.ab){o.ab=o.ab||{};Object.assign(o.ab,patch.ab);delete patch.ab}Object.assign(o,patch);if(patch.stats)o.stats=Object.assign({},lb.ovr[key].stats||{},patch.stats);
@@ -9121,8 +9132,9 @@ window.XV=window.XV||{};XV.news=function(){try{if(!D.ready&&!D.err)init();return
 setTimeout(async()=>{try{const lb=LB();await init();
  if(lb.auto&&navigator.onLine&&!(lb.last&&Date.now()-lb.last.at<10*60*1000)){const r=await checkUpdate(false);if(r.state==="updated"){try{draw()}catch(_){}}}
  if(lb.auto&&navigator.onLine)await wcFetch();
+ try{repriceAll(false)}catch(_){}
  popup()}catch(_){try{popup()}catch(__){}}},1800);
-window.BIBMAJ={unitDiff,saveOvr,applyOvr,majAfter,popup,APPLOG};
+window.BIBMAJ={repriceAll,unitDiff,saveOvr,applyOvr,majAfter,popup,APPLOG};
 
 /* ===== Constructeur d'armée V11 : catalogue visuel, effectifs, armes, meneurs, détachement, optimisations, points ===== */
 const BLD={id:null,scr:"home",step:"1",q:"",src:"all",fac:"",role:"",cfg:null,ldr:null,dq:"",lq:"",log:null};
