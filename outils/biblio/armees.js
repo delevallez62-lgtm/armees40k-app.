@@ -84,10 +84,10 @@ function sync(){const m=document.getElementById("m")||document.querySelector("ma
  const old=m.querySelector(":scope > .ar");
  if(!isL&&!isC){old&&old.remove();m.classList.remove("ar-hide");return}
  if(isC){/* la collection garde son écran, avec la même navigation secondaire au-dessus */
-  const k="c|"+t;if(!old||old.dataset.k!==k){const h=`<div class="ar">${`<div class="ar-subs ar-solo">${[["fac","arm","Armées",'data-ar="sub" data-v="fac"',0],["lists","lst","Listes",'data-ar="sub" data-v="lists"',0],["coll","col","Collection",'data-tab="coll"',1],["opt","opt","Optimisation",'data-ar="opt"',0]].map(x=>`<button type="button" class="ar-s${x[4]?" on":""}" ${x[3]}>${ICON[x[1]]}<span>${x[2]}</span></button>`).join("")}</div>`}</div>`;old?old.outerHTML=h:m.insertAdjacentHTML("afterbegin",h);const n=m.querySelector(":scope > .ar");n&&(n.dataset.k=k)}
+  const k="c|"+t;if(!old||old.dataset.k!==k){const h=`<div class="ar"><button type="button" class="ar-back" data-tab="home">← Menu</button>${`<div class="ar-subs ar-solo">${[["fac","arm","Armées",'data-ar="sub" data-v="fac"',0],["lists","lst","Listes",'data-ar="sub" data-v="lists"',0],["coll","col","Collection",'data-tab="coll"',1],["opt","opt","Optimisation",'data-ar="opt"',0]].map(x=>`<button type="button" class="ar-s${x[4]?" on":""}" ${x[3]}>${ICON[x[1]]}<span>${x[2]}</span></button>`).join("")}</div>`}</div>`;old?old.outerHTML=h:m.insertAdjacentHTML("afterbegin",h);const n=m.querySelector(":scope > .ar");n&&(n.dataset.k=k)}
   m.classList.remove("ar-hide");return}
  const k=sig();let root=old;
- if(!root||root.dataset.k!==k){const h=document.createElement("div");h.className="ar";h.innerHTML=build();h.dataset.k=sig();root?root.replaceWith(h):m.prepend(h)}
+ if(!root||root.dataset.k!==k){const h=document.createElement("div");h.className="ar";h.innerHTML='<button type="button" class="ar-back" data-tab="home">← Menu</button>'+build();h.dataset.k=sig();root?root.replaceWith(h):m.prepend(h)}
  m.classList.toggle("ar-hide",A.sub==="fac")}
 const goTab=t=>{const b=document.createElement("button");b.dataset.tab=t;b.style.display="none";document.body.appendChild(b);b.click();b.remove()};
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-ar]");if(!b)return;
@@ -116,6 +116,7 @@ const css=document.createElement("style");css.textContent=`
 .ar-ht h2{margin:0;font-size:26px;line-height:1.05;color:#fff;text-shadow:0 2px 8px #000}
 .ar-ht p{margin:6px 0 0;font-size:12.5px;line-height:1.25;color:#ece4d2;text-shadow:0 1px 6px #000}
 .ar-h2{min-height:0;padding:8px 14px;background:none;border:0}.ar-h2 .ar-ht{width:auto;margin:0;padding:0}
+.ar-back{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 16px;margin:0 0 10px;border-radius:12px;border:1px solid rgba(227,189,98,.4);background:rgba(255,255,255,.05);color:#f3dc9a;font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation}.ar-back:active{transform:scale(.96)}
 .ar-subs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 12px}
 .ar-subs.ar-ft{grid-template-columns:repeat(5,1fr);gap:4px}.ar-ft .ar-s{font-size:10px;letter-spacing:-.3px}
 .ar-s{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:58px;padding:6px 1px;border-radius:12px;border:1px solid rgba(216,180,94,.32);background:rgba(255,255,255,.04);color:var(--tx,#ece4d2);font:inherit;font-size:11.5px;font-weight:600;letter-spacing:-.1px;min-width:0;overflow:hidden;cursor:pointer;touch-action:manipulation}
