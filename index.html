@@ -4243,7 +4243,7 @@ window.__mxLay=()=>{const g={},ks=[];layAll().filter(l=>!l.off).forEach(l=>{cons
 const smTxt=s=>s==null?"":typeof s==="string"?s:[s.f?"Fixe : "+s.f:"",s.t?"Tactique : "+s.t:""].filter(Boolean).join(" · ");
 const lineSum=c=>(c.cond||[]).map(l=>`${l.pts} PdV${l.k==="cnt"?" par objectif/élément":""}`).join(" · ");
 let mOpen={},mq="",mShowOff={},mTab="pri";
-const thumb=id=>{const u=(S.mimg&&S.mimg[id])||(/^lay-\d+$/.test(id)?"lay/p"+id.slice(4)+".webp":"");return u?`<span class="th" style="background-image:url('${u}')"></span>`:""};
+const thumb=id=>{const u=(S.mimg&&S.mimg[id])||(/^lay-\d+$/.test(id)?lyu(id.slice(4)):"");return u?`<span class="th" style="background-image:url('${u}')"></span>`:""};
 function secItems(f,q){const m=mx(),B=by(),GR=gr(),out=[],mem=memberIds(f),refs=(S.mfm&&S.mfm[f.id])||[];
  const offs=[...OR.sx.map(o=>o.id).filter(id=>m.sx[id]&&m.sx[id].off),...m.csx.filter(c=>c.off).map(c=>c.id)].filter(id=>homeOf("sec",id)===f.id);
  ["e","c","a"].forEach(g=>{const ids=mem.filter(id=>B[id]&&B[id].g===g&&(!q||nk(B[id].nm+" "+B[id].d).includes(q)));if(!ids.length)return;const G=GR[g]||{nm:g,ic:"",c:"#d8b45e"};
@@ -4333,7 +4333,7 @@ function lyEdit(id){const m=mx(),l=layAll().find(x=>x.id===id);if(!l)return;cur=
  ${cu?`<div class="gln"><p class="mu" style="margin:0 0 4px">Missions concernées (facultatif) : le layout est tiré automatiquement quand les deux joueurs ont ces catégories.</p><div class="r"><label>Catégorie 1<select data-f="ck1"><option value="">—</option>${cats().map(ct=>`<option value="${ct.id}"${(l.ck||"").split("__")[0]===ct.id?" selected":""}>${ct.ic} ${e2(ct.fr)}</option>`).join("")}</select></label><label>Catégorie 2<select data-f="ck2"><option value="">—</option>${cats().map(ct=>`<option value="${ct.id}"${(l.ck||"").split("__")[1]===ct.id?" selected":""}>${ct.ic} ${e2(ct.fr)}</option>`).join("")}</select></label></div></div>`:""}
  ${imgBlock(id)}
  <div class="gxf">${isLinked(folders().find(x=>x.id===cur.f),cur.id)?`<button class="b x" data-x="funlink">Retirer du dossier</button>`:`<button class="b x" data-x="lydel">Retirer</button><button class="b x" data-x="purge" data-k="lay">Supprimer pour toujours</button>`}<button class="b p" data-x="lysave">Enregistrer</button></div>`);
- if(l.p){const z=document.getElementById("gxpdf");if(z)z.innerHTML=`<img class="gimg" src="lay/p${l.p}.webp" alt="Layout officiel" loading="lazy">`}}
+ if(l.p){const z=document.getElementById("gxpdf");if(z)z.innerHTML=`<img class="gimg" src="${lyu(l.p)}" alt="Layout officiel" loading="lazy">`}}
 function ntEdit(fid,id){const n=(S.mfi[fid]||[]).find(x=>x.id===id)||{id:uid("n"),t:"",d:""};cur={k:"nt",fid,id:n.id,isNew:!(S.mfi[fid]||[]).some(x=>x.id===id)};
  GX.open(`<div class="gxh">${ic("scroll")}<h2>${n.t?e2(n.t):"Nouvel élément"}</h2><button class="b" data-gx="close">✕</button></div><label>Titre<input data-f="t" value="${e2(n.t)}" autofocus></label><label>Texte<textarea rows="6" data-f="d">${e2(n.d)}</textarea></label>${imgBlock(n.id)}<div class="gxf">${cur.isNew?"":`<button class="b x" data-x="ntdel">Supprimer</button>`}<button class="b p" data-x="ntsave">Enregistrer</button></div>`)}
 function fEdit(id,kind){const ex=folders().find(x=>x.id===id),k=ex?ex.k:(kind||"free"),W=KW[k],f=ex||{id:uid("f-"),nm:"",k,c:(KIND[k]||KIND.free)[1],own:1};cur={k:"f",id:f.id,kd:k,isNew:!ex};
@@ -4488,7 +4488,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest&&e.target.c
  if(a==="lysave"){const i=cur.id,cu=m.cly.find(x=>x.id===i);if(cu){cu.nm=fv("nm")||cu.nm;cu.note=fv("note")||"";const a1=fv("ck1"),a2=fv("ck2");cu.ck=a1&&a2?[a1,a2].sort().join("__"):""}else{const v=Object.assign({},m.ly[i]||{});v.nm=fv("nm")||undefined;v.note=fv("note")||undefined;Object.keys(v).forEach(k=>v[k]===undefined&&delete v[k]);if(Object.keys(v).length)m.ly[i]=v;else delete m.ly[i]}done("Layout enregistré");return}
  if(a==="lydel"){const i=cur.id;conf("Supprimer ce layout ?","Tu pourras le restaurer depuis le dossier.","Supprimer",()=>{const cu=m.cly.find(x=>x.id===i);if(cu)cu.off=1;else(m.ly[i]=m.ly[i]||{}).off=1;done("Layout supprimé")});return}
  if(a==="pdfimp"){pdfPick();return}
- if(a==="pdfshow"){const z=document.getElementById("gxpdf");if(z)z.innerHTML=`<p class="mu">Préparation du layout…</p>`;try{const d="lay/p"+(+b.dataset.p)+".webp";if(!d){if(z)z.innerHTML=`<p class="mu">Pour afficher les layouts dans l'appli, importe une fois le PDF officiel « Compagnon de Rencontre Warhammer » (téléchargé depuis Warhammer Community). Il reste dans ton téléphone.</p><div class="gxbtn"><a class="b" href="${PDFU}" target="_blank" rel="noopener">⬇ Télécharger le PDF</a><button class="b p" data-x="pdfimp">📄 Importer le PDF</button></div>`;return}if(z)z.innerHTML=`<img class="gimg" src="${d}" alt="Layout officiel">`}catch(er){if(z)z.innerHTML=`<p class="mu">Affichage impossible : ${e2(er&&er.message||er)}</p>`}return}
+ if(a==="pdfshow"){const z=document.getElementById("gxpdf");if(z)z.innerHTML=`<p class="mu">Préparation du layout…</p>`;try{const d=lyu(+b.dataset.p);if(!d){if(z)z.innerHTML=`<p class="mu">Pour afficher les layouts dans l'appli, importe une fois le PDF officiel « Compagnon de Rencontre Warhammer » (téléchargé depuis Warhammer Community). Il reste dans ton téléphone.</p><div class="gxbtn"><a class="b" href="${PDFU}" target="_blank" rel="noopener">⬇ Télécharger le PDF</a><button class="b p" data-x="pdfimp">📄 Importer le PDF</button></div>`;return}if(z)z.innerHTML=`<img class="gimg" src="${d}" alt="Layout officiel">`}catch(er){if(z)z.innerHTML=`<p class="mu">Affichage impossible : ${e2(er&&er.message||er)}</p>`}return}
  if(a==="pdfall"){try{if(!await pdfDoc()){say("Importe d'abord le PDF officiel");pdfPick();return}let n=0;for(const l of LAY){await renderPage(l.p);n++;if(n%5===0)say(`Images des layouts : ${n} / ${LAY.length}`)}say("Les 45 layouts sont prêts, même hors connexion")}catch(er){say("Erreur : "+(er&&er.message||er))}return}
  /* éléments libres */
  if(a==="nted"){ntEdit(b.dataset.f,id);return}
@@ -4939,7 +4939,7 @@ const REV={};Object.keys(LP).forEach(k=>LET.forEach(l=>{if(LP[k][l])REV[lid(LP[k
 const mxo=()=>S.mx&&typeof S.mx==="object"?S.mx:{};
 const itemOf=id=>{const m=mxo();if(REV[id])return(m.ly&&m.ly[id]&&m.ly[id].off)?null:Object.assign({},REV[id]);const c=(m.cly||[]).find(x=>x.id===id&&!x.off);return c?{k:c.ck||"custom",l:"★",p:0,id}:null};
 const nm=L=>{const m=mxo(),id=L.id||lid(L.p);if(L.k==="custom"){const c=(m.cly||[]).find(x=>x.id===id);return(c&&c.nm)||"Mon layout"}return((m.ly&&m.ly[id]||{}).nm)||"Agencement "+L.l};
-const img=L=>(S.mimg&&S.mimg[L.id||lid(L.p)])||(L.p?"lay/p"+L.p+".webp":"");
+const img=L=>(S.mimg&&S.mimg[L.id||lid(L.p)])||(L.p?lyu(L.p):"");
 const poolFor=(cs,sel)=>{let it;const k=cs?key(cs[0],cs[1]):null;
  if(sel&&sel.length)it=sel.map(itemOf).filter(Boolean);else it=k&&LP[k]?LET.filter(l=>LP[k][l]).map(l=>itemOf(lid(LP[k][l]))).filter(Boolean):[];
  return it};
@@ -4965,7 +4965,7 @@ function html(r){const L=r.lay,cs=catsOf(r),a=cs&&cat(cs[0]),b=cs&&cat(cs[1]),po
  <div class="lyi${zoom?" z":""}"><img src="${esc(img(L))}" alt="Layout ${esc(nm(L))}" data-ly="zoom" decoding="async"></div>
  <p class="lyn">Haut = bord de l'Attaquant (rouge) · bas = bord du Défenseur (bleu). Un dé décide qui est l'Attaquant. Touche l'image pour la voir en grand : pince pour zoomer, glisse pour la déplacer.</p>
  <button class="b" data-ly="leg">${leg?"Masquer la légende":"Légende des symboles"}</button>${leg?`<div class="lyi"><img src="lay/legende.webp" alt="Légende" decoding="async"></div>`:""}
- <p class="lyn mu">Source : Compagnon de Rencontre Warhammer, version 1.3.</p>`}
+ <p class="lyn mu">Source : Compagnon de Rencontre Warhammer (version officielle la plus récente).</p>`}
 
 
 /* visionneuse plein écran : pincer pour zoomer, glisser pour déplacer, double appui pour agrandir */
@@ -14277,5 +14277,18 @@ const css=document.createElement("style");css.textContent=`
 `;document.head.appendChild(css);
 window.FU=FU;FU.html=html;
 })();
+</script>
+<script>
+/* ===== agencements de terrain : mise à jour automatique depuis le dépôt (hors ligne ensuite, via le cache de l'appareil) ===== */
+(function(){const B="https://raw.githubusercontent.com/delevallez62-lgtm/armees40k-app./main/data/layouts/";window.LAYURL={};
+window.lyu=p=>(window.LAYURL&&LAYURL[p])||"lay/p"+p+".webp";
+const C=()=>caches.open("hammer-lay");
+(async()=>{try{const c=await C();for(const k of await c.keys()){const m=/p(\d+)\.webp$/.exec(k.url);if(m){const r=await c.match(k);if(r)LAYURL[m[1]]=URL.createObjectURL(await r.blob())}}}catch(_){}
+ if(!navigator.onLine)return;
+ try{const r=await fetch(B+"manifest.json?"+Date.now(),{cache:"no-store"});if(!r.ok)return;const mf=await r.json();let have={};try{have=JSON.parse(localStorage.getItem("layV")||"{}")}catch(_){}
+  const c=await C();let n=0;
+  for(const p of Object.keys(mf.pages)){if(have[p]===mf.pages[p]&&LAYURL[p])continue;const u=await fetch(B+"p"+p+".webp?v="+mf.pages[p],{cache:"no-store"});if(!u.ok)continue;await c.put(new Request(B+"p"+p+".webp"),u.clone());LAYURL[p]=URL.createObjectURL(await u.blob());have[p]=mf.pages[p];n++}
+  try{localStorage.setItem("layV",JSON.stringify(have))}catch(_){}
+  if(n){try{toast("🗺 "+n+" agencement"+(n>1?"s":"")+" mis à jour")}catch(_){}}}catch(_){}})()})();
 </script>
 </body></html>
