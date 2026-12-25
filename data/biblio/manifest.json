@@ -2,7 +2,7 @@
  "schema": 1,
  "game": "wh40k-11e",
  "rules": "V11",
- "version": "11e-2026-11-12-7cb6104+pa192658+wp2026-12-19+bsf015101+fr16497.ba3eb9",
+ "version": "11e-2026-11-12-7cb6104+padcf3a3+wp2026-12-19+bsf015101+fr16497.ba3eb9",
  "generated": "2026-12-20",
  "source": {
   "units": "BSData/wh40k-11e (communauté), via gregario/warhammer-oracle (MIT)",
@@ -24,8 +24,8 @@
   },
   "paints": {
    "source": "WarHub/warhub-catalog (MIT)",
-   "version": "2026.12.24",
-   "synchronised": "2026-12-24"
+   "version": "2026.12.25.8",
+   "synchronised": "2026-12-25"
   },
   "bsdata": {
    "repo": "BSData/wh40k-11e (communauté)",
@@ -429,18 +429,18 @@
   {
    "id": "paints",
    "file": "paints.json",
-   "sha1": "1926584ef7279bf44363cd08f5814fd4fe1468b0",
-   "bytes": 1014333,
+   "sha1": "dcf3a3f4bb9513a7dbcf7e3332c8da4aa8fe69e9",
+   "bytes": 1511766,
    "counts": {
-    "paints": 9059,
-    "barcodes": 5556,
-    "brands": 22
+    "paints": 12519,
+    "barcodes": 9701,
+    "brands": 29
    }
   },
   {
    "id": "bsd",
    "file": "bsd.json",
-   "sha1": "cfe3b3e215c7377df0b99d68a282dcbfb7662388",
+   "sha1": "e090ea3a6bef6bd4625671280a0be4ddac811e41",
    "bytes": 5226684,
    "counts": {
     "units": 0,
