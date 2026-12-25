@@ -56,6 +56,12 @@ function draw(){const m=(typeof S!=="undefined"&&S.coll||{})[FU.ref];if(!m){clos
  const y=ov.scrollTop;ov.innerHTML=html(m,null);ov.scrollTop=y}
 function close(fromPop){if(ov){ov.remove();ov=null}FU.ref=null;if(pushed&&!fromPop){pushed=false;try{history.back()}catch(_){}}else pushed=false}
 FU.open=ref=>{if(!(typeof S!=="undefined"&&S.coll&&S.coll[ref]))return false;FU.ref=ref;FU.st={tab:0,sz:null,mi:0,ref:null};draw();if(ov)ov.scrollTop=0;try{history.pushState({fu:1},"");pushed=true}catch(_){}return true};
+document.addEventListener("click",ev=>{if(!FU.ret)return;const b=ev.target.closest&&ev.target.closest("[data-bld]");if(!b)return;const a=b.dataset.bld;
+ if(a==="x"||a==="home"||a==="back"){FU.ret=null;return}
+ if(a==="ok"){let n=0;const w=setInterval(()=>{const r=FU.ret;if(!r){clearInterval(w);return}
+  if(!document.querySelector('[data-bld="ok"],[data-bld="figback"]')&&document.querySelector('[data-bld="edit"],[data-bld="step"]')){clearInterval(w);FU.ret=null;
+   const t=document.createElement("button");t.dataset.tab=r.tab;t.style.display="none";document.body.appendChild(t);t.click();t.remove();setTimeout(()=>{try{FU.open(r.ref)}catch(_){}},450)}
+  if(++n>150)clearInterval(w)},200)}},true);
 window.addEventListener("popstate",()=>{if(ov){pushed=false;close(true)}});
 document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-act=cview],[data-act=view]");if(!b||b.closest("#md,#fuov,.ov"))return;
  let ref=b.dataset.r;if(b.dataset.act==="view"){try{const L=S.lists.find(l=>l.id===S.cur);ref=L&&L.units[+b.dataset.i]&&L.units[+b.dataset.i].ref}catch(_){ref=null}}
@@ -68,7 +74,7 @@ document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.clos
  if(a==="mi"){FU.st.mi=+v;sync();return}
  if(a==="bld"||a==="fig"){const fg=a==="fig"?+v:null,S_=S,m=S_.coll[FU.ref];if(!m)return;const ls=(S_.lists||[]).filter(l=>(l.units||[]).some(u=>u.ref===m.ref));
   if(!ls.length){try{toast("Ajoute d'abord cette unité à une liste (bouton en bas), puis modifie son équipement")}catch(_){}return}
-  const go=id=>{close();const t=document.createElement("button");t.dataset.tab="bld";t.style.display="none";document.body.appendChild(t);t.click();t.remove();
+  const go=id=>{FU.ret={ref:m.ref,tab:(()=>{try{return tab}catch(_){return"lists"}})()};close();const t=document.createElement("button");t.dataset.tab="bld";t.style.display="none";document.body.appendChild(t);t.click();t.remove();
    let n=0;const w=setInterval(()=>{const o=document.querySelector('[data-bld="open"][data-id="'+id+'"]');if(o){clearInterval(w);o.click();if(fg!=null){const L=(S_.lists||[]).find(l=>l.id===id),ix=L?(L.units||[]).findIndex(u=>u.ref===m.ref):-1;let k=0;const w2=setInterval(()=>{const ed=document.querySelector('[data-bld="edit"][data-i="'+ix+'"]');if(!document.querySelector('[data-bld="fig"]')){if(ed)ed.click();else{const s3=document.querySelector('[data-bld="step"][data-s="3"]');if(s3&&k%4===0)s3.click()}}const fb=document.querySelector('[data-bld="fig"][data-i="'+fg+'"]');if(fb){clearInterval(w2);fb.click()}if(++k>30)clearInterval(w2)},150)}}if(++n>20)clearInterval(w)},150)};
   if(ls.length===1){go(ls[0].id);return}
   const ov=document.createElement("div");ov.className="ov";ov.innerHTML=`<div class="pn dlgp"><h2>Dans quelle liste ?</h2>${ls.map(l=>`<button type="button" class="b" style="display:block;width:100%;margin:6px 0;text-align:left" data-l="${e(l.id)}">${e(l.name)}</button>`).join("")}<button type="button" class="b" data-l="" style="width:100%">Annuler</button></div>`;
