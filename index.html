@@ -3836,11 +3836,6 @@ html.goth .xx{background:#1b1d21}
 .gstep button.dn i{background:#2e9d6b;color:#fff}
 .gstep button.cu{border-color:#e3bd62;background:rgba(227,189,98,.16);box-shadow:0 0 0 1px #e3bd62 inset}
 .gstep button.cu i{background:#e3bd62;color:#1b1405}
-
-.gh .gadv{display:flex!important;width:100%;align-items:center;justify-content:space-between;margin:12px 0 0;min-height:48px;padding:0 16px;border-radius:14px;border:1px dashed rgba(227,189,98,.35);background:rgba(255,255,255,.03);color:#cdbf9a;font:inherit;font-weight:700;cursor:pointer}
-.gh .gadv+.gtiles{margin-top:12px}
-.slmb{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:1px solid var(--bd);background:var(--card);color:var(--ac);font:inherit;font-size:15px;cursor:pointer;vertical-align:middle;margin:2px 4px;padding:0}
-.slm{display:none!important}.slm.open{display:block!important}
 </style>
 <style id="goth2">
 /* ----- couleurs par rubrique ----- */
@@ -3966,7 +3961,7 @@ const ICON_NAMES=Object.keys(P).filter(k=>!["back","plus","edit","trash"].includ
 const ic=n=>`<i class="gi"><svg viewBox="0 0 24 24">${P[n]||""}</svg></i>`;
 const e2=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 /* rubriques : icône par défaut et couleur (comme l'exemple : chaque rubrique a sa teinte) */
-const SEC={home:["home","Accueil","#d8b45e"],lists:["shield","Mes armées","#55c46e"],coll:["layers","Collection","#3fc1b5"],paint:["brush","Peinture & Hobby","#c46be0"],mis:["map","Administratum","#4aa3ff"],ana:["chart","Statistiques","#5fd0c0"],learn:["book","Apprendre à jouer","#f0b429"],bib:["book","Bibliothèque V11","#7f9cff"],news:["star","Nouveautés","#f0b429"],ctr:["search","L'Administratum","#e05555"],trw:["flag","À traduire","#e0a030"],lore:["book","Lore","#c9a227"],bld:["shield","Constructeur d'armée","#55c46e"],gm:["trophy","Parties","#e0563f"],enc:["book","Règles V11","#e8a43c"],imp:["download","Importer","#7f9cff"],play:["dice","Mode jeu","#a77bff"],tools:["gear","Outils","#d8b45e"],
+const SEC={home:["home","Accueil","#d8b45e"],lists:["shield","Mes armées","#55c46e"],coll:["layers","Collection","#3fc1b5"],paint:["brush","Peinture & Hobby","#c46be0"],mis:["map","Administratum","#4aa3ff"],ana:["chart","Centre de commandement","#5fd0c0"],learn:["book","Apprendre à jouer","#f0b429"],bib:["book","Bibliothèque V11","#7f9cff"],news:["star","Nouveautés","#f0b429"],ctr:["search","L'Administratum","#e05555"],trw:["flag","À traduire","#e0a030"],lore:["book","Lore","#c9a227"],bld:["shield","Constructeur d'armée","#55c46e"],gm:["trophy","Parties","#e0563f"],enc:["book","Règles V11","#e8a43c"],imp:["download","Importer","#7f9cff"],play:["dice","Mode jeu","#a77bff"],tools:["gear","Outils","#d8b45e"],
  q_dice:["dice","Lancer de dés","#ff7a45"],q_play:["play","Mode jeu","#a77bff"],q_enc:["book","Encyclopédie","#e8a43c"],q_pdf:["scroll","Lecteur PDF","#e8a43c"],q_imp:["download","Importer","#7f9cff"],q_new:["plus","Nouvelle liste","#55c46e"],q_paint:["palette","Mes peintures","#c46be0"],q_ico:["gear","Personnaliser","#ffd166"],
  units:["shield","Unités","#55c46e"],dets:["flag","Détachements","#e0563f"],strats:["bolt","Stratagèmes","#ffd166"],opti:["star","Optimisations","#4aa3ff"]};
 const icons=()=>{try{if(!S.icons||typeof S.icons!=="object")S.icons={};return S.icons}catch(_){return{}}};
@@ -3990,9 +3985,7 @@ XV.home=()=>{const ps=pics(),pk=i=>ps.length?ps[i%ps.length]:"",L=S.lists||[],ru
  ${(()=>{const hm=menuImg("home",S.sban||pk(4)||pk(0));return`<section class="ghero${hm&&!hm.cust?" gauto":""}">${hm?imgTag(hm,"ghimg"):""}<div>`})()}<img src="${S.logo||LOGO}" alt=""><h2 data-gx="iclist" style="cursor:pointer" title="Modifier ce texte">${e2(S.hwel==null?"Bienvenue,":S.hwel)}<b>${e2(nm)}</b></h2><p>${e2(S.hsub==null?"Ton assistant Warhammer 40,000 – V11":S.hsub)}</p></div></section>
 ${(()=>{const hasA=Object.keys(S.coll||{}).length>0||L.length>0,hasL=L.length>0,st=[["1","Mon armée",hasA,'data-tab="lists"'],["2","Ma liste",hasL,'data-tab="bld"'],["3",run?"Reprendre":"Jouer",false,'data-act="'+(run?"gresume":"gpick")+'"']],cur=run?2:!hasA?0:!hasL?1:2;
   return`<section class="gstep" aria-label="Pas à pas">${st.map(([n,t,d,at],i)=>`<button ${at} class="${d?"dn":""}${i===cur?" cu":""}"><i>${d?"✓":n}</i><b>${t}</b></button>`).join("")}</section>`})()}
- <div class="gtiles">${[0,6,2,4,3,5].map(i=>tile(tiles[i])).join("")}</div>
- <button class="gadv" data-advtog="1" aria-expanded="${S.adv?"true":"false"}"><span>⚙ Outils avancés</span><small>${(window.CXN?CXN():0)+(window.BIBTRW?BIBTRW.n():0)?`<span class="gnum">${(window.CXN?CXN():0)+(window.BIBTRW?BIBTRW.n():0)}</span> `:""}${S.adv?"▴":"▾"}</small></button>
- ${S.adv?`<div class="gtiles">${[1,7].map(i=>tile(tiles[i])).join("")}</div>`:""}</div>
+ <div class="gtiles">${tiles.map(tile).join("")}</div></div>
  </div><div class="gfoot"><img src="${S.logo||LOGO}" alt=""></div>`};
 /* ----- images des menus : choisir, recadrer, supprimer ----- */
 const MI=()=>{try{if(!S.mimgs||typeof S.mimgs!=="object")S.mimgs={};return S.mimgs}catch(_){return{}}};
@@ -14292,19 +14285,6 @@ const css=document.createElement("style");css.textContent=`
 .fu-add{flex:1;max-width:260px;min-height:54px;border:0;border-radius:14px;background:linear-gradient(#f1cf6e,#c79a3e);color:#1b1405;font:inherit;font-weight:800;font-size:17px;cursor:pointer;touch-action:manipulation}
 `;document.head.appendChild(css);
 window.FU=FU;FU.html=html;
-})();
-</script>
-<script>
-/* ===== simplification : outils avancés repliés ; explications longues repliées (ⓘ) dans les écrans d'administration ===== */
-(function(){
-document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-advtog]");if(t){e.preventDefault();e.stopPropagation();try{S.adv=!S.adv;save();draw()}catch(_){}return}
- const b=e.target.closest&&e.target.closest(".slmb");if(b){e.preventDefault();e.stopPropagation();const n=b.nextElementSibling;if(n&&n.classList.contains("slm"))n.classList.toggle("open")}},true);
-const TABS={ctr:1,mis:1,pts:1,bib:1};let busy=false;
-function slim(){if(busy)return;let t="";try{t=window.tab||(typeof tab!=="undefined"?tab:"")}catch(_){}if(!TABS[t])return;const m=document.getElementById("m");if(!m)return;busy=true;
- try{m.querySelectorAll("p,div,small").forEach(e=>{if(e.classList.contains("slm")||e.dataset.slmd)return;e.dataset.slmd="1";const x=e.textContent.trim();
-  if(e.children.length||x.length<90||x.split(/\s+/).length<14||!/[.!?…)]$/.test(x)||e.closest("table,.fu,.pu,#fuov,.slm"))return;
-  e.classList.add("slm");const b=document.createElement("button");b.type="button";b.className="slmb";b.textContent="ⓘ";b.setAttribute("aria-label","Afficher l'explication");e.parentNode.insertBefore(b,e)})}catch(_){}busy=false}
-let tm=0;new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(slim,60)}).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
 </body></html>
