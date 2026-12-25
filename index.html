@@ -3828,6 +3828,14 @@ html.goth .xx{background:#1b1d21}
 .gorn{display:flex;justify-content:center;opacity:.55;margin:4px 0 0}.gorn img{width:56px;height:56px;object-fit:contain}
 @media(min-width:900px){.gh{align-items:start}.ghl{display:grid;gap:14px}.ghero{min-height:240px}.ghero h2{font-size:34px}.ghero h2 b{font-size:48px}.gt{min-height:150px}}
 @media(max-width:420px){.gt{min-height:112px}.gt b{font-size:16px}.gt small{display:none}.ghero h2 b{font-size:32px}}
+
+.gh .gstep{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px;margin:0 0 12px;padding:0!important;border:0!important;background:none!important;box-shadow:none!important}
+.gh .gstep button{width:auto!important;min-width:0!important;flex:none!important;display:flex;flex-direction:column;align-items:center;gap:5px;min-height:74px;padding:10px 4px;border-radius:14px;border:1px solid rgba(227,189,98,.28);background:rgba(255,255,255,.04);color:#e8dcc0;font:inherit;cursor:pointer;touch-action:manipulation}
+.gstep button i{font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:rgba(227,189,98,.16);color:#f3dc9a}
+.gstep button b{font-size:13.5px}
+.gstep button.dn i{background:#2e9d6b;color:#fff}
+.gstep button.cu{border-color:#e3bd62;background:rgba(227,189,98,.16);box-shadow:0 0 0 1px #e3bd62 inset}
+.gstep button.cu i{background:#e3bd62;color:#1b1405}
 </style>
 <style id="goth2">
 /* ----- couleurs par rubrique ----- */
@@ -3975,6 +3983,8 @@ XV.home=()=>{const ps=pics(),pk=i=>ps.length?ps[i%ps.length]:"",L=S.lists||[],ru
  let hb="";try{const h=S.hobby||{},us=Object.values(S.coll||{}),done=us.filter(u=>((h.sch||{})[u.ref]||{}).st==="fini").length;hb=`<section class="gp" style="--tc:${col("paint")}"><h3>${icFor("paint")}Peinture &amp; Hobby</h3><button class="gu" data-tab="paint"><span class="gbadge" style="color:${col("paint")}">${us.length?Math.round(done*100/us.length):0}%</span><span><b>${done} / ${us.length} figurines terminées</b><small>${(h.paints||[]).length} peinture${(h.paints||[]).length>1?"s":""} dans ta collection</small></span><i>›</i></button></section>`}catch(_){}
  return `<div class="gh"><div class="ghl">
  ${(()=>{const hm=menuImg("home",S.sban||pk(4)||pk(0));return`<section class="ghero${hm&&!hm.cust?" gauto":""}">${hm?imgTag(hm,"ghimg"):""}<div>`})()}<img src="${S.logo||LOGO}" alt=""><h2 data-gx="iclist" style="cursor:pointer" title="Modifier ce texte">${e2(S.hwel==null?"Bienvenue,":S.hwel)}<b>${e2(nm)}</b></h2><p>${e2(S.hsub==null?"Ton assistant Warhammer 40,000 – V11":S.hsub)}</p></div></section>
+${(()=>{const hasA=Object.keys(S.coll||{}).length>0||L.length>0,hasL=L.length>0,st=[["1","Mon armée",hasA,'data-tab="lists"'],["2","Ma liste",hasL,'data-tab="bld"'],["3",run?"Reprendre":"Jouer",false,'data-act="'+(run?"gresume":"gpick")+'"']],cur=run?2:!hasA?0:!hasL?1:2;
+  return`<section class="gstep" aria-label="Pas à pas">${st.map(([n,t,d,at],i)=>`<button ${at} class="${d?"dn":""}${i===cur?" cu":""}"><i>${d?"✓":n}</i><b>${t}</b></button>`).join("")}</section>`})()}
  <div class="gtiles">${tiles.map(tile).join("")}</div></div>
  </div><div class="gfoot"><img src="${S.logo||LOGO}" alt=""></div>`};
 /* ----- images des menus : choisir, recadrer, supprimer ----- */
@@ -13910,7 +13920,7 @@ const subBar=()=>{const on=A.sub;const b=(k,ic,t,a)=>`<button type="button" clas
 function card(f){const i=facInfo(f.name),im=pic(f),p=f.pts>0?f.pts:0;
  return`<button type="button" class="ar-fc" data-ar="fac" data-id="${e2(f.id)}" style="--c:${i.c}">${im?`<img src="${im}" alt="" loading="lazy">`:`<i class="ar-fb">${e2(String(f.name).charAt(0))}</i>`}<span class="ar-fx"><b>${e2(f.name)}</b><span class="ar-fm">${p?`<span>${ICON.col.replace('width="22" height="22"','width="16" height="16"')} ${fmt(p)} pts</span>`:""}<span>${ICON.lst.replace('width="22" height="22"','width="16" height="16"')} ${f.lists.length} liste${f.lists.length>1?"s":""}</span></span></span><i class="ar-go">${ICON.go}</i></button>`}
 function screen1(d){const all=d.fs.concat(d.sans?[d.sans]:[]);
- return`<section class="ar-hero"><div class="ar-hi">${FIMG["space-marines"]?`<img src="${FIMG["space-marines"]}" alt="">`:""}</div><div class="ar-ht"><h2>Mes Armées</h2><p>Gérez vos factions et accédez rapidement à vos listes, unités et collection</p></div></section>${subBar()}
+ return`<section class="ar-hero"><div class="ar-hi">${FIMG["space-marines"]?`<img src="${FIMG["space-marines"]}" alt="">`:""}</div><div class="ar-ht"><h2>Mes Armées</h2></div></section>${subBar()}
  <div class="ar-cards">${all.length?all.map(card).join(""):`<p class="ar-empty">Aucune armée pour l'instant. Ajoute ta première armée.</p>`}</div>
  <button type="button" class="ar-add" data-act="fnew">+ Ajouter une armée</button>`}
 function rowList(l,fc){const op=A.menu===l.id;
