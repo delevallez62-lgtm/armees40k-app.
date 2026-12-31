@@ -2,7 +2,7 @@
  "schema": 1,
  "game": "wh40k-11e",
  "rules": "V11",
- "version": "11e-2026-11-12-7cb6104+pa793cbd+wp2026-12-30+bsf015101+fr16552.62d8c9",
+ "version": "11e-2026-11-12-7cb6104+pa39427b+wp2026-12-30+bsf015101+fr16552.62d8c9",
  "generated": "2026-12-30",
  "source": {
   "units": "BSData/wh40k-11e (communauté), via gregario/warhammer-oracle (MIT)",
@@ -24,8 +24,8 @@
   },
   "paints": {
    "source": "WarHub/warhub-catalog (MIT)",
-   "version": "2026.12.30.9",
-   "synchronised": "2026-12-30"
+   "version": "2026.12.31",
+   "synchronised": "2026-12-31"
   },
   "bsdata": {
    "repo": "BSData/wh40k-11e (communauté)",
@@ -420,19 +420,19 @@
   {
    "id": "paints",
    "file": "paints.json",
-   "sha1": "793cbdae0dccccd5c13c32c600685163c5a31c20",
-   "bytes": 5565310,
+   "sha1": "39427b2924667a97832fc8fea07930e09661c07a",
+   "bytes": 5592875,
    "counts": {
-    "paints": 46068,
-    "barcodes": 35769,
+    "paints": 46267,
+    "barcodes": 36023,
     "brands": 135
    }
   },
   {
    "id": "lex",
    "file": "lex.json",
-   "sha1": "81f532fe4ca1890d165c4bc060df2911eda51487",
-   "bytes": 106186,
+   "sha1": "9cac200e94430fb2c1f54c7a6e40040edacbf144",
+   "bytes": 106201,
    "counts": {
     "words": 3575
    }
@@ -440,7 +440,7 @@
   {
    "id": "bsd",
    "file": "bsd.json",
-   "sha1": "c68573a01711d25a30e685efdfe6d81ee50db917",
+   "sha1": "9bbdd806d9fd7b27fb13120f1ecf3754f732ce0e",
    "bytes": 5226684,
    "counts": {
     "units": 0,
