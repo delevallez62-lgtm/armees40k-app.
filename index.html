@@ -9655,7 +9655,7 @@ function figSheetHtml(c,e,M){const v=EQE.validate(M,c.size,c.figs),sel=Math.min(
 function figHtml(c,e,M){const v=EQE.validate(M,c.size,c.figs),sel=Math.min(BLD.fig||0,c.figs.length-1);
  let h=`<h4>Équipement</h4>`;
  h+=v.errors.length?`<div class="bld-vd bad">❌ ${v.errors.length} erreur${v.errors.length>1?"s":""}</div>${v.errors.slice(0,4).map(x=>`<div class="bld-ck bad">❌ ${x.fig!=null?E(figName(M,c.figs,x.fig))+" — ":""}${E(x.msg)}</div>`).join("")}`:(M.reliable?`<div class="bld-vd ok">✅ Équipement conforme</div>`:`<div class="bld-vd part">🟡 Aucune erreur — vérification partielle : ${M.issues.length} point${M.issues.length>1?"s":""} de la fiche ne peuvent pas être contrôlés</div>`);
- h+=M.bsd&&M.bsd.st==="on"?`<div class="bib-meta" style="margin:4px 0">🛡 Règles d'équipement BSData appliquées : limites, « par tranche de N figurines », combinaisons.</div>`:"";
+ 
  if(!M.reliable)h+=`<details class="bib-nw"><summary><b>⚠ Validation partielle</b> <span class="bib-meta">${M.issues.length} point${M.issues.length>1?"s":""} non pris en charge</span></summary><ul style="padding-left:18px">${M.issues.slice(0,8).map(x=>`<li>${E(x)}</li>`).join("")}</ul><p class="bib-meta">Ces options ne sont pas proposées : relis la fiche pour les connaître.</p></details>`;
  if(EQE.flexN(M)>=2){const g=EQE.tally(c.figs);h+=`<div class="bld-pm">${M.types.filter(t=>t.min!==t.max).map(t=>`<div class="bld-pr"><span class="bld-pl">Composition : <b>${E(typeLabel(t.name))}</b> <small>${t.min}–${t.max}</small></span><span class="bld-st"><button type="button" data-bld="fcomp" data-t="${t.i}" data-d="-1" ${EQE.setCount(M,c.size,c.figs,t.i,-1)?"":"disabled"} aria-label="Retirer">−</button><b>${g[t.i]||0}</b><button type="button" data-bld="fcomp" data-t="${t.i}" data-d="1" ${EQE.setCount(M,c.size,c.figs,t.i,1)?"":"disabled"} aria-label="Ajouter">+</button></span></div>`).join("")}</div>`}
  h+=`<div class="bld-sec ch">🔁 Équipement des figurines</div>`;
@@ -9681,9 +9681,9 @@ function catHtml(L){const A=catFilter(L),roles=[...new Set(catEntries().map(e=>e
  const nl=A.filter(e=>e.coll&&!e.lib).length;
  return`<div class="bib-top"><h2>Ajouter une unité</h2><button class="b" data-bld="x">✕</button></div>
  <input id="bldq" placeholder="Rechercher une unité…" value="${E(BLD.q)}" autocomplete="off">${nl?`<p class="bib-meta">🔗 ${nl} fiche${nl>1?"s":""} de ta collection ${nl>1?"ne sont":"n'est"} pas liée${nl>1?"s":""} à la bibliothèque. Touche-en une, puis « Lier » : le lien vaut partout dans l'appli.</p>`:""}
- <div class="row" style="gap:6px;margin:6px 0">${[["all","Toutes les unités"],["coll","📦 Ma collection"],["lib","📚 Bibliothèque"]].map(([k,n])=>`<button class="b ${BLD.src===k?"p":""}" data-bld="src" data-v="${k}">${n}</button>`).join("")}</div>
+ <div class="row" style="gap:6px;margin:6px 0">${[["all","Toutes"],["coll","📦 Collection"],["lib","📚 Biblio"]].map(([k,n])=>`<button class="b ${BLD.src===k?"p":""}" data-bld="src" data-v="${k}">${n}</button>`).join("")}</div>
  <div class="row" style="gap:6px"><select id="bldf" style="flex:1"><option value="*"${curF===""?" selected":""}>Toutes les factions</option>${facs.map(([k,n,c])=>`<option value="${E(k)}"${curF===k?" selected":""}>${E(n)}</option>`).join("")}</select><select id="bldr" style="flex:1"><option value="">Toutes les catégories</option>${roles.map(r=>`<option${BLD.role===r?" selected":""}>${E(r)}</option>`).join("")}</select></div>
- <div class="bld-hint">Touche une unité pour la configurer. <b>📦</b> = dans ta collection, <b>📚</b> = dans la bibliothèque. Utilise la recherche ou les filtres pour trouver plus vite.</div><p class="bib-meta">${A.length} unité${A.length>1?"s":""}</p><div class="bld-g">${A.slice(0,lim).map(card).join("")}</div>${A.length>lim?`<button class="b" data-bld="more" style="width:100%;margin-top:8px">Afficher les ${A.length-lim} autres</button>`:""}`}
+<p class="bib-meta">${A.length} unité${A.length>1?"s":""}</p><div class="bld-g">${A.slice(0,lim).map(card).join("")}</div>${A.length>lim?`<button class="b" data-bld="more" style="width:100%;margin-top:8px">Afficher les ${A.length-lim} autres</button>`:""}`}
 /* ----- configuration d'une unité : effectif, armes, équipements payants, optimisation, meneur ----- */
 function weaponsOf(e){if(e.coll&&(e.coll.weapons||[]).length)return e.coll.weapons.map(w=>Object.assign({},w));
  if(e.lib)return[...(e.lib.rw||[]).map(w=>Object.assign(wToApp(w,false),{name:frName(String(w.n).replace(/^➤\s*/,"")),en:w.n})),...(e.lib.mw||[]).map(w=>Object.assign(wToApp(w,true),{name:frName(String(w.n).replace(/^➤\s*/,"")),en:w.n}))];return[]}
@@ -10208,6 +10208,11 @@ window.BIBLP={fig:lpFg,pts:lpTot,
 .bld-dr.gone{opacity:.6}.bld-dr.gone>summary .bld-dn{color:#9a9a9a}
 .bld-pp{display:inline-block;margin-left:6px;padding:0 7px;border-radius:7px;background:#173d28;color:#7ee2a4;font-size:11px;font-weight:800;vertical-align:2px}.bld-fc.on .bld-pp{background:rgba(0,0,0,.2);color:#1b1405}
 .bld-endsp{height:calc(84px + env(safe-area-inset-bottom,0px));pointer-events:none}
+.bld-g,.bld-g{grid-template-columns:1fr!important;gap:6px}
+.bld-c{display:grid!important;grid-template-columns:56px minmax(0,1fr) auto;grid-template-areas:"im nm bd" "im s1 s1" "im s2 s2";align-items:center;column-gap:10px;row-gap:1px;text-align:left!important;min-height:64px!important;padding:8px 10px!important}
+.bld-c .bld-im{grid-area:im;width:56px!important;height:48px!important;font-size:22px}.bld-c .bld-im img{width:100%;height:100%;object-fit:contain}
+.bld-c>b{grid-area:nm;font-size:15px!important}.bld-c>small:nth-of-type(1){grid-area:s1;color:var(--tx)!important;font-size:13px!important}.bld-c>small:nth-of-type(2){grid-area:s2}
+.bld-c .bld-bd{position:static!important;grid-area:bd;display:flex;gap:4px}.bld-c .bld-nl{grid-area:s2}
 #bldm{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))!important}
 .bld-fh{font-size:14px}`;document.head.appendChild(c)})();
 (function(){const c=document.createElement("style");c.id="bldvdcss";c.textContent=`.bld-vd{font-weight:800;font-size:16px;padding:8px 12px;border-radius:12px;margin:8px 0}.bld-vd.ok{background:#17402c;color:#b9f1d2}.bld-vd.warn{background:#5a4416;color:#ffe3a6}.bld-vd.bad{background:#5a2323;color:#ffd0d0}`;document.head.appendChild(c)})();
