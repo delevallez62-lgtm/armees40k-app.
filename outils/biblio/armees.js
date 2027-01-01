@@ -70,7 +70,7 @@ function detail(f){if(A.uref&&window.FU&&SS()&&SS().coll[A.uref])return FU.html(
  if(tab==="apercu"){const tp=totP(f);
   body=`<div class="ar-ov"><div class="ar-kv"><div>${ICON.lst}<b>${f.lists.length}</b> liste${f.lists.length>1?"s":""}</div><div>${ICON.uni}<b>${f.nb||f.units.length}</b> unité${(f.nb||f.units.length)>1?"s":""}</div></div></div>
   <div class="ar-sec"><b>Mes listes</b><button type="button" class="ar-more" data-ar="ft" data-v="listes">Voir tout ${ICON.go.replace('width="24" height="24"','width="16" height="16"')}</button></div>${f.lists.slice(0,3).map(l=>rowList(l,f)).join("")||'<p class="ar-empty">Aucune liste pour cette armée.</p>'}`}
- else if(tab==="unites"){body=f.units.length?`<div class="ar-ul">${f.units.slice().sort((a,b)=>String(a.name).localeCompare(String(b.name))).map(u=>`<button type="button" class="ar-u" data-act="cview" data-r="${e2(u.ref)}"><b>${e2(u.name)}</b><span>×${+u.nb||1}${+u.pts>0?" · "+fmt(+u.pts)+" pts":""}</span></button>`).join("")}</div>`:'<p class="ar-empty">Aucune figurine de cette faction dans la collection.</p>'}
+ else if(tab==="unites"){body=f.units.length?`<div class="ar-ul">${f.units.slice().sort((a,b)=>String(a.name).localeCompare(String(b.name))).map(u=>`<div class="ar-uw"><button type="button" class="ar-u" data-act="cview" data-r="${e2(u.ref)}"><b>${e2(u.name)}</b><span>×${+u.nb||1}${+u.pts>0?" · "+fmt(+u.pts)+" pts":""}</span></button><button type="button" class="ar-ux" data-ar="urm" data-r="${e2(u.ref)}" aria-label="Retirer ${e2(u.name)}">✕</button></div>`).join("")}</div>`:'<p class="ar-empty">Aucune figurine de cette faction dans la collection.</p>'}
  else if(tab==="listes"){const tp=totP(f);body=(f.lists.length?`<div class="ar-ov"><div class="ar-ring" style="--c:${i.c}"><b>${fmt(tp)}</b><small>pts</small></div></div>`:"")+(f.lists.map(l=>rowList(l,f)).join("")||'<p class="ar-empty">Aucune liste pour cette armée.</p>')}
  return`<div class="ar-d">${hd}${body}<div class="ar-cr"><button type="button" class="ar-add" data-tab="bld">+ Créer une liste</button><div class="ar-cr2"><button type="button" data-act="nlist">Liste simple</button><button type="button" data-bld="recv">Recevoir une armée</button>${f.id!=="_"?`<button type="button" class="ar-rmb" data-ar="rm" data-id="${e2(f.id)}">Retirer cette armée</button>`:""}</div></div></div>`}
 function build(){const d=data(),all=d.fs.concat(d.sans?[d.sans]:[]);let f=all.find(x=>x.id===A.fid);
@@ -94,6 +94,7 @@ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest
  const a=b.dataset.ar,s=SS();
  if(a==="sub"){A.sub=b.dataset.v;A.fid=null;A.menu=null;e.stopPropagation();sync();return}
  if(a==="fac"){e.stopPropagation();openDet(b.dataset.id);return}
+ if(a==="urm"){e.stopPropagation();const r=b.dataset.r,m=S.coll[r];if(!m)return;ask({t:"Retirer « "+m.name+" » ?",p:"La fiche est supprimée de la collection et de toutes les listes : les figurines et les points de cette armée baissent.",ok:"Retirer",dg:1},()=>{delRef(r);save();try{sync()}catch(_){}try{draw()}catch(_){}toast("Unité retirée")});return}
  if(a==="back"){e.stopPropagation();closeDet();return}
  if(a==="rm"){e.stopPropagation();const f=(s.fac||[]).find(x=>x.id===b.dataset.id);if(!f)return;
   ask({t:"Retirer l'armée « "+f.name+" » ?",p:"Tes listes et ta collection sont conservées : seules la carte et le dossier de l'armée disparaissent (ses figurines passent dans « Sans faction »). Tu pourras la rajouter avec « + Ajouter une armée ».",ok:"Retirer",dg:1},()=>{
@@ -150,6 +151,7 @@ const css=document.createElement("style");css.textContent=`
 .ar-pt{flex:none;padding:3px 9px;border-radius:7px;border:1px solid #3fae5a;color:#7be09a;background:rgba(63,174,90,.12);font-size:13px;font-weight:700}
 .ar-dot{flex:none;width:44px;height:48px;border:0;background:none;color:#f2c744;cursor:pointer;display:grid;place-items:center}
 .ar-la{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 10px}.ar-la .b{min-height:42px;flex:1 1 30%}
+.ar-uw{display:flex;gap:6px;align-items:stretch}.ar-uw .ar-u{flex:1;min-width:0}.ar-ux{flex:none;width:44px;border:1px solid rgba(216,90,80,.5);border-radius:12px;background:rgba(216,90,80,.12);color:#ff9b90;font:inherit;font-size:16px;cursor:pointer}
 .ar-ul{display:flex;flex-direction:column;gap:6px}.ar-u{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:8px 12px;border:1px solid rgba(216,180,94,.3);border-radius:12px;background:rgba(255,255,255,.03);color:inherit;font:inherit;text-align:left;cursor:pointer}.ar-u span{color:var(--mu,#8f9a94);font-size:13px;white-space:nowrap}
 .ar-cr2{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 14px;margin:2px 0 8px}.ar-cr2 button{white-space:nowrap;background:none;border:0;color:var(--mu,#8f9a94);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;min-height:40px}
 .ar-d{margin:0 0 6px}

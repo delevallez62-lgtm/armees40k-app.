@@ -87,6 +87,7 @@ const SV={
  knife:'<path d="M18 28h18v6H18z"/><path d="M36 25h4v12h-4z"/><path d="M40 28h50l13 3-13 3H40z"/>'};
 const CAT_META={src:"Dessin original créé pour HAMMER (SVG vectoriel, 2026-12-05)",lic:"Création originale : libre d'usage dans HAMMER. Aucune image de Games Workshop ni d'un autre site n'est incluse."};
 const AIMG=/*__AIMG__*/{};
+const WIMG=/*__WIMG__*/{};
 const ARMUSR=new Set(["ccw","powersword","tracks","hull","combiweapon","combibolter","stormbolter","boltpistol","stubber","twinheavybolter","hkmissile","missile","plasmacannon","multimelta","heavyflamer","grenade","lascannon","powerfist","bolter","heavybolter","flamer","melta","plasma","chainsword"]);
 const famOf=id=>{const x=String(id||"").replace(/^w:/,"");const f=FAM.find(([k,re])=>re.test(x));return f?{k:f[0],lab:f[2]}:null};
 const ico=k=>`<svg viewBox="0 0 120 46" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${SV[k]||SV.box}</svg>`;
@@ -94,6 +95,7 @@ function gclass(ws,fxk){if(!ws||!ws.length)return"box";const w=ws[0],mel=!w.rang
  if(/pistol|pistolet|rapproch/.test(caps))return"pistol";if(/heavy|lourd|blast|déflagration|torrent|indirect/.test(caps))return"heavy";return"rifle"}
 /* statut de l'illustration : custom (importée) | proche (dessin représentatif) | generique */
 function imgInfo(id,k){const u=IMG.get(id);if(u){const o=typeof u==="string"?{u,at:0,src:"Importée par l'utilisateur"}:u;return{st:"perso",u:o.u,at:o.at,src:o.src||"Importée par l'utilisateur",lab:"Image personnelle"}}
+ if(WIMG[id])return{st:"ia",u:WIMG[id],at:0,src:"Image fournie par l'utilisateur (générée par IA), 2026-12-30",lab:"Image de l'arme",lic:"Illustration générée pour HAMMER, usage personnel. Pas une image officielle."};
  const f=famOf(id);if(f&&AIMG[f.k])return{st:"ia",u:AIMG[f.k],at:0,src:ARMUSR.has(f.k)?"Image fournie par l'utilisateur (générée par IA), 2026-12-07":"Générée par IA (Mammouth AI, gpt-image-2) à partir d'une maquette fournie par l'utilisateur, 2026-12-06",lab:"Image générée par IA : "+f.lab,lic:"Illustration générée pour HAMMER, usage personnel. Pas une image officielle."};
  if(f&&SV[f.k])return{st:"proche",svg:f.k,lab:"Dessin représentatif : "+f.lab,src:CAT_META.src,lic:CAT_META.lic};
  return{st:"generique",svg:k||"box",lab:"Icône générique (aucune image pour cette arme)",src:"Icône générique HAMMER (dessinée d'après le type de profil)",lic:CAT_META.lic}}
