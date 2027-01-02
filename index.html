@@ -14305,6 +14305,24 @@ const C=()=>caches.open("hammer-lay");
   const c=await C();let n=0;
   for(const p of Object.keys(mf.pages)){if(have[p]===mf.pages[p]&&LAYURL[p])continue;const u=await fetch(B+"p"+p+".webp?v="+mf.pages[p],{cache:"no-store"});if(!u.ok)continue;await c.put(new Request(B+"p"+p+".webp"),u.clone());LAYURL[p]=URL.createObjectURL(await u.blob());have[p]=mf.pages[p];n++}
   try{localStorage.setItem("layV",JSON.stringify(have))}catch(_){}
-  if(n){try{toast("🗺 "+n+" agencement"+(n>1?"s":"")+" mis à jour")}catch(_){}}}catch(_){}})()})();
+  if(n){try{toast("🗺 "+n+" agencement"+(n>1?"s":"")+" mis à jour")}catch(_){}}}catch(_){}
+ /* nouveaux agencements : ajoutés seulement après validation ; un agencement déjà validé de même nom est remplacé */
+ try{const r=await fetch(B+"nouveaux.json?"+Date.now(),{cache:"no-store"});if(!r.ok)return;const items=(await r.json()).items||[];
+  let st={};try{st=JSON.parse(localStorage.getItem("layN")||"{}")}catch(_){}
+  const keep=()=>localStorage.setItem("layN",JSON.stringify(st));
+  const data=async x=>{const u=await fetch(B+x.image+"?v="+x.h,{cache:"no-store"});if(!u.ok)throw 0;const b=await u.blob();return new Promise(ok=>{const f=new FileReader();f.onload=()=>ok(f.result);f.readAsDataURL(b)})};
+  const todo=[];
+  for(const x of items){const v=st[x.id];if(v&&v.h===x.h)continue;
+   if(v&&v.ly){S.mimg=S.mimg||{};S.mimg[v.ly]=await data(x);v.h=x.h;keep();save();toast("🗺 "+x.nom+" mis à jour")}else todo.push(x)}
+  const next=async()=>{const x=todo.shift();if(!x)return;const img=await data(x);
+   const d=document.createElement("div");d.id="layNew";d.style.cssText="position:fixed;inset:0;z-index:99999;background:#000c;display:flex;align-items:center;justify-content:center;padding:16px";
+   d.innerHTML='<div style="background:#161a22;color:#fff;border-radius:12px;padding:16px;max-width:420px;max-height:92vh;overflow:auto"><h3 style="margin:0 0 8px">🗺 Nouvel agencement à valider</h3><b></b><p></p><img style="width:100%;border-radius:8px"><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="b p" data-a="ok">Ajouter</button><button class="b" data-a="no">Refuser</button><button class="b" data-a="later">Plus tard</button></div></div>';
+   d.querySelector("b").textContent=x.nom;d.querySelector("p").textContent=x.destination+" Il sera ajouté dans le dossier « Nouveaux agencements » des layouts.";d.querySelector("img").src=img;
+   d.onclick=e=>{const a=e.target.dataset&&e.target.dataset.a;if(!a)return;
+    if(a==="ok"){st[x.id]={h:x.h,ly:__mxAdd("lay",{nm:x.nom,note:x.destination},"Nouveaux agencements",img)};keep();save()}
+    if(a==="no"){st[x.id]={h:x.h};keep()}
+    d.remove();next()};
+   document.body.appendChild(d)};
+  await next()}catch(_){}})()})();
 </script>
 </body></html>
